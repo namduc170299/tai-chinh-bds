@@ -1,6 +1,6 @@
 {
-"updated": "2026-11-28T22:59:29+07:00",
-"new": 2,
+"updated": "2026-11-28T23:14:41+07:00",
+"new": 5,
 "sources": [
 {
 "name": "VnExpress",
@@ -161,7 +161,7 @@
 "cat": "xh",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=(%22b%E1%BB%A9c+x%C3%BAc%22+OR+%22nh%E1%BB%A9c+nh%E1%BB%91i%22+OR+%22ph%E1%BA%ABn+n%E1%BB%99%22+OR+%22g%C3%A2y+x%C3%B4n+xao%22)+when:2d",
 "ok": true,
-"count": 40
+"count": 20
 },
 {
 "name": "Kenh14",
@@ -213,6 +213,53 @@
 "fix_kenh14_tz": true,
 "items": [
 {
+"id": "724d7b9897de",
+"title": "Phu nhân Thủ tướng Việt Nam, Thái Lan chụp ảnh với cúc họa mi ở Bờ Hồ",
+"link": "https://kenh14.vn/phu-nhan-thu-tuong-viet-nam-thai-lan-chup-anh-voi-cuc-hoa-mi-o-bo-ho-215261128222825657.chn",
+"summary": "Chiều 28/11, tại Hà Nội, bà Đào Thị Bích Thủy - Phu nhân Thủ tướng Lê Minh Hưng và bà Thananon Charnvirakul - Phu nhân Thủ tướng Thái Lan Anutin Charnvirakul - tham quan Đình Nam Hương, đi dạo ở Hồ Gươm, trải nghiệm vẽ tranh Hàng Trống.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/11/28/avatar1795879593752-1795879594651230267017.webp",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-11-28T22:52:00+07:00",
+"found": "2026-11-28T23:14:41+07:00"
+},
+{
+"id": "55a8d0cdab8c",
+"title": "mu va",
+"link": "https://vnexpress.net/man-utd-roi-chien-thang-trong-tran-cau-nhieu-tranh-cai-o-champions-league-5148943.html",
+"summary": "Man Utd rơi chiến thắng trong trận cầu nhiều tranh cãi ở Champions League (VnExpress)",
+"image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQRhp3cTwwV8bP1D9VRAO4t2T0LTcw5wKLG9WM1GalU4mnGGpT7DJD9p4ApM2U",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-11-28T22:50:00+07:00",
+"traffic": "500+",
+"found": "2026-11-28T23:14:41+07:00"
+},
+{
+"id": "fc3b3d52db4a",
+"title": "manu",
+"link": "https://www.espn.com/soccer/story/_/id/50581456/manchester-united-premier-league-pochettino-ratcliffe",
+"summary": "Man United crisis: How did it start? Who is to blame? Is Pochettino the answer? (ESPN)",
+"image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRm62ch3IoSHKmWNGe-ubm47GvVzEj3eXTpekAF8JSVRw0sM-ExnxKbkHaOjco",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-11-28T22:50:00+07:00",
+"traffic": "100+",
+"found": "2026-11-28T23:14:41+07:00"
+},
+{
+"id": "56b9f6528723",
+"title": "bundes",
+"link": "https://www.kreiszeitung.de/deutschland/pflegegrad-verliert-131-euro-vier-vereine-kaempfen-gegen-kuerzung-94609401.html",
+"summary": "Kein Geld mehr für Pflegegrad 1: Vereine kämpfen gegen Kürzung (Kreiszeitung)",
+"image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSA89NCzW0umGCbOmnjEsbae2i2xnJG6UBx05-baVqbs8lKxc575zpHmwVDsZc",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-11-28T22:50:00+07:00",
+"traffic": "100+",
+"found": "2026-11-28T23:14:41+07:00"
+},
+{
 "id": "e8a2fbb9226c",
 "title": "Lần đầu tiên T.Ư Đoàn trao giải cuộc thi Sáng tạo trẻ quốc gia về AI",
 "link": "https://thanhnien.vn/lan-dau-tien-tu-doan-trao-giai-cuoc-thi-sang-tao-tre-quoc-gia-ve-ai-185261128220344134.htm",
@@ -244,6 +291,18 @@
 "cat": "xh",
 "published": "2026-11-28T22:32:00+07:00",
 "found": "2026-11-28T22:43:56+07:00"
+},
+{
+"id": "6841439f8ec4",
+"title": "man u",
+"link": "https://news.laodong.vn/bong-da-quoc-te/man-united-quyet-pha-dop-truoc-brentford-1808000.ldo",
+"summary": "Man United determined to break the jinx against Brentford (Laodong.vn)",
+"image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZdr2-V_XmOrqYDLmd7da9razAXSoNzoqf0pHGf4G26w-wUd_RSNA-tDnDfLc",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-11-28T22:30:00+07:00",
+"traffic": "200+",
+"found": "2026-11-28T23:14:41+07:00"
 },
 {
 "id": "83d6e40f4fb7",
@@ -27944,61 +28003,6 @@
 "source": "CafeF",
 "cat": "bds",
 "published": "2026-11-26T10:24:00+07:00",
-"found": "2026-11-26T10:37:55+07:00"
-},
-{
-"id": "6863d74b89e6",
-"title": "Lừa chạy việc, cựu điều dưỡng BV Sản Nhi Ninh Bình \"lĩnh\" 17 năm tù",
-"link": "https://kenh14.vn/lua-chay-viec-cuu-dieu-duong-bv-san-nhi-ninh-binh-linh-17-nam-tu-215261126102144427.chn",
-"summary": "Lợi dụng vị trí từng công tác tại Bệnh viện Sản Nhi tỉnh Ninh Bình, Phạm Việt Hà tự nhận có quan hệ với lãnh đạo tỉnh và các bệnh viện, hứa xin việc vào cơ quan nhà nước để chiếm đoạt 1,77 tỷ đồng của 4 người.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/11/26/avatar1795663257313-1795663270910708771508.webp",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-11-26T10:24:00+07:00",
-"found": "2026-11-26T10:37:55+07:00"
-},
-{
-"id": "a89f9bdab92b",
-"title": "Ban Quản lý Dự án Đầu tư Xây dựng phường Tam Thắng thông báo",
-"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQU9zZ1g1VmxxREcyN3ZUSm9BWFVIUm9HRlRmMERURlNFXzZkamZDbXNRVl9zMnZNNmtYVU52VDZhU3NNNC1nYlo4YUd2YUk1eUdsOGZYT2ZFVkt6cGRTX01NdGI3MjFlVXYxVTVpVUU3dDJTY3NYN1AyYUJvREhVcm1SNnJUTXd3R2xNbTAwMk9OMVE5a1ktRA?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "bds",
-"published": "2026-11-26T10:22:44+07:00",
-"found": "2026-11-26T10:37:55+07:00"
-},
-{
-"id": "2cba4b246d4c",
-"title": "Phát hiện một cây lập kỷ lục thế giới về độ cao, tổng trọng lượng gấp 3 lần tháp Eiffel, trở thành điểm du lịch hút hàng triệu lượt khách",
-"link": "https://cafef.vn/phat-hien-mot-cay-lap-ky-luc-the-gioi-ve-do-cao-tong-trong-luong-gap-3-lan-thap-eiffel-tro-thanh-diem-du-lich-hut-hang-trieu-luot-khach-188261126100837004.chn",
-"summary": "Cầu Đại Hiệp cốc Hoa Giang tại tỉnh Quý Châu (Trung Quốc) lập kỷ lục về độ cao, đồng thời trở thành điểm đến hút hàng triệu lượt khách nhờ các trải nghiệm du lịch mạo hiểm và nghỉ dưỡng.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/11/26/photo-1795662187338-17956621883801939992123-41-0-1024-1572-crop-1795662210384242562129.png",
-"source": "CafeF",
-"cat": "bds",
-"published": "2026-11-26T10:22:00+07:00",
-"found": "2026-11-26T10:37:55+07:00"
-},
-{
-"id": "ec73c688c9e7",
-"title": "Phát hiện một cây cầu lập kỷ lục thế giới về độ cao, tổng trọng lượng gấp 3 lần tháp Eiffel, trở thành điểm du lịch hút hàng triệu lượt khách",
-"link": "https://cafef.vn/phat-hien-mot-cay-cau-lap-ky-luc-the-gioi-ve-do-cao-tong-trong-luong-gap-3-lan-thap-eiffel-tro-thanh-diem-du-lich-hut-hang-trieu-luot-khach-188261126100837004.chn",
-"summary": "Cầu Đại Hiệp cốc Hoa Giang tại tỉnh Quý Châu (Trung Quốc) lập kỷ lục về độ cao, đồng thời trở thành điểm đến hút hàng triệu lượt khách nhờ các trải nghiệm du lịch mạo hiểm và nghỉ dưỡng.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/11/26/photo-1795662187338-17956621883801939992123-41-0-1024-1572-crop-1795662210384242562129.png",
-"source": "CafeF",
-"cat": "bds",
-"published": "2026-11-26T10:22:00+07:00",
-"found": "2026-11-26T11:08:24+07:00"
-},
-{
-"id": "0384cb4aad24",
-"title": "Cổ phiếu Bông Bạch Tuyết lên mức cao chưa từng có",
-"link": "https://vnexpress.net/co-phieu-bong-bach-tuyet-len-muc-cao-chua-tung-co-5149072.html",
-"summary": "Cổ phiếu Bông Bạch Tuyết - doanh nghiệp hơn 60 năm tuổi - tăng lên 20.100 đồng, xác lập mức đóng cửa cao nhất từ trước đến nay.",
-"image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/11/26/wm1-wm1-233a9698-1795662322-1696-1795662733.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=rjajVtJ1pjyLisfvWMyBww",
-"source": "VnExpress",
-"cat": "tc",
-"published": "2026-11-26T10:21:35+07:00",
 "found": "2026-11-26T10:37:55+07:00"
 }
 ]
