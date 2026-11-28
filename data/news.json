@@ -1,6 +1,6 @@
 {
-"updated": "2026-11-29T00:16:02+07:00",
-"new": 1,
+"updated": "2026-11-29T00:31:30+07:00",
+"new": 6,
 "sources": [
 {
 "name": "VnExpress",
@@ -161,7 +161,7 @@
 "cat": "xh",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=(%22b%E1%BB%A9c+x%C3%BAc%22+OR+%22nh%E1%BB%A9c+nh%E1%BB%91i%22+OR+%22ph%E1%BA%ABn+n%E1%BB%99%22+OR+%22g%C3%A2y+x%C3%B4n+xao%22)+when:2d",
 "ok": true,
-"count": 22
+"count": 41
 },
 {
 "name": "Kenh14",
@@ -213,6 +213,42 @@
 "fix_kenh14_tz": true,
 "items": [
 {
+"id": "078eea4d1b2d",
+"title": "thứ hạng của leeds gặp coventry",
+"link": "https://www.bbc.com/sport/football/live/c6dx1kdx25dnt",
+"summary": "Leeds United 3-0 Coventry City: Leeds sweep Coventry aside for third straight win (BBC)",
+"image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRkNMHlCqmsxU5jI0JyFDRikCJJa566_oM2lBw_du-JO8hqEfwUdzMgGKkWSnY",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-11-29T00:10:00+07:00",
+"traffic": "1000+",
+"found": "2026-11-29T00:31:30+07:00"
+},
+{
+"id": "009748b878fa",
+"title": "bxh anh",
+"link": "https://vietnamnet.vn/bang-xep-hang-bong-da-ngoai-hang-anh-2026-27-vong-12-moi-nhat-695901.html",
+"summary": "Bảng xếp hạng Ngoại hạng Anh 2026/27 - Vòng 12 mới nhất (Báo VietNamNet)",
+"image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSs4MVPDKKPXNbmRoObGsFNuQvIDL2ST92Y79SqaiQO0APY_hu1P574-I8qFjY",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-11-29T00:10:00+07:00",
+"traffic": "1000+",
+"found": "2026-11-29T00:31:30+07:00"
+},
+{
+"id": "c2dc930f83ad",
+"title": "bảng xếp hạng",
+"link": "https://dantri.com.vn/the-thao/hlv-wenger-nhan-xet-ve-u17-viet-nam-va-cac-doi-bong-bi-loai-o-world-cup-20261128150813875.htm",
+"summary": "HLV Wenger nhận xét về U17 Việt Nam và các đội bóng bị loại ở World Cup (Báo Dân trí)",
+"image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_lL-zskH4hRuJqGNjDCSLK52ouDLbqId5SH-8Wb6MB-IuVzUaDTw_bWUsUn4",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-11-29T00:10:00+07:00",
+"traffic": "200+",
+"found": "2026-11-29T00:31:30+07:00"
+},
+{
 "id": "26e575b87b24",
 "title": "Khối ngoại bán ròng 17 tỷ USD trong 5 năm, Tổng Giám đốc Dragon Capital nói thẳng: \"Nhà đầu tư nước ngoài không hề ghét Việt Nam\"",
 "link": "https://cafef.vn/khoi-ngoai-ban-rong-17-ty-usd-trong-5-nam-tong-giam-doc-dragon-capital-noi-thang-nha-dau-tu-nuoc-ngoai-khong-he-ghet-viet-nam-188261127141005043.chn",
@@ -246,6 +282,28 @@
 "found": "2026-11-29T00:15:41+07:00"
 },
 {
+"id": "cbd1588df469",
+"title": "Doanh nghiệp đề xuất mở rộng nguồn thu từ pin lưu trữ điện",
+"link": "https://vnexpress.net/doanh-nghiep-de-xuat-mo-rong-nguon-thu-tu-pin-luu-tru-dien-5150055.html",
+"summary": "Doanh nghiệp đề xuất trả phí cho các dịch vụ pin lưu trữ cung cấp cho lưới điện, như điều tần, điều áp, để nhà đầu tư có thêm nguồn thu dài hạn.",
+"image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/11/28/wm1-wm1-gg-1795862736-7609-1795878136.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=kcp2-wWNLBLWxBh64BBCoA",
+"source": "VnExpress",
+"cat": "tc",
+"published": "2026-11-29T00:02:00+07:00",
+"found": "2026-11-29T00:31:30+07:00"
+},
+{
+"id": "cd05641eb4e4",
+"title": "Cua lông Trung Quốc từ khó mua thành món phổ biến chợ online",
+"link": "https://vnexpress.net/cua-long-trung-quoc-tu-kho-mua-thanh-mon-pho-bien-cho-online-5149837.html",
+"summary": "Cua lông đang dần rời khỏi nhóm đặc sản chỉ dành cho những người sẵn sàng chi mạnh, khi xuất hiện trên nhiều kênh bán lẻ ở Việt Nam với mức giá phù hợp hơn.",
+"image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/11/28/cua-long-1795824308-1339-1795824470.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=LaPiIrQhWkVFpKHbxhp2OA",
+"source": "VnExpress",
+"cat": "tc",
+"published": "2026-11-29T00:02:00+07:00",
+"found": "2026-11-29T00:31:30+07:00"
+},
+{
 "id": "699cabb1259d",
 "title": "premier league standings",
 "link": "https://www.skysports.com/football/news/13616882/man-utd-being-relegated-would-be-the-biggest-shock-in-history-but-it-wont-happen-says-paul-merson",
@@ -269,6 +327,18 @@
 "found": "2026-11-29T00:16:02+07:00"
 },
 {
+"id": "bdd1bb6ad234",
+"title": "premier league",
+"link": "https://www.bbc.com/sport/football/live/cmz9823qpznet",
+"summary": "Premier League LIVE: Build-up, team news, match stats, score updates & live text commentary from across the Premier League (BBC)",
+"image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTpcYJ2iXuSBP8ZeVuV1v30VaaAL6F2xg8Ezyuc8YM1vt4Gp5A4FW5aECFmKPk",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-11-29T00:00:00+07:00",
+"traffic": "2000+",
+"found": "2026-11-29T00:31:30+07:00"
+},
+{
 "id": "1610cd46807c",
 "title": "bxh ngoại hạng anh",
 "link": "https://znews.vn/tham-hoa-manchester-united-post1699732.html",
@@ -277,7 +347,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-11-28T23:50:00+07:00",
-"traffic": "500+",
+"traffic": "1000+",
 "found": "2026-11-29T00:15:41+07:00"
 },
 {
@@ -347,7 +417,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-11-28T23:40:00+07:00",
-"traffic": "1000+",
+"traffic": "2000+",
 "found": "2026-11-29T00:00:33+07:00"
 },
 {
@@ -359,7 +429,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-11-28T23:40:00+07:00",
-"traffic": "500+",
+"traffic": "1000+",
 "found": "2026-11-29T00:00:33+07:00"
 },
 {
@@ -27950,72 +28020,6 @@
 "cat": "xh",
 "published": "2026-11-26T11:04:00+07:00",
 "found": "2026-11-26T11:23:34+07:00"
-},
-{
-"id": "a6bec3f1e47c",
-"title": "VietinBank tiếp tục huy động 4.000 tỷ đồng qua kênh trái phiếu",
-"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTWhabG1uX29ieHVGcTIyU2NfY2VPQ1RYbGRQMFNiUFIzc0s4TThZVXFTNkExSGt6RVlhWkh6cHRoV09IU2s4R0E2RU5IbXlyZEdYaEZKM0VhSklpbWxVMXJpbDVqcmtScURJa1FYeDdCWWFuUEpsNk94bVBsV1JMVzNWVjc2TEtJUXlPU0lEeTBHd0F1YXNQOWtXWQ?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-11-26T11:03:00+07:00",
-"found": "2026-11-26T11:08:24+07:00"
-},
-{
-"id": "83f7b9869d1f",
-"title": "CSGT Gia Lai xử lý nghiêm xe chở cát không che chắn gây bụi khiến người dân bức xúc",
-"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSmp1OXlDMmJ5T09UUFo4N095Q2hlNnhSSXhoaGpSMGw5TExsYXRKdTRrV3VDdUc0X0xfbWxja2s2eTBvTEVGME9rUDM5M21udC0wQnFhUk5GSjZrVGdwNGxrOXdQMzJScHRXZ0dFNWN1NXQ5WE1tX1A4WUdiRFFtOS1WQzNHT0VNSFJVb1l4YlNhRVJTWUZuMmJlSUQtNFlrNU5DWFVGLXdHeWF4eVJXeXg4ejhHRDVseTdvY2dTUmNMb0JnNjFF?oc=5",
-"summary": "Nguồn: Báo Xây dựng",
-"image": "",
-"source": "Google News",
-"cat": "xh",
-"published": "2026-11-26T11:02:00+07:00",
-"found": "2026-11-26T11:08:24+07:00"
-},
-{
-"id": "9b5166beaaac",
-"title": "Diễn biến mới nhất tại khu đô thị đa mục tiêu gần 600ha rộng hơn hồ Tây, vốn 111.000 tỷ đồng do Vinhomes của tỷ phú Phạm Nhật Vượng đầu tư, nằm gần sân vận động lớn nhất thế giới",
-"link": "https://cafef.vn/dien-bien-moi-nhat-tai-khu-do-thi-da-muc-tieu-gan-600ha-rong-hon-ho-tay-von-111000-ty-dong-do-vinhomes-cua-ty-phu-pham-nhat-vuong-dau-tu-nam-gan-san-van-dong-lon-nhat-the-gioi-188261125213017898.chn",
-"summary": "Khu đô thị gần 600ha do Vinhomes đầu tư tại cửa ngõ phía Nam Hà Nội vừa công bố quy hoạch chi tiết 1/500, với định hướng phát triển nhà ở xã hội, tái định cư và hạ tầng đô thị đồng bộ.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/11/25/thumb-anh-man-hinh-2026-11-25-luc-212413-1795616681831914804396-17956169405422048021798.png",
-"source": "CafeF",
-"cat": "bds",
-"published": "2026-11-26T11:01:00+07:00",
-"found": "2026-11-26T11:08:24+07:00"
-},
-{
-"id": "3690877eb1c1",
-"title": "Cựu Chủ tịch SCB trở lại Agribank giữ chức Thành viên Hội đồng thành viên",
-"link": "https://cafef.vn/cuu-chu-tich-scb-tro-lai-agribank-giu-chuc-thanh-vien-hoi-dong-thanh-vien-188261126110152695.chn",
-"summary": "Sau hơn 3 năm đảm nhiệm cương vị Chủ tịch HĐQT SCB, ông Phan Đình Điền được Ngân hàng Nhà nước bổ nhiệm trở lại vị trí Thành viên Hội đồng thành viên Agribank. Ông Điền có hơn 31 năm kinh nghiệm công tác trong ngành ngân hàng.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/11/26/2aoborf1fojtsu33bqovubsvhi9jowq2whjj0s3u18-1795665371232154047123-0-0-1600-2560-crop-1795665380072479576319.jpg",
-"source": "CafeF",
-"cat": "tc",
-"published": "2026-11-26T11:01:00+07:00",
-"found": "2026-11-26T11:08:24+07:00"
-},
-{
-"id": "42b3ee95ef2a",
-"title": "TPHCM: Cấp sổ hồng cho 600 căn hộ tại dự án The Emerald 68",
-"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLU80ZkRTaERVRDZLN2FjZUtPZzg2UHNTajE4T204Ym4yazhsOTFLNHBMTF84NFpidWl0UGhpNVZSUTlJc0pwdEdLVzRlQ2pLLV9WNFhtS093dkxqMEVtdDg3VkFnaTNYQlFVVEtrc1A1eGdPb3ZKd203UnlMUzBuNlZUY1hZVHZFSzJfbXpMQ29yekxx?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "bds",
-"published": "2026-11-26T11:01:00+07:00",
-"found": "2026-11-26T11:08:24+07:00"
-},
-{
-"id": "820c9c27fa6b",
-"title": "Mưa lớn ở đặc khu Lý Sơn kéo dài gây ngập sâu, 50% diện tích tỏi bị ảnh hưởng",
-"link": "https://thanhnien.vn/mua-lon-o-dac-khu-ly-son-keo-dai-gay-ngap-sau-50-dien-tich-toi-bi-anh-huong-185261126102338614.htm",
-"summary": "Mưa lớn ở đặc khu Lý Sơn (Quảng Ngãi) trong 24 giờ qua lên đến 398 mm, gây ngập nhiều tuyến đường, khu dân cư, đồng ruộng.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/11/26/17956626647452151643933441360058482994825457372502506a73bebdb0a64335b8429a5dc5204b3-17956628401131313666937-0-164-704-1290-crop-1795663253545397681995.jpg",
-"source": "Thanh Niên",
-"cat": "xh",
-"published": "2026-11-26T11:00:00+07:00",
-"found": "2026-11-26T11:08:24+07:00"
 }
 ]
 }
