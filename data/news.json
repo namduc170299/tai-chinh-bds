@@ -1,6 +1,6 @@
 {
-"updated": "2026-11-28T23:14:41+07:00",
-"new": 5,
+"updated": "2026-11-28T23:29:52+07:00",
+"new": 10,
 "sources": [
 {
 "name": "VnExpress",
@@ -161,7 +161,7 @@
 "cat": "xh",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=(%22b%E1%BB%A9c+x%C3%BAc%22+OR+%22nh%E1%BB%A9c+nh%E1%BB%91i%22+OR+%22ph%E1%BA%ABn+n%E1%BB%99%22+OR+%22g%C3%A2y+x%C3%B4n+xao%22)+when:2d",
 "ok": true,
-"count": 20
+"count": 40
 },
 {
 "name": "Kenh14",
@@ -213,6 +213,53 @@
 "fix_kenh14_tz": true,
 "items": [
 {
+"id": "a85cd956409f",
+"title": "bayern munich",
+"link": "https://www.reutersconnect.com/item/sc-paderborn-07-vs-fc-schalke-04/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX0RQQUFQSVMyNjExMjhYOTlYNDE3OTQz",
+"summary": "Licensable picture: SC Paderborn 07 vs. FC Schalke 04 (Reuters Connect)",
+"image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQhIbr_qxA_TPTQDyWEa1fYclGgo3ycSxOwA_yHBTgLgct2Uvvm_cKHMjdm0IM",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-11-28T23:10:00+07:00",
+"traffic": "200+",
+"found": "2026-11-28T23:29:52+07:00"
+},
+{
+"id": "1dd0443501a1",
+"title": "leeds",
+"link": "https://www.skysports.com/football/live-blog/13610947/leeds-vs-coventry-live-premier-league-match-updates-news-and-score",
+"summary": "Leeds vs Coventry LIVE! Premier League match updates, news and score (Sky Sports)",
+"image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTkWgio1v8M6K7MJ_jRNZ7Vq5q-PThz0vfkTzKTIGc52OfIUtSljaYq8sorDos",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-11-28T23:10:00+07:00",
+"traffic": "100+",
+"found": "2026-11-28T23:29:52+07:00"
+},
+{
+"id": "e4709afaca21",
+"title": "hamburger – bayern",
+"link": "https://www.kicker.de/hsv-gegen-bayern-2026-bundesliga-5226904/ticker",
+"summary": "Liveticker | Hamburger SV - Bayern München 0:0 | 11. Spieltag | Bundesliga 2026/27 (Kicker)",
+"image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ0ipLdBbJQsTfgDTrZzgY5ICGfF7xuubRr7wOLwfbZfN1f5qGp-ZmtZRobvk4",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-11-28T23:10:00+07:00",
+"traffic": "100+",
+"found": "2026-11-28T23:29:52+07:00"
+},
+{
+"id": "56d67b58aca1",
+"title": "Làm lại đường Mã Lò, người dân mong nhất hết ngập",
+"link": "https://tuoitre.vn/lam-lai-duong-ma-lo-nguoi-dan-mong-nhat-het-ngap-100261128222214887.htm",
+"summary": "Dự án sửa chữa đường Mã Lò (phường Bình Trị Đông, TP.HCM) đã khởi công, dự kiến hoàn thành trước Tết Nguyên đán. Nhiều người dân bày tỏ phấn khởi, mong công trình hoàn thành sẽ khắc phục tình trạng ngập nước khi mưa lớn.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/11/28/edit-edit-duong-ma-lo-2-17958768285611515772992-176-0-1667-2385-crop-17958788786611327784686.jpeg",
+"source": "Tuổi Trẻ",
+"cat": "xh",
+"published": "2026-11-28T22:54:00+07:00",
+"found": "2026-11-28T23:29:52+07:00"
+},
+{
 "id": "724d7b9897de",
 "title": "Phu nhân Thủ tướng Việt Nam, Thái Lan chụp ảnh với cúc họa mi ở Bờ Hồ",
 "link": "https://kenh14.vn/phu-nhan-thu-tuong-viet-nam-thai-lan-chup-anh-voi-cuc-hoa-mi-o-bo-ho-215261128222825657.chn",
@@ -244,7 +291,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-11-28T22:50:00+07:00",
-"traffic": "100+",
+"traffic": "200+",
 "found": "2026-11-28T23:14:41+07:00"
 },
 {
@@ -425,7 +472,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-11-28T22:10:00+07:00",
-"traffic": "500+",
+"traffic": "1000+",
 "found": "2026-11-28T22:43:56+07:00"
 },
 {
@@ -440,6 +487,17 @@
 "found": "2026-11-28T22:44:18+07:00"
 },
 {
+"id": "976d6f169942",
+"title": "5 trẻ bị bỏng dưới nhà Gươl ở Đà Nẵng, nghi do tự làm pháo nổ",
+"link": "https://tuoitre.vn/5-tre-bi-bong-duoi-nha-guol-o-da-nang-nghi-do-tu-lam-phao-no-100261128214403347.htm",
+"summary": "Chiều 28-11, một vụ nổ đã xảy ra tại khu vực bên dưới nhà Gươl thuộc Tổ dân phố Tà Lang - Giàn Bí (phường Hải Vân, TP Đà Nẵng) làm 5 trẻ em bị bỏng phải đưa đi cấp cứu.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/11/28/nha-guol-1795879063073811308230-39-0-1289-2000-crop-17958790959451055175555.jpeg",
+"source": "Tuổi Trẻ",
+"cat": "xh",
+"published": "2026-11-28T22:07:00+07:00",
+"found": "2026-11-28T23:29:52+07:00"
+},
+{
 "id": "b805adcb4f52",
 "title": "Vay nước ngoài bằng ngoại tệ khác, có phải mở thêm tài khoản?",
 "link": "https://cafef.vn/vay-nuoc-ngoai-bang-ngoai-te-khac-co-phai-mo-them-tai-khoan-188261128220057468.chn",
@@ -449,6 +507,17 @@
 "cat": "tc",
 "published": "2026-11-28T22:00:00+07:00",
 "found": "2026-11-28T22:13:30+07:00"
+},
+{
+"id": "b80d9d854364",
+"title": "Chủ tịch xã, phường ở Ninh Bình chịu trách nhiệm nếu để xảy ra vi phạm đê điều",
+"link": "https://tuoitre.vn/chu-tich-xa-phuong-o-ninh-binh-chiu-trach-nhiem-neu-de-xay-ra-vi-pham-de-dieu-100261128213512187.htm",
+"summary": "Chủ tịch UBND các xã, phường ở Ninh Bình phải chịu trách nhiệm trực tiếp trước Chủ tịch UBND tỉnh nếu thiếu trách nhiệm, buông lỏng quản lý, chậm xử lý vi phạm đê điều, thủy lợi, để phát sinh vi phạm mới hoặc tái vi phạm.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/11/28/ran-anh-dung-17958759642801978925071-0-0-750-1200-crop-17958763153971997240233-112-180-750-1200-crop-17958796989081439897608-55-0-603-877-crop-17958797570091687335922.png",
+"source": "Tuổi Trẻ",
+"cat": "xh",
+"published": "2026-11-28T21:57:00+07:00",
+"found": "2026-11-28T23:29:52+07:00"
 },
 {
 "id": "e5bccf3880db",
@@ -528,6 +597,17 @@
 "found": "2026-11-28T21:57:40+07:00"
 },
 {
+"id": "18ce9a403363",
+"title": "Người dân phát hiện, giao nộp tê tê Java quý hiếm",
+"link": "https://tuoitre.vn/nguoi-dan-phat-hien-giao-nop-te-te-java-quy-hiem-100261128162932886.htm",
+"summary": "Con tê tê Java nặng 3,5kg đi lạc gần nhà được một người dân ở xã Ninh Sơn (tỉnh Khánh Hòa) phát hiện và tự nguyện giao nộp cho cơ quan chức năng, góp phần bảo vệ loài động vật hoang dã đang bị đe dọa.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/11/28/92791702318147262798202911095634103748172591n-17958576509781566310275-409-99-824-762-crop-17958578352531723280819.jpg",
+"source": "Tuổi Trẻ",
+"cat": "xh",
+"published": "2026-11-28T21:41:00+07:00",
+"found": "2026-11-28T23:29:52+07:00"
+},
+{
 "id": "dc5345e4346b",
 "title": "malaga đấu với ath. bilbao",
 "link": "https://baonghean.vn/nhan-dinh-malaga-vs-athletic-club-chu-nha-dung-truoc-thu-thach-lon-10356817.html",
@@ -594,6 +674,17 @@
 "cat": "mxh",
 "published": "2026-11-28T21:36:00+07:00",
 "found": "2026-11-28T21:57:40+07:00"
+},
+{
+"id": "c175aeeb5514",
+"title": "Tổng Bí thư, Chủ tịch nước Tô Lâm tiếp Thủ tướng Campuchia Hun Manet",
+"link": "https://tuoitre.vn/tong-bi-thu-chu-tich-nuoc-to-lam-tiep-thu-tuong-campuchia-hun-manet-100261128211530329.htm",
+"summary": "Tổng Bí thư, Chủ tịch nước Tô Lâm tiếp Thủ tướng Campuchia Hun Manet chiều 28-11, nhân dịp nhà lãnh đạo Campuchia sang dự hai hội nghị cấp cao tại Việt Nam.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/11/28/vnapotaltongbithuchutichnuoctolamtiepthutuongcampuchia9185259-1-1795878952173342448938-161-410-1194-2062-crop-17958790385771155000541.jpg",
+"source": "Tuổi Trẻ",
+"cat": "xh",
+"published": "2026-11-28T21:35:00+07:00",
+"found": "2026-11-28T23:29:52+07:00"
 },
 {
 "id": "206565b6722a",
@@ -4981,6 +5072,17 @@
 "cat": "bds",
 "published": "2026-11-28T11:14:00+07:00",
 "found": "2026-11-28T11:41:08+07:00"
+},
+{
+"id": "067a6f45dabf",
+"title": "Ngày 28/11: Giá bạc tiếp đà tăng mạnh",
+"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5YTWlIaWZRdXozamdidHozTnd4WHBNMl9xQzh1X2RMZFdSMUxYaU9GQl91eno2aGZHczg1SG5QeEV0ZU95LWpja2pkc3JRZko3ckZXX2RGdXJVUzRTOTVLbUR4U0ZjQXkyc0hWaXJVM3FBTUFWWDhUMg?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-11-28T11:11:00+07:00",
+"found": "2026-11-28T23:29:52+07:00"
 },
 {
 "id": "abdcb26b1f40",
@@ -13088,6 +13190,17 @@
 "cat": "bds",
 "published": "2026-11-27T15:16:00+07:00",
 "found": "2026-11-27T15:49:46+07:00"
+},
+{
+"id": "07dfdd21c22f",
+"title": "Hà Nội tính huy động 121.700 tỷ đồng trái phiếu rót vốn cho 5 Metro do liên danh Vinhomes làm tổng thầu",
+"link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdXZFb2xpeG1VeElNcDV4ZTZDQVRQNVR6MEVBbjFWTVM4bmNROHA4a2loQnAyUmFWSkl4WDhBaDVBRzk3VFVyTm1ucWVtRkJJN3gzNElIanYySWRrNi10NUVfMnlDaHkxVlQxNGpaa3M0dE9DdkI0UHEtQm1MMzBlNGFucnRob1ZVTy0xakdxUjk3ZDdrWGVtUGpYQXl0d296WWhfRXpQZXprMkVVU3RfSXhxNE1UTndyNkFheXZxUVY4ZXl4a280VGVqUG82bWl0VkE?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-11-27T15:16:00+07:00",
+"found": "2026-11-28T23:29:52+07:00"
 },
 {
 "id": "291e90b40ad2",
@@ -27892,118 +28005,6 @@
 "published": "2026-11-26T10:30:00+07:00",
 "traffic": "5000+",
 "found": "2026-11-26T10:53:10+07:00"
-},
-{
-"id": "8ea04f6db83e",
-"title": "quân khu 7, quân đội nhân dân việt nam",
-"link": "https://trends.google.com/trending/rss?geo=VN",
-"summary": "",
-"image": "",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-11-26T10:30:00+07:00",
-"traffic": "100+",
-"found": "2026-11-26T10:53:10+07:00"
-},
-{
-"id": "31972a3b5754",
-"title": "Giá vàng đồng loạt bật tăng",
-"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lVnVyU1NVaU91SGRTbzJfcXV5R1RMeXhyaUFMLUQ0bnJUWWRQVTYzVENkMXBPOW11My12cjFpc3ZoS0RPYzhoU0IwXzFJU1NSSXF3aVptTERyaTI1TjVXYzgtV3p3cFZlbVpWOA?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-11-26T10:30:00+07:00",
-"found": "2026-11-26T11:08:24+07:00"
-},
-{
-"id": "c18418126c15",
-"title": "quách ngọc ngoan",
-"link": "https://eva.vn/lang-sao/quach-ngoc-ngoan-khoe-chau-gai-xinh-dep-la-a-hau-viet-nam-tung-nhan-hoc-bong-6-truong-o-my-c20a690191.html",
-"summary": "Quách Ngọc Ngoan khoe cháu gái xinh đẹp là Á hậu Việt Nam, từng nhận học bổng 6 trường ở Mỹ (Eva.vn)",
-"image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQwMNgGVed61nRXsR6BPRgE4vwmRoePf6cxVbySyP-kCVjk5niDvNht2qJKFhw",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-11-26T10:30:00+07:00",
-"traffic": "100+",
-"found": "2026-11-26T12:55:58+07:00"
-},
-{
-"id": "737766acd095",
-"title": "Cặp vợ chồng dùng mũ bảo hiểm đánh giám đốc công ty ngay trước trụ sở công an",
-"link": "https://vietnamnet.vn/an-giang-cap-vo-chong-hanh-hung-giam-doc-truoc-tru-so-cong-an-2578635.html",
-"summary": "Xuất phát từ mâu thuẫn tiền lương, nhóm 3 người ở An Giang, trong đó có một cặp vợ chồng, đã hành hung giám đốc và phó giám đốc công ty ngay trước cổng trụ sở công an phường.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/11/25/cap-vo-chong-dung-mu-bao-hiem-danh-giam-doc-cong-ty-ngay-truoc-tru-so-cong-an-5790.jpg?width=0&s=uwCxO3mTbznpL5EeMjC4HA",
-"source": "VietnamNet",
-"cat": "xh",
-"published": "2026-11-26T10:29:21+07:00",
-"found": "2026-11-25T21:06:14+07:00"
-},
-{
-"id": "7c6bc44bf119",
-"title": "Sáng 26/11: Giá vàng chênh lệch giữa mua và bán ở mức kỷ lục",
-"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeHFZeHI3emkwNlFTZDZmYnhIeTV2Y3lFeUs1TGRqX24wQnJKeDdCc0hmR1FOYzNlQVF5V2xKUTVIVTdxeGE5cHMyRXUwNnl3SnNHaVFhS3J6RTlPaWllNFVWMzVxZ0o5SXU1TU1qYjZYdzFPQkdUTDVqUTJsU1I4a2NkWkdmdFVGVHJfZHZmY0YwZDJhU1RR?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-11-26T10:29:00+07:00",
-"found": "2026-11-26T17:21:36+07:00"
-},
-{
-"id": "9f49a00f6ad1",
-"title": "Cận cảnh 8 cống ngăn triều gần 10.000 tỷ đồng vừa đồng loạt vận hành tại thành phố giàu nhất Việt Nam, hàng loạt khu vực sẽ thoát cảnh ngập do triều cường",
-"link": "https://cafef.vn/can-canh-8-cong-ngan-trieu-gan-10000-ty-dong-vua-dong-loat-van-hanh-tai-thanh-pho-giau-nhat-viet-nam-hang-loat-khu-vuc-se-thoat-canh-ngap-do-trieu-cuong-188261126082525711.chn",
-"summary": "Hệ thống cống rộng 10-160 m thuộc dự án ngăn triều gần 10.000 tỷ đồng tại TP.HCM lần đầu vận hành liên hoàn chiều 25/11, đúng đợt triều cường. Tại một số tuyến đường từng ngập nặng như Trần Xuân Soạn, Nguyễn Bình, mặt đường được ghi nhận khô ráo trong những ngày thử nghiệm, khi…",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/11/26/179558752881940839703135361011804083970313536101180e899454bdf720217db24bcc7a65413c2-17956559276191183635658-13-0-1613-2560-crop-1795656223834641638506.jpg",
-"source": "CafeF",
-"cat": "bds",
-"published": "2026-11-26T10:27:00+07:00",
-"found": "2026-11-26T10:37:55+07:00"
-},
-{
-"id": "1b3aec5938d0",
-"title": "Vừa lên sàn HoSE, một doanh nghiệp \"chơi lớn\" chi hơn 300 tỷ đồng trả cổ tức ngay trong tháng 12",
-"link": "https://cafef.vn/vua-len-san-hose-mot-doanh-nghiep-choi-lon-chi-hon-300-ty-dong-tra-co-tuc-ngay-trong-thang-12-188261126095018039.chn",
-"summary": "Doanh nghiệp này công bố kế hoạch trả cổ tức tiền mặt tỷ lệ 20% chỉ sau 3 ngày chính thức đưa cổ phiếu lên giao dịch trên HoSE.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/11/26/avatar1787240041458-1787240042298786528030-1-1795661340853991753861-6-0-406-640-crop-17956613478891663652565.webp",
-"source": "CafeF",
-"cat": "tc",
-"published": "2026-11-26T10:26:00+07:00",
-"found": "2026-11-26T10:37:55+07:00"
-},
-{
-"id": "4de8b54483ef",
-"title": "Hệ thống cống ngăn triều 10.000 tỉ đã 'chặn đứng' đỉnh triều cao nhất năm thế nào?",
-"link": "https://thanhnien.vn/he-thong-cong-ngan-trieu-10000-ti-da-chan-dung-dinh-trieu-cao-nhat-nam-the-nao-185261126102035902.htm",
-"summary": "Trưa qua (25.11), dự án Giải quyết ngập do triều khu vực TP.HCM có xét đến yếu tố biến đổi khí hậu (giai đoạn 1) đã chính thức vận hành thử nghiệm đồng bộ toàn bộ hệ thống. Đợt tổng vận hành diễn ra đúng thời điểm triều cường dâng cao nhất trong năm, qua đó kiểm chứng thực tế…",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/11/26/17955883202694161704970647396466g59913568849915695587f787166d1a5aca99f3c681340bcc131-17956007624981728298452-67-0-1667-2560-crop-17956632068111741545237.jpg",
-"source": "Thanh Niên",
-"cat": "tc",
-"published": "2026-11-26T10:26:00+07:00",
-"found": "2026-11-26T10:37:55+07:00"
-},
-{
-"id": "7c4a0910fde0",
-"title": "Miền Bắc sắp đón đợt không khí lạnh mới, Hà Nội rét 15 độ",
-"link": "https://vietnamnet.vn/mien-bac-sap-don-dot-khong-khi-lanh-moi-ha-noi-ret-15-do-2572288.html",
-"summary": "Không khí lạnh có thể ảnh hưởng đến Bắc Bộ từ chiều 27/11, khiến miền Bắc chuyển rét, vùng núi có nơi rét đậm. Hà Nội nhiệt độ thấp nhất phổ biến 15-17 độ. Trung Bộ đón đợt mưa lớn diện rộng, có nơi trên 600mm.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/11/26/mien-bac-sap-don-dot-khong-khi-lanh-moi-ha-noi-ret-15-do-726.jpg?width=0&s=dVu6wpvs4Yo9rTA6MaX1bg",
-"source": "VietnamNet",
-"cat": "xh",
-"published": "2026-11-26T10:25:23+07:00",
-"found": "2026-11-26T10:37:55+07:00"
-},
-{
-"id": "ab56802b0f4f",
-"title": "Sắp phá dỡ sân vận động 15.000 chỗ ngồi tại Việt Nam, nhường chỗ xây công trình rộng 45.871 m2, vốn đầu tư hơn 256 tỷ đồng",
-"link": "https://cafef.vn/sap-pha-do-san-van-dong-15000-cho-ngoi-tai-viet-nam-nhuong-cho-xay-cong-trinh-rong-45871-m2-von-dau-tu-hon-256-ty-dong-188261126102233517.chn",
-"summary": "Sân vận động Đông Kinh sẽ được phá dỡ để xây dựng quảng trường đầu tiên của tỉnh Lạng Sơn.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/11/26/sanvandong526d1-1787218939979-17872189401871218119793-17956630920851255522595-248-0-1498-2000-crop-1795663101191983056760.webp",
-"source": "CafeF",
-"cat": "bds",
-"published": "2026-11-26T10:24:00+07:00",
-"found": "2026-11-26T10:37:55+07:00"
 }
 ]
 }
