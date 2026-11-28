@@ -1,6 +1,6 @@
 {
-"updated": "2026-11-29T05:55:40+07:00",
-"new": 9,
+"updated": "2026-11-29T05:56:03+07:00",
+"new": 1,
 "sources": [
 {
 "name": "VnExpress",
@@ -41,15 +41,17 @@
 "name": "Dân Trí",
 "cat": "bds",
 "url": "https://dantri.com.vn/rss/bat-dong-san.rss",
-"ok": true,
-"count": 100
+"ok": false,
+"count": 0,
+"error": "URLError: <urlopen error timed out>"
 },
 {
 "name": "Dân Trí",
 "cat": "tc",
 "url": "https://dantri.com.vn/rss/kinh-doanh.rss",
-"ok": true,
-"count": 100
+"ok": false,
+"count": 0,
+"error": "URLError: <urlopen error timed out>"
 },
 {
 "name": "VietnamNet",
@@ -125,8 +127,9 @@
 "name": "Dân Trí",
 "cat": "xh",
 "url": "https://dantri.com.vn/rss/phap-luat.rss",
-"ok": true,
-"count": 100
+"ok": false,
+"count": 0,
+"error": "URLError: <urlopen error timed out>"
 },
 {
 "name": "Tuổi Trẻ",
@@ -6479,6 +6482,17 @@
 "cat": "bds",
 "published": "2026-11-28T10:41:00+07:00",
 "found": "2026-11-28T10:53:00+07:00"
+},
+{
+"id": "7211349801c9",
+"title": "Chính phủ cam kết minh bạch và nhất quán trong cải thiện môi trường đầu tư",
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN3hCcmRSSE1qQnV5OFkzN2RlX0h6bWlVeDY3cHdQODFWWE1veWFONTE0R3FvOW1lOFBkQ1R6TjhpSDJRclBtZHFFb0lJd0lvamMtUExxRy1jZmpKeW5oZ3dTaF9FSV9iZ21DU3EyQmc3U0ZLMU0weVAzWm9UNlJRREdNUnZqaDZSRGxmSXFzZV85QlRRc3RWV0FmcGtoeG5CMzlNcnc3ZTdISFE?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-11-28T10:39:19+07:00",
+"found": "2026-11-29T05:56:03+07:00"
 },
 {
 "id": "45200a437303",
@@ -28038,17 +28052,6 @@
 "source": "VnEconomy",
 "cat": "tc",
 "published": "2026-11-26T12:02:00+07:00",
-"found": "2026-11-26T12:14:16+07:00"
-},
-{
-"id": "360d070cc07b",
-"title": "Trực thăng kéo cờ, UAV xuất hiện trong buổi tập luyện Triển lãm Quốc phòng 2026",
-"link": "https://thanhnien.vn/truc-thang-keo-co-uav-xuat-hien-trong-buoi-tap-luyen-trien-lam-quoc-phong-2026-185261126113631883.htm",
-"summary": "Sáng 26.11, tại sân bay Gia Lâm (Hà Nội), thượng tướng Nguyễn Trường Thắng, Thứ trưởng Bộ Quốc phòng, Trưởng ban chỉ đạo Triển lãm Quốc phòng quốc tế Việt Nam lần thứ 3, kiểm tra công tác chuẩn bị tổ chức triển lãm.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/11/26/tnw-duyet-trien-lam-quoc-phong-26112026-24-17956669274161378038029-106-0-1706-2560-crop-17956677440411237750834.jpg",
-"source": "Thanh Niên",
-"cat": "xh",
-"published": "2026-11-26T12:01:00+07:00",
 "found": "2026-11-26T12:14:16+07:00"
 }
 ]
