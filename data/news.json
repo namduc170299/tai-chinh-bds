@@ -1,6 +1,6 @@
 {
-"updated": "2026-11-29T20:45:55+07:00",
-"new": 10,
+"updated": "2026-11-29T21:01:04+07:00",
+"new": 8,
 "sources": [
 {
 "name": "VnExpress",
@@ -161,7 +161,7 @@
 "cat": "xh",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=(%22b%E1%BB%A9c+x%C3%BAc%22+OR+%22nh%E1%BB%A9c+nh%E1%BB%91i%22+OR+%22ph%E1%BA%ABn+n%E1%BB%99%22+OR+%22g%C3%A2y+x%C3%B4n+xao%22)+when:2d",
 "ok": true,
-"count": 42
+"count": 22
 },
 {
 "name": "Kenh14",
@@ -213,6 +213,40 @@
 "fix_kenh14_tz": true,
 "items": [
 {
+"id": "2e141e9825e9",
+"title": "Đất bố mẹ chia cho các con, thời điểm sử dụng đất tính thế nào?",
+"link": "https://cafef.vn/dat-bo-me-chia-cho-cac-con-thoi-diem-su-dung-dat-tinh-the-nao-188261129204938835.chn",
+"summary": "Việc xác định thời điểm sử dụng đất và hạn mức đất ở khi cấp Giấy chứng nhận cho đất bố mẹ chia cho các con cần căn cứ hồ sơ pháp lý và quy định của địa phương.",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/11/29/avatar1795960166215-17959601665831955681384.jpg",
+"source": "CafeF",
+"cat": "bds",
+"published": "2026-11-29T20:49:00+07:00",
+"found": "2026-11-29T21:01:04+07:00"
+},
+{
+"id": "265e7172d4dd",
+"title": "Khám phá thị trấn cổ hơn 1.300 năm tuổi tại Trung Quốc",
+"link": "https://cafef.vn/kham-pha-thi-tran-co-hon-1300-nam-tuoi-tai-trung-quoc-188261129204857772.chn",
+"summary": "VTV.vn - Ô Trấn - một thị trấn cổ hơn 1.300 năm tuổi, điểm đến du lịch hấp dẫn tại tỉnh Chiết Giang, Trung Quốc - đang tạo nên sức hút riêng.",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/11/29/avatar1795960095875-1795960096175347211272.png",
+"source": "CafeF",
+"cat": "bds",
+"published": "2026-11-29T20:48:00+07:00",
+"found": "2026-11-29T21:01:04+07:00"
+},
+{
+"id": "45f23804af56",
+"title": "feyenoord đấu với ajax",
+"link": "https://baonghean.vn/truc-tiep-feyenoord-vs-ajax-doi-hinh-xuat-phat-10356883.html",
+"summary": "Trực tiếp Feyenoord vs Ajax: Đội hình xuất phát (Báo Nghệ An)",
+"image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8AGGC048e99KeS4-Oi6PCgpL7mPN8S3ydhm3mPNaGPNY30p4kk3RugHMR_B0",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-11-29T20:40:00+07:00",
+"traffic": "200+",
+"found": "2026-11-29T21:01:04+07:00"
+},
+{
 "id": "2dc2988a4d9f",
 "title": "Người dân tham quan Triển lãm Quốc phòng quốc tế Việt Nam 2026 cần lưu ý gì?",
 "link": "https://tuoitre.vn/nguoi-dan-tham-quan-trien-lam-quoc-phong-quoc-te-viet-nam-2026-can-luu-y-gi-100261129171058511.htm",
@@ -232,8 +266,20 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-11-29T20:30:00+07:00",
-"traffic": "500+",
+"traffic": "1000+",
 "found": "2026-11-29T20:45:55+07:00"
+},
+{
+"id": "4c6fa2297116",
+"title": "brighton đấu với newcastle",
+"link": "https://bongdaplus.vn/ngoai-hang-anh/nhan-dinh-bong-da-brighton-vs-newcastle-21h05-ngay-29-11-bat-phan-thang-bai-5301792611.html",
+"summary": "Nhận định bóng đá Brighton vs Newcastle, 21h05 ngày 29/11: Bất phân thắng bại (Tạp chí Bóng đá)",
+"image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVfBHvDSrM5SyNbyTbulc0nWP8D9fIKgPFr_jpU7ISZtAKQtnCo8N_KA6yHCI",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-11-29T20:30:00+07:00",
+"traffic": "2000+",
+"found": "2026-11-29T21:01:04+07:00"
 },
 {
 "id": "23b619db4171",
@@ -256,6 +302,18 @@
 "cat": "xh",
 "published": "2026-11-29T20:25:00+07:00",
 "found": "2026-11-29T20:45:55+07:00"
+},
+{
+"id": "10f818c76707",
+"title": "liver vs ever",
+"link": "https://www.theguardian.com/football/live/2026/nov/29/everton-v-liverpool-premier-league-live",
+"summary": "Everton v Liverpool: Premier League – live (The Guardian)",
+"image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRUPOnSCPMYl2zd-GQZA9XQeArak3Js87D4Jz64vds9JD3oFb2UGCwODEi3mgc",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-11-29T20:20:00+07:00",
+"traffic": "200+",
+"found": "2026-11-29T21:01:04+07:00"
 },
 {
 "id": "2bdf775a6de6",
@@ -359,6 +417,17 @@
 "cat": "tc",
 "published": "2026-11-29T19:56:00+07:00",
 "found": "2026-11-29T20:02:07+07:00"
+},
+{
+"id": "0283c02b45ad",
+"title": "Lốc xoáy làm hư hỏng 6 căn nhà ở Đăk Lăk",
+"link": "https://vnexpress.net/loc-xoay-lam-hu-hong-6-can-nha-o-dak-lak-5150270.html",
+"summary": "Lốc xoáy kéo dài 5-10 phút tại phường Xuân Đài khiến ba căn nhà sập chái, ba căn khác bị tốc mái, chiều 29/11.",
+"image": "https://vcdn1-vnexpress.vnecdn.net/2026/11/29/5e6eef77e3324de6b7d05b9e55138a-4063-4915-1795956010.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=m_gKgWaOgQiHkxLYpimj7Q&t=image",
+"source": "VnExpress",
+"cat": "xh",
+"published": "2026-11-29T19:51:02+07:00",
+"found": "2026-11-29T21:01:04+07:00"
 },
 {
 "id": "9c8bbea7ced4",
@@ -4647,6 +4716,17 @@
 "published": "2026-11-29T09:00:00+07:00",
 "traffic": "2000+",
 "found": "2026-11-29T09:36:58+07:00"
+},
+{
+"id": "fe2de0f62ba4",
+"title": "Cảnh giác các thủ đoạn lừa đảo lợi dụng nhu cầu tiêu dùng dịp Tết",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNC1wUTBya0lvM0lseWVtR2tuMXdCalp2WUZBM2dzVU42LUhEb0ZoTUJ0SEU0NXRoRXVRYnZCdHhQekJZS2sydE5RYWlEaFgyUHZFRHNCUTRicXFEVVZFNUltMUlNYVozZUExWUltY1dVQXhIV2ZHNE5fTWpUREI4bUdmQnVzVG1HNmtnTkVMNzdnMkd0aE4xZGNGZ3RXZkk?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-11-29T09:00:00+07:00",
+"found": "2026-11-29T21:01:04+07:00"
 },
 {
 "id": "a33922162fd6",
@@ -9366,6 +9446,17 @@
 "cat": "tc",
 "published": "2026-11-28T17:56:00+07:00",
 "found": "2026-11-28T18:02:03+07:00"
+},
+{
+"id": "d933d8fd05d4",
+"title": "Giá bạc tăng gần 8%, ghi nhận phiên tăng mạnh nhất gần 10 tháng",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRjJuYWZxMzJxWFR3M29NdVN0X1R2WVFRcm44elBnRTRsb2VQX3hDSll4elk2WU1XeGdMaWE2Um5EUXVEWTlJYjRqWnJmcEEwUkxXTVBGUl8zTWdLMExwTktMbVo4dU53SmQxdEtVMmZJRS1iQzhmSzQzUTVzUFdqU01tQm9wWEZ5dkZEWXl6R2Fjek16T1N2c1h3?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-11-28T17:52:00+07:00",
+"found": "2026-11-29T21:01:04+07:00"
 },
 {
 "id": "7e0991a5e6bb",
@@ -27966,99 +28057,6 @@
 "cat": "tc",
 "published": "2026-11-27T03:45:39+07:00",
 "found": "2026-11-27T04:18:47+07:00"
-},
-{
-"id": "23a4cfcbd4ba",
-"title": "borac banja luka đấu với atalanta",
-"link": "https://bongdaplus.vn/europa-conference-league/nhan-dinh-bong-da-borac-banja-luka-vs-atalanta-03h00-ngay-27-11-atalanta-vuot-kho-5299192611.html",
-"summary": "Nhận định bóng đá Borac Banja Luka vs Atalanta, 03h00 ngày 27/11: Tin vào Atalanta (Tạp chí Bóng đá)",
-"image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ4sgzYimzOJ_IHs-lHeVAhujZYI2iG1nZsbbRxT-ZEBGUcw0RbhjacTNNxt-M",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-11-27T03:40:00+07:00",
-"traffic": "200+",
-"found": "2026-11-27T04:03:38+07:00"
-},
-{
-"id": "3476f2d12da6",
-"title": "Seon-woo Yong-yeo phẫn nộ với tin tức ngoại tình của CEO NVIDIA Jensen Huang: \"X như... chỉ kiếm tiền là XX\" [Thuận gió]",
-"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOM25CMkdydjFoQVhNdFdEWkNmZWRwaDAtMHhER3dob1loaklVYzRTeTZKNl9jbEYydUJGNU9LRWJCLTZfZnp0ZUFaVV9pUDZhWlB0dEI2Xy15TjE0Z09nb1MtWXdaZkZhTDgyZDBnVkF1X0dCQVJ2bEtnNXA2UE1wXzJxT24?oc=5",
-"summary": "Nguồn: 스타뉴스",
-"image": "",
-"source": "Google News",
-"cat": "xh",
-"published": "2026-11-27T03:36:00+07:00",
-"found": "2026-11-27T04:30:13+07:00"
-},
-{
-"id": "3d957d02fc43",
-"title": "thứ hạng của olympiakos gặp ac milan",
-"link": "https://bongdaplus.vn/europa-league/nhan-dinh-bong-da-olympiakos-vs-milan-00h45-ngay-27-11-nhuong-buoc-chu-nha-5298512611.html",
-"summary": "Nhận định bóng đá Olympiakos vs Milan, 00h45 ngày 27/11: Nhường bước chủ nhà (Tạp chí Bóng đá)",
-"image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4YMQVbGY8WMHzixb3cc_Jhl3azK9Via_CY4SEvnybIi8Jd2K0vxHH7mXWub0",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-11-27T03:10:00+07:00",
-"traffic": "2000+",
-"found": "2026-11-27T04:03:38+07:00"
-},
-{
-"id": "0a1cff3f87d9",
-"title": "Thời tiết hôm nay 27-11: Nhiều nơi tăng mưa, Nam Bộ mưa to trong mùa khô",
-"link": "https://tuoitre.vn/thoi-tiet-hom-nay-27-11-nhieu-noi-tang-mua-nam-bo-mua-to-trong-mua-kho-100261126164210178.htm",
-"summary": "Hôm nay 27-11, thời tiết cả nước tăng mưa, có nơi mưa rất to. Nam Bộ sẽ có đợt mưa ngay trong mùa khô.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/11/26/5b275206848704d95d96-17956822216801780782375-1795700750288602490993-44-0-1644-2560-crop-1795700910788673625574.jpg",
-"source": "Tuổi Trẻ",
-"cat": "xh",
-"published": "2026-11-27T03:06:00+07:00",
-"found": "2026-11-27T03:30:12+07:00"
-},
-{
-"id": "8d6e39843d51",
-"title": "Nữ phóng viên người Úc gây xôn xao với cơ bắp cánh tay lộ rõ",
-"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQR0ctaW5TRmxhQzVVOEF1eWFoWmJMTm83blAyTm9meEM2bUtYMlJKdUQtc0JuY2t6TlloZzhXekVEWEg0WnhLOVhHSDVwUUtmajg0cGt2clc2NW1pSWwxUUhhRVRwakdGb0cyMDg0amdNbGhlR3hoYzFSeUwzbjE1a0lVMVRPc3V0WENJ?oc=5",
-"summary": "Nguồn: Vietnam.vn",
-"image": "",
-"source": "Google News",
-"cat": "xh",
-"published": "2026-11-27T03:05:46+07:00",
-"found": "2026-11-27T03:14:43+07:00"
-},
-{
-"id": "7fd4df396a29",
-"title": "juventus",
-"link": "https://www.dazn.com/it-IT/news/calcio/juventus-riserve-chi-gioca-in-europa-league-risposte-per-spalletti/3kyzw37r5oon1bb0ptwonuzgk",
-"summary": "Ekhator e gli altri: tutte le risposte che Spalletti cerca dalle 'seconde linee' della Juventus (DAZN)",
-"image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSobINkcFayy5H-q_afWislqUycRDg2c1XWW9jqWR51zw56WevSvghT9QZP0Ww",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-11-27T03:00:00+07:00",
-"traffic": "200+",
-"found": "2026-11-27T03:30:12+07:00"
-},
-{
-"id": "bddcb2ae0764",
-"title": "thứ hạng của celta vigo gặp bournemouth",
-"link": "https://www.bbc.com/sport/football/live/cje39qwypkx7t",
-"summary": "Ten-man Bournemouth beat Celta for 10th win in row (BBC)",
-"image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTzcBBENbKSNgqpjJnc9-scZaBqbfgYA3LUXzl_BsemU0EewnEnLbRcA8_OQEY",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-11-27T02:50:00+07:00",
-"traffic": "1000+",
-"found": "2026-11-27T03:48:29+07:00"
-},
-{
-"id": "df44e5b2cccc",
-"title": "juventus đấu với omonia",
-"link": "https://bongdaplus.vn/europa-league/nhan-dinh-bong-da-juventus-vs-omonia-nicosia-03h00-ngay-27-11-lao-ba-tiep-tuc-thang-dam-5298902611.html",
-"summary": "Nhận định bóng đá Juventus vs Omonia Nicosia, 03h00 ngày 27/11: Lão bà tiếp tục thắng đậm (Tạp chí Bóng đá)",
-"image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQDDZMebNvHQkLgdaRHMkhcZiDnuo8gzwBkZTYmARJ1jlNxO4UViW0MmCuOwaM",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-11-27T02:40:00+07:00",
-"traffic": "500+",
-"found": "2026-11-27T02:59:14+07:00"
 }
 ]
 }
