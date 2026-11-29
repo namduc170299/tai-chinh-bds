@@ -1,6 +1,6 @@
 {
-"updated": "2026-11-29T20:17:25+07:00",
-"new": 6,
+"updated": "2026-11-29T20:45:55+07:00",
+"new": 10,
 "sources": [
 {
 "name": "VnExpress",
@@ -161,7 +161,7 @@
 "cat": "xh",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=(%22b%E1%BB%A9c+x%C3%BAc%22+OR+%22nh%E1%BB%A9c+nh%E1%BB%91i%22+OR+%22ph%E1%BA%ABn+n%E1%BB%99%22+OR+%22g%C3%A2y+x%C3%B4n+xao%22)+when:2d",
 "ok": true,
-"count": 21
+"count": 42
 },
 {
 "name": "Kenh14",
@@ -213,6 +213,97 @@
 "fix_kenh14_tz": true,
 "items": [
 {
+"id": "2dc2988a4d9f",
+"title": "Người dân tham quan Triển lãm Quốc phòng quốc tế Việt Nam 2026 cần lưu ý gì?",
+"link": "https://tuoitre.vn/nguoi-dan-tham-quan-trien-lam-quoc-phong-quoc-te-viet-nam-2026-can-luu-y-gi-100261129171058511.htm",
+"summary": "Ban tổ chức Triển lãm Quốc phòng quốc tế Việt Nam 2026 vừa có hướng dẫn nhân dân đến tham quan triển lãm, trong đó nêu cụ thể thời gian, quy định, di chuyển, gửi xe miễn phí, nhận diện khuôn mặt vào cổng.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/11/29/trien-lam-quoc-phong-315-17523026879901618484009-0-0-1600-2560-crop-1795946656273298593561.jpg",
+"source": "Tuổi Trẻ",
+"cat": "mxh",
+"published": "2026-11-29T20:32:00+07:00",
+"found": "2026-11-29T20:45:55+07:00"
+},
+{
+"id": "691b15c90aba",
+"title": "fulham đấu với bournemouth",
+"link": "https://bongdaplus.vn/ngoai-hang-anh/nhan-dinh-bong-da-fulham-vs-bournemouth-21h05-ngay-29-11-5300162611.html",
+"summary": "Nhận định bóng đá Fulham vs Bournemouth, 21h05 ngày 29/11: Khách quyết nối dài mạch thắng (Tạp chí Bóng đá)",
+"image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3pFHTauqcBQkUVf386LKngseML5VYP_tg6wqFfqOCfrwkzIanCENJI4NCuYA",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-11-29T20:30:00+07:00",
+"traffic": "500+",
+"found": "2026-11-29T20:45:55+07:00"
+},
+{
+"id": "23b619db4171",
+"title": "Cách đăng ký tham quan Triển lãm Quốc phòng 2026",
+"link": "https://thanhnien.vn/cach-dang-ky-tham-quan-trien-lam-quoc-phong-2026-185261129171013958.htm",
+"summary": "Triển lãm Quốc phòng quốc tế Việt Nam 2026 tại sân bay Gia Lâm (Hà Nội) đón người dân tham quan từ 13 - 17 giờ ngày 12.12 và 9 - 15 giờ ngày 13.12. Năm nay, sự kiện không giới hạn độ tuổi; người dân dùng căn cước công dân hoặc hộ chiếu đã xác thực để đăng ký trực tuyến (từ ngày…",
+"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/11/29/tnw-20241221-minh1-49-1795946544757860060872-228-0-3648-5472-crop-1795946562619113712352.jpg",
+"source": "Thanh Niên",
+"cat": "xh",
+"published": "2026-11-29T20:25:00+07:00",
+"found": "2026-11-29T20:45:55+07:00"
+},
+{
+"id": "69c2e30f6cd5",
+"title": "Xử phạt 2 cô gái đứng giữa đường đèo Mã Pì Lèng nhảy múa, quay video",
+"link": "https://kenh14.vn/xu-phat-2-co-gai-dung-giua-duong-deo-ma-pi-leng-nhay-mua-quay-video-215261129195235984.chn",
+"summary": "Hai cô gái đứng giữa đường đèo Mã Pì Lèng (quốc lộ 4C, đoạn qua xã Mèo Vạc) nhảy múa, quay video đăng mạng xã hội bị CSGT Tuyên Quang xác minh, xử phạt.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/11/29/avatar1795956620098-17959566222281623950186.jpg",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-11-29T20:25:00+07:00",
+"found": "2026-11-29T20:45:55+07:00"
+},
+{
+"id": "2bdf775a6de6",
+"title": "Nợ xấu ngân hàng hiện ra sao?",
+"link": "https://cafef.vn/no-xau-ngan-hang-hien-ra-sao-188261129201426536.chn",
+"summary": "TPO - Nợ xấu tại 28 ngân hàng đã vượt hơn 340.400 tỷ đồng vào cuối quý III vừa qua. Đáng lo ngại, nợ nhóm 2 tăng, tỷ lệ bao phủ nợ xấu suy giảm, trong khi chi phí vốn và áp lực trả nợ tiếp tục bào mòn \"sức khỏe\" tài chính của khách hàng.",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/11/29/avatar1795958017160-17959580200691350926443.webp",
+"source": "CafeF",
+"cat": "tc",
+"published": "2026-11-29T20:14:00+07:00",
+"found": "2026-11-29T20:45:55+07:00"
+},
+{
+"id": "ddffa098a9cb",
+"title": "sunderland đấu với tottenham",
+"link": "https://www.24h.com.vn/bong-da/truc-tiep-bong-da-sunderland-tottenham-ga-trong-tiep-da-thang-hoa-ngoai-hang-anh-c48a1814970.html",
+"summary": "Trực tiếp bóng đá Sunderland - Tottenham: Gà trống khởi sắc dưới thời De Zerbi (Ngoại hạng Anh) (Tin tức 24h)",
+"image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmOakGFls1ingLGvtgzlQyQsoPIldli4YCoAAE97zMR6OKYShK_9PgWj3MtRs",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-11-29T20:10:00+07:00",
+"traffic": "5000+",
+"found": "2026-11-29T20:45:55+07:00"
+},
+{
+"id": "52f3a19c43e3",
+"title": "crystal palace đấu với hull city",
+"link": "https://bongdaplus.vn/ngoai-hang-anh/nhan-dinh-bong-da-crystal-palace-vs-hull-21h05-ngay-29-11-chan-da-roi-tu-do-5301762611.html",
+"summary": "Nhận định bóng đá Crystal Palace vs Hull, 21h05 ngày 29/11: Chặn đà rơi tự do (Tạp chí Bóng đá)",
+"image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7VPUOVzLFHdKMz9S8Mce-JFfrNViUG4eZuOJ28IW1CWJS7jKxBZ2xUqXatG4",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-11-29T20:10:00+07:00",
+"traffic": "1000+",
+"found": "2026-11-29T20:45:55+07:00"
+},
+{
+"id": "4ea7a0810d0f",
+"title": "Mua 3 tờ vé số bán dạo, một người ở Vĩnh Long lãnh giải độc đắc 5,4 tỷ đồng",
+"link": "https://kenh14.vn/mua-3-to-ve-so-ban-dao-mot-nguoi-o-vinh-long-lanh-giai-doc-dac-54-ty-dong-215261129194519696.chn",
+"summary": "Mua 3 tờ vé số bán dạo, một người ở Vĩnh Long lãnh giải độc đắc 5,4 tỷ đồng",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/11/29/avatar1795956099912-17959561014901364088421.webp",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-11-29T20:09:00+07:00",
+"found": "2026-11-29T20:45:55+07:00"
+},
+{
 "id": "daca8ffed8e7",
 "title": "Bất chấp mưa lớn, hơn 1.000 lượt tham quan căn hộ mẫu Happy One Elite",
 "link": "https://thanhnien.vn/bat-chap-mua-lon-hon-1000-luot-tham-quan-can-ho-mau-happy-one-elite-185261129190602497.htm",
@@ -232,7 +323,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-11-29T20:00:00+07:00",
-"traffic": "200+",
+"traffic": "1000+",
 "found": "2026-11-29T20:17:25+07:00"
 },
 {
@@ -535,7 +626,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-11-29T18:50:00+07:00",
-"traffic": "200+",
+"traffic": "500+",
 "found": "2026-11-29T19:16:40+07:00"
 },
 {
@@ -2386,6 +2477,17 @@
 "cat": "bds",
 "published": "2026-11-29T14:24:34+07:00",
 "found": "2026-11-29T14:59:01+07:00"
+},
+{
+"id": "b9fd033b1850",
+"title": "Khởi công dự án thủy điện Sông Mã 1 và Sông Mã 2",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVGhqbDY0Y1lQOFdXVEszM2puTXVjQkhIU2owQ0JVZzVGUmpZZ3l3M2JYS0Y2b0hTMXJNLVB1d1ppcmV2NWctT1FzX0tVdEJFYzRXUGZFYW9SUHo5M0F3RkRCeEV6SzRrZm1oOGJFWV9qUGd0NzI2S2VVS2F3ZU00dkNmWUp5bmdf?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "bds",
+"published": "2026-11-29T14:19:51+07:00",
+"found": "2026-11-29T20:45:55+07:00"
 },
 {
 "id": "f31a420def3d",
@@ -5514,17 +5616,6 @@
 "cat": "xh",
 "published": "2026-11-29T07:00:00+07:00",
 "found": "2026-11-29T17:49:49+07:00"
-},
-{
-"id": "8df08ff1dff8",
-"title": "Thịt bò giả ngâm hóa chất: Nguy hại sức khỏe khó lường",
-"link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5ndGZvak5yY1YtRHNDMkVOeDJGdXBKQ1p0eVBFWkgwZEhRWmZPbjRMS3VwRTF2NWlDM1A3cGZCTEY?oc=5",
-"summary": "Nguồn: VTVgo",
-"image": "",
-"source": "Google News",
-"cat": "xh",
-"published": "2026-11-29T07:00:00+07:00",
-"found": "2026-11-28T18:17:18+07:00"
 },
 {
 "id": "df08d2752419",
@@ -15329,6 +15420,17 @@
 "found": "2026-11-28T07:27:59+07:00"
 },
 {
+"id": "8df08ff1dff8",
+"title": "Thịt bò giả ngâm hóa chất: Nguy hại sức khỏe khó lường",
+"link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5ndGZvak5yY1YtRHNDMkVOeDJGdXBKQ1p0eVBFWkgwZEhRWmZPbjRMS3VwRTF2NWlDM1A3cGZCTEY?oc=5",
+"summary": "Nguồn: VTVgo",
+"image": "",
+"source": "Google News",
+"cat": "xh",
+"published": "2026-11-28T07:00:00+07:00",
+"found": "2026-11-28T18:17:18+07:00"
+},
+{
 "id": "45e3a52b4b8d",
 "title": "nottingham forest vs chelsea f.c. standings",
 "link": "https://baonghean.vn/en/truc-tiep-nottingham-forest-vs-chelsea-nottingham-forest-noi-rong-cach-biet-3-1-10356765.html",
@@ -15619,6 +15721,17 @@
 "cat": "xh",
 "published": "2026-11-28T06:30:00+07:00",
 "found": "2026-11-28T07:12:48+07:00"
+},
+{
+"id": "4dc892fad065",
+"title": "Giá vàng hôm nay 28/11 cập nhật mới nhất - Bnews",
+"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5teGFBbHJzTjVwRlFCb2JKRGxiRTdaUkZ0ZHdzVVBZa2Z6NjVxYldqZGZoLVdiV0pqb056SWppSllNSm45bWRFSnVJVXloVVFpYTB6TWNNVDRMWVNBSTZrbHkwSnhBT2NoUEdVOFRnYTVKVHpvM2UtY2V3eUtPUQ?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-11-28T06:30:00+07:00",
+"found": "2026-11-29T20:45:55+07:00"
 },
 {
 "id": "19c0fcacfbc8",
@@ -27946,123 +28059,6 @@
 "published": "2026-11-27T02:40:00+07:00",
 "traffic": "500+",
 "found": "2026-11-27T02:59:14+07:00"
-},
-{
-"id": "89a64fd471c4",
-"title": "Căn nhà giữa rừng với bốn mặt tường kính trong suốt",
-"link": "https://vnexpress.net/can-nha-giua-rung-voi-bon-mat-tuong-kinh-trong-suot-5149209.html",
-"summary": "Thiết kế căn nhà hướng đến trải nghiệm sống giữa thiên nhiên, nơi cảnh quan và ánh sáng thay đổi diện mạo không gian nội thất theo từng thời điểm trong ngày.",
-"image": "https://vcdn1-vnexpress.vnecdn.net/2026/11/26/1-1795676123.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=zqzin_vEnCvJtXJ_7C1qRw",
-"source": "VnExpress",
-"cat": "bds",
-"published": "2026-11-27T02:37:03+07:00",
-"found": "2026-11-27T02:59:14+07:00"
-},
-{
-"id": "af6151f41dca",
-"title": "crystal palace đấu với real sociedad",
-"link": "https://bongdaplus.vn/europa-league/nhan-dinh-bong-da-crystal-palace-vs-sociedad-03h00-ngay-27-11-cu-hich-cho-crystal-palace-5298442611.html",
-"summary": "Nhận định bóng đá Crystal Palace vs Sociedad, 03h00 ngày 27/11: Cú hích cho Crystal Palace (Tạp chí Bóng đá)",
-"image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSmUrEHCclTqeASCpIrkI_ro61QT5CklwFGucPIbMG7vT_rvO5LxUufRtc_3V0",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-11-27T02:30:00+07:00",
-"traffic": "1000+",
-"found": "2026-11-27T02:59:14+07:00"
-},
-{
-"id": "b6843e11c20a",
-"title": "sunderland đấu với jagiellonia białystok",
-"link": "https://bongdaplus.vn/europa-league/nhan-dinh-bong-da-sunderland-vs-jagiellonia-bialystok-03h00-ngay-27-11-meo-den-vuot-kho-5299182611.html",
-"summary": "Nhận định bóng đá Sunderland vs Jagiellonia Bialystok, 03h00 ngày 27/11: Mèo đen vượt khó (Tạp chí Bóng đá)",
-"image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnOm5OzVRVW6nzBnVlVQkgCO9e8QRUy2GI8hn2Uc1oYT_b8eGrSuAP90Be8GI",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-11-27T02:30:00+07:00",
-"traffic": "500+",
-"found": "2026-11-27T02:59:14+07:00"
-},
-{
-"id": "37d55e19a6a3",
-"title": "Thủ tướng đề nghị tăng kết nối giữa CPTPP, ASEAN và EU",
-"link": "https://vnexpress.net/thu-tuong-de-nghi-tang-ket-noi-giua-cptpp-asean-va-eu-5149379.html",
-"summary": "Thủ tướng Lê Minh Hưng đề nghị tăng cường hợp tác giữa CPTPP, ASEAN và EU, nhất là về chuỗi cung ứng, thương mại, đầu tư, chuyển đổi số và chuyển đổi xanh.",
-"image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/11/26/wm31-wm31-base641795690819872549027-2394-5712-1795706747.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=cuPMJMNun9slMgLTxpAHOw",
-"source": "VnExpress",
-"cat": "tc",
-"published": "2026-11-27T02:16:01+07:00",
-"found": "2026-11-27T02:59:14+07:00"
-},
-{
-"id": "24417ed2fc67",
-"title": "benfica",
-"link": "https://www.sporttv.pt/noticias/889916/os-11-iniciais-do-viktoria-plzen-x-benfica",
-"summary": "Os 11 iniciais do Viktoria Plzen x Benfica (Sport TV)",
-"image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRnoI2Duqfc68s-NzUqNdL-SSn3aMP_adJWjJOdEZ9xMqUz5ACNXbKW4zZJH3c",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-11-27T01:40:00+07:00",
-"traffic": "200+",
-"found": "2026-11-27T02:03:48+07:00"
-},
-{
-"id": "90c44dec2c07",
-"title": "brighton",
-"link": "https://www.theargus.co.uk/sport/26763722.craiova-scorer-assad-al-hamlawi-ruled-brighton-clash/",
-"summary": "Universitatea Craiova’s leading striker ruled out of Albion clash (The Argus)",
-"image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS9Qayd466ilXUR-TjfeqBgl29sWZJ8Tpd9cJEZgVkNBV-0YewZPgGReFAwv08",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-11-27T01:20:00+07:00",
-"traffic": "200+",
-"found": "2026-11-27T02:43:44+07:00"
-},
-{
-"id": "d64f05a37bde",
-"title": "dinamo đấu với leverkusen",
-"link": "https://bongdaplus.vn/europa-league/nhan-dinh-bong-da-dinamo-zagreb-vs-leverkusen-00h45-ngay-27-11-kho-can-leverkusen-5298502611.html",
-"summary": "Nhận định bóng đá Dinamo Zagreb vs Leverkusen, 00h45 ngày 27/11: Khó cản Leverkusen (Tạp chí Bóng đá)",
-"image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXjmHCWbFplfQiDL2LUBBKx4YycrNAogG6HyHDxdTiT1O1NJjf8xcrZICi6xI",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-11-27T01:00:00+07:00",
-"traffic": "200+",
-"found": "2026-11-27T01:30:22+07:00"
-},
-{
-"id": "6be2732fa7f9",
-"title": "ac milan",
-"link": "https://news.laodong.vn/bong-da-quoc-te/nhan-dinh-tran-olympiacos-vs-ac-milan-tai-europa-league-1806690.ldo",
-"summary": "Olympiacos vs AC Milan match prediction in Europa League (Laodong.vn)",
-"image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRHPfySjHkkxF-mdsc3R8xpofWkSY0IN3GMo_6VorQUWJaLVYjAeRInnQ44p0M",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-11-27T00:40:00+07:00",
-"traffic": "500+",
-"found": "2026-11-27T03:48:29+07:00"
-},
-{
-"id": "a81c38d5066a",
-"title": "Tin tức sáng 27-11: TP.HCM triển khai thủ tục cấp phiếu lý lịch tư pháp cho công dân Việt Nam ở nước ngoài",
-"link": "https://tuoitre.vn/tin-tuc-sang-27-11-tphcm-trien-khai-thu-tuc-cap-phieu-ly-lich-tu-phap-cho-cong-dan-viet-nam-o-nuoc-ngoai-100261126190642539.htm",
-"summary": "Một số tin tức đáng chú ý: Masan muốn nâng mạnh kế hoạch lợi nhuận năm 2026 lên 11.500 tỉ đồng; Chủ tịch VietCredit xin từ nhiệm, đồng sáng lập MoMo ứng cử vào hội đồng quản trị; 68,56 tỉ đồng ứng phó dịch bệnh do biến đổi khí hậu và bảo vệ trẻ em...",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/11/26/ttptnds-ly-lich-tu-phap-vneid-hanh-hanh-17834405308112004658170-0-60-1080-1788-crop-179569963181515031859.jpg",
-"source": "Tuổi Trẻ",
-"cat": "tc",
-"published": "2026-11-27T00:30:00+07:00",
-"found": "2026-11-27T01:30:22+07:00"
-},
-{
-"id": "d24f380aa87d",
-"title": "cellphones",
-"link": "https://www.thegioididong.com/tin-tuc/ngay-den-bat-den-toan-bo-laptop-windows-pc-may-in-man-hinh-giam-them-6-1605549",
-"summary": "Ngày Đen Bật Đèn: Toàn bộ Laptop Windows, PC, Máy in, Màn hình giảm thêm 6% (Thế Giới Di Động)",
-"image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTsyuy_aUNPS3KeB29jDPSny6bcqZs3HJZR2rG0fyKRieJveZf4Wq4lONQoeZ8",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-11-27T00:20:00+07:00",
-"traffic": "500+",
-"found": "2026-11-27T00:40:00+07:00"
 }
 ]
 }
