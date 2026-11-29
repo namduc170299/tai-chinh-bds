@@ -1,6 +1,6 @@
 {
-"updated": "2026-11-29T23:27:47+07:00",
-"new": 2,
+"updated": "2026-11-29T23:43:14+07:00",
+"new": 7,
 "sources": [
 {
 "name": "VnExpress",
@@ -161,7 +161,7 @@
 "cat": "xh",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=(%22b%E1%BB%A9c+x%C3%BAc%22+OR+%22nh%E1%BB%A9c+nh%E1%BB%91i%22+OR+%22ph%E1%BA%ABn+n%E1%BB%99%22+OR+%22g%C3%A2y+x%C3%B4n+xao%22)+when:2d",
 "ok": true,
-"count": 24
+"count": 43
 },
 {
 "name": "Kenh14",
@@ -212,6 +212,41 @@
 },
 "fix_kenh14_tz": true,
 "items": [
+{
+"id": "48e143a935e9",
+"title": "Hai cô gái bị phạt vì nhảy múa giữa đường trên đèo Mã Pì Lèng",
+"link": "https://vietnamnet.vn/hai-co-gai-bi-phat-vi-nhay-mua-giua-duong-tren-deo-ma-pi-leng-2580081.html",
+"summary": "Hai cô gái đứng giữa đường trên đèo Mã Pì Lèng (Tuyên Quang) nhảy múa, quay video đăng lên mạng xã hội đã bị lực lượng CSGT xác minh, xử phạt.",
+"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/11/29/hai-co-gai-bi-phat-vi-nhay-mua-giua-duong-tren-deo-ma-pi-leng-2664.jpg?width=0&s=t2WioQr7YsFypSGd7yoHpA",
+"source": "VietnamNet",
+"cat": "xh",
+"published": "2026-11-29T23:36:23+07:00",
+"found": "2026-11-29T23:43:14+07:00"
+},
+{
+"id": "4372f65f1f62",
+"title": "roma đấu với monza",
+"link": "https://baonghean.vn/nhan-dinh-as-roma-vs-monza-co-hoi-bam-duoi-ngoi-dau-10356906.html",
+"summary": "Nhận định AS Roma vs Monza: Cơ hội bám đuổi ngôi đầu (Báo Nghệ An)",
+"image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHdk2dK667XMyT2N9TZM-qXxkx3zveOLfaRxMA2K1mKKXFU2U4Nn4piudjX68",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-11-29T23:20:00+07:00",
+"traffic": "200+",
+"found": "2026-11-29T23:43:14+07:00"
+},
+{
+"id": "16c2e2239a99",
+"title": "declan rice",
+"link": "https://www.theguardian.com/football/2026/nov/28/city-and-co-all-huffing-and-puffing-to-keep-pace-with-the-arsenal-title-juggernaut",
+"summary": "City and co all huffing and puffing to keep pace with the Arsenal title juggernaut | Jonathan Wilson (The Guardian)",
+"image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR77AggFYo3yeVGAi1rkutdcsE-uyYTZr3fUowifYzoY49sUbPRp3HjkFnj6aU",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-11-29T23:20:00+07:00",
+"traffic": "100+",
+"found": "2026-11-29T23:43:14+07:00"
+},
 {
 "id": "57f270451bf9",
 "title": "thứ hạng của fulham gặp bournemouth",
@@ -269,6 +304,17 @@
 "published": "2026-11-29T23:00:00+07:00",
 "traffic": "200+",
 "found": "2026-11-29T23:27:47+07:00"
+},
+{
+"id": "104973bd8436",
+"title": "Toàn cảnh hai hội nghị đa phương đầu tiên Việt Nam tổ chức sau Đại hội XIV",
+"link": "https://tuoitre.vn/toan-canh-hai-hoi-nghi-da-phuong-dau-tien-viet-nam-to-chuc-sau-dai-hoi-xiv-100261129195838765.htm",
+"summary": "Hai hội nghị cấp cao, với sự tham dự của Thủ tướng Lê Minh Hưng cùng lãnh đạo Lào, Campuchia, Thái Lan và Myanmar diễn ra trong ngày 28-11 tại Hà Nội.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/11/29/thu-tuong-acmecs-17959566047431869596718-197-248-699-1051-crop-17959677731691357195897.png",
+"source": "Tuổi Trẻ",
+"cat": "xh",
+"published": "2026-11-29T22:54:00+07:00",
+"found": "2026-11-29T23:43:14+07:00"
 },
 {
 "id": "68aa47c8239f",
@@ -394,7 +440,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-11-29T22:20:00+07:00",
-"traffic": "500+",
+"traffic": "1000+",
 "found": "2026-11-29T22:38:19+07:00"
 },
 {
@@ -407,6 +453,29 @@
 "cat": "xh",
 "published": "2026-11-29T22:19:00+07:00",
 "found": "2026-11-29T22:38:19+07:00"
+},
+{
+"id": "6749dc0ae8e0",
+"title": "Đột kích sới bạc có camera, người cảnh giới và tường rào cao 4-5m ở Đồng Nai",
+"link": "https://tuoitre.vn/dot-kich-soi-bac-co-camera-nguoi-canh-gioi-va-tuong-rao-cao-4-5m-o-dong-nai-100261129215727223.htm",
+"summary": "Tụ điểm đá gà ở Đồng Nai nằm cách xa khu dân cư, có tường rào cao 4-5m, camera quan sát và người cảnh giới, mỗi trận cá cược từ vài chục đến hàng trăm triệu đồng.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/11/29/da-ga-3-1795958882547918378274-0-0-640-1024-crop-1795959034777834323488.jpg",
+"source": "Tuổi Trẻ",
+"cat": "xh",
+"published": "2026-11-29T22:15:00+07:00",
+"found": "2026-11-29T23:43:14+07:00"
+},
+{
+"id": "a7ea082a7e4c",
+"title": "hull city vs",
+"link": "https://www.reutersconnect.com/item/premier-league-crystal-palace-v-hull-city/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQlQxOFZCR0s",
+"summary": "Licensable picture: Premier League - Crystal Palace v Hull City (Reuters Connect)",
+"image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ7SjvTWvqZ-Tp9LYnbhN6SeGgQzyEp_DdzqXJl_YtjSgz5pipXjhe2M-CVk3Y",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-11-29T22:10:00+07:00",
+"traffic": "500+",
+"found": "2026-11-29T23:43:14+07:00"
 },
 {
 "id": "149f457c4d1a",
@@ -431,6 +500,17 @@
 "published": "2026-11-29T21:50:00+07:00",
 "traffic": "100+",
 "found": "2026-11-29T23:08:40+07:00"
+},
+{
+"id": "dce3a0ced19f",
+"title": "Tổng Bí thư, Chủ tịch nước thị sát, kiểm tra một số công trình phục vụ APEC 2027 tại Phú Quốc",
+"link": "https://tuoitre.vn/tong-bi-thu-chu-tich-nuoc-thi-sat-kiem-tra-mot-so-cong-trinh-phuc-vu-apec-2027-tai-phu-quoc-100261129202304629.htm",
+"summary": "Chiều 29-11, tại đặc khu Phú Quốc, tỉnh An Giang, Tổng Bí thư, Chủ tịch nước Tô Lâm đi thị sát, kiểm tra một số công trình phục vụ Tuần lễ Cấp cao APEC 2027.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/11/29/2aoborg2sthwu9ezxez70zrus3ozbfubruiouufm-17959640220621575888220-152-0-1752-2560-crop-1795964032769909452489.jpg",
+"source": "Tuổi Trẻ",
+"cat": "xh",
+"published": "2026-11-29T21:47:00+07:00",
+"found": "2026-11-29T23:43:14+07:00"
 },
 {
 "id": "8e38b817b6b4",
@@ -6405,17 +6485,6 @@
 "cat": "xh",
 "published": "2026-11-29T07:00:00+07:00",
 "found": "2026-11-29T17:49:49+07:00"
-},
-{
-"id": "8df08ff1dff8",
-"title": "Thịt bò giả ngâm hóa chất: Nguy hại sức khỏe khó lường",
-"link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5ndGZvak5yY1YtRHNDMkVOeDJGdXBKQ1p0eVBFWkgwZEhRWmZPbjRMS3VwRTF2NWlDM1A3cGZCTEY?oc=5",
-"summary": "Nguồn: VTVgo",
-"image": "",
-"source": "Google News",
-"cat": "xh",
-"published": "2026-11-29T07:00:00+07:00",
-"found": "2026-11-28T18:17:18+07:00"
 },
 {
 "id": "ea3cb370d957",
@@ -16238,6 +16307,17 @@
 "cat": "xh",
 "published": "2026-11-28T07:01:00+07:00",
 "found": "2026-11-28T07:27:59+07:00"
+},
+{
+"id": "8df08ff1dff8",
+"title": "Thịt bò giả ngâm hóa chất: Nguy hại sức khỏe khó lường",
+"link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5ndGZvak5yY1YtRHNDMkVOeDJGdXBKQ1p0eVBFWkgwZEhRWmZPbjRMS3VwRTF2NWlDM1A3cGZCTEY?oc=5",
+"summary": "Nguồn: VTVgo",
+"image": "",
+"source": "Google News",
+"cat": "xh",
+"published": "2026-11-28T07:00:00+07:00",
+"found": "2026-11-28T18:17:18+07:00"
 },
 {
 "id": "45e3a52b4b8d",
@@ -27982,84 +28062,6 @@
 "cat": "xh",
 "published": "2026-11-27T07:02:00+07:00",
 "found": "2026-11-27T14:41:20+07:00"
-},
-{
-"id": "4bbfadf2806f",
-"title": "Lãi suất huy động hạ nhiệt, vì sao người vay mua nhà vẫn chịu lãi cao?",
-"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORXRDOXpWVlZNYy1JRW96Q1R0T2FuSGs3ZmNhZGstalVYaEFvMWVUcmlSUWF6U0dYQXktX1NIUG52N2lJMHltQ2ZocWhDVlJxZ2lCVl9nN0VGSHJpTmc5ZEFTNENNaEN2MXFzV3U1SGk2ZXZuWXlDQ000VFRRWmJBUkwxdVhBd2lMMEFacFFkZ09XdWNSaDhRQy0tUk5wenFvVmpn?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-11-27T07:00:30+07:00",
-"found": "2026-11-27T07:03:47+07:00"
-},
-{
-"id": "3a4a8e434388",
-"title": "nhac",
-"link": "https://vnexpress.net/dich-vu-nhac-truc-tuyen-tidal-cam-nhac-ai-5148751.html",
-"summary": "Dịch vụ nhạc trực tuyến Tidal cấm nhạc AI (VnExpress)",
-"image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8drCG1E_XHumF3keNl8-o0Say-DHAfUK8j_RthRxN2aDZMgoXF-trVIgVdD0",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-11-27T07:00:00+07:00",
-"traffic": "2000+",
-"found": "2026-11-27T07:18:57+07:00"
-},
-{
-"id": "1af2227a5078",
-"title": "Ngân hàng rao bán nợ hơn 213 tỷ liên quan chung cư 52 Lĩnh Nam của Lilama Hà Nội",
-"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS3YxQmI2dDZPdmhpVjBVbHJzNXpLZ0UyUy1tSFVVWFJ3OEJUYXUzS3hEVFk1WkQxZmJzcnFRSnlYY3NjNUY5LTNjb0pqelVMLUEwa3VFVWN3NUtZNE9QSEYxdEdhTjRwa2hQb215TnFqaVRXekFJSW5qZUROWEpmb0o5MGZ2cFJxRkNtcXBKMldDWVFUYjFJaTltVXROZndGaHlpTnM4aGZCb0poYkZETG5rSQ?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "bds",
-"published": "2026-11-27T07:00:00+07:00",
-"found": "2026-11-27T07:33:46+07:00"
-},
-{
-"id": "2ac91d1b4632",
-"title": "Nhóm sinh viên tạo ra gạch thông gió từ bao bì khó tái chế",
-"link": "https://thanhnien.vn/nhom-sinh-vien-tao-ra-gach-thong-gio-tu-bao-bi-kho-tai-che-185261126212710644.htm",
-"summary": "Nhóm sinh viên Trường ĐH Bách khoa, ĐH Quốc gia TP.HCM đã nghiên cứu kết hợp bao bì đa lớp với vỏ trấu để tạo vật liệu composite, ứng dụng làm gạch thông gió, đoạt giải nhì cuộc thi Student Innovation Showcase 2026 ở Singapore.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/11/26/3-1795701563109841684888-99-0-1699-2560-crop-17957031439711265389632.jpg",
-"source": "Thanh Niên",
-"cat": "mxh",
-"published": "2026-11-27T07:00:00+07:00",
-"found": "2026-11-26T22:34:30+07:00"
-},
-{
-"id": "4a31a554a2ec",
-"title": "Các vụ mất tích ở Hàn Quốc đang gây phẫn nộ trong dư luận",
-"link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1WaTd0Y3AtUmo5VE1Da0ZFcWZKaVlJQzhOZHVMMG9YcGJudC1VLTVrN19FM2dtZnQ4V3NZcVVXUG0?oc=5",
-"summary": "Nguồn: VTVgo",
-"image": "",
-"source": "Google News",
-"cat": "xh",
-"published": "2026-11-27T07:00:00+07:00",
-"found": "2026-11-28T09:43:30+07:00"
-},
-{
-"id": "accc201e4beb",
-"title": "Diện mạo sân bay Gia Bình sau hơn 1 năm khởi công",
-"link": "https://thanhnien.vn/dien-mao-san-bay-gia-binh-sau-hon-1-nam-khoi-cong-185261126210942209.htm",
-"summary": "Sau hơn 1 năm khởi công, các hạng mục trọng điểm của Cảng hàng không quốc tế Gia Bình (Bắc Ninh) gồm đường cất hạ cánh số 2, nhà khách VIP, đài kiểm soát không lưu và trạm dẫn đường DVOR/DME đã đồng loạt thành hình, bước vào giai đoạn hoàn thiện kết cấu và lắp đặt thiết bị kỹ…",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/11/26/tnw-4-1795701162732945217977-58-0-1658-2560-crop-17957019577321341246254.jpg",
-"source": "Thanh Niên",
-"cat": "xh",
-"published": "2026-11-27T06:59:00+07:00",
-"found": "2026-11-27T07:03:47+07:00"
-},
-{
-"id": "15ec25e82abb",
-"title": "Ngay trong tháng này, những trường hợp sau sẽ được hỗ trợ lên đến 10 triệu đồng/tháng",
-"link": "https://kenh14.vn/ngay-trong-thang-nay-nhung-truong-hop-sau-se-duoc-ho-tro-len-den-10-trieu-dong-thang-215261127065835549.chn",
-"summary": "Đó là những ai?",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/11/26/avatar1795737455174-17957374557071843404048.jpg",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-11-27T06:51:00+07:00",
-"found": "2026-11-27T07:03:47+07:00"
 }
 ]
 }
