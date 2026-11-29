@@ -1,6 +1,6 @@
 {
-"updated": "2026-11-29T17:34:40+07:00",
-"new": 12,
+"updated": "2026-11-29T17:49:49+07:00",
+"new": 9,
 "sources": [
 {
 "name": "VnExpress",
@@ -161,7 +161,7 @@
 "cat": "xh",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=(%22b%E1%BB%A9c+x%C3%BAc%22+OR+%22nh%E1%BB%A9c+nh%E1%BB%91i%22+OR+%22ph%E1%BA%ABn+n%E1%BB%99%22+OR+%22g%C3%A2y+x%C3%B4n+xao%22)+when:2d",
 "ok": true,
-"count": 21
+"count": 45
 },
 {
 "name": "Kenh14",
@@ -212,6 +212,50 @@
 },
 "fix_kenh14_tz": true,
 "items": [
+{
+"id": "a1eef54879d2",
+"title": "Khởi tố cựu Giám đốc Sở GD-ĐT tỉnh Quảng Nam và loạt cán bộ",
+"link": "https://vietnamnet.vn/khoi-to-cuu-giam-doc-so-gd-dt-tinh-quang-nam-va-loat-can-bo-2579965.html",
+"summary": "Ông Hà Thanh Quốc, nguyên Giám đốc Sở GD-ĐT tỉnh Quảng Nam, cùng 6 người bị khởi tố liên quan đến sai phạm trong đấu thầu mua sắm thiết bị dạy ngoại ngữ cho các trường phổ thông.",
+"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/11/29/khoi-to-cuu-giam-doc-so-gd-dt-tinh-quang-nam-va-loat-can-bo-1479.jpg?width=0&s=6ZABVHE_bkxEw2gBH6vdng",
+"source": "VietnamNet",
+"cat": "xh",
+"published": "2026-11-29T17:39:19+07:00",
+"found": "2026-11-29T17:49:49+07:00"
+},
+{
+"id": "bd9a04d62c7d",
+"title": "Đột kích hang ổ rửa tiền, mức giao dịch 8 tỷ đồng/ngày ở TPHCM",
+"link": "https://vietnamnet.vn/dot-kich-hang-o-rua-tien-muc-giao-dich-8-ty-dong-ngay-o-tphcm-2579989.html",
+"summary": "Công an TPHCM vừa khởi tố 26 bị can trong đường dây rửa tiền quy mô lớn, thuê người mở hơn 100 tài khoản ngân hàng và túc trực theo ca tại các căn hộ chung cư để xác thực khuôn mặt cho các giao dịch điều khiển từ xa.",
+"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/11/29/ngay-o-tphcm-1430.png?width=0&s=bWP_CXtkq9RGjfyTUYPO6w",
+"source": "VietnamNet",
+"cat": "xh",
+"published": "2026-11-29T17:37:36+07:00",
+"found": "2026-11-29T17:49:49+07:00"
+},
+{
+"id": "0162671189e2",
+"title": "Tết này, người nghèo Đồng Phú đã có nhà mới để an cư",
+"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUnpYbUZINF9NOEd5cFJ4Qkt0ekFqQ1kwMVhGZkM4bVE2X1ctWWdKc3Qwa21GVmNUY19DTUFXakswX1lvaG1lWjFoYUdNUGRoV0pYWmlHTjRmQ3ZKT2pCY1hSOU5feEVkUTAzTXU1cXB6NUloVEpLeF9keWlEYzduYkhwd09uUXhrNmNrUg?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "bds",
+"published": "2026-11-29T17:33:00+07:00",
+"found": "2026-11-29T17:49:49+07:00"
+},
+{
+"id": "f6f54eac3984",
+"title": "Kiểm chứng giá trị hàng hóa, tạo lợi thế mới cho xuất khẩu Việt Nam",
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONHBZbk1MZzdwQjk1UUJETE14M2h0U3N2cWswMlozOU5hVU1wMlJnM2JkSjZFR2xuLWlDMXl4NjF2eV9JUWRDQ2NBR0pqZFZLc3EyMmhJODhlUGpNUTl4THIwUk0ydEk0SUd0OHBNMkl1MjB4S2VqZ2pJMVZHaVR3REJldHdkRzhkdU1kd3ZjUktfd0RZVDJXQ0JGNXk2WWZa?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-11-29T17:32:00+07:00",
+"found": "2026-11-29T17:49:49+07:00"
+},
 {
 "id": "32dda3b06eba",
 "title": "PC Đồng Nai hoàn thành công trình lưới điện 110 kV thứ 10 trong năm 2026",
@@ -277,6 +321,18 @@
 "cat": "xh",
 "published": "2026-11-29T17:20:00+07:00",
 "found": "2026-11-29T17:34:40+07:00"
+},
+{
+"id": "2aeda603c018",
+"title": "miền trung",
+"link": "https://vnexpress.net/mien-trung-giam-mua-mien-bac-sap-co-suong-mu-day-5150167.html",
+"summary": "Miền Trung giảm mưa, miền Bắc sắp có sương mù dày (VnExpress)",
+"image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRopy82-1MifwBnDvlf-sa2Wk83ksC2fhUnsO8r_EFcMFG4yAyWi5kwgobicA0",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-11-29T17:20:00+07:00",
+"traffic": "1000+",
+"found": "2026-11-29T17:49:49+07:00"
 },
 {
 "id": "644214c2f213",
@@ -366,6 +422,17 @@
 "published": "2026-11-29T16:50:00+07:00",
 "traffic": "100+",
 "found": "2026-11-29T17:17:59+07:00"
+},
+{
+"id": "70de2c19f0f8",
+"title": "Cựu Giám đốc Sở GD&ĐT Quảng Nam bị khởi tố",
+"link": "https://vnexpress.net/cuu-giam-doc-so-gd-dt-quang-nam-bi-khoi-to-5150244.html",
+"summary": "Ông Hà Thanh Quốc, cựu Giám đốc Sở Giáo dục và Đào tạo Quảng Nam (cũ) và 6 người bị khởi tố do liên quan sai phạm đấu thầu thiết bị dạy học.",
+"image": "https://i1-vnexpress.vnecdn.net/2026/11/29/5-1795944198-1813-1795944258.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=iFcl7hjpapBTwNnRAN05PA",
+"source": "VnExpress",
+"cat": "xh",
+"published": "2026-11-29T16:48:59+07:00",
+"found": "2026-11-29T17:49:49+07:00"
 },
 {
 "id": "81b008bfe947",
@@ -533,7 +600,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-11-29T16:20:00+07:00",
-"traffic": "200+",
+"traffic": "500+",
 "found": "2026-11-29T16:47:42+07:00"
 },
 {
@@ -689,7 +756,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-11-29T16:00:00+07:00",
-"traffic": "500+",
+"traffic": "1000+",
 "found": "2026-11-29T16:20:56+07:00"
 },
 {
@@ -1112,6 +1179,18 @@
 "cat": "xh",
 "published": "2026-11-29T15:00:00+07:00",
 "found": "2026-11-29T15:29:23+07:00"
+},
+{
+"id": "5958893cad7b",
+"title": "thỏi vàng",
+"link": "https://cafef.vn/dao-dat-canh-bo-song-phat-hien-33-thoi-vang-tri-gia-12-ty-dong-xap-tien-quan-bang-dinh-hon-670-trieu-dong-188261129111920749.chn",
+"summary": "Đào đất cạnh bờ sông, phát hiện 33 thỏi vàng trị giá 12 tỷ đồng, xấp tiền quấn băng dính hơn 670 triệu đồng (CafeF)",
+"image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSw3HMnpDFH6Lta9Dhn9_gFixRg-THr6IK3XkfuLRsGomiV3T637P3bv2lwqmU",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-11-29T15:00:00+07:00",
+"traffic": "1000+",
+"found": "2026-11-29T17:49:49+07:00"
 },
 {
 "id": "cfc0a2afd875",
@@ -4462,6 +4541,39 @@
 "cat": "xh",
 "published": "2026-11-29T07:00:00+07:00",
 "found": "2026-11-21T10:18:39+07:00"
+},
+{
+"id": "8df08ff1dff8",
+"title": "Thịt bò giả ngâm hóa chất: Nguy hại sức khỏe khó lường",
+"link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5ndGZvak5yY1YtRHNDMkVOeDJGdXBKQ1p0eVBFWkgwZEhRWmZPbjRMS3VwRTF2NWlDM1A3cGZCTEY?oc=5",
+"summary": "Nguồn: VTVgo",
+"image": "",
+"source": "Google News",
+"cat": "xh",
+"published": "2026-11-29T07:00:00+07:00",
+"found": "2026-11-28T18:17:18+07:00"
+},
+{
+"id": "93b054f3741d",
+"title": "Quốc phát hiện thân phận thật của người mà Phú giới thiệu là bố | Đội bóng nữ làng Xuân | Tập 22",
+"link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1DUm9YNTU3aW5wN3hBWkk4R1lSS1JFalFWUFNBLWtOeWlqYkNXdVVCQ3hKTU9POFRvT19uMXRnSEQ?oc=5",
+"summary": "Nguồn: VTVgo",
+"image": "",
+"source": "Google News",
+"cat": "xh",
+"published": "2026-11-29T07:00:00+07:00",
+"found": "2026-11-22T18:30:15+07:00"
+},
+{
+"id": "6f90c067bd49",
+"title": "Hùng lo chú Toản đã có người phụ nữ khác | Căn nhà không mái che | Tập 20",
+"link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5GVl9DNk5kbXlVLXZ2TnlJVXByYW9nNzBoRlZvcGlYWjU2TFV1Vk5rOEtsVFd2Q2Q0X2hCT1haV0k?oc=5",
+"summary": "Nguồn: VTVgo",
+"image": "",
+"source": "Google News",
+"cat": "xh",
+"published": "2026-11-29T07:00:00+07:00",
+"found": "2026-11-29T17:49:49+07:00"
 },
 {
 "id": "df08d2752419",
@@ -13052,6 +13164,17 @@
 "found": "2026-11-28T09:28:18+07:00"
 },
 {
+"id": "25bfa38115f1",
+"title": "Moody’s nâng tín nhiệm Việt Nam: Thông điệp gì với nhà đầu tư toàn cầu?",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc0J1MWV3a1Nzd1lSUGtsb2JjQjdaRG9VNzN2REpjSjVOZThLQlE4TGJaNGlSTnNYZjE2cENWSXpQdnZHUHZiaTdJWDd3MnJSQURpZjZaemNkSUFnMjN2SlNpRGUtX3hiWV8zX3NMTXgyQmVZWmFsaVlTNWRiU3ZGM19fdWZncjJiS1dwdmZqWmlaXzJBcS1ubFRxNEJrM3BIdkF6WQ?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-11-28T08:57:00+07:00",
+"found": "2026-11-29T17:49:49+07:00"
+},
+{
 "id": "a3fabb4b71cf",
 "title": "Giả giọng người thân, chuyên gia bằng AI: Bẫy ‘niềm tin’ lừa người tiêu dùng",
 "link": "https://vietnamnet.vn/gia-giong-nguoi-than-chuyen-gia-bang-ai-lua-nguoi-tieu-dung-2579065.html",
@@ -14277,28 +14400,6 @@
 "published": "2026-11-28T07:00:00+07:00",
 "traffic": "100+",
 "found": "2026-11-28T07:43:10+07:00"
-},
-{
-"id": "8df08ff1dff8",
-"title": "Thịt bò giả ngâm hóa chất: Nguy hại sức khỏe khó lường",
-"link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5ndGZvak5yY1YtRHNDMkVOeDJGdXBKQ1p0eVBFWkgwZEhRWmZPbjRMS3VwRTF2NWlDM1A3cGZCTEY?oc=5",
-"summary": "Nguồn: VTVgo",
-"image": "",
-"source": "Google News",
-"cat": "xh",
-"published": "2026-11-28T07:00:00+07:00",
-"found": "2026-11-28T18:17:18+07:00"
-},
-{
-"id": "93b054f3741d",
-"title": "Quốc phát hiện thân phận thật của người mà Phú giới thiệu là bố | Đội bóng nữ làng Xuân | Tập 22",
-"link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1DUm9YNTU3aW5wN3hBWkk4R1lSS1JFalFWUFNBLWtOeWlqYkNXdVVCQ3hKTU9POFRvT19uMXRnSEQ?oc=5",
-"summary": "Nguồn: VTVgo",
-"image": "",
-"source": "Google News",
-"cat": "xh",
-"published": "2026-11-28T07:00:00+07:00",
-"found": "2026-11-22T18:30:15+07:00"
 },
 {
 "id": "05671faeb7eb",
@@ -18248,18 +18349,6 @@
 "cat": "xh",
 "published": "2026-11-27T17:22:00+07:00",
 "found": "2026-11-27T17:23:44+07:00"
-},
-{
-"id": "d07fefeeacd5",
-"title": "miền trung",
-"link": "https://nhandan.vn/video-du-bao-thoi-tiet-ngay-27112026-bac-bo-don-khong-khi-lanh-tang-cuong-trung-bo-co-xu-huong-gia-tang-mua-lon-post1005670.html",
-"summary": "Dự báo thời tiết 27/11/2026: Miền Trung mưa lớn kéo dài (Báo Nhân Dân điện tử)",
-"image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTiHRI5XZp4SXObkQlPh62QBef4lUEs_FPddaqgthmMdcQY0PkTa05t2RPKQNI",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-11-27T17:20:00+07:00",
-"traffic": "1000+",
-"found": "2026-11-27T17:35:20+07:00"
 },
 {
 "id": "787bcbca6349",
@@ -27975,95 +28064,6 @@
 "cat": "bds",
 "published": "2026-11-26T21:03:00+07:00",
 "found": "2026-11-26T21:18:18+07:00"
-},
-{
-"id": "d017d54906a6",
-"title": "Chuyên gia VPBankS: Kỳ vọng lãi suất cho vay hạ nhiệt từ nửa cuối năm 2027",
-"link": "https://tuoitre.vn/chuyen-gia-vpbanks-ky-vong-lai-suat-cho-vay-ha-nhiet-tu-nua-cuoi-nam-2027-100261126202938362.htm",
-"summary": "Giám đốc chiến lược thị trường VPBankS Trần Hoàng Sơn dự báo chi phí vốn của nền kinh tế sẽ có dư địa giảm trong năm 2027 nếu giá dầu thế giới tiếp tục hạ nhiệt.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/11/26/hoi-thao-6-1795698792995254396030-0-0-1201-1922-crop-1795698796296259736009.jpg",
-"source": "Tuổi Trẻ",
-"cat": "tc",
-"published": "2026-11-26T21:02:00+07:00",
-"found": "2026-11-26T21:18:18+07:00"
-},
-{
-"id": "91f0ec4cfd48",
-"title": "Lý do phim AI về 'gái xấu' gây sốt màn ảnh",
-"link": "https://vnexpress.net/ly-do-phim-ai-ve-gai-xau-gay-sot-man-anh-5149184.html",
-"summary": "Phim ngắn AI Trung Quốc \"Hồ ly xấu xí\" do một người thực hiện, hút hàng trăm triệu lượt xem nhờ nội dung, phong cách thẩm mỹ đi ngược xu hướng.",
-"image": "https://i1-giaitri.vnecdn.net/2026/11/26/phim-1795677403-6100-1795678687.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=nZsFXoH6UOtE2AGOBBfMDg",
-"source": "VnExpress",
-"cat": "mxh",
-"published": "2026-11-26T21:00:02+07:00",
-"found": "2026-11-28T05:53:38+07:00"
-},
-{
-"id": "889c5e8b72f7",
-"title": "Tiêu hủy ma túy tang vật trong vụ án Bùi Đình Khánh",
-"link": "https://thanhnien.vn/tieu-huy-ma-tuy-tang-vat-trong-vu-an-bui-dinh-khanh-185261126171507052.htm",
-"summary": "Cơ quan chức năng tỉnh Quảng Ninh vừa tiêu hủy toàn bộ số ma túy còn lại sau giám định cùng nhiều vật chứng trong vụ án ma túy đặc biệt nghiêm trọng liên quan Bùi Đình Khánh và các đồng phạm.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/11/26/z7828789852105-d105247b9d93898-4489-6171-1778842320jpg-17956880035971134038594-21-0-1296-2040-crop-1795688009166788897376.jpeg",
-"source": "Thanh Niên",
-"cat": "xh",
-"published": "2026-11-26T21:00:00+07:00",
-"found": "2026-11-26T21:03:06+07:00"
-},
-{
-"id": "76bdc755533b",
-"title": "Ông Lê Thanh Thản phải bồi thường cho 519 người mua nhà ở CT6 Kiến Hưng thế nào?",
-"link": "https://cafef.vn/lich-nghi-le-tet-nam-2027-chi-tiet-23-ngay-nghi-trong-nam-188261123153917035.chn",
-"summary": "Trong tổng số 519 căn hộ sai phạm tại dự án CT6 Kiến Hưng, Tòa buộc ông Lê Thanh Thản bồi thường cho 79 chủ căn hộ thuộc diện di dời với mức giá thấp nhất 1,2 tỷ đồng/căn, cao nhất 17,5 tỷ đồng/căn; 440 căn hộ không thuộc diện di dời chủ đầu tư phải hoàn thiện nghĩa vụ tài chính…",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/11/26/avatar1795700454748-1795700455066841713271.webp",
-"source": "CafeF",
-"cat": "bds",
-"published": "2026-11-26T20:55:00+07:00",
-"found": "2026-11-26T21:03:06+07:00"
-},
-{
-"id": "4e67856b5fc5",
-"title": "Mưa lớn ở Quảng Ngãi gây ngập trong đêm, người dân dùng máy bơm đẩy nước ra ngoài",
-"link": "https://thanhnien.vn/mua-lon-o-quang-ngai-gay-ngap-trong-dem-nguoi-dan-dung-may-bom-day-nuoc-ra-ngoai-185261126194414471.htm",
-"summary": "Mưa lớn ở Quảng Ngãi kéo dài từ ngày 24 - 26.11 khiến nhiều tuyến đường ngập sâu, giao thông chia cắt, hàng trăm hộ dân gặp khó khăn trong đi lại. Có hộ dân phải dùng máy bơm để đẩy nước ra ngoài chống ngập.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/11/26/179567963526558035658458303436605803565845830343660cb9d9e8eca02c579f357dce8caf10fa0-1795696121449582851945-83-373-1440-2544-crop-17956968837661106781544.jpg",
-"source": "Thanh Niên",
-"cat": "xh",
-"published": "2026-11-26T20:55:00+07:00",
-"found": "2026-11-26T21:03:06+07:00"
-},
-{
-"id": "93f4446f1593",
-"title": "Sáng kiến của Việt Nam về Hội nghị cấp cao CLMV: Lần đầu doanh nghiệp được mời dự",
-"link": "https://tuoitre.vn/sang-kien-cua-viet-nam-ve-hoi-nghi-cap-cao-clmv-lan-dau-doanh-nghiep-duoc-moi-du-100261126193845975.htm",
-"summary": "Theo sáng kiến của Việt Nam, các doanh nghiệp và đối tác phát triển sẽ được mời tham dự Hội nghị cấp cao CLMV-12 vào ngày 28-11 tới.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/11/26/hop-bao-clmv4-179569677086664205610-0-256-1339-2398-crop-1795700533569340972731.jpg",
-"source": "Tuổi Trẻ",
-"cat": "tc",
-"published": "2026-11-26T20:55:00+07:00",
-"found": "2026-11-26T21:18:18+07:00"
-},
-{
-"id": "b68bd531ca3f",
-"title": "Cao ủy EU về Thương mại và An ninh kinh tế: Việt Nam đóng vai trò quan trọng để EU đa dạng hóa chuỗi cung ứng",
-"link": "https://tuoitre.vn/cao-uy-eu-ve-thuong-mai-va-an-ninh-kinh-te-viet-nam-dong-vai-tro-quan-trong-de-eu-da-dang-hoa-chuoi-cung-ung-100261126181507266.htm",
-"summary": "Cao ủy EU về Thương mại và An ninh kinh tế Maroš Šefčovič bày tỏ mong muốn có cơ hội đầu tư vào Việt Nam trong những lĩnh vực trọng yếu để đạt mục tiêu đa dạng hóa chuỗi cung ứng.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/11/26/eu-17956914913301192048988-0-153-1288-2214-crop-17956915167841359697994.jpg",
-"source": "Tuổi Trẻ",
-"cat": "tc",
-"published": "2026-11-26T20:50:00+07:00",
-"found": "2026-11-26T21:18:18+07:00"
-},
-{
-"id": "1089999d8a20",
-"title": "bxh u17",
-"link": "https://laodong.vn/bong-da/kich-ban-nao-giup-u17-viet-nam-vao-vong-32-doi-tai-u17-world-cup-2026-1806780.ldo",
-"summary": "Kịch bản nào giúp U17 Việt Nam vào vòng 32 đội tại U17 World Cup 2026? (Laodong.vn)",
-"image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTx9vJSrs7ST50ekvn1it62yeAtuxu63AG0Oi0tUxkHHTbeoV96x4DDQ9pCe4A",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-11-26T20:50:00+07:00",
-"traffic": "2000+",
-"found": "2026-11-26T22:34:30+07:00"
 }
 ]
 }
