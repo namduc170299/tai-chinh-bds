@@ -1,6 +1,6 @@
 {
-"updated": "2026-11-29T13:35:50+07:00",
-"new": 11,
+"updated": "2026-11-29T13:51:21+07:00",
+"new": 8,
 "sources": [
 {
 "name": "VnExpress",
@@ -161,7 +161,7 @@
 "cat": "xh",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=(%22b%E1%BB%A9c+x%C3%BAc%22+OR+%22nh%E1%BB%A9c+nh%E1%BB%91i%22+OR+%22ph%E1%BA%ABn+n%E1%BB%99%22+OR+%22g%C3%A2y+x%C3%B4n+xao%22)+when:2d",
 "ok": true,
-"count": 43
+"count": 44
 },
 {
 "name": "Kenh14",
@@ -213,6 +213,61 @@
 "fix_kenh14_tz": true,
 "items": [
 {
+"id": "82f394b39efa",
+"title": "Đừng để người dân bất ngờ trở thành chủ doanh nghiệp",
+"link": "https://thanhnien.vn/dung-de-nguoi-dan-bat-ngo-tro-thanh-chu-doanh-nghiep-185261129003315226.htm",
+"summary": "Ngành thuế ghi nhận khoảng 4.000 phản ánh về mạo danh thành lập doanh nghiệp. Làm sao để ngăn chặn tình trạng này và bảo vệ người dân?",
+"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/11/28/-ly-nhanh-ho-so-dang-ky-giai-the-cua-doanh-nghiep-trong-anh-nguoi-dan-lam-thu-tuc-thue-tai-thue-co-so-3-tphcm-2anh-ngoc-duo-82-0-1682-2560-crop-1795887153719231143195.jpg",
+"source": "Thanh Niên",
+"cat": "xh",
+"published": "2026-11-29T13:48:00+07:00",
+"found": "2026-11-29T13:51:21+07:00"
+},
+{
+"id": "d70cac560f2a",
+"title": "Phó Chủ tịch UBND tỉnh Lâm Đồng Nguyễn Bá Út kiểm tra các dự án tái định cư phía Tây Lâm Đồng",
+"link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZ2M4TF84NENpLU43Z1FzZ2taQ0tUQ0RHbktJbGhWNE9jcnMzUVM4WTItX0NvNXo5YTZIM3Z0am5oUXhOMkF2bHp1eUhEZ1dtNXE3WE1YR05xS290TGVmcXVvWmJNYVZxM2hUQ0VvNnFUT3VieFFEZlpXcVFTZGNWSHk2TElaanM0SGRhd0k4VWdNanh0eVIzczZXQVlVNG0wTVJJNWZ3LU1odWhnMnRGUlNQX3NDM0FLZjFGYW5YQ1NBcHZ1?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "bds",
+"published": "2026-11-29T13:46:00+07:00",
+"found": "2026-11-29T13:51:21+07:00"
+},
+{
+"id": "7a127508fa92",
+"title": "Nợ xấu ngân hàng nào đang tăng mạnh nhất?",
+"link": "https://cafef.vn/no-xau-ngan-hang-nao-dang-tang-manh-nhat-18826112913434445.chn",
+"summary": "Tổng nợ xấu tại 28 ngân hàng tăng hơn 25.400 tỷ đồng trong quý III/2026, lên gần 341.000 tỷ đồng.",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/11/29/no-xau-17959344373181076374849-31-0-531-800-crop-1795934445830996843759.jpeg",
+"source": "CafeF",
+"cat": "tc",
+"published": "2026-11-29T13:41:00+07:00",
+"found": "2026-11-29T13:51:21+07:00"
+},
+{
+"id": "33f50b986ca3",
+"title": "'Phát triển TOD không có nghĩa giải tỏa trắng quanh nhà ga'",
+"link": "https://vnexpress.net/phat-trien-tod-khong-co-nghia-giai-toa-trang-quanh-nha-ga-5150206.html",
+"summary": "TP HCM sẽ phân loại khu vực quanh nhà ga metro để bảo tồn, chỉnh trang hoặc phát triển mới, thay vì giải tỏa đồng loạt khi triển khai mô hình TOD.",
+"image": "https://vcdn1-vnexpress.vnecdn.net/2026/11/29/z6311154221723cf414ed899a54485-3923-4383-1795931278.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=VZmtCEEx9Pxh0TA7BwwQzQ",
+"source": "VnExpress",
+"cat": "bds",
+"published": "2026-11-29T13:40:40+07:00",
+"found": "2026-11-29T13:51:21+07:00"
+},
+{
+"id": "3832828550f0",
+"title": "TP HCM tháo gỡ vướng mắc cấp sổ hồng cho loạt dự án bất động sản",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQV9xZ3ljd05rcHZ3MmMybVBfUUNoQzV5cHBwZmRGZnFWckpFRGhkeXVKQi05Wkh3WjVpWXJGd3pkaUZReDNoTkNZbkp0WHRJWlotV192WllHeGR5N1pUN1lHMVN4UGpjY2lRaHJqd1BXUm92bmtiMXVibVBvcHNjamxQYkxkY082YmRYYVhUdGhLc19kTWNhTmpSU2xIQQ?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "bds",
+"published": "2026-11-29T13:38:00+07:00",
+"found": "2026-11-29T13:51:21+07:00"
+},
+{
 "id": "8f41184f9c7b",
 "title": "Tháo biển giới hạn tốc độ 50km/h trên cao tốc Vân Phong - Nha Trang",
 "link": "https://vietnamnet.vn/thao-bien-gioi-han-toc-do-50km-h-tren-cao-toc-van-phong-nha-trang-2579953.html",
@@ -246,6 +301,18 @@
 "found": "2026-11-29T13:35:50+07:00"
 },
 {
+"id": "7b3d722bc777",
+"title": "vtv3",
+"link": "https://vietnamnet.vn/vo-hoai-nam-vao-vai-ong-trum-tam-co-manh-hung-chuyen-vai-ham-dong-tho-phi-2579465.html",
+"summary": "NSƯT Võ Hoài Nam vai ông trùm tàn nhẫn, Mạnh Hưng cạo đầu đóng thổ phỉ (Báo VietNamNet)",
+"image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT_AiAz9QaI7w43LDNb-p3toerI5qxYCpSICj4TvtW-ylxe-YotXtsO-DIk5VY",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-11-29T13:30:00+07:00",
+"traffic": "200+",
+"found": "2026-11-29T13:51:21+07:00"
+},
+{
 "id": "3d78993fda9b",
 "title": "Vì sao nhà đầu tư rút mạnh vốn khỏi các quỹ cổ phiếu Mỹ?",
 "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPc01uVmJGaUhlSzFzTUpkZFhPV0lqdS1DQU9rSENPX3RQNnB3VDIzQkNJRUJ3NkVORnEwR3lyN0VLREVlTU5PVWV1SWxadncyZm5PZGl6STdMMXFPVFJWVGZBVVVWNUJUVmZ0UVRTOFFnenF2TUg2VmZtck5OVjFtWThod1h4QkdOZjU4SXh3SUhUZw?oc=5",
@@ -266,6 +333,17 @@
 "cat": "xh",
 "published": "2026-11-29T13:25:00+07:00",
 "found": "2026-11-29T13:35:50+07:00"
+},
+{
+"id": "17c7798f2333",
+"title": "Chứng khoán Mỹ sắp giao dịch 23 giờ mỗi ngày",
+"link": "https://vnexpress.net/chung-khoan-my-sap-giao-dich-23-gio-moi-ngay-5150207.html",
+"summary": "Từ tuần sau, Nasdaq và một số sở giao dịch lớn tại Mỹ sẽ kéo dài thời gian giao dịch lên 23 giờ mỗi ngày, 5 ngày mỗi tuần.",
+"image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/11/29/2025-07-25T150543Z-796706966-R-6979-7726-1795933265.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=qm9BGfqYiErIj5S2MeSwGQ",
+"source": "VnExpress",
+"cat": "tc",
+"published": "2026-11-29T13:23:26+07:00",
+"found": "2026-11-29T13:51:21+07:00"
 },
 {
 "id": "6c2d317f1b49",
@@ -311,6 +389,17 @@
 "published": "2026-11-29T13:10:00+07:00",
 "traffic": "100+",
 "found": "2026-11-29T13:35:50+07:00"
+},
+{
+"id": "dfdb28f71977",
+"title": "Đi làm ngày nghỉ lễ người lao động được trả lương như thế nào?",
+"link": "https://tuoitre.vn/di-lam-ngay-nghi-le-nguoi-lao-dong-duoc-tra-luong-nhu-the-nao-100261129130115254.htm",
+"summary": "Trong dịp lễ nhân ngày Văn hoá Việt Nam 24-11 vừa qua, tôi ở lại làm việc cho công ty, không nghỉ lễ. Vậy tôi được hưởng lương làm việc trong ngày nghỉ lễ này như thế nào?",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/11/29/14295-1779845882180977035740-0-0-1186-1898-crop-1795931572890725967862.jpg",
+"source": "Tuổi Trẻ",
+"cat": "xh",
+"published": "2026-11-29T13:09:00+07:00",
+"found": "2026-11-29T13:51:21+07:00"
 },
 {
 "id": "b6f72f5c0b7a",
@@ -587,7 +676,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-11-29T12:30:00+07:00",
-"traffic": "100+",
+"traffic": "200+",
 "found": "2026-11-29T12:58:55+07:00"
 },
 {
@@ -27984,95 +28073,6 @@
 "cat": "bds",
 "published": "2026-11-26T17:46:00+07:00",
 "found": "2026-11-26T18:36:32+07:00"
-},
-{
-"id": "72ec9497926c",
-"title": "Dòng tiền đầu tư năm 2027: Ưu tiên tài sản tạo thu nhập, kỳ vọng vốn ngoại trở lại chứng khoán",
-"link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdlkxUTZBbE05VVByNDFGSlJZVW4tbmtNQnhPcjNvbkc5MlktZ29kNnNEZDJPWm9pb0pYVlVJMW5oYmFZS1RwMXRzcms3TkpRQW00S1FIcDVKMlV1S2JYcWtXNHFMOFE5Y2dKV0FMVFVWU1YtakdVRHFJQ0VxdGZQXzBmemNYNFBMa003MWR2MFdmNElZWmNpZ3IzVGg5X3JhQl95Skl5Q1dQUXpJanc2bk02RGxrMGZCRnBMUnFXakhTMlU?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-11-26T17:42:00+07:00",
-"found": "2026-11-26T17:52:01+07:00"
-},
-{
-"id": "5747613446f8",
-"title": "gangwon đấu với kitchee",
-"link": "https://thethao247.vn/63-nhan-dinh-gangwon-vs-kitchee-thu-thach-o-hai-bien-17h00-ngay-26-11-2026-c288-d446944.html",
-"summary": "Nhận định Gangwon vs Kitchee: Thử thách ở hai biên, 17h00 ngày 26/11/2026 (Thể Thao 247)",
-"image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRwSelR2xMmPZ3z328DemRsWRRVYilia8e1zmTlQ5OsNAHQA9VVy-fwc91apM0",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-11-26T17:40:00+07:00",
-"traffic": "100+",
-"found": "2026-11-26T18:36:32+07:00"
-},
-{
-"id": "0f2252633d17",
-"title": "Chi phí vốn cao khiến doanh nghiệp Việt hụt hơi khi ra “biển lớn”: Đâu là lời giải giai đoạn 2026-2030?",
-"link": "https://cafef.vn/chi-phi-von-cao-khien-doanh-nghiep-viet-hut-hoi-khi-ra-bien-lon-dau-la-loi-giai-giai-doan-2026-2030-188261126153902003.chn",
-"summary": "Trong khi doanh nghiệp quốc tế tiếp cận nguồn vốn với lãi suất chỉ 1-2%, chi phí vốn trong nước cao đang tạo ra bất lợi lớn trên bàn cờ cạnh tranh. Các chuyên gia tài chính và lãnh đạo doanh nghiệp chỉ ra rằng, đa dạng hóa kênh huy động và tận dụng nguồn vốn ngoại là chìa khóa…",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/11/26/avatar1795682297804-17956822988641610083672.png",
-"source": "CafeF",
-"cat": "tc",
-"published": "2026-11-26T17:38:00+07:00",
-"found": "2026-11-26T17:52:01+07:00"
-},
-{
-"id": "9a2a57738d0d",
-"title": "Rút khỏi bất động sản, người Trung Quốc chọn gửi tiết kiệm thay vì chơi chứng khoán",
-"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcW9SbHYzbzE4TzFPM2FoLVB0N3JNT3l6ZVhCNmUtdjVfakkzci1lRDVCM1pLRTJtSGh2TDNuX0t1b3F3V25EOHIxWVR1RnJ6UHBtekNkNWRoSnJETEZnZlpyQUc4U3pzNGpadFVmX3NrS3pyb3haTFluZmtRLS14UUZ4R0VpblBZR1gtNHdkNHFCUmpNOEhaamZwdmJSd2dQZ21ZTEpfcE4yTDlsX1dlUlYxS3lJZw?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "bds",
-"published": "2026-11-26T17:37:34+07:00",
-"found": "2026-11-26T17:52:01+07:00"
-},
-{
-"id": "0d1a8de9b96d",
-"title": "Các tỷ phú Việt mất gần 3 tỷ USD sau phiên chứng khoán giảm 58 điểm",
-"link": "https://vnexpress.net/cac-ty-phu-viet-mat-gan-3-ty-usd-sau-phien-chung-khoan-giam-58-diem-5149293.html",
-"summary": "Chốt phiên giao dịch ngày 26/11, tài sản của các tỷ phú Việt Nam đã giảm 2,98 tỷ USD, trong đó riêng ông Phạm Nhật Vương mất 2,2 tỷ USD.",
-"image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/11/26/ty-phu-1795685545-6772-1795685553.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=vkYmNSN4YeKRg1gliKUVIw",
-"source": "VnExpress",
-"cat": "tc",
-"published": "2026-11-26T17:36:03+07:00",
-"found": "2026-11-26T18:07:15+07:00"
-},
-{
-"id": "dbfce9618152",
-"title": "Việt Nam lên tiếng về đề xuất thuế nhập khẩu mới của Mỹ",
-"link": "https://thanhnien.vn/viet-nam-len-tieng-ve-de-xuat-thue-nhap-khau-moi-cua-my-185261126172103697.htm",
-"summary": "Người phát ngôn Bộ Ngoại giao Phạm Thu Hằng cho biết, Việt Nam và Mỹ cơ bản đã hoàn tất gần như toàn bộ các nội dung đàm phán, chỉ còn một số ít vấn đề cần trao đổi, làm rõ thêm về kỹ thuật, hướng tới hoàn tất toàn bộ quá trình đàm phán.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/11/26/17956880361065061717002805874546506171700280587454649472e17b9368921ace02ff417ae6ea5-1795688064557915792951-80-0-1280-1920-crop-1795688167831648975216.jpg",
-"source": "Thanh Niên",
-"cat": "xh",
-"published": "2026-11-26T17:36:00+07:00",
-"found": "2026-11-26T17:36:49+07:00"
-},
-{
-"id": "b8ba0499150d",
-"title": "Côn Đảo sẽ có sân bay quốc tế đón Boeing 787, Airbus A350",
-"link": "https://dantri.com.vn/kinh-doanh/con-dao-se-co-san-bay-quoc-te-don-boeing-787-airbus-a350-20261126170109411.htm",
-"summary": "(Dân trí) - Côn Đảo được định hướng phát triển thành cảng hàng không quốc tế, công suất dự kiến đạt 2 triệu hành khách/năm vào năm 2030 và 5 triệu khách vào năm 2050.",
-"image": "https://cdnphoto.dantri.com.vn/TdaDnPEiAIdxpN22wuQ_ueMmCS4=/2026/11/26/img6100-1-1795686750119.jpg",
-"source": "Dân Trí",
-"cat": "tc",
-"published": "2026-11-26T17:33:29+07:00",
-"found": "2026-11-26T18:07:15+07:00"
-},
-{
-"id": "8804c80b79dd",
-"title": "Ông chú U60 tóc điểm kim tuyến tập livestream bán đầm dạ hội, khách chốt ào ào khiến chủ sạp \"đứng hình\" phải cầu cứu các cháu shipper",
-"link": "https://kenh14.vn/ong-chu-u60-toc-diem-kim-tuyen-tap-livestream-ban-dam-da-hoi-khach-chot-ao-ao-khien-chu-sap-dung-hinh-phai-cau-cuu-cac-chau-shipper-215261126161149535.chn",
-"summary": "Gần 60 tuổi mới tập livestream bán đầm, ông Sĩ từng lúng túng khi 5-6 khách cùng chốt đơn, phải nhờ những người trẻ kiên nhẫn hướng dẫn từng thao tác.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/11/26/avatar1795684256529-17956842577851271861580.png",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-11-26T17:32:00+07:00",
-"found": "2026-11-26T17:52:01+07:00"
 }
 ]
 }
