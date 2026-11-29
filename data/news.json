@@ -1,6 +1,6 @@
 {
-"updated": "2026-11-29T07:21:22+07:00",
-"new": 11,
+"updated": "2026-11-29T07:36:32+07:00",
+"new": 8,
 "sources": [
 {
 "name": "VnExpress",
@@ -161,7 +161,7 @@
 "cat": "xh",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=(%22b%E1%BB%A9c+x%C3%BAc%22+OR+%22nh%E1%BB%A9c+nh%E1%BB%91i%22+OR+%22ph%E1%BA%ABn+n%E1%BB%99%22+OR+%22g%C3%A2y+x%C3%B4n+xao%22)+when:2d",
 "ok": true,
-"count": 43
+"count": 20
 },
 {
 "name": "Kenh14",
@@ -213,6 +213,17 @@
 "fix_kenh14_tz": true,
 "items": [
 {
+"id": "6c447e84b4c9",
+"title": "3 loại cây nên trồng sau nhà hợp phong thủy, an toàn cho móng nhà",
+"link": "https://vietnamnet.vn/3-loai-cay-nen-trong-sau-nha-hop-phong-thuy-an-toan-cho-mong-nha-2576176.html",
+"summary": "Phía sau nhà được xem là &quot;điểm tựa&quot; của gia chủ; chọn đúng cây vừa tạo chỗ dựa phong thủy, vừa giữ không gian thông thoáng và an toàn cho móng nhà.",
+"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/11/28/3-loai-cay-nen-trong-sau-nha-hop-phong-thuy-an-toan-cho-mong-nha-2637.jpg?width=0&s=tniOiiwfNM__R9XwmJozpQ",
+"source": "VietnamNet",
+"cat": "bds",
+"published": "2026-11-29T07:30:00+07:00",
+"found": "2026-11-29T07:36:32+07:00"
+},
+{
 "id": "bd8318de3a9b",
 "title": "Giá USD hôm nay 29.11.2026: Giữ đà tăng cùng euro, yen Nhật",
 "link": "https://thanhnien.vn/gia-usd-hom-nay-29112026-giu-da-tang-cung-euro-yen-nhat-185261128181325714.htm",
@@ -222,6 +233,18 @@
 "cat": "tc",
 "published": "2026-11-29T07:20:00+07:00",
 "found": "2026-11-29T07:21:22+07:00"
+},
+{
+"id": "112cc13622fc",
+"title": "ca sĩ mặt nạ",
+"link": "https://trends.google.com/trending/rss?geo=VN",
+"summary": "",
+"image": "",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-11-29T07:20:00+07:00",
+"traffic": "200+",
+"found": "2026-11-29T07:36:32+07:00"
 },
 {
 "id": "80b4d297273b",
@@ -266,6 +289,17 @@
 "cat": "xh",
 "published": "2026-11-29T07:15:00+07:00",
 "found": "2026-11-29T07:21:22+07:00"
+},
+{
+"id": "02f5150e22e0",
+"title": "Tất cả người dân dùng VNeID chú ý, cảnh báo mới nhất từ công an",
+"link": "https://kenh14.vn/tat-ca-nguoi-dan-dung-vneid-chu-y-canh-bao-moi-nhat-tu-cong-an-215261129070457808.chn",
+"summary": "Cán bộ Công an không yêu cầu người dân cung cấp mã OTP, mật khẩu VNeID, mật khẩu ngân hàng qua điện thoại.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/11/29/avatar1795910617641-1795910618314465572747.jpg",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-11-29T07:13:00+07:00",
+"found": "2026-11-29T07:36:32+07:00"
 },
 {
 "id": "6e17e356fbd5",
@@ -354,6 +388,28 @@
 "cat": "xh",
 "published": "2026-11-29T06:59:53+07:00",
 "found": "2026-11-28T22:13:30+07:00"
+},
+{
+"id": "7796bd3e8ac1",
+"title": "Đà Nẵng tái khởi động tổ hợp đô thị, du lịch 39ha sau nhiều năm ách tắc",
+"link": "https://dantri.com.vn/bat-dong-san/da-nang-tai-khoi-dong-to-hop-do-thi-du-lich-39ha-sau-nhieu-nam-ach-tac-20261128173143778.htm",
+"summary": "(Dân trí) - Sau nhiều năm vướng mắc pháp lý, tổ hợp đô thị, du lịch quy mô hơn 39ha tại khu vực bãi biển Non Nước (Đà Nẵng) chính thức được tái khởi động, dự kiến khởi công vào ngày 30/4/2027.",
+"image": "https://cdnphoto.dantri.com.vn/Qx_m2GduJ_balCd8YzQw8ldHazo=/2026/11/28/tai-khoi-dong-du-anhoai-son1-1795861627803.jpg",
+"source": "Dân Trí",
+"cat": "bds",
+"published": "2026-11-29T06:59:12+07:00",
+"found": "2026-11-29T07:36:32+07:00"
+},
+{
+"id": "0952097aadb7",
+"title": "Hà Nội sắp có thêm một khu đô thị đa mục tiêu 103.000 tỷ ven sông Hồng",
+"link": "https://dantri.com.vn/bat-dong-san/ha-noi-sap-co-them-mot-khu-do-thi-da-muc-tieu-103000-ty-ven-song-hong-20261128211256191.htm",
+"summary": "(Dân trí) - Khu đô thị đa mục tiêu tại Bồ Đề, Long Biên và Bát Tràng vừa được khởi công, có quy mô nghiên cứu gần 297ha, dự kiến cung cấp hơn 38.000 căn hộ, trong đó có 5.200 căn tái định cư tại chỗ.",
+"image": "https://cdnphoto.dantri.com.vn/N4eoN1ZNoz2R_9W12k4spnczQM8=/2026/11/28/t11-cropped-1795874797207.jpg",
+"source": "Dân Trí",
+"cat": "bds",
+"published": "2026-11-29T06:57:18+07:00",
+"found": "2026-11-29T07:36:32+07:00"
 },
 {
 "id": "5accadf79b40",
@@ -534,7 +590,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-11-29T06:20:00+07:00",
-"traffic": "100+",
+"traffic": "200+",
 "found": "2026-11-29T07:06:13+07:00"
 },
 {
@@ -771,7 +827,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-11-29T05:30:00+07:00",
-"traffic": "500+",
+"traffic": "1000+",
 "found": "2026-11-29T05:55:40+07:00"
 },
 {
@@ -5869,6 +5925,17 @@
 "found": "2026-11-29T06:48:12+07:00"
 },
 {
+"id": "3a4371e84b60",
+"title": "Hà Nội – Cà Mau kết nối nguồn lực, khai mở cơ hội đầu tư và thương mại",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOY3lHZ3d3THBRNmhvSWc0cU9NZURUMjVGV2tVdzEweUktbEpiSHY0dzZvbTJtX29Td0d2RDlLZWc0cHd5b1ZSQnppdWw2OHJUc2huUTdrRTR0Yk4wcFpjWFliZXB4eHBSdXd0RkdLaTdOaHZtVmxUSTlOVzdpc0ttQkx5N29XT0VmMEJ1MExKd01LNHBZUE5RVTBIYXJYQmhPdHc?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-11-28T13:03:28+07:00",
+"found": "2026-11-29T07:36:32+07:00"
+},
+{
 "id": "1b0ddbc36cab",
 "title": "VIB Sài Gòn được ghi nhận về công tác phân loại nợ, dự phòng rủi ro và xử lý nợ xấu",
 "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOEUtVi1xZEJfaU1nWF8wZm9ReVQ0VEhyODVRR1ByOHRtS3BHenFHZHFTUS1zaEs1WWFFLTlRaE9RaHVGZlpKQ3pUX1BJQTJrcWk5WWJfR0szVWhzVnVzWVdGSGYwRjg2ajJ3cHVMekM1THJEU0JaNFJIUDNUR0w1YVc5d3gyZjRaMjkyc2pFTkxiOXEwX0x4UGJrbHVxY2VES1RmR0V0N1ozMmxZdkNJZWlwbjQ2UQ?oc=5",
@@ -7852,6 +7919,17 @@
 "cat": "tc",
 "published": "2026-11-28T09:06:00+07:00",
 "found": "2026-11-28T11:08:11+07:00"
+},
+{
+"id": "52bcef3dc260",
+"title": "Giá vàng thế giới vượt mốc 3.650 USD",
+"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAyVmpZdWp0ZkYzaW05QndnLVNHQS1TbEEza29KNE1ocXRtbTU4OENSUXZCUjhWNXE1M1NEM3NiR20zYUdzT2NvbFE2bERvM1JlMUkyaW1mMllCVUpSYU5OZGdoUmFuLTJBbXVBaExMTEgxQVJFdnRyRQ?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-11-28T09:06:00+07:00",
+"found": "2026-11-29T07:36:32+07:00"
 },
 {
 "id": "988cd7a71a00",
@@ -14408,6 +14486,17 @@
 "cat": "bds",
 "published": "2026-11-27T15:50:00+07:00",
 "found": "2026-11-27T16:05:14+07:00"
+},
+{
+"id": "bc4a68fe0c58",
+"title": "Quảng Trị kêu gọi đầu tư hơn 100 dự án đến 2030",
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbGRjRzE2cnpBOENURTdoRzRLZUhuMDd3Xy0xWTFsTUtXTlIyYnZLUjVTd1VXRG5UaVg1RTZkR0ltTHd4akhrbHVobTQ5ZUI5VkVDczJkTEYyLUFRMGtOY3dCaThvSDVvY3ZKQjZVNmY0WE5zQ3pmeEV2dVlLamQyNEdTUnVGazQ?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-11-27T15:50:00+07:00",
+"found": "2026-11-29T07:36:32+07:00"
 },
 {
 "id": "827897cf8c7c",
@@ -27969,94 +28058,6 @@
 "cat": "xh",
 "published": "2026-11-26T13:05:00+07:00",
 "found": "2026-11-26T13:27:02+07:00"
-},
-{
-"id": "6126ae024f8b",
-"title": "Tận thấy dự án nhà ở xã hội vị trí đắc địa bị bán 'trộm' 600 suất",
-"link": "https://kenh14.vn/tan-thay-du-an-nha-o-xa-hoi-vi-tri-dac-dia-bi-ban-trom-600-suat-215261126131244787.chn",
-"summary": "Dự án nhà ở xã hội 324 Lý Thường Kiệt có vị trí đắc địa tại khu vực trung tâm TPHCM. Dự án gồm 4 block cao 25 tầng, xây dựng trên khu đất hơn 14.700 m2, cung cấp 1.254 căn hộ, trong đó 1.025 căn là nhà ở xã hội. Hiện tại, dự án đã hoàn thiện hơn 95%.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/11/26/avatar1795673545920-17956735462161490235149.webp",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-11-26T13:05:00+07:00",
-"found": "2026-11-26T13:27:02+07:00"
-},
-{
-"id": "182ab17d8caf",
-"title": "Chung cư cũ TPHCM: 'Chuồng cọp' treo lơ lửng, hàng quán bịt kín lối thoát",
-"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNd091Qy1CY0FXYU9HS3hBbDZ4VklvN3NWWGxVbnJ5SnE1Q2R3OFE4Q3NGTjZWM2FGek1La1B0OGZJRFY0UGdvUWUza1VDbUFYcmZKU21TU3k4c1BQaFlaMF9BeVlxR25mNS1BYkE4SkFtVTVoUFhjWTV4ZU5LZzZxbDJaUmdMX01BZ0h1UFVyVDcxUzJhMXl0TWN4UUtjVkRYZElyVw?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "bds",
-"published": "2026-11-26T13:04:00+07:00",
-"found": "2026-11-26T13:11:30+07:00"
-},
-{
-"id": "d442f1023021",
-"title": "Vụ CT6 Kiến Hưng: 519 khách hàng chờ phán quyết bồi thường",
-"link": "https://cafef.vn/vu-ct6-kien-hung-519-khach-hang-cho-phan-quyet-boi-thuong-188261126093950659.chn",
-"summary": "Sáng nay, Tòa Hà Nội sẽ tuyên án ông Lê Thanh Thản và 5 đồng phạm. Vụ án xoay quanh trách nhiệm bồi thường cho 519 khách hàng mua căn hộ chưa được cấp sổ đỏ.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/11/26/avatar1795660747600-1795660748144686006056.webp",
-"source": "CafeF",
-"cat": "bds",
-"published": "2026-11-26T13:00:00+07:00",
-"found": "2026-11-26T13:11:30+07:00"
-},
-{
-"id": "bffc8dc377d5",
-"title": "Trọng tài say xỉn bị đuổi khỏi sân ngay sau hiệp 1, cầu thủ bức xúc dọa bỏ trận đấu",
-"link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOclZua0ZvazVReWtmLVZSYWdyRFVlbS16a2FET0dhdHU4cGx5a2ZZRk5WRmhVb2dhYk9LOFdCSzlraE5sZkFmNWhCblJTSVdNVWY2MXJaRi1ZNnNRa19MdE5FcHpaelNvQmZON3I1Nl9SbWRIbkxLMmt2MFRjanBROHRtZXFob0plWnhXc1Z4Rlg1cTR5aGhiVmJ3Qk1BZ3hHOERFZUZnMnlKM1A5THpZaVF2bFoxdWFQVnBtM3ZaV0lid25YLUVpYnp3?oc=5",
-"summary": "Nguồn: Tin tức 24h",
-"image": "",
-"source": "Google News",
-"cat": "xh",
-"published": "2026-11-26T13:00:00+07:00",
-"found": "2026-11-26T13:11:30+07:00"
-},
-{
-"id": "430b5e1c8dbc",
-"title": "ABIC: Điểm tựa cho phát triển nông nghiệp bền vững",
-"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdVlFZUNGTDdDeWx4NkZtcTZEa3lUMEh4WE0weVN4ZWlhWS1iemprMHV4MmtEaFNYaW40UXhYbjVWdGRuaERRVG40WU1PUVVzd2t0dGJMVWRvUG5fX2lxOGdUVV82TjBTZ2E0SS1SaldnRlNzb0l6MjdTdW4tRzNVdmJ3MmNMZlFyVEE?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-11-26T13:00:00+07:00",
-"found": "2026-11-27T20:26:19+07:00"
-},
-{
-"id": "b49b6f88cc72",
-"title": "Đà Nẵng tìm phương án kiến trúc độc đáo cho cầu mới qua sông Hàn",
-"link": "https://cafef.vn/da-nang-tim-phuong-an-kien-truc-doc-dao-cho-cau-moi-qua-song-han-188261126122644624.chn",
-"summary": "Cầu mới được định hướng giảm tải giao thông khu vực trung tâm, kết nối hai bờ sông Hàn, tích hợp đường sắt đô thị và trở thành điểm nhấn kiến trúc, cảnh quan mới của Đà Nẵng.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/11/26/avatar1795670793688-1795670793988647893825.webp",
-"source": "CafeF",
-"cat": "bds",
-"published": "2026-11-26T12:57:00+07:00",
-"found": "2026-11-26T13:11:30+07:00"
-},
-{
-"id": "d71c1c94a958",
-"title": "Dự báo mưa lớn ở Gia Lai kéo dài từ đêm 27 đến ngày 29.11, có nơi trên 400 mm",
-"link": "https://thanhnien.vn/du-bao-mua-lon-o-gia-lai-keo-dai-tu-dem-27-den-ngay-2911-co-noi-tren-400-mm-18526112612044017.htm",
-"summary": "Dự báo mưa lớn ở Gia Lai kéo dài từ đêm 27 đến hết ngày 29.11, khu vực phía đông của tỉnh có nơi mưa trên 400 mm, nguy cơ ngập lụt, sạt lở.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/11/26/tnw-edit-z8477596578809f76ce458cb32ea2718c9e79059b24fef-17956691321611141824452-17956691421862069584463-66-0-1430-2183-crop-17956693706551412019824.jpeg",
-"source": "Thanh Niên",
-"cat": "xh",
-"published": "2026-11-26T12:55:00+07:00",
-"found": "2026-11-26T12:55:58+07:00"
-},
-{
-"id": "3466fae36308",
-"title": "Siêu sân bay gần 200.000 tỷ đồng, rộng gần 20 km² của Việt Nam có diễn biến mới: Sau tháp 127 m thêm một công trình đặc biệt hoàn thiện phần thô, dần lộ diện hệ mái cong kết cấu thép thuộc dạng hiếm trên thế giới",
-"link": "https://kenh14.vn/sieu-san-bay-gan-200000-ty-dong-rong-gan-20-km-cua-viet-nam-co-dien-bien-moi-sau-thap-127-m-them-mot-cong-trinh-dac-biet-hoan-thien-phan-tho-dan-lo-dien-he-mai-cong-ket-cau-thep-thuoc-dang-hiem-tren-the-gioi-215261126114714542.chn",
-"summary": "Để phục vụ cho công trình đặc biệt này, hàng nghìn nhân công đang làm việc mỗi ngày để đưa công trình về đích đúng hạn ngay vào năm sau.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/11/26/avatar1795668409165-17956684094131394200382.png",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-11-26T12:55:00+07:00",
-"found": "2026-11-26T13:11:30+07:00"
 }
 ]
 }
