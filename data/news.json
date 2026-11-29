@@ -1,6 +1,6 @@
 {
-"updated": "2026-11-30T02:16:38+07:00",
-"new": 3,
+"updated": "2026-11-30T02:25:29+07:00",
+"new": 1,
 "sources": [
 {
 "name": "VnExpress",
@@ -161,7 +161,7 @@
 "cat": "xh",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=(%22b%E1%BB%A9c+x%C3%BAc%22+OR+%22nh%E1%BB%A9c+nh%E1%BB%91i%22+OR+%22ph%E1%BA%ABn+n%E1%BB%99%22+OR+%22g%C3%A2y+x%C3%B4n+xao%22)+when:2d",
 "ok": true,
-"count": 44
+"count": 23
 },
 {
 "name": "Kenh14",
@@ -212,6 +212,18 @@
 },
 "fix_kenh14_tz": true,
 "items": [
+{
+"id": "3c45d237bf1c",
+"title": "bundesliga",
+"link": "https://www.ligaportal.at/international/deutsche-bundesliga/95917-gregoritsch-und-fc-augsburg-fegen-ilzers-tsg-hoffenheim-aus-eigenem-stadion",
+"summary": "Gregoritsch und FC Augsburg fegen Ilzers TSG Hoffenheim aus eigenem Stadion (Ligaportal)",
+"image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTPZcnQnZW5C6krQ9PBawR1T3ECBSqH260t_LK1I9uFjw-RhtfXfpATIQ7dEf0",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-11-30T02:10:00+07:00",
+"traffic": "200+",
+"found": "2026-11-30T02:25:29+07:00"
+},
 {
 "id": "97e06b35fe03",
 "title": "HLV Man City phẫn nộ khi mất penalty: 'Đó là tư thế của thủ môn, không phải tiền đạo!'",
@@ -268,7 +280,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-11-30T01:30:00+07:00",
-"traffic": "100+",
+"traffic": "200+",
 "found": "2026-11-30T01:46:16+07:00"
 },
 {
@@ -337,7 +349,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-11-30T00:40:00+07:00",
-"traffic": "500+",
+"traffic": "1000+",
 "found": "2026-11-30T01:30:41+07:00"
 },
 {
@@ -3130,6 +3142,17 @@
 "cat": "xh",
 "published": "2026-11-29T15:32:00+07:00",
 "found": "2026-11-29T15:50:01+07:00"
+},
+{
+"id": "c68a6e3e9a3e",
+"title": "Tỷ giá USD hôm nay (29-11): Đồng USD tiếp tục duy trì sức mạnh",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTk9UZWZxYVE3alFueDl1WV9qSUJ6eGhvRE9uTVJCSTZqMk5uU0U0bHJXX2JqbEQxUWpobVVISDBURWhCUzFGS29MSTJYSEJBdnhUSkt3NkdnMkxQVjdGWTVzandyaTlTYU1NSm9MbkYtTVc1RS14VXJBb19QU1JBMHVDR1VDTHg1MkxPSDNDa3Q5bmlQNTVZ?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-11-29T15:29:40+07:00",
+"found": "2026-11-29T06:50:42+07:00"
 },
 {
 "id": "4c99cb00500c",
@@ -7034,17 +7057,6 @@
 "cat": "xh",
 "published": "2026-11-29T06:49:00+07:00",
 "found": "2026-11-29T07:06:13+07:00"
-},
-{
-"id": "c68a6e3e9a3e",
-"title": "Tỷ giá USD hôm nay (29-11): Đồng USD tiếp tục duy trì sức mạnh",
-"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTk9UZWZxYVE3alFueDl1WV9qSUJ6eGhvRE9uTVJCSTZqMk5uU0U0bHJXX2JqbEQxUWpobVVISDBURWhCUzFGS29MSTJYSEJBdnhUSkt3NkdnMkxQVjdGWTVzandyaTlTYU1NSm9MbkYtTVc1RS14VXJBb19QU1JBMHVDR1VDTHg1MkxPSDNDa3Q5bmlQNTVZ?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-11-29T06:47:00+07:00",
-"found": "2026-11-29T06:50:42+07:00"
 },
 {
 "id": "9975fc16ec80",
@@ -28066,17 +28078,6 @@
 "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/11/26/avatar1795736456909-17957364577398339563.jpg",
 "source": "CafeF",
 "cat": "bds",
-"published": "2026-11-27T07:50:00+07:00",
-"found": "2026-11-27T08:04:07+07:00"
-},
-{
-"id": "8dbc070566f9",
-"title": "Một cổ phiếu HoSE \"nằm sàn\" 6 phiên liên tiếp, Tổng Giám đốc bất ngờ muốn gom hàng",
-"link": "https://cafef.vn/mot-co-phieu-hose-nam-san-6-phien-lien-tiep-tong-giam-doc-bat-ngo-muon-gom-hang-188261126233412808.chn",
-"summary": "Điểm đáng chú ý là dòng tiền bất ngờ nhập cuộc mạnh mẽ với hơn 14,8 triệu cổ phiếu được giao dịch, gấp 294 lần phiên liền trước.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/11/26/avatar1785077650508-17850776512461740598658-1795710713934229070534-0-0-400-640-crop-17957107217591010112370.jpeg",
-"source": "CafeF",
-"cat": "tc",
 "published": "2026-11-27T07:50:00+07:00",
 "found": "2026-11-27T08:04:07+07:00"
 }
