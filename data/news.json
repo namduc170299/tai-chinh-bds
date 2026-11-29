@@ -1,6 +1,6 @@
 {
-"updated": "2026-11-29T10:15:38+07:00",
-"new": 33,
+"updated": "2026-11-29T10:31:21+07:00",
+"new": 11,
 "sources": [
 {
 "name": "VnExpress",
@@ -98,7 +98,7 @@
 "cat": "bds",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=site:baomoi.com+(b%E1%BA%A5t+%C4%91%E1%BB%99ng+s%E1%BA%A3n+OR+nh%C3%A0+%C4%91%E1%BA%A5t+OR+chung+c%C6%B0+OR+c%C4%83n+h%E1%BB%99+OR+d%E1%BB%B1+%C3%A1n)+when:7d",
 "ok": true,
-"count": 11,
+"count": 12,
 "via": "bing"
 },
 {
@@ -215,6 +215,28 @@
 },
 "fix_kenh14_tz": true,
 "items": [
+{
+"id": "5011c60195d1",
+"title": "Cảnh báo thủ đoạn \"chuyển nhầm tiền\" để chiếm đoạt tài sản",
+"link": "https://kenh14.vn/canh-bao-thu-doan-chuyen-nham-tien-de-chiem-doat-tai-san-215261129092902682.chn",
+"summary": "Bất ngờ nhận được một khoản tiền từ người lạ chuyển vào tài khoản, nhiều người có thể nghĩ đây chỉ là giao dịch nhầm lẫn. Tuy nhiên, đây cũng có thể là một phần trong kịch bản lừa đảo được các đối tượng dàn dựng nhằm chiếm đoạt tài sản hoặc lợi dụng người nhận làm trung gian…",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/11/29/avatar1795919255189-17959192556831137319895.webp",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-11-29T10:16:00+07:00",
+"found": "2026-11-29T10:31:21+07:00"
+},
+{
+"id": "c8e485a93570",
+"title": "Tin mới về đợt mưa lớn ở khu vực từ thành phố Huế đến Khánh Hòa",
+"link": "https://kenh14.vn/tin-moi-ve-dot-mua-lon-o-khu-vuc-tu-thanh-pho-hue-den-khanh-hoa-21526112909271473.chn",
+"summary": "Từ ngày 29/11 đến sáng 30/11, khu vực TP. Huế, TP. Đà Nẵng, phía Đông các tỉnh từ Quảng Ngãi đến Đắk Lắk có mưa vừa, mưa to với lượng mưa phổ biến 40-80mm, cục bộ có nơi mưa rất to trên 120mm.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/11/29/avatar1795919165272-17959191662871683414857.webp",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-11-29T10:12:00+07:00",
+"found": "2026-11-29T10:31:21+07:00"
+},
 {
 "id": "da902efa8de1",
 "title": "Một tỉnh miền Trung hút hơn 255.000 tỷ đồng vốn nội địa, Vingroup góp gần một nửa",
@@ -579,7 +601,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-11-29T09:00:00+07:00",
-"traffic": "200+",
+"traffic": "500+",
 "found": "2026-11-29T09:36:58+07:00"
 },
 {
@@ -2229,6 +2251,17 @@
 "found": "2026-11-29T03:59:17+07:00"
 },
 {
+"id": "691a57def503",
+"title": "Chung tay bảo vệ chim hoang dã, chim di cư",
+"link": "https://baomoi.com/chung-tay-bao-ve-chim-hoang-da-chim-di-cu-c56627092.epi",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "bds",
+"published": "2026-11-29T02:32:00+07:00",
+"found": "2026-11-29T10:31:21+07:00"
+},
+{
 "id": "11bb8b3b785f",
 "title": "psg vs",
 "link": "https://www.beinsports.com/en-us/soccer/ligue-1/articles/live-paris-saint-germain-vs-lorient-ligue-1-2026-11-27",
@@ -2831,6 +2864,61 @@
 "cat": "bds",
 "published": "2026-11-28T23:00:00+07:00",
 "found": "2026-11-29T10:15:38+07:00"
+},
+{
+"id": "d38dcab026e2",
+"title": "Quy hoạch TP HCM 100 năm: Metro, nhà ở và bài toán ai được hưởng lợi từ giá đất",
+"link": "https://baomoi.com/quy-hoach-tp-hcm-100-nam-metro-nha-o-va-bai-toan-ai-duoc-huong-loi-tu-gia-dat-c56626794.epi",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "bds",
+"published": "2026-11-28T23:00:00+07:00",
+"found": "2026-11-29T10:31:21+07:00"
+},
+{
+"id": "8c03489e2fc6",
+"title": "Bắt tạm giam chủ tịch công ty 'vẽ' dự án, lừa hơn 10 tỷ đồng",
+"link": "https://baomoi.com/bat-tam-giam-chu-tich-cong-ty-ve-du-an-lua-hon-10-ty-dong-c56626919.epi",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "bds",
+"published": "2026-11-28T23:00:00+07:00",
+"found": "2026-11-29T10:31:21+07:00"
+},
+{
+"id": "582fc8d4bdd0",
+"title": "Ca nối ca trên công trường \"không ngủ”",
+"link": "https://baomoi.com/ca-noi-ca-tren-cong-truong-khong-ngu-c56626861.epi",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "bds",
+"published": "2026-11-28T23:00:00+07:00",
+"found": "2026-11-29T10:31:21+07:00"
+},
+{
+"id": "ff9b765a39a3",
+"title": "Xuất khẩu hàu bứt phá",
+"link": "https://baomoi.com/xuat-khau-hau-but-pha-c56626831.epi",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "bds",
+"published": "2026-11-28T23:00:00+07:00",
+"found": "2026-11-29T10:31:21+07:00"
+},
+{
+"id": "e3323941021a",
+"title": "Ngân hàng tăng vốn đón đầu Basel III",
+"link": "https://baomoi.com/ngan-hang-tang-von-don-dau-basel-iii-c56626657.epi",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-11-28T23:00:00+07:00",
+"found": "2026-11-29T10:31:21+07:00"
 },
 {
 "id": "56d67b58aca1",
@@ -4181,6 +4269,17 @@
 "found": "2026-11-28T19:45:58+07:00"
 },
 {
+"id": "e5962f8e7750",
+"title": "Giai phẩm Tuổi Trẻ Xuân Đinh Mùi 2027: Cú sốc đầy hạnh phúc, vậy mới là Tết!",
+"link": "https://tuoitre.vn/giai-pham-tuoi-tre-xuan-dinh-mui-2027-cu-soc-day-hanh-phuc-vay-moi-la-tet-10026112909545709.htm",
+"summary": "Nguồn: Tuổi Trẻ",
+"image": "",
+"source": "Google News",
+"cat": "xh",
+"published": "2026-11-28T19:19:00+07:00",
+"found": "2026-11-29T10:31:21+07:00"
+},
+{
 "id": "b313900a382d",
 "title": "Hà Nội giám sát vi phạm tại 12 dự án Mường Thanh",
 "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQzNHTzhySS1ZYTZkOTc2VG9HM3l0emRlRTVrTURSa2s5TUZJcHJWYWZGMjhfTlhxN1F4bzdMRG44d2RreW92UXRWS2k4WnJQVHRKWGRoc21xaVdZLWhaM2VudnA0WmJRQXVhUmdzVi1wcmdKejlWWUxzeFh2c3I0dU14MThaenhT?oc=5",
@@ -5027,6 +5126,17 @@
 "cat": "xh",
 "published": "2026-11-28T17:00:00+07:00",
 "found": "2026-11-29T10:15:38+07:00"
+},
+{
+"id": "e26701d19de3",
+"title": "Câu hỏi 6 từ ở Vua Tiếng Việt mới nhất khiến 2 người chơi đoán 8 lần vẫn sai",
+"link": "https://hoahoctro.tienphong.vn/cau-hoi-6-tu-o-vua-tieng-viet-moi-nhat-khien-2-nguoi-choi-doan-8-lan-van-sai-post1898323.tpo",
+"summary": "Nguồn: Hoa học trò",
+"image": "",
+"source": "Google News",
+"cat": "xh",
+"published": "2026-11-28T17:00:00+07:00",
+"found": "2026-11-29T10:31:21+07:00"
 },
 {
 "id": "0b65a4da550d",
@@ -9500,6 +9610,17 @@
 "cat": "bds",
 "published": "2026-11-28T08:48:03+07:00",
 "found": "2026-11-28T09:12:17+07:00"
+},
+{
+"id": "25424f6fb23c",
+"title": "Jisoo (BLACKPINK) tiết lộ nguồn gốc của meme 'Louder'",
+"link": "https://baomoi.com/jisoo-blackpink-tiet-lo-nguon-goc-cua-meme-louder-c56623331.epi",
+"summary": "Nguồn: Báo Mới",
+"image": "",
+"source": "Google News",
+"cat": "xh",
+"published": "2026-11-28T08:48:00+07:00",
+"found": "2026-11-29T10:31:21+07:00"
 },
 {
 "id": "9572bece05c0",
@@ -27949,128 +28070,6 @@
 "cat": "tc",
 "published": "2026-11-26T15:16:00+07:00",
 "found": "2026-11-26T17:21:36+07:00"
-},
-{
-"id": "65cd83ec52ea",
-"title": "Vay 1,5 tỷ mua nhà, người trẻ lo trả nợ gần 20 triệu đồng/tháng khi lãi thả nổi",
-"link": "https://dantri.com.vn/bat-dong-san/vay-15-ty-mua-nha-nguoi-tre-lo-tra-no-gan-20-trieu-dongthang-khi-lai-tha-noi-20261126121857838.htm",
-"summary": "(Dân trí) - Hưởng lãi cố định 6,5%/năm trong 2 năm đầu, khoản vay mua nhà 1,5 tỷ đồng của một người trẻ tại TPHCM sắp chuyển sang lãi thả nổi. Nếu lãi suất ở mức 12-14%/năm, số tiền phải trả mỗi tháng có thể lên gần 20 triệu đồng.",
-"image": "https://cdnphoto.dantri.com.vn/25Jl-5-FmZqdxE7Qpis0_zYBwZ0=/2026/11/26/img6332-1795669919577.jpg",
-"source": "Dân Trí",
-"cat": "bds",
-"published": "2026-11-26T15:14:20+07:00",
-"found": "2026-11-26T16:13:52+07:00"
-},
-{
-"id": "efaa3570de09",
-"title": "Vay 1,5 tỷ mua nhà: Bài toán cân đối dòng tiền giúp người trẻ sớm an cư",
-"link": "https://dantri.com.vn/bat-dong-san/vay-15-ty-mua-nha-bai-toan-can-doi-dong-tien-giup-nguoi-tre-som-an-cu-20261126121857838.htm",
-"summary": "(Dân trí) - Hưởng lãi cố định 6,5%/năm trong 2 năm đầu, khoản vay mua nhà 1,5 tỷ đồng của một người trẻ tại TPHCM sắp chuyển sang lãi thả nổi. Nếu lãi suất ở mức 12-14%/năm, số tiền phải trả mỗi tháng có thể lên gần 20 triệu đồng.",
-"image": "https://cdnphoto.dantri.com.vn/25Jl-5-FmZqdxE7Qpis0_zYBwZ0=/2026/11/26/img6332-1795669919577.jpg",
-"source": "Dân Trí",
-"cat": "bds",
-"published": "2026-11-26T15:14:20+07:00",
-"found": "2026-11-26T21:47:49+07:00"
-},
-{
-"id": "dd9bbfaf2151",
-"title": "Công an Hà Nội tìm bị hại vụ lừa đảo hợp đồng, thẻ kỳ nghỉ tại Công ty Regency Vacation: Ai từng nộp tiền khẩn trương trình báo",
-"link": "https://kenh14.vn/cong-an-ha-noi-tim-bi-hai-vu-lua-dao-hop-dong-the-ky-nghi-tai-cong-ty-regency-vacation-ai-tung-nop-tien-khan-truong-trinh-bao-215261126150338486.chn",
-"summary": "Công an Hà Nội đang tìm những người từng bị Công ty TNHH Regency Vacation dụ nộp tiền với lời hứa hỗ trợ chuyển nhượng hợp đồng, thẻ kỳ nghỉ du lịch để phục vụ điều tra vụ án lừa đảo chiếm đoạt tài sản.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/11/26/avatar1795680175554-1795680181232858096821.png",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-11-26T15:14:00+07:00",
-"found": "2026-11-26T15:34:42+07:00"
-},
-{
-"id": "e17d44f53b7b",
-"title": "Kiểm tra hộ kinh doanh, công an khởi tố bà chủ Nguyễn Thị Tường Vy SN 1989",
-"link": "https://kenh14.vn/kiem-tra-ho-kinh-doanh-cong-an-khoi-to-ba-chu-nguyen-thi-tuong-vy-sn-1989-215261126142357781.chn",
-"summary": "Chi cục quản lý thị trường tỉnh Khánh Hòa tiến hành kiểm tra Hộ kinh doanh VYSNEAKERS NHA TRANG do bà Nguyễn Thị Tường Vy làm chủ.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/11/26/avatar1795677747765-17956777484861774436376.png",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-11-26T15:14:00+07:00",
-"found": "2026-11-26T15:34:42+07:00"
-},
-{
-"id": "3a56f68c06a0",
-"title": "EVNHCMC rà soát các yêu cầu kỹ thuật của trạm sạc xe điện",
-"link": "https://thanhnien.vn/evnhcmc-ra-soat-cac-yeu-cau-ky-thuat-cua-tram-sac-xe-dien-185261126153134673.htm",
-"summary": "Tổng công ty Điện lực TP.HCM (EVNHCMC) vừa có công văn yêu cầu các ban chức năng và các đơn vị trực thuộc chủ động nghiên cứu, rà soát và chuẩn bị các điều kiện cần thiết để tổ chức triển khai và bảo đảm tuân thủ các quy định về trụ sạc, trạm sạc xe điện theo Thông tư…",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/11/26/da694b55-0607-4f41-bf0d-42a35b8c6113-1795681480012396406879-0-0-1600-2560-crop-1795681502404174816065.jpg",
-"source": "Thanh Niên",
-"cat": "tc",
-"published": "2026-11-26T15:14:00+07:00",
-"found": "2026-11-26T16:13:52+07:00"
-},
-{
-"id": "6a9f800e40fe",
-"title": "AI giúp SAMCO đào tạo người lao động hội nhập từ ngày đầu nhận việc",
-"link": "https://thanhnien.vn/ai-giup-samco-dao-tao-nguoi-lao-dong-hoi-nhap-tu-ngay-dau-nhan-viec-185261126144511632.htm",
-"summary": "Ngày 26.11, Tổng công ty Cơ khí Giao thông Vận tải Sài Gòn - TNHH MTV (SAMCO) vận hành thử nghiệm Hệ thống đào tạo trực tuyến SAMCO E-Learning tích hợp trí tuệ nhân tạo (AI) cùng bộ bài giảng số hóa đào tạo hội nhập.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/11/26/samco-17956792701481019278334-40-0-649-974-crop-17956793942991659884730.jpg",
-"source": "Thanh Niên",
-"cat": "tc",
-"published": "2026-11-26T15:13:00+07:00",
-"found": "2026-11-26T15:19:32+07:00"
-},
-{
-"id": "37ca780a3fa3",
-"title": "Anh yêu cầu 100.000 lính dự bị 'chuẩn bị cho chiến tranh'",
-"link": "https://vnexpress.net/anh-yeu-cau-100-000-linh-du-bi-chuan-bi-cho-chien-tranh-5149190.html",
-"summary": "Truyền thông Anh cho biết Bộ Quốc phòng đã gửi thư cho khoảng 100.000 quân nhân dự bị chiến lược, yêu cầu họ sẵn sàng nhận lệnh nhập ngũ.",
-"image": "https://i1-vnexpress.vnecdn.net/2026/11/26/Anh-1795678568-9388-1795679022.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=LRnzNuMhHnQNCzMICguZDA",
-"source": "VnExpress",
-"cat": "mxh",
-"published": "2026-11-26T15:10:41+07:00",
-"found": "2026-11-28T05:53:38+07:00"
-},
-{
-"id": "9e5e3f6cba59",
-"title": "TP.HCM triển khai thu hồi đất, sắp xếp hơn 10.000 cơ sở nhà, đất công",
-"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTHVUZVVjM180NU4zaThGZVFFV3dvc082Ym0zX0JyWTBEc1ZTSDlVOEpWX21zeEFySHFrSXdlWDJKUngxa1JVNmxIWWtwc3drTWdBVXNRMjZZa1Jrd0JDdnBhWnJrUUM3Vy1zUkFkZHhoNTFJNnBWeW1Cck00WFZBSXRhejY1ZjBNZW9neUpjUnlWZTR5UW1ySms5RGI2SkF1aUE?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "bds",
-"published": "2026-11-26T15:10:00+07:00",
-"found": "2026-11-26T15:19:32+07:00"
-},
-{
-"id": "9bb3819030df",
-"title": "doanh thu",
-"link": "https://laodong.vn/kinh-doanh/ho-kinh-doanh-doanh-thu-hon-100-trieu-dong-thua-lo-dong-cua-van-doi-mat-an-phat-1806852.ldo",
-"summary": "Hộ kinh doanh doanh thu hơn 100 triệu đồng, thua lỗ đóng cửa vẫn đối mặt án phạt (Laodong.vn)",
-"image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzXyuoaqcdG2JxYzUftjb7GJfSOkQPIUnLG12tQS60cXcDe2u30c_T9cEiHOI",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-11-26T15:10:00+07:00",
-"traffic": "1000+",
-"found": "2026-11-26T17:21:36+07:00"
-},
-{
-"id": "74b99b7b9cfe",
-"title": "TKV dự kiến tiêu thụ 56,95 triệu tấn than năm 2027",
-"link": "https://vietnamnet.vn/tkv-du-kien-tieu-thu-56-95-trieu-tan-than-nam-2027-2578952.html",
-"summary": "Chiều 20/11/2026, Tổng Giám đốc TKV Vũ Anh Tuấn chủ trì cuộc họp triển khai kế hoạch xuất nhập khẩu, pha trộn than năm 2027 với mức tiêu thụ dự kiến khoảng 56,95 triệu tấn.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/11/26/tkv-du-kien-tieu-thu-5695-trieu-tan-than-nam-2027-1823.jpeg?width=0&s=MTCc6iNdSUblMSegkg37uA",
-"source": "VietnamNet",
-"cat": "tc",
-"published": "2026-11-26T15:08:30+07:00",
-"found": "2026-11-26T15:19:32+07:00"
-},
-{
-"id": "73ccf04de918",
-"title": "Nhà máy lọc dầu Dung Quất cán mốc 60 triệu giờ công an toàn",
-"link": "https://vietnamnet.vn/nha-may-loc-dau-dung-quat-can-moc-60-trieu-gio-cong-an-toan-2578940.html",
-"summary": "Dịp kỷ niệm 65 năm Ngày truyền thống ngành Dầu khí (27/11/1961 - 27/11/2026), Nhà máy lọc dầu (NMLD) Dung Quất đã đạt mốc 60 triệu giờ công an toàn, không xảy ra tai nạn lao động mất ngày công vào ngày 25/11.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/11/26/nha-may-loc-dau-dung-quat-can-moc-60-trieu-gio-cong-an-toan-1808.jpg?width=0&s=e32iUpI7Q0QHLV2tDNbbtw",
-"source": "VietnamNet",
-"cat": "tc",
-"published": "2026-11-26T15:07:26+07:00",
-"found": "2026-11-26T15:19:32+07:00"
 }
 ]
 }
