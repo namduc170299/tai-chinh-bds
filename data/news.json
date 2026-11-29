@@ -1,6 +1,6 @@
 {
-"updated": "2026-11-29T10:08:03+07:00",
-"new": 11,
+"updated": "2026-11-29T10:15:38+07:00",
+"new": 33,
 "sources": [
 {
 "name": "VnExpress",
@@ -98,14 +98,16 @@
 "cat": "bds",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=site:baomoi.com+(b%E1%BA%A5t+%C4%91%E1%BB%99ng+s%E1%BA%A3n+OR+nh%C3%A0+%C4%91%E1%BA%A5t+OR+chung+c%C6%B0+OR+c%C4%83n+h%E1%BB%99+OR+d%E1%BB%B1+%C3%A1n)+when:7d",
 "ok": true,
-"count": 100
+"count": 11,
+"via": "bing"
 },
 {
 "name": "Báo Mới",
 "cat": "tc",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=site:baomoi.com+(t%C3%A0i+ch%C3%ADnh+OR+ch%E1%BB%A9ng+kho%C3%A1n+OR+ng%C3%A2n+h%C3%A0ng+OR+l%C3%A3i+su%E1%BA%A5t)+when:2d",
 "ok": true,
-"count": 100
+"count": 12,
+"via": "bing"
 },
 {
 "name": "VnExpress",
@@ -161,7 +163,8 @@
 "cat": "xh",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=(%22b%E1%BB%A9c+x%C3%BAc%22+OR+%22nh%E1%BB%A9c+nh%E1%BB%91i%22+OR+%22ph%E1%BA%ABn+n%E1%BB%99%22+OR+%22g%C3%A2y+x%C3%B4n+xao%22)+when:2d",
 "ok": true,
-"count": 20
+"count": 12,
+"via": "bing"
 },
 {
 "name": "Kenh14",
@@ -212,6 +215,17 @@
 },
 "fix_kenh14_tz": true,
 "items": [
+{
+"id": "da902efa8de1",
+"title": "Một tỉnh miền Trung hút hơn 255.000 tỷ đồng vốn nội địa, Vingroup góp gần một nửa",
+"link": "https://cafef.vn/mot-tinh-mien-trung-hut-hon-255000-ty-dong-von-noi-dia-vingroup-gop-gan-mot-nua-188261129094042539.chn",
+"summary": "Từ đầu năm đến ngày 25/11/2026, Hà Tĩnh đã chấp thuận chủ trương đầu tư 75 dự án với tổng vốn đăng ký trong nước hơn 255.737 tỷ đồng và vốn FDI hơn 505,9 triệu USD. Đáng chú ý, hai dự án thuộc hệ sinh thái Vingroup có tổng vốn đầu tư gần 120.000 tỷ đồng.",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/11/29/avatar1795919996509-17959199968271815308420.jpg",
+"source": "CafeF",
+"cat": "tc",
+"published": "2026-11-29T10:09:00+07:00",
+"found": "2026-11-29T10:15:38+07:00"
+},
 {
 "id": "efc6d136ddda",
 "title": "Mưa lớn gây ngập sâu ở Đà Nẵng, người dân sơ tán tài sản trong đêm",
@@ -2299,6 +2313,17 @@
 "found": "2026-11-29T02:27:02+07:00"
 },
 {
+"id": "c73a5379b92b",
+"title": "Nhuộm tóc thường xuyên có làm tăng nguy cơ ung thư máu?",
+"link": "https://www.msn.com/vi-vn/health/diseases-and-conditions/nhu%E1%BB%99m-t%C3%B3c-th%C6%B0%E1%BB%9Dng-xuy%C3%AAn-c%C3%B3-l%C3%A0m-t%C4%83ng-nguy-c%C6%A1-ung-th%C6%B0-m%C3%A1u/ar-AA2iryq3",
+"summary": "Nguồn: Báo điện tử VTC News on MSN",
+"image": "",
+"source": "Google News",
+"cat": "xh",
+"published": "2026-11-29T01:24:45+07:00",
+"found": "2026-11-29T10:15:38+07:00"
+},
+{
 "id": "cb6487fb1bbf",
 "title": "al-ahli saudi đấu với al taawon",
 "link": "https://www.foxsports.com/soccer/saudi-pro-league-al-ahli-saudi-vs-al-taawoun-fc-nov-28-2026-game-boxscore-1101084",
@@ -2470,6 +2495,17 @@
 "cat": "tc",
 "published": "2026-11-29T00:05:00+07:00",
 "found": "2026-11-29T00:15:41+07:00"
+},
+{
+"id": "990302ba19aa",
+"title": "Man Utd liệu đã chạm đáy?",
+"link": "https://www.msn.com/vi-vn/sports/other/man-utd-li%E1%BB%87u-%C4%91%C3%A3-ch%E1%BA%A1m-%C4%91%C3%A1y/ar-AA2irXCh",
+"summary": "Nguồn: VnExpress on MSN",
+"image": "",
+"source": "Google News",
+"cat": "xh",
+"published": "2026-11-29T00:04:39+07:00",
+"found": "2026-11-29T10:15:38+07:00"
 },
 {
 "id": "81c2a7218969",
@@ -2773,6 +2809,28 @@
 "published": "2026-11-28T23:00:00+07:00",
 "traffic": "200+",
 "found": "2026-11-28T23:45:23+07:00"
+},
+{
+"id": "1b77b4be96f3",
+"title": "ĐOÀN ĐẠI BIỂU QUỐC HỘI THÀNH PHỐ QUẢNG NINH - SÂU SÁT THỰC TIỄN, KIẾN TẠO PHÁT TRIỂN: Chủ động hiến kế vì các mục tiêu phát triển ...",
+"link": "https://baomoi.com/doan-dai-bieu-quoc-hoi-thanh-pho-quang-ninh-sau-sat-thuc-tien-kien-tao-phat-trien-chu-dong-hien-ke-vi-cac-muc-tieu-phat-trien-ben-vung-c56626152.epi",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "bds",
+"published": "2026-11-28T23:00:00+07:00",
+"found": "2026-11-29T10:15:38+07:00"
+},
+{
+"id": "1882feb382d5",
+"title": "Mạnh tay giải tỏa vi phạm, giữ màu xanh rừng Đa Nhim",
+"link": "https://baomoi.com/manh-tay-giai-toa-vi-pham-giu-mau-xanh-rung-da-nhim-c56625989.epi",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "bds",
+"published": "2026-11-28T23:00:00+07:00",
+"found": "2026-11-29T10:15:38+07:00"
 },
 {
 "id": "56d67b58aca1",
@@ -4200,6 +4258,17 @@
 "found": "2026-11-28T14:11:05+07:00"
 },
 {
+"id": "71336daa6b59",
+"title": "Thủ tướng đề xuất ba kết nối cho 'cơ sở sản xuất chung' Campuchia - Lào - Myanmar - Việt Nam",
+"link": "https://vnexpress.net/thu-tuong-de-xuat-ba-ket-noi-cho-co-so-san-xuat-chung-campuchia-lao-myanmar-viet-nam-5150059.html",
+"summary": "Thủ tướng Lê Minh Hưng đề xuất ba kết nối nhằm hình thành \"cơ sở sản xuất chung\" của 4 nước CLMV, trong đó có kết nối hạ tầng và logistics.",
+"image": "https://i1-vnexpress.vnecdn.net/2026/11/28/wm1-wm1-1795867613-6746-1795867759.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=GTWRhPbxkG0qPiIfqLis_A",
+"source": "VnExpress",
+"cat": "mxh",
+"published": "2026-11-28T19:12:13+07:00",
+"found": "2026-11-29T10:15:38+07:00"
+},
+{
 "id": "ffaf79879aab",
 "title": "Tiếp nhận hồ sơ cấp sổ đỏ cho 262 hộ dân tái định cư dự án sân bay Gia Bình",
 "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZjNvbVVkZFFGV1lnNjU5REhOMF8xcm1WZ0g3d1h4eExsQ3JPbklKeE9sRFVCVFY2WWhzV1g5dGhoSXFGZ3MwcWFiSXlGdWVodW1qZjM1cUVOaTdDUEhobzVibElfT2d6c0hFOTRxQWxNMEVRZVZ0Sy14cW1lakpqOTlIVXlfWFpoUTVnMktvZEpKbXc3dlpQX2k2ckxQbnZSQ083MjA5eFJSNnNl?oc=5",
@@ -4650,6 +4719,17 @@
 "found": "2026-11-28T18:02:03+07:00"
 },
 {
+"id": "7e0991a5e6bb",
+"title": "Ảnh hé lộ các bộ tộc biệt lập trong rừng Amazon",
+"link": "https://vnexpress.net/anh-he-lo-cac-bo-toc-biet-lap-trong-rung-amazon-5150011.html",
+"summary": "Bộ ảnh Reuters công bố tháng 11 hé lộ cuộc sống và những mối đe dọa đối với các bộ tộc sống biệt lập trong rừng Amazon ở Brazil và Peru.",
+"image": "https://i1-dulich.vnecdn.net/2026/11/28/1-1795864744.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=KYCeB1oa8HVuW1JjVVBpnQ",
+"source": "VnExpress",
+"cat": "mxh",
+"published": "2026-11-28T17:50:46+07:00",
+"found": "2026-11-29T10:15:38+07:00"
+},
+{
 "id": "08048feaf37a",
 "title": "giá heo hơi hôm nay",
 "link": "https://laodong.vn/thi-truong/gia-heo-hoi-hom-nay-2811-co-dia-phuong-tang-toi-3000-dongkg-1808025.ldo",
@@ -4782,6 +4862,17 @@
 "cat": "mxh",
 "published": "2026-11-28T17:24:00+07:00",
 "found": "2026-11-28T18:02:03+07:00"
+},
+{
+"id": "36752f41068e",
+"title": "Philomena Cunk là ai mà tạo trào lưu hài hước khắp mạng xã hội Việt?",
+"link": "https://hoahoctro.tienphong.vn/philomena-cunk-la-ai-ma-tao-trao-luu-hai-huoc-khap-mang-xa-hoi-viet-post1898447.tpo",
+"summary": "Nguồn: Hoa học trò",
+"image": "",
+"source": "Google News",
+"cat": "xh",
+"published": "2026-11-28T17:24:00+07:00",
+"found": "2026-11-29T10:15:38+07:00"
 },
 {
 "id": "68b5db9e587c",
@@ -4925,6 +5016,17 @@
 "cat": "tc",
 "published": "2026-11-28T17:00:00+07:00",
 "found": "2026-11-28T17:31:42+07:00"
+},
+{
+"id": "00ea3ba6742b",
+"title": "Loạt tranh của danh họa Việt hồi hương từ Pháp",
+"link": "https://vnexpress.net/loat-tranh-cua-danh-hoa-viet-hoi-huong-tu-phap-5147675.html",
+"summary": "Nguồn: VnExpress",
+"image": "",
+"source": "Google News",
+"cat": "xh",
+"published": "2026-11-28T17:00:00+07:00",
+"found": "2026-11-29T10:15:38+07:00"
 },
 {
 "id": "0b65a4da550d",
@@ -6047,6 +6149,17 @@
 "found": "2026-11-28T16:05:27+07:00"
 },
 {
+"id": "f084051d58be",
+"title": "Hoàng Thùy Linh, Đen Vâu hát về hạnh phúc đôi lứa",
+"link": "https://vnexpress.net/hoang-thuy-linh-den-vau-hat-ve-hanh-phuc-doi-lua-5149971.html",
+"summary": "Hoàng Thùy Linh, rapper Đen Vâu cùng song ca \"Hầu quạt\", tác phẩm âm nhạc mới chủ đề về hạnh phúc có nhau trong đời.",
+"image": "https://i1-giaitri.vnecdn.net/2026/11/28/den-vau-hoang-thuy-linh-179584-9418-7299-1795846538.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=IRGLUdEMTyo83a-Q1iJBew",
+"source": "VnExpress",
+"cat": "mxh",
+"published": "2026-11-28T15:00:00+07:00",
+"found": "2026-11-29T10:15:38+07:00"
+},
+{
 "id": "ff43788899a3",
 "title": "Tiềm năng kinh doanh của Shop Đại lộ Bốn Mùa, Ocean City",
 "link": "https://dantri.com.vn/bat-dong-san/tiem-nang-kinh-doanh-cua-shop-dai-lo-bon-mua-ocean-city-20261128143702023.htm",
@@ -6333,6 +6446,17 @@
 "found": "2026-11-28T14:42:54+07:00"
 },
 {
+"id": "0e1f0daa651d",
+"title": "Runner Hàn Quốc tham gia gần 40 giải marathon ở Việt Nam",
+"link": "https://vnexpress.net/runner-han-quoc-tham-gia-gan-40-giai-marathon-o-viet-nam-5149964.html",
+"summary": "Ông Ka Nung Hyun, 48 tuổi, có 23 năm sống tại Việt Nam, tham gia gần 40 giải marathon từ Bắc vào Nam, sáng lập hai CLB chạy với hơn 500 thành viên Hàn Quốc.",
+"image": "https://i1-vnexpress.vnecdn.net/2026/11/28/Sequence0200000000Still001-179-7727-4093-1795843724.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=n8sV8dhB5FeVAoA_YKAQSQ",
+"source": "VnExpress",
+"cat": "mxh",
+"published": "2026-11-28T14:12:16+07:00",
+"found": "2026-11-29T10:15:38+07:00"
+},
+{
 "id": "4fcf8c010780",
 "title": "GS Đặng Hùng Võ: Muốn người dân đồng thuận tái thiết đô thị, phải có tiêu chí chứng minh cuộc sống sau tái định cư tốt hơn",
 "link": "https://cafef.vn/gs-dang-hung-vo-muon-nguoi-dan-dong-thuan-tai-thiet-do-thi-phai-co-tieu-chi-chung-minh-cuoc-song-sau-tai-dinh-cu-tot-hon-188261128105042846.chn",
@@ -6508,6 +6632,17 @@
 "cat": "mxh",
 "published": "2026-11-28T13:57:00+07:00",
 "found": "2026-11-28T14:11:05+07:00"
+},
+{
+"id": "0de27d7acdd7",
+"title": "Tiếp tục mưa lớn kéo dài, nhiều khu vực ở tỉnh Quảng Ngãi ngập trong nước",
+"link": "https://baomoi.com/tiep-tuc-mua-lon-keo-dai-nhieu-khu-vuc-o-tinh-quang-ngai-ngap-trong-nuoc-c56625592.epi",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "bds",
+"published": "2026-11-28T13:57:00+07:00",
+"found": "2026-11-29T10:15:38+07:00"
 },
 {
 "id": "fbd5c2f153d2",
@@ -6698,6 +6833,17 @@
 "cat": "tc",
 "published": "2026-11-28T13:26:33+07:00",
 "found": "2026-11-28T15:13:19+07:00"
+},
+{
+"id": "b05f23300482",
+"title": "2.500 runner nhí bung sức về đích trên phố đi bộ Hà Nội",
+"link": "https://vnexpress.net/2-500-runner-nhi-bung-suc-ve-dich-tren-pho-di-bo-ha-noi-5149969.html",
+"summary": "Hàng nghin em nhỏ 6-10 tuổi cùng vượt chướng ngại vật, tăng tốc về đích trong tiếng reo hò cổ vũ của phụ huynh trên phố đi bộ Trần Nhân Tông, tại giải Kun Marathon Hà Nội sáng 28/11.",
+"image": "https://i1-vnexpress.vnecdn.net/2026/11/28/929463607182170427996425837282-6357-7414-1795846622.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=YBcbxGA4qQ8Vmcllxf2gfA",
+"source": "VnExpress",
+"cat": "mxh",
+"published": "2026-11-28T13:26:23+07:00",
+"found": "2026-11-29T10:15:38+07:00"
 },
 {
 "id": "946db16e6a69",
@@ -7176,6 +7322,17 @@
 "found": "2026-11-29T08:53:36+07:00"
 },
 {
+"id": "1dea6f904912",
+"title": "Đường bích họa trên đèo Prenn gây tranh cãi vì an toàn giao thông",
+"link": "https://vnexpress.net/duong-bich-hoa-tren-deo-prenn-gay-tranh-cai-vi-an-toan-giao-thong-5149852.html",
+"summary": "Đoạn bích họa dài 120 m trên đèo Prenn, hướng Đà Lạt đi TP HCM, gây tranh luận khi một số hình vẽ mô phỏng con đường có thể khiến người đi đường nhầm lẫn.",
+"image": "https://i1-dulich.vnecdn.net/2026/11/28/2aoborfj5lbzza2xz1wyji4hiogu6l-4417-3540-1795842242.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=79YKxslFDMCF_tegXy4KJg",
+"source": "VnExpress",
+"cat": "mxh",
+"published": "2026-11-28T12:35:23+07:00",
+"found": "2026-11-29T10:15:38+07:00"
+},
+{
 "id": "14f90eb3b990",
 "title": "Công bố những sản phẩm đầu tiên tại Trung tâm Tài chính quốc tế Đà Nẵng",
 "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcUlLeF94M2QyNEF3OE9KV3hjWWczSVByZ1QwNm5ENG9helVvV3lva1kyRGZCVmJzY2prSXI4bU9CZldKNVo5NDVQOFVXZzRUTUtVazRIUFNPbUM4Q08zTDhGWXY3RXhsV2V4TmlmUTFReHRDNkVudUhxREVqbXJyNUZhYV92TnBGWFN2aTRPTW1sUGg3bnp4N0dFRER5R1V1NTVHTU9Ebw?oc=5",
@@ -7309,6 +7466,28 @@
 "cat": "tc",
 "published": "2026-11-28T12:25:00+07:00",
 "found": "2026-11-28T12:41:20+07:00"
+},
+{
+"id": "138fb46cd4e9",
+"title": "Phòng ngừa trộm, cướp ngân hàng, tổ chức tín dụng",
+"link": "https://baomoi.com/phong-ngua-trom-cuop-ngan-hang-to-chuc-tin-dung-c56622016.epi",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-11-28T12:25:00+07:00",
+"found": "2026-11-28T13:55:17+07:00"
+},
+{
+"id": "29582015bd54",
+"title": "Italy tố ông Zelensky 'nói dối' về vụ tập kích tàu Nga ở Libya",
+"link": "https://vnexpress.net/italy-to-ong-zelensky-noi-doi-ve-vu-tap-kich-tau-nga-o-libya-5149904.html",
+"summary": "Italy cho rằng Tổng thống Zelensky không nói thật khi tuyên bố Ukraine đã phối hợp với đối tác quốc tế khi tấn công chiến hạm Nga ở Libya.",
+"image": "https://i1-vnexpress.vnecdn.net/2026/11/28/Zelensky-1795840932-7768-1795841668.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=d_e5jMPn6GaibYUPNGMy3g",
+"source": "VnExpress",
+"cat": "mxh",
+"published": "2026-11-28T12:24:37+07:00",
+"found": "2026-11-29T10:15:38+07:00"
 },
 {
 "id": "794f85afa89b",
@@ -7743,6 +7922,17 @@
 "found": "2026-11-28T11:41:08+07:00"
 },
 {
+"id": "5e93939c7ead",
+"title": "Thị trường chứng khoán Trung Quốc tăng mạnh nhất trong hai năm",
+"link": "https://baomoi.com/thi-truong-chung-khoan-trung-quoc-tang-manh-nhat-trong-hai-nam-c56624344.epi",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-11-28T11:12:00+07:00",
+"found": "2026-11-29T10:15:38+07:00"
+},
+{
 "id": "067a6f45dabf",
 "title": "Ngày 28/11: Giá bạc tiếp đà tăng mạnh",
 "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5YTWlIaWZRdXozamdidHozTnd4WHBNMl9xQzh1X2RMZFdSMUxYaU9GQl91eno2aGZHczg1SG5QeEV0ZU95LWpja2pkc3JRZko3ckZXX2RGdXJVUzRTOTVLbUR4U0ZjQXkyc0hWaXJVM3FBTUFWWDhUMg?oc=5",
@@ -7752,6 +7942,17 @@
 "cat": "tc",
 "published": "2026-11-28T11:11:00+07:00",
 "found": "2026-11-28T23:29:52+07:00"
+},
+{
+"id": "5a648acc4fb6",
+"title": "Mặt bằng giá nhà đất điều chỉnh, thị trường hướng tới giá trị thực",
+"link": "https://baomoi.com/mat-bang-gia-nha-dat-dieu-chinh-thi-truong-huong-toi-gia-tri-thuc-c56624262.epi",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "bds",
+"published": "2026-11-28T11:11:00+07:00",
+"found": "2026-11-29T10:15:38+07:00"
 },
 {
 "id": "abdcb26b1f40",
@@ -7774,6 +7975,17 @@
 "cat": "xh",
 "published": "2026-11-28T11:05:00+07:00",
 "found": "2026-11-28T11:08:11+07:00"
+},
+{
+"id": "7357a1f44d41",
+"title": "Quảng Trị: Gỡ vướng hai nút giao với quốc lộ 1 BOT, đồng hành xử lý phương án tài chính",
+"link": "https://baomoi.com/quang-tri-go-vuong-hai-nut-giao-voi-quoc-lo-1-bot-dong-hanh-xu-ly-phuong-an-tai-chinh-c56624167.epi",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-11-28T11:01:00+07:00",
+"found": "2026-11-29T10:15:38+07:00"
 },
 {
 "id": "c40fb0ecdc69",
@@ -7818,6 +8030,17 @@
 "cat": "mxh",
 "published": "2026-11-28T11:00:00+07:00",
 "found": "2026-11-28T12:12:05+07:00"
+},
+{
+"id": "02c8adaf24a9",
+"title": "Bộ phận kiểm duyệt nội dung Meta rối loạn",
+"link": "https://vnexpress.net/bo-phan-kiem-duyet-noi-dung-meta-roi-loan-5149793.html",
+"summary": "Meta đẩy mạnh thay thế người kiểm duyệt bằng AI, khiến nhiều nhân viên lo ngại về những đợt sa thải lớn và sai sót khi chọn lọc nội dung.",
+"image": "https://i1-vnexpress.vnecdn.net/2026/11/28/dsc08162-jpg-1795825498-9646-1795825883.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=oURARfH5j4Ta3QcY0Fk3-A",
+"source": "VnExpress",
+"cat": "mxh",
+"published": "2026-11-28T11:00:00+07:00",
+"found": "2026-11-29T10:15:38+07:00"
 },
 {
 "id": "c50c5ab36c10",
@@ -7940,6 +8163,17 @@
 "cat": "tc",
 "published": "2026-11-28T10:42:49+07:00",
 "found": "2026-11-28T11:25:36+07:00"
+},
+{
+"id": "c96b77a08d2d",
+"title": "Nhóm cướp nã đạn liên tiếp vào ôtô nghi chở vàng ở Peru",
+"link": "https://vnexpress.net/nhom-cuop-na-dan-lien-tiep-vao-oto-nghi-cho-vang-o-peru-5149899.html",
+"summary": "Nhóm cướp chặn đường, nổ súng vào ôtô được trang bị kính chống đạn, nghi chở vàng tại thành phố Callao, tài xế bị thương.",
+"image": "https://i1-vnexpress.vnecdn.net/2026/11/28/ngang-1795835037-4343-1795835043.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=CurKcox2RTDr4iLzYdFNtA&t=image",
+"source": "VnExpress",
+"cat": "mxh",
+"published": "2026-11-28T10:42:16+07:00",
+"found": "2026-11-29T10:15:38+07:00"
 },
 {
 "id": "ffc77e6f5e97",
@@ -8095,6 +8329,17 @@
 "cat": "xh",
 "published": "2026-11-28T10:29:20+07:00",
 "found": "2026-11-27T20:26:19+07:00"
+},
+{
+"id": "f304ec458364",
+"title": "Thái Lan điều tra dòng tiền của quỹ từ thiện sau nghi vấn về giao dịch tài chính",
+"link": "https://baomoi.com/thai-lan-dieu-tra-dong-tien-cua-quy-tu-thien-sau-nghi-van-ve-giao-dich-tai-chinh-c56624004.epi",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-11-28T10:27:00+07:00",
+"found": "2026-11-29T10:15:38+07:00"
 },
 {
 "id": "432a49d91c7d",
@@ -8329,6 +8574,17 @@
 "found": "2026-11-28T10:13:55+07:00"
 },
 {
+"id": "88b10ed3f687",
+"title": "Thông mặt bằng tuyến chính cao tốc Vinh - Thanh Thủy: Tạo bước chuyển lớn cho dự án",
+"link": "https://baomoi.com/thong-mat-bang-tuyen-chinh-cao-toc-vinh-thanh-thuy-tao-buoc-chuyen-lon-cho-du-an-c56623831.epi",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "bds",
+"published": "2026-11-28T10:02:00+07:00",
+"found": "2026-11-29T10:15:38+07:00"
+},
+{
 "id": "586245e59885",
 "title": "Cao tốc Quy Nhơn - Pleiku: Gia Lai hoàn thành chuyển đổi đất rừng tại dự án thành phần 1",
 "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOT1BjZ210aEY1UjlUTUhKSDJWME1HbVdtcUlNS05YN3ZCbFhhVVo2N2dEX01NRTZjMjlZSTkxd3VuNGFvWmE5RTNtWXltV3hQVWRSX2hvYVQwY2ZUaVR1VzdsUG51TWlobHNuS3BWSTVaRE5kanBSRVZ6ejJFTzE2ZTJMbl9pR1dxM295VzM1UkVXWkRuQ2NNUUFQSm83aUJRRVBpMUQ3eVBVMWVjb2NhaS1fdFdVaGJ2OHc?oc=5",
@@ -8417,6 +8673,17 @@
 "cat": "mxh",
 "published": "2026-11-28T10:00:00+07:00",
 "found": "2026-11-28T11:25:36+07:00"
+},
+{
+"id": "f41e77f9f605",
+"title": "Rối loạn bên trong bộ phận kiểm duyệt nội dung của Meta",
+"link": "https://vnexpress.net/roi-loan-ben-trong-bo-phan-kiem-duyet-noi-dung-cua-meta-5149793.html",
+"summary": "Nguồn: VnExpress",
+"image": "",
+"source": "Google News",
+"cat": "xh",
+"published": "2026-11-28T10:00:00+07:00",
+"found": "2026-11-28T13:55:17+07:00"
 },
 {
 "id": "bc7cd887fbf1",
@@ -8617,6 +8884,17 @@
 "found": "2026-11-28T09:58:42+07:00"
 },
 {
+"id": "ea8db3276b8f",
+"title": "VIFC-HCMC muốn kết nối với các định chế tài chính lớn tại Đức",
+"link": "https://baomoi.com/vifc-hcmc-muon-ket-noi-voi-cac-dinh-che-tai-chinh-lon-tai-duc-c56623688.epi",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-11-28T09:42:00+07:00",
+"found": "2026-11-29T10:15:38+07:00"
+},
+{
 "id": "81b1ae9742b3",
 "title": "1.700m³ đất sạt lở xuống quốc lộ 15D, đường lên cửa khẩu La Lay tắc lần thứ 3 trong tháng",
 "link": "https://tuoitre.vn/1700m3-dat-sat-lo-xuong-quoc-lo-15d-duong-len-cua-khau-la-lay-tac-lan-thu-3-trong-thang-100261128092113887.htm",
@@ -8750,6 +9028,17 @@
 "found": "2026-11-28T10:13:55+07:00"
 },
 {
+"id": "8bad0f1b07b0",
+"title": "Đưa ngân hàng số đến gần hơn với học sinh",
+"link": "https://baomoi.com/dua-ngan-hang-so-den-gan-hon-voi-hoc-sinh-c56624301.epi",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-11-28T09:25:00+07:00",
+"found": "2026-11-29T10:15:38+07:00"
+},
+{
 "id": "7f742facd19e",
 "title": "Trước đề xuất thuế bổ sung của Mỹ, doanh nghiệp xuất khẩu cần làm gì?",
 "link": "https://dantri.com.vn/kinh-doanh/truoc-de-xuat-thue-bo-sung-cua-my-doanh-nghiep-xuat-khau-can-lam-gi-20261127192640725.htm",
@@ -8870,6 +9159,17 @@
 "cat": "tc",
 "published": "2026-11-28T09:15:00+07:00",
 "found": "2026-11-29T05:40:30+07:00"
+},
+{
+"id": "16073d4a3783",
+"title": "Toyota mang Land Cruiser FJ, hai xe điện hóa đến Vietnam Mobility Show 2026",
+"link": "https://vnexpress.net/toyota-mang-land-cruiser-fj-hai-xe-dien-hoa-den-vietnam-mobility-show-2026-5149851.html",
+"summary": "Khách tham quan có thể trải nghiệm mẫu SUV cá tính Land Cruiser FJ, Hilux và lái thử xe Toyota hybrid tại Vietnam Mobility Show 2026, diễn ra ngày 5-6/12 ở Hà Nội.",
+"image": "https://i1-vnexpress.vnecdn.net/2026/11/28/1-1795826838-9350-1795826909.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=kPclO-k1rXaUy-BmNU__aQ",
+"source": "VnExpress",
+"cat": "mxh",
+"published": "2026-11-28T09:15:00+07:00",
+"found": "2026-11-29T10:15:38+07:00"
 },
 {
 "id": "038700dc7d3c",
@@ -9412,6 +9712,17 @@
 "found": "2026-11-28T09:58:42+07:00"
 },
 {
+"id": "fad20a501fd1",
+"title": "Kể chuyện di sản tại chung kết 'Hướng dẫn viên tài năng 2026' của Học viện Ngân hàng",
+"link": "https://baomoi.com/ke-chuyen-di-san-tai-chung-ket-huong-dan-vien-tai-nang-2026-cua-hoc-vien-ngan-hang-c56623215.epi",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-11-28T08:32:00+07:00",
+"found": "2026-11-29T10:15:38+07:00"
+},
+{
 "id": "ef30d5312c76",
 "title": "Tạo dư địa giảm lãi suất bền vững",
 "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9kdUQtWE5BUzF3TGFFWVdUYVZhQk1aTTFyUU9UMmlqX01HcFcwckt4Uk9yZ09ibmhxOXcwQ3pmWEtlTXRCVHRlMFI3NURPdjhxbzRHTW9zcFduZ3ZBeFFVdWdyNENuNTRKWDJQX2xPMTA4MWN2?oc=5",
@@ -9556,6 +9867,17 @@
 "found": "2026-11-28T08:25:49+07:00"
 },
 {
+"id": "9b4d3f9c0761",
+"title": "Ai mắc bẫy lừa của cựu Chủ tịch HĐQT Công ty cổ phần Tập đoàn Global Diamond?",
+"link": "https://baomoi.com/ai-mac-bay-lua-cua-cuu-chu-tich-hdqt-cong-ty-co-phan-tap-doan-global-diamond-c56623077.epi",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "bds",
+"published": "2026-11-28T08:19:00+07:00",
+"found": "2026-11-29T10:15:38+07:00"
+},
+{
 "id": "a5150d35a5aa",
 "title": "Bộ Chính trị yêu cầu hoàn thành phương án biên chế trước 5.12",
 "link": "https://thanhnien.vn/bo-chinh-tri-yeu-cau-hoan-thanh-phuong-an-bien-che-truoc-512-185261127220100258.htm",
@@ -9678,6 +10000,17 @@
 "cat": "mxh",
 "published": "2026-11-28T08:09:00+07:00",
 "found": "2026-11-28T10:53:00+07:00"
+},
+{
+"id": "82c8b31c7d1c",
+"title": "Khai mạc Chợ Dự án phim lần thứ 6: Mở rộng cơ hội cho các dự án điện ảnh Việt Nam và quốc tế",
+"link": "https://baomoi.com/khai-mac-cho-du-an-phim-lan-thu-6-mo-rong-co-hoi-cho-cac-du-an-dien-anh-viet-nam-va-quoc-te-c56622981.epi",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "bds",
+"published": "2026-11-28T08:09:00+07:00",
+"found": "2026-11-29T10:15:38+07:00"
 },
 {
 "id": "49bb45f6f878",
@@ -9815,6 +10148,28 @@
 "found": "2026-11-28T08:25:49+07:00"
 },
 {
+"id": "d7a09f5dfb0d",
+"title": "Học pháp luật qua phiên tòa",
+"link": "https://baomoi.com/hoc-phap-luat-qua-phien-toa-c56622907.epi",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "bds",
+"published": "2026-11-28T07:55:00+07:00",
+"found": "2026-11-29T10:15:38+07:00"
+},
+{
+"id": "c579e84ba199",
+"title": "Đầu tháng 12/2026 phải trình phương án xử lý sai phạm tại Khu du lịch sinh thái Thác Bà",
+"link": "https://baomoi.com/dau-thang-12-2026-phai-trinh-phuong-an-xu-ly-sai-pham-tai-khu-du-lich-sinh-thai-thac-ba-c56622943.epi",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "bds",
+"published": "2026-11-28T07:54:00+07:00",
+"found": "2026-11-29T10:15:38+07:00"
+},
+{
 "id": "f274e119c126",
 "title": "Kiến tạo thị trường vốn cho giai đoạn tăng trưởng mới",
 "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaF94OHktZVhJNzZwenBaYlVJSFh2SDVWeWc2V3FPNFR4R0Etd0xINGtMZm1jQlY0VHZKamN3MV9oazN5WG1KMU9lTDNVRzZlNlR6OGhFTDJ4ZHlaTE85a0R1cG1DQ3RiUkRFMHVXaXZFYlEydEFNSWRRNEY2eVdyby1DU2tnb0dCZVVaNHEzbw?oc=5",
@@ -9824,6 +10179,17 @@
 "cat": "tc",
 "published": "2026-11-28T07:52:00+07:00",
 "found": "2026-11-28T08:25:49+07:00"
+},
+{
+"id": "f587effe78d6",
+"title": "Khơi thông những dự án đình trệ, tạo cú hích cho kinh tế – du lịch Đà Nẵng",
+"link": "https://baomoi.com/khoi-thong-nhung-du-an-dinh-tre-tao-cu-hich-cho-kinh-te-du-lich-da-nang-c56622913.epi",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "bds",
+"published": "2026-11-28T07:51:00+07:00",
+"found": "2026-11-29T10:15:38+07:00"
 },
 {
 "id": "c82eb25f1820",
@@ -10581,17 +10947,6 @@
 "found": "2026-11-28T06:33:46+07:00"
 },
 {
-"id": "138fb46cd4e9",
-"title": "Phòng ngừa trộm, cướp ngân hàng, tổ chức tín dụng",
-"link": "https://baomoi.com/phong-ngua-trom-cuop-ngan-hang-to-chuc-tin-dung-c56622016.epi",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-11-28T06:10:00+07:00",
-"found": "2026-11-28T13:55:17+07:00"
-},
-{
 "id": "18146410c099",
 "title": "Kết thúc dự án đường Hồ Chí Minh quy mô 2 làn xe, tiếp tục triển khai các đoạn đường theo quy hoạch",
 "link": "https://baomoi.com/ket-thuc-du-an-duong-ho-chi-minh-quy-mo-2-lan-xe-tiep-tuc-trien-khai-cac-doan-duong-theo-quy-hoach-c56621964.epi",
@@ -10836,6 +11191,17 @@
 "cat": "tc",
 "published": "2026-11-28T05:45:00+07:00",
 "found": "2026-11-28T05:53:38+07:00"
+},
+{
+"id": "aed3af4c1f60",
+"title": "VIFC-HCMC thúc đẩy hợp tác với Trung tâm Tài chính Frankfurt",
+"link": "https://baomoi.com/vifc-hcmc-thuc-day-hop-tac-voi-trung-tam-tai-chinh-frankfurt-c56622123.epi",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-11-28T05:40:00+07:00",
+"found": "2026-11-29T10:15:38+07:00"
 },
 {
 "id": "f221ca6f1d78",
@@ -11551,6 +11917,17 @@
 "found": "2026-11-28T14:11:05+07:00"
 },
 {
+"id": "4447d06bf855",
+"title": "Một trung tâm tài chính quốc tế cần gì ngoài những định chế?",
+"link": "https://baomoi.com/mot-trung-tam-tai-chinh-quoc-te-can-gi-ngoai-nhung-dinh-che-c56622207.epi",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-11-27T23:00:00+07:00",
+"found": "2026-11-29T10:15:38+07:00"
+},
+{
 "id": "aa83a4818aad",
 "title": "Bắt Nguyễn Thị Tố Tâm SN 1974 để điều tra số tiền 4 tỷ đồng",
 "link": "https://cafef.vn/bat-nguyen-thi-to-tam-sn-1974-de-dieu-tra-so-tien-4-ty-dong-188261127075957003.chn",
@@ -11616,17 +11993,6 @@
 "cat": "xh",
 "published": "2026-11-27T22:31:00+07:00",
 "found": "2026-11-27T22:41:13+07:00"
-},
-{
-"id": "b06d7b3652cd",
-"title": "Thị trường chứng khoán Trung Quốc tăng mạnh nhất trong hai năm",
-"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUjdZMzF1ZXR2aXM1clZIOFJZRHBJVzloaXNrcXBRb3RDMWd6anZSMDZZTkVoSkY1UHhsUU53eVBpX0kyM1Ffd3JFcVVSUDZmcW9EOUtKdTJSRmE3dUFzbGV4aERTTThVcjVfUUY5OWxCdWg1bTFGMXdpWENaaUZWNk5ibkhURXZUZmZCVVpWVWdobnpOSDdJQndGNA?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-11-27T22:23:00+07:00",
-"found": "2026-11-28T17:46:53+07:00"
 },
 {
 "id": "e9b5ca3cb5ad",
@@ -12627,17 +12993,6 @@
 "cat": "xh",
 "published": "2026-11-27T20:00:00+07:00",
 "found": "2026-11-28T05:22:00+07:00"
-},
-{
-"id": "f41e77f9f605",
-"title": "Rối loạn bên trong bộ phận kiểm duyệt nội dung của Meta",
-"link": "https://vnexpress.net/roi-loan-ben-trong-bo-phan-kiem-duyet-noi-dung-cua-meta-5149793.html",
-"summary": "Nguồn: VnExpress",
-"image": "",
-"source": "Google News",
-"cat": "xh",
-"published": "2026-11-27T20:00:00+07:00",
-"found": "2026-11-28T13:55:17+07:00"
 },
 {
 "id": "87b628f50713",
@@ -27716,359 +28071,6 @@
 "cat": "tc",
 "published": "2026-11-26T15:07:26+07:00",
 "found": "2026-11-26T15:19:32+07:00"
-},
-{
-"id": "da48f228db7a",
-"title": "Philippines: Sai phạm kế toán hơn 1 tỷ USD",
-"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0UlpYWldlR1AzaEZIcmxsQmI1S0E0Q00zMTFIdTh6QjZ6b1Q1YWx3YmhIY3NXWEZ2WjhHMXBOWjhjWkc0ejJ5LU9LMFl6N0M4RTBXQlkxQTAyb0hCQUJDZUlDNXR1c3paOGlNem5iUmt4N29VSENaMFBvZVI0S1U?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "bds",
-"published": "2026-11-26T15:06:44+07:00",
-"found": "2026-11-26T15:19:32+07:00"
-},
-{
-"id": "c7431cc52bf7",
-"title": "Hà Nội mở bán nhà ở xã hội giá hơn 34 triệu đồng/m²",
-"link": "https://cafef.vn/ha-noi-mo-ban-nha-o-xa-hoi-gia-hon-34-trieu-dong-m-188261126142801301.chn",
-"summary": "Dự án xây dựng nhà ở cho lực lượng vũ trang Công an nhân dân, tại ô đất ký hiệu 6.2 phường Dương Nội có giá từ 34,27 triệu đồng/m².",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/11/26/avatar1795678075287-1795678075572456149772.png",
-"source": "CafeF",
-"cat": "bds",
-"published": "2026-11-26T15:04:00+07:00",
-"found": "2026-11-26T15:19:32+07:00"
-},
-{
-"id": "8950a5d15c84",
-"title": "Phẫn nộ clip xe tải tạt đầu hất văng 2 người đi xe máy trên đường Nguyễn Trãi",
-"link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQR1l3S0N6VHdHY0JCamFYaGRIeWVNVUJiRlJuZm52cXEyWDRZcElBVl9HalYwRjM5ckwtNTFNYW9yRkJ4OVFYaTExUGdxNGJwS1JWN3dxS0gzUlN2U0ZmeGh5bE1vTTNyMkxFTGFyMkNRVmFEVC1mcjltN1dMeVZ5bFBhOW1KSVV0b09RdkQtZHpVZldWbG9YVG9mbm5vNjQ0MkZfV2ozMS1YSmMtc3BoSTdDeE5QQnFsZmpSOHlzWHFRQQ?oc=5",
-"summary": "Nguồn: Techz.vn",
-"image": "",
-"source": "Google News",
-"cat": "xh",
-"published": "2026-11-26T15:02:35+07:00",
-"found": "2026-11-26T15:34:42+07:00"
-},
-{
-"id": "c13f1379fc3f",
-"title": "Thị trường hàng hóa: 'Sự thật' đằng sau cú lao dốc của giá cà phê",
-"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMkJFZ0luUzlzZWNvalpmbDNaNDQzeEY3NmNXWUJxWmZZOFVTV3NTOWpKcW1IN0NCT19kRVBYVGVVVkl3LVVGVG9nYWF1b3Y2Z0hrdDNqaGdRenZQbVhuNlNyY3hYd1JneGk4QjVUZzN3eEdBZFA0QXJ0UzBmYVRReXdBMDRCODhLd1E0emJ1SV9kdExyMjRQN1lFcw?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-11-26T15:00:37+07:00",
-"found": "2026-11-26T15:34:42+07:00"
-},
-{
-"id": "74eef9cf3274",
-"title": "Diễn biến thị trường tài chính - tiền tệ quốc tế sáng 26/11",
-"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWHhCQ21LRnRFZkszM2o4dHJYWUpmazdRWW1CcTJTWXgxV2dlY3BYUDZkUXZTYnNZNjN6dmtHM0JELVNleFNMZnpiRW9BNjZ6Wi0yZkxZeUpnNzVnTTc3bkRIVTQ1WXBacXoxejY0OHRzVmdJR1pqRFpST1ZFZG1ycFpWNkxGLWY5dzdwR1FzU1hxYTZL?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-11-26T15:00:33+07:00",
-"found": "2026-11-26T15:19:32+07:00"
-},
-{
-"id": "062f91fc3396",
-"title": "Những cuộc đua gay cấn của các ngân hàng năm 2026",
-"link": "https://cafef.vn/nhung-cuoc-dua-gay-can-cua-cac-ngan-hang-nam-2026-188261126112036103.chn",
-"summary": "Năm 2026, ngành ngân hàng diễn ra song song nhiều cuộc đua gay cấn, từ quy mô vốn, huy động vốn, công nghệ cho đến trải nghiệm của từng nhóm khách hàng.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/11/26/banking-grand-prix-race-to-the-finish-1795666748259134117014-0-0-991-1586-crop-179566675622353639116.png",
-"source": "CafeF",
-"cat": "tc",
-"published": "2026-11-26T15:00:00+07:00",
-"found": "2026-11-26T15:04:20+07:00"
-},
-{
-"id": "fdcaa673dcf3",
-"title": "Sau đơn đặt hàng mua 50 máy bay từ Pháp, Chủ tịch SN 1995 tiếp tục tuyển dụng quy mô lớn tại TP.HCM: Tốt nghiệp THPT là có thể ứng tuyển, miễn học phí đào tạo, hỗ trợ tới 3 triệu đồng/tháng",
-"link": "https://kenh14.vn/sau-don-dat-hang-mua-50-may-bay-tu-phap-chu-tich-sn-1995-tiep-tuc-tuyen-dung-quy-mo-lon-tai-tphcm-tot-nghiep-thpt-la-co-the-ung-tuyen-mien-hoc-phi-dao-tao-ho-tro-toi-3-trieu-dong-thang-215261126145311172.chn",
-"summary": "Đợt tuyển dụng diễn ra trong bối cảnh hãng hàng không này liên tục bổ sung máy bay, mở rộng mạng bay.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/11/26/avatar1795679524612-17956795252811426757452.png",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-11-26T15:00:00+07:00",
-"found": "2026-11-26T15:19:32+07:00"
-},
-{
-"id": "ba9e817e45d4",
-"title": "Hơn 100.000 bữa ăn tiếp sức tài xế Grab từ chương trình 'Quán Tốt Bụng'",
-"link": "https://tuoitre.vn/hon-100000-bua-an-tiep-suc-tai-xe-grab-tu-chuong-trinh-quan-tot-bung-100261126144843192.htm",
-"summary": "Hơn 100.000 bữa ăn dự kiến được trao tặng cho các đối tác tài xế Grab tại 6 tỉnh, thành phố thông qua chương trình “Quán Tốt Bụng”, diễn ra đến hết ngày 13-12-2026.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/11/26/cac-bac-tai-grab-hao-hung-nhan-bua-com-ngon-tu-quan-tot-bung-1795679024431326682865-107-0-1707-2560-crop-17956791495141726750529.jpg",
-"source": "Tuổi Trẻ",
-"cat": "tc",
-"published": "2026-11-26T15:00:00+07:00",
-"found": "2026-11-26T17:21:36+07:00"
-},
-{
-"id": "6ef45bc268fc",
-"title": "Con rể ở TPHCM siết cổ, đâm mẹ vợ trọng thương vì chuyện ly hôn",
-"link": "https://dantri.com.vn/phap-luat/con-re-o-tphcm-siet-co-dam-me-vo-trong-thuong-vi-chuyen-ly-hon-20261126140416031.htm",
-"summary": "(Dân trí) - Cho rằng mẹ vợ ngăn cản tình cảm vợ chồng sau lời khuyên ly hôn, Nguyễn Chí Bảo dùng dây siết cổ, đâm nạn nhân nguy kịch và bị TAND TPHCM tuyên phạt 12 năm tù.",
-"image": "https://cdnphoto.dantri.com.vn/bjpHk5EV-o1ZGHpLEgAp8VT435k=/2026/11/26/17956656183538239725167412034575g662531200308725290331b15ce37c7d5a5142d794e8ddef3ec9-cropped-1795676581748.jpg",
-"source": "Dân Trí",
-"cat": "xh",
-"published": "2026-11-26T14:59:23+07:00",
-"found": "2026-11-26T15:34:42+07:00"
-},
-{
-"id": "d2f25727d9e1",
-"title": "Lãi suất vay mua nhà vẫn cao, có ngân hàng chào mức gần 16%/năm",
-"link": "https://dantri.com.vn/kinh-doanh/lai-suat-vay-mua-nha-van-cao-co-ngan-hang-chao-muc-gan-16nam-20261126115845731.htm",
-"summary": "(Dân trí) - Trong bối cảnh loạt ngân hàng đã giảm lãi tiền gửi theo chỉ đạo, lãi vay mua nhà ở nhiều nhà băng vẫn ở mức hai con số, có nơi chào đến 15,7%/năm.",
-"image": "https://cdnphoto.dantri.com.vn/BnYD91s5G4CisYqZmc05Tc81T4o=/2026/11/26/chung-cu-cropped-1795677215206.jpg",
-"source": "Dân Trí",
-"cat": "bds",
-"published": "2026-11-26T14:58:16+07:00",
-"found": "2026-11-26T15:34:42+07:00"
-},
-{
-"id": "8848aabf385a",
-"title": "Techcom Insurance hợp tác chiến lược với Hội Thanh niên vận động hiến máu Việt Nam",
-"link": "https://thanhnien.vn/techcom-insurance-hop-tac-chien-luoc-voi-hoi-thanh-nien-van-dong-hien-mau-viet-nam-185261126150320461.htm",
-"summary": "Ngày 20.11.2026 vừa qua, tại Hội trường Viện Huyết học - Truyền máu Trung ương, Công ty cổ phần Bảo hiểm phi nhân thọ Techcom (Techcom Insurance) và Hội Thanh niên vận động hiến máu Việt Nam chính thức ký kết hợp tác chiến lược, đồng hành cùng chương trình Ngày hội hiến máu…",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/11/26/anh-pr-1-17956797822761678678539-0-0-2400-3840-crop-1795679837470498332725.jpg",
-"source": "Thanh Niên",
-"cat": "tc",
-"published": "2026-11-26T14:55:00+07:00",
-"found": "2026-11-26T15:19:32+07:00"
-},
-{
-"id": "708849823c7c",
-"title": "Tài sản Ấn Độ thành nơi trú ẩn trước rủi ro từ cơn sốt AI",
-"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTDdJUEgxbDJxZDVrMnMtbzljZUVHdEE0NE9RbEQ2am0tanA3b1hkVkZPeUd0d2pOTzhsSUV1cVlEZmNaVDNuRFJUUUVUYUZXd25hc19FM2FMT2ZHY1YteTlrRzdoLXRpRURTSXJ3RjBZRm5fU3M4WXFvSWx5QXZreG8wcWVlNVVsbmZnTVNvbkVNOUR4?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-11-26T14:54:15+07:00",
-"found": "2026-11-26T15:04:20+07:00"
-},
-{
-"id": "63e59cae4a1f",
-"title": "Tăng trưởng và lạm phát của Mỹ đều nóng, áp lực tăng lãi suất đối với Fed càng lớn",
-"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMFVSSXctN0tFUXotM1NZU3F3XzRDSHFkMTBwXzExdTBVUWZyN1FWZVFOMXhIZkpNd3pqUk81d0NBMWItTVFVQUFxNU0xWk5lTFoyUUxQRlU3S2dDX2k4WkdKM3p1S0dpaG1hZXNwbTUyZkdxMlFDRHdFOFFJU0UwYkFocFIxcmdubzItWno2M1AyVjNwdVgwVTRIdXNPZ19QRlpfV1pldjRzYmt4RjlTcVlvdGU?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-11-26T14:53:57+07:00",
-"found": "2026-11-26T15:04:20+07:00"
-},
-{
-"id": "3d7a799685bc",
-"title": "Bẫy mua nhà ở xã hội khiến hơn 600 giấc mơ an cư tan vỡ",
-"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQX2NocDlYSTY3U0hTdHcxbURIOW9ORFhzcm85WjZObXFjLUtpQ1ZuX0M3VGFqaC1SWEpEeloxaVVVZnpTaFhfamNLYUladnhLcmF1UHM4Y3RCVUFVNFZxa3o1Vk9WYWt3YW1mQ2tXSVdvSGcxTUQwOTk5cTV6Ul9GUTlCcjNsbm82TWcwcWlRczZfdw?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "bds",
-"published": "2026-11-26T14:53:00+07:00",
-"found": "2026-11-26T15:19:32+07:00"
-},
-{
-"id": "94bda1ab5ecd",
-"title": "Mâu thuẫn trong lúc trả khách, phụ xe bị đánh tử vong",
-"link": "https://vnexpress.net/mau-thuan-trong-luc-tra-khach-phu-xe-bi-danh-tu-vong-5149199.html",
-"summary": "Nguyễn Văn Châu Ngọc Tâm, 41 tuổi, tài xế taxi, đánh nhau với phụ xe 21 tuổi khi xe khách dừng trả khách gần cầu vượt Linh Xuân, khiến người này tử vong.",
-"image": "https://vcdn1-vnexpress.vnecdn.net/2026/11/26/179562968491121486803112921729-3390-8625-1795675699.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Nq5ttBmNIj-gI3AoG6QuXg",
-"source": "VnExpress",
-"cat": "xh",
-"published": "2026-11-26T14:52:56+07:00",
-"found": "2026-11-26T15:50:00+07:00"
-},
-{
-"id": "e6dbfde4990b",
-"title": "Thứ trưởng Nguyễn Đức Chi: Khả năng thu hút vốn quốc tế không chỉ phụ thuộc vào quy mô thị trường",
-"link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZmdYdzVQUDlLa1JLVkY2YW1LLXdLV0JQZlA3VXNyZTNhRHZCTUN6bTZKM1ViMjlLcmhXbVZncFNLQklPOFFWVDhoNTlTSUVXZzg0NGdWaHRwQVVEUmozYXpZeGxIWDNibUZZTzJRNDJiZWV3dkJXQS1KdGpvcGQ4X2JCLU5Damljclo5X3JJUEJ6azBtdndnbXZ1VGRpWmU0U2JfZTlqM0pPQjhnb2xMYXhQUEFBVkwzQ3ZWN0IwNUgxeldvXzV5OQ?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-11-26T14:52:44+07:00",
-"found": "2026-11-26T15:04:20+07:00"
-},
-{
-"id": "09bd525a37a1",
-"title": "Mâu thuẫn tại điểm trả khách ở TPHCM, nam phụ xe bị đánh tử vong",
-"link": "https://dantri.com.vn/phap-luat/mau-thuan-tai-diem-tra-khach-o-tphcm-nam-phu-xe-bi-danh-tu-vong-20261126142711530.htm",
-"summary": "(Dân trí) - Mâu thuẫn trong lúc dừng trả khách trên đường Đỗ Mười (TPHCM), nam phụ xe và tài xế taxi xảy ra ẩu đả. Vụ việc khiến nam phụ xe bị thương, được đưa đến bệnh viện cấp cứu nhưng tử vong sau đó.",
-"image": "https://cdnphoto.dantri.com.vn/eibU29BsRDZJLetBHd9ySTeZoYc=/2026/11/26/d2-cropped-1795678011291.jpg",
-"source": "Dân Trí",
-"cat": "xh",
-"published": "2026-11-26T14:52:04+07:00",
-"found": "2026-11-26T15:34:42+07:00"
-},
-{
-"id": "714c3fa8d4ad",
-"title": "BoE để ngỏ khả năng tăng lãi suất lần thứ hai vào tháng 12",
-"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYlFzNndidlQ5MmE0RkgxVExLY1R6dnlTVTNlZXhnQ0tERFRfYlY1MzYwMVV0RW9PelB5YVZoTWJvTGlZazZnOFlxSWY4ZzlKWW1IWllqelkzYkIwRUJPWHdJTDdjazlzVUozanZnMFZFb1pFYXF0RU1GalRfel8wOWh0WmlYUHZQWlVvTWZJMTc3NU1tcFE?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-11-26T14:52:00+07:00",
-"found": "2026-11-26T15:50:00+07:00"
-},
-{
-"id": "21217731fbb4",
-"title": "vnindex",
-"link": "https://vnexpress.net/nha-dau-tu-ngoai-ban-rong-dot-bien-5148823.html",
-"summary": "Nhà đầu tư ngoại bán ròng đột biến (VnExpress)",
-"image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRc-cDUKb5gMu-PfC4pRmzhY0yszpo4Xr1_rPdVM1bPe6gRTyIWzUNaXWg1ip0",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-11-26T14:50:00+07:00",
-"traffic": "200+",
-"found": "2026-11-26T15:19:32+07:00"
-},
-{
-"id": "fa40523bc82e",
-"title": "Hà Nội mở bán nhà ở xã hội giá hơn 34 triệu đồng/m²",
-"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMXY3SWkzam5Nb1BRSk5ReW0xVTRUOG9mTUFXQmtHN2tYbGlVN3BzaC05OEdNcnh2R2VpWnBzbUx3RjVLRzhBZTYzU29nOEtrZkd6RFNITkE1WE4tVjhqenBTWFZWa204VFQwcGtNeko2RkJyVEE5X2pxR1NTWHhqWjR5clJ5WGt3SGNIZw?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "bds",
-"published": "2026-11-26T14:46:07+07:00",
-"found": "2026-11-26T15:19:32+07:00"
-},
-{
-"id": "814678625b7c",
-"title": "Cháy lớn tại Công ty Nhật Linh Lioa ở Bắc Ninh, khói bốc cao ngùn ngụt",
-"link": "https://kenh14.vn/chay-lon-tai-cong-ty-nhat-linh-lioa-o-bac-ninh-khoi-boc-cao-ngun-ngut-215261126143028.chn",
-"summary": "Cột khói bốc cao ngùn ngụt từ khu vực nhà xưởng Công ty Nhật Linh Lioa (Cụm công nghiệp Trí Quả, Bắc Ninh) sau vụ cháy xảy ra vào trưa 26/11.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/11/26/avatar1795678014560-1795678014866557851788.jpg",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-11-26T14:46:00+07:00",
-"found": "2026-11-26T15:04:20+07:00"
-},
-{
-"id": "7045ccbb89c5",
-"title": "Hành trình hơn 12 năm tích lũy giờ công an toàn tại BSR",
-"link": "https://vietnamnet.vn/hanh-trinh-hon-12-nam-tich-luy-gio-cong-an-toan-tai-bsr-2578934.html",
-"summary": "Ngày 25/11/2026, Nhà máy lọc dầu Dung Quất ghi dấu cột mốc 60 triệu giờ công an toàn, thành quả của hơn 12 năm xây dựng văn hóa an toàn (từ 2/6/2014) với sự nỗ lực của tập thể người lao động BSR cùng các nhà thầu, đối tác.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/11/26/hanh-trinh-hon-12-nam-tich-luy-gio-cong-an-toan-tai-bsr-1692.jpg?width=0&s=GfQwI1b80Rkn325PqDBkuA",
-"source": "VietnamNet",
-"cat": "tc",
-"published": "2026-11-26T14:45:00+07:00",
-"found": "2026-11-26T15:04:20+07:00"
-},
-{
-"id": "6915a98523ea",
-"title": "Giá vàng miếng SJC hồi phục, giá vàng nhẫn “4 số 9” khó đoán",
-"link": "https://vneconomy.vn/gia-vang-mieng-sjc-hoi-phuc-gia-vang-nhan-4-so-9-kho-doan.htm",
-"summary": "Thị trường vàng sáng 26/11 ghi nhận diễn biến phân hóa mạnh giữa các doanh nghiệp, đặc biệt ở phân khúc vàng nhẫn “4 số 9”. Đáng chú ý, giá bán vàng nhẫn tại Công ty SJC cao hơn Ngọc Thẩm tới 11 triệu đồng/lượng; giá vàng miếng SJC tại nhiều thương hiệu đồng loạt tăng từ 400…",
-"image": "https://premedia.vneconomy.vn/files/uploads/2026/09/24/a38dca4b8aa54eec96f6ea24fc32960a-121563.jpg?w=1200&h=630&mode=crop",
-"source": "VnEconomy",
-"cat": "tc",
-"published": "2026-11-26T14:44:11+07:00",
-"found": "2026-11-26T15:04:20+07:00"
-},
-{
-"id": "993206ec29b6",
-"title": "Giá xăng, dầu cùng giảm",
-"link": "https://vnexpress.net/gia-xang-dau-moi-nhat-hom-nay-26-11-5149212.html",
-"summary": "Từ 15h hôm nay, giá xăng dầu các loại cùng giảm 50-1.380 đồng một lít, theo đà diễn biến thị trường năng lượng thế giới.",
-"image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/11/26/wm1-wm1-xange1012-1795676666-6142-1795676722.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=v6ye6rwsvWN6EuIlPkx6JA",
-"source": "VnExpress",
-"cat": "tc",
-"published": "2026-11-26T14:44:06+07:00",
-"found": "2026-11-26T15:19:32+07:00"
-},
-{
-"id": "086105b07a9e",
-"title": "Siêu dự án đường sắt tốc độ cao 350km/h đi qua 15 tỉnh thành, vốn đầu tư 67 tỷ USD, dự kiến khởi công vào cuối năm 2028 có diễn biến mới",
-"link": "https://cafef.vn/sieu-du-an-duong-sat-toc-do-cao-350km-h-di-qua-15-tinh-thanh-von-dau-tu-67-ty-usd-du-kien-khoi-cong-vao-cuoi-nam-2028-co-dien-bien-moi-188261126144003271.chn",
-"summary": "Đà Nẵng vừa phê duyệt thêm khu tái định cư gần 10 ha, vốn đầu tư hơn 121 tỷ đồng, nhằm phục vụ dự án đường sắt tốc độ cao Bắc - Nam.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/11/26/avatar1795678785790-1795678786142665925182.jpg",
-"source": "CafeF",
-"cat": "bds",
-"published": "2026-11-26T14:43:00+07:00",
-"found": "2026-11-26T15:04:20+07:00"
-},
-{
-"id": "b780b92eb48f",
-"title": "Xã Thường Tín di chuyển xong 1.800/3.936 mộ chí liên quan đến dự án Khu đô thị thể thao quốc tế Hà Nội",
-"link": "https://cafef.vn/xa-thuong-tin-di-chuyen-xong-1800-3936-mo-chi-lien-quan-den-du-an-khu-do-thi-the-thao-quoc-te-ha-noi-188261126134514915.chn",
-"summary": "Những ngày cuối tháng 11-2026, tại các nghĩa trang nhân dân trên địa bàn xã Thường Tín đang thi công xây mới và mở rộng không khí như chùng xuống. Các gia đình, dòng họ trên địa bàn tập trung thực hiện công việc tâm linh di chuyển mộ của người thân vào nghĩa trang để bàn giao…",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/11/26/avatar1795675404853-17956754138111778647439.jpg",
-"source": "CafeF",
-"cat": "bds",
-"published": "2026-11-26T14:43:00+07:00",
-"found": "2026-11-26T15:04:20+07:00"
-},
-{
-"id": "c6d96f65d086",
-"title": "Phó Bí thư Thường trực Thành ủy Hà Nội Nguyễn Trọng Đông:",
-"link": "https://cafef.vn/pho-bi-thu-thuong-truc-thanh-uy-ha-noi-nguyen-trong-dong-188261126133849935.chn",
-"summary": "Kiểm tra các công trình thu gom nước thải trên sông Lừ, sông Tô Lịch và công trình bổ cập nước cho sông Tô Lịch, Phó Bí thư Thường trực Thành ủy Hà Nội Nguyễn Trọng Đông yêu cầu hoàn thành hai đập dâng trước Tết Nguyên đán, bịt kín các họng xả hở và vận hành trạm bơm bổ cập đúng…",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/11/26/avatar1795675076955-17956750779351659046281.jpg",
-"source": "CafeF",
-"cat": "bds",
-"published": "2026-11-26T14:43:00+07:00",
-"found": "2026-11-26T15:04:20+07:00"
-},
-{
-"id": "b0014de6b398",
-"title": "Phường Khương Đình quyết liệt giải tỏa công trình vi phạm đất đai, trật tự xây dựng",
-"link": "https://cafef.vn/phuong-khuong-dinh-quyet-liet-giai-toa-cong-trinh-vi-pham-dat-dai-trat-tu-xay-dung-188261126134302905.chn",
-"summary": "Ngày 26-11, UBND phường Khương Đình tổ chức giải tỏa các công trình, vật kiến trúc vi phạm về trật tự xây dựng, sử dụng đất đai trên địa bàn, tại khu vực đường Nguyễn Xiển.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/11/26/avatar1795675370262-1795675370660152482681.jpg",
-"source": "CafeF",
-"cat": "bds",
-"published": "2026-11-26T14:42:00+07:00",
-"found": "2026-11-26T15:04:20+07:00"
-},
-{
-"id": "565250a537f8",
-"title": "Quy định mới của TP HCM về quản lý tầng hầm chung cư, trung tâm thương mại",
-"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQS3FKdFBSYWdBUGQyM2F2dGVhZVg1a0R6MTlhdjl4ZG9CX2xZQllFWUNIUDd3V2RLNjFxYmU0UVdKN0VQSlJONEh3dGVkZDc4UUUxQ0xYWWtMc1FNMGZnMTluU3JwaGxNdFhQaVd6TXZBNWRUWVYwMTIzTEt2NVdpbDZlRGM2cS1sYkg2ZTNOdG56MmlCdlNDVzFsYktzTEVYLVJ2Z3ZScFE3Zw?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "bds",
-"published": "2026-11-26T14:42:00+07:00",
-"found": "2026-11-26T15:19:32+07:00"
-},
-{
-"id": "8844d1620e97",
-"title": "Giá xăng dầu tiếp tục giảm, dầu diesel giảm gần 1.400 đồng/lít",
-"link": "https://dantri.com.vn/kinh-doanh/gia-xang-dau-tiep-tuc-giam-dau-diesel-giam-gan-1400-donglit-20261126131300023.htm",
-"summary": "(Dân trí) - Từ 15h ngày 26/11, giá xăng dầu tiếp tục giảm. Trong đó, giá xăng giảm 50-180 đồng/lít.",
-"image": "https://cdnphoto.dantri.com.vn/WF_pbko4YdAvoFhQO2vEvDvpCOU=/2026/11/05/xangdau-petro-tphcmnamanh0d7a6668-1793862213336.jpg?watermark=v1",
-"source": "Dân Trí",
-"cat": "tc",
-"published": "2026-11-26T14:41:02+07:00",
-"found": "2026-11-26T15:04:20+07:00"
-},
-{
-"id": "0601faf72100",
-"title": "Cổ phiếu Dược phẩm Cửu Long nằm sàn 5 phiên liên tiếp",
-"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVnBhS25SbFJpR1dQVW5DMk9GQ2d2eVVDQ0EtVEFFQV8tdnpqZjdWcEVBWUJ4dWpBWGItWUpLLWhObDQ5clRGSEpWRGlzWGt2Q2lwN2hZenFlQi0wQ2NsU3hMelRJWERTYVJCazYxczdpMEp5ZUhaMXpPakRFT2E0anF0eWdjX2tOWWtBVlQ1dw?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-11-26T14:41:00+07:00",
-"found": "2026-11-27T05:49:02+07:00"
-},
-{
-"id": "f4b37bb3d92b",
-"title": "TPHCM miễn giấy phép xây dựng nhà ở dưới 7 tầng",
-"link": "https://cafef.vn/tphcm-mien-giay-phep-xay-dung-nha-o-duoi-7-tang-188261126134038411.chn",
-"summary": "Từ ngày 30/11, nhà ở riêng lẻ dưới 7 tầng, tổng diện tích sàn dưới 500m² tại các khu vực đáp ứng điều kiện quy hoạch ở TPHCM được miễn giấy phép xây dựng. Công trình thuộc diện này được xây dựng tối đa một tầng hầm theo quy định.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/11/26/avatar1795675221829-1795675222143706238709.webp",
-"source": "CafeF",
-"cat": "bds",
-"published": "2026-11-26T14:40:00+07:00",
-"found": "2026-11-26T15:04:20+07:00"
 }
 ]
 }
