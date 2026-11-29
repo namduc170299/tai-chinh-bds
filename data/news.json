@@ -1,6 +1,6 @@
 {
-"updated": "2026-11-29T17:49:49+07:00",
-"new": 9,
+"updated": "2026-11-29T18:04:57+07:00",
+"new": 12,
 "sources": [
 {
 "name": "VnExpress",
@@ -161,7 +161,7 @@
 "cat": "xh",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=(%22b%E1%BB%A9c+x%C3%BAc%22+OR+%22nh%E1%BB%A9c+nh%E1%BB%91i%22+OR+%22ph%E1%BA%ABn+n%E1%BB%99%22+OR+%22g%C3%A2y+x%C3%B4n+xao%22)+when:2d",
 "ok": true,
-"count": 45
+"count": 22
 },
 {
 "name": "Kenh14",
@@ -213,6 +213,85 @@
 "fix_kenh14_tz": true,
 "items": [
 {
+"id": "66b181f279e3",
+"title": "Vì sao video nhảm nhí lại dễ 'triệu view'?",
+"link": "https://thanhnien.vn/vi-sao-video-nham-nhi-lai-de-trieu-view-185261129171104953.htm",
+"summary": "Nhiều nhà sáng tạo nội dung thắc mắc rằng tại sao phải mất rất nhiều ngày, thậm chí nhiều tháng để đầu tư cho một video, nhưng lượt xem lại chẳng thấm vào đâu so với các clip cãi vã, đánh ghen hay có nội dung nhảm nhí. Vì sao?",
+"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/11/29/tnw-screenshot-2026-11-29-164840-17959459508661037411814-59-76-609-957-crop-179594746205849334763.jpg",
+"source": "Thanh Niên",
+"cat": "mxh",
+"published": "2026-11-29T18:00:00+07:00",
+"found": "2026-11-29T18:04:57+07:00"
+},
+{
+"id": "a8e9f9a96d66",
+"title": "TP.HCM đầu tuần nắng nóng, cuối tuần mưa trái mùa trở lại",
+"link": "https://thanhnien.vn/tphcm-dau-tuan-nang-nong-cuoi-tuan-mua-trai-mua-tro-lai-185261129175128903.htm",
+"summary": "Đợt mưa trái mùa cơ bản kết thúc nên trong những ngày đầu tuần thời tiết TP.HCM và Nam bộ phổ biến nắng nóng, đến gần cuối tuần mưa trái mùa có thể quay trở lại.",
+"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/11/29/tnw-179504822455120012550051415708763568764129611676799496da6f7b0f076f2cc3bed2723207d20-1795048252351686119946-0-0-800-1280-crop-17959494082661581954670-17959494160061811801980.jpg",
+"source": "Thanh Niên",
+"cat": "tc",
+"published": "2026-11-29T17:56:00+07:00",
+"found": "2026-11-29T18:04:57+07:00"
+},
+{
+"id": "ee3e1f1fa597",
+"title": "Chứng khoán tháng 12: Cơ hội hay sóng gió?",
+"link": "https://cafef.vn/chung-khoan-thang-12-co-hoi-hay-song-gio-188261129175215974.chn",
+"summary": "Thị trường chứng khoán bước vào tháng cuối năm sau hai tuần giảm điểm liên tiếp. Định giá nhiều cổ phiếu đã về mức thấp, nhưng áp lực bán và những yếu tố bất ngờ như thông tin thuế quan vẫn khiến cơ hội phục hồi chưa thực sự rõ ràng.",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/11/29/avatar1795949513426-17959495151171597662933.webp",
+"source": "CafeF",
+"cat": "tc",
+"published": "2026-11-29T17:52:00+07:00",
+"found": "2026-11-29T18:04:57+07:00"
+},
+{
+"id": "abb7d861467d",
+"title": "Sự thật việc gốc &apos;gỗ quý&apos; du khách Nga đào được trên bãi biển Nha Trang",
+"link": "https://vietnamnet.vn/goc-go-quy-du-khach-nga-dao-duoc-tren-bai-bien-nha-trang-2579988.html",
+"summary": "Sau khi vào cuộc xác minh, chính quyền phường Nha Trang xác định, clip lan truyền trên mạng xã hội thông tin gốc &quot;gỗ quý&quot; được du khách người Nga đào lên ở bãi biển là không chính xác.",
+"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/11/29/su-that-viec-goc-go-quy-du-khach-nga-dao-duoc-tren-bai-bien-nha-trang-1507.jpg?width=0&s=EjHQ8OA9ehf7hiGKDGnCuw",
+"source": "VietnamNet",
+"cat": "xh",
+"published": "2026-11-29T17:50:03+07:00",
+"found": "2026-11-29T18:04:57+07:00"
+},
+{
+"id": "f45e97a55a46",
+"title": "Ukraine phẫn nộ, đòi thay thế con rể ông Trump và đặc phái viên Witkof",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX21sTmQ1Q2FYdk5iMzVNSlZGTU5aN2dwbzhtYmcxV242eW5uN1ZndU4wLWpqM0FydW9obzRSeXNqbWhnSFFJcDE1VlQ4S0E1eU9iMENvYXh0dGRqMzBUbF9IN0pkWlBlVEJ6XzlsMk42VUpBRUlQQXZKX294ckxPRXZVTHVZUW5DQTlXYWZyZ2hLbGxFWGVwcXBRQnVmcmE5blNlSA?oc=5",
+"summary": "Nguồn: Báo Dân Việt",
+"image": "",
+"source": "Google News",
+"cat": "xh",
+"published": "2026-11-29T17:48:44+07:00",
+"found": "2026-11-29T18:04:57+07:00"
+},
+{
+"id": "ff41f9d8135a",
+"title": "hải phòng đấu với thể công",
+"link": "https://vietnamnet.vn/truc-tiep-bong-da-hai-phong-vs-the-cong-viettel-18h-ngay-29-11-2579874.html",
+"summary": "Trực tiếp bóng đá Hải Phòng vs Thể Công Viettel, 18h ngày 29/11 (Báo VietNamNet)",
+"image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTrsfEDhGfzElgiKzyfKgnqLgoTJqv4Wcy7vaUpHtZ5JQVxhl3b7DWoki6y7V8",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-11-29T17:40:00+07:00",
+"traffic": "500+",
+"found": "2026-11-29T18:04:57+07:00"
+},
+{
+"id": "7440902f1818",
+"title": "udinese đấu với fiorentina",
+"link": "https://baonghean.vn/nhan-dinh-udinese-vs-fiorentina-ca-hai-cung-khat-thang-10356872.html",
+"summary": "Nhận định Udinese vs Fiorentina: Cả hai cùng khát thắng (Báo Nghệ An)",
+"image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkxTkQmEtEHoMyzVkf5VjMzbnlyBQbFf5Z_CriPhoyhyhbZ3ahRy7AZoQih6Q",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-11-29T17:40:00+07:00",
+"traffic": "200+",
+"found": "2026-11-29T18:04:57+07:00"
+},
+{
 "id": "a1eef54879d2",
 "title": "Khởi tố cựu Giám đốc Sở GD-ĐT tỉnh Quảng Nam và loạt cán bộ",
 "link": "https://vietnamnet.vn/khoi-to-cuu-giam-doc-so-gd-dt-tinh-quang-nam-va-loat-can-bo-2579965.html",
@@ -233,6 +312,17 @@
 "cat": "xh",
 "published": "2026-11-29T17:37:36+07:00",
 "found": "2026-11-29T17:49:49+07:00"
+},
+{
+"id": "a83aa504f0f4",
+"title": "Doanh nghiệp kỳ vọng phiếu hỗ trợ giảm chi phí thực, thủ tục gọn",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZWdQakVRSGNKbVdjS3doVkRJRWVVRGJ1cTlGNVVjOVJmRTFsRlVzLTJOaE1xVVJhWU1JTV9GZlQ0b0NyeFZxNjhZWVhQWjVlXzZrOVc0RDRzWE9SamZ1ODV3NEUyZ1RDaUdKZ2N4bm53czVxNVh0b3BCUE5rdk0tcFk0aTVyNEtUZXQ0ZGpQVUN6YXNOVXJBbXM5Njg?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-11-29T17:34:00+07:00",
+"found": "2026-11-29T18:04:57+07:00"
 },
 {
 "id": "0162671189e2",
@@ -335,15 +425,37 @@
 "found": "2026-11-29T17:49:49+07:00"
 },
 {
+"id": "eb8eed7e1d1f",
+"title": "Khởi tố 4 đối tượng mua bán, vận chuyển hơn 31.000 viên đạn qua biên giới",
+"link": "https://dantri.com.vn/phap-luat/khoi-to-4-doi-tuong-mua-ban-van-chuyen-hon-31000-vien-dan-qua-bien-gioi-20261129170746087.htm",
+"summary": "(Dân trí) - Các đối tượng chia nhỏ đạn tạo áp vào túi zip, dùng băng dính quấn, cất giấu quanh chân, đùi và bụng người để vận chuyển qua cửa khẩu Lào Cai rồi gửi về Phú Thọ tiêu thụ.",
+"image": "https://cdnphoto.dantri.com.vn/btzO3TN3j_CP1ol_hoC2sa1o4W0=/2026/11/29/dan-cropped-1795946777383.jpg",
+"source": "Dân Trí",
+"cat": "xh",
+"published": "2026-11-29T17:18:56+07:00",
+"found": "2026-11-29T18:04:57+07:00"
+},
+{
 "id": "644214c2f213",
 "title": "Nhiều chung cư từ cũ tới cao cấp đang loay hoay chuyện sạc xe điện",
 "link": "https://tuoitre.vn/nhieu-chung-cu-tu-cu-toi-cao-cap-dang-loay-hoay-chuyen-sac-xe-dien-10026112916461074.htm",
 "summary": "Thông tư 31/2026/TT-BXD yêu cầu tất cả chung cư hiện hữu rà soát, cải tạo khu vực để xe điện, sạc và đổi pin. Nhưng nhiều chung cư gặp khó vì cư dân phản đối, thiếu mặt bằng, phải đầu tư nâng cấp hệ thống điện và đáp ứng các điều kiện phòng cháy, chữa cháy...",
 "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/11/29/robot-sac-xe-dien-tu-dong-3-1771983901919649745984-140-209-743-1174-crop-1795945191074513605767.jpg",
 "source": "Tuổi Trẻ",
-"cat": "xh",
+"cat": "bds",
 "published": "2026-11-29T17:17:00+07:00",
 "found": "2026-11-29T17:34:40+07:00"
+},
+{
+"id": "dac9be2f7007",
+"title": "Khởi tố 6 bị can trong vụ làm giả kết quả thí nghiệm vật liệu xây dựng",
+"link": "https://dantri.com.vn/phap-luat/khoi-to-6-bi-can-trong-vu-lam-gia-ket-qua-thi-nghiem-vat-lieu-xay-dung-20261129170556785.htm",
+"summary": "(Dân trí) - Sáu người bị khởi tố do liên quan đến hành vi làm giả kết quả thí nghiệm vật liệu xây dựng, hợp thức hóa hồ sơ chất lượng và thanh quyết toán công trình.",
+"image": "https://cdnphoto.dantri.com.vn/4m7zHTry2phSwEAEWgJgVrdKMOo=/2026/11/29/cong-an-kham-xet-cropped-1795946486917.jpg",
+"source": "Dân Trí",
+"cat": "xh",
+"published": "2026-11-29T17:12:34+07:00",
+"found": "2026-11-29T18:04:57+07:00"
 },
 {
 "id": "b8b38aeed934",
@@ -388,6 +500,17 @@
 "cat": "bds",
 "published": "2026-11-29T17:00:00+07:00",
 "found": "2026-11-29T17:34:40+07:00"
+},
+{
+"id": "b1099b36dbc8",
+"title": "TKV dành 2 tỉ đồng hỗ trợ vé xe cho người lao động dịp Tết 2027",
+"link": "https://tuoitre.vn/tkv-danh-2-ti-dong-ho-tro-ve-xe-cho-nguoi-lao-dong-dip-tet-2027-100261129161037792.htm",
+"summary": "TKV dự kiến dành 2 tỉ đồng hỗ trợ vé xe cho người lao động là đồng bào dân tộc thiểu số, người ở vùng miền núi về quê đón Tết Đinh Mùi 2027.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/11/29/179594289322922203519552998656572672882195438790910d6bc38110243d5eb5c0e896b6ea471e8-1795942982458457050392-79-0-1679-2560-crop-17959433177851168229859.jpg",
+"source": "Tuổi Trẻ",
+"cat": "tc",
+"published": "2026-11-29T17:00:00+07:00",
+"found": "2026-11-29T18:04:57+07:00"
 },
 {
 "id": "ffd1d6569891",
@@ -545,6 +668,17 @@
 "cat": "bds",
 "published": "2026-11-29T16:29:29+07:00",
 "found": "2026-11-29T17:02:51+07:00"
+},
+{
+"id": "bb1427561a22",
+"title": "Đưa đặc sản OCOP vượt khỏi giới hạn địa lý nhờ chuyển đổi số",
+"link": "https://tuoitre.vn/dua-dac-san-ocop-vuot-khoi-gioi-han-dia-ly-nho-chuyen-doi-so-100261129135942619.htm",
+"summary": "Không chỉ dừng lại ở không gian trưng bày trực tiếp, Festival OCOP Việt Nam 2026 sẽ mở rộng kênh quảng bá, bán hàng trực tuyến, tạo cơ hội để đặc sản các vùng miền tiếp cận người tiêu dùng thông qua thanh toán điện tử, livestream bán hàng.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/11/29/anh-man-hinh-2026-11-29-luc-135346-17959352409281142601183-7-0-1181-1879-crop-17959354066431425766496.png",
+"source": "Tuổi Trẻ",
+"cat": "tc",
+"published": "2026-11-29T16:29:00+07:00",
+"found": "2026-11-29T18:04:57+07:00"
 },
 {
 "id": "b164ce731141",
@@ -27930,140 +28064,6 @@
 "cat": "xh",
 "published": "2026-11-26T21:30:00+07:00",
 "found": "2026-11-26T21:47:49+07:00"
-},
-{
-"id": "1f7c7d190ce4",
-"title": "Sớm sửa đổi Nghị định hướng dẫn Luật Chứng khoán, làm rõ dư địa sở hữu nước ngoài",
-"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNY3pmc3JtVW1vY3Jhcng3OWVVajduNHNLUy1acHpiUC1nYU1MLTRFRnVyNklYZlFIZVBsbXNZVGtCTXpmNDJlNEZpR2VGTDZGNEF3aXJLOUdwTmFRZnUtSzZYc3kzM1czQ2lyakpRaEdpQUYwR1ZKanRUYklrZXdqa1lRS0hBLWhlQ2I5M05VME4tUWZGMnBlSUY3bmV0NFdkTDJobWFDNmZMYWw0YjJqcmdvOA?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-11-26T21:26:00+07:00",
-"found": "2026-11-27T05:33:43+07:00"
-},
-{
-"id": "c052103eb27b",
-"title": "Sàn tiền số đầu tiên hủy niêm yết tiền ảo Pi",
-"link": "https://vnexpress.net/san-tien-so-dau-tien-huy-niem-yet-tien-ao-pi-5149354.html",
-"summary": "CEX.io, một trong những sàn tiền số đầu tiên niêm yết Pi, thông báo dừng mua và giao dịch tiền ảo này, tiến tới hủy niêm yết đầu năm sau.",
-"image": "https://vcdn1-vnexpress.vnecdn.net/2026/11/26/DSC02599JPG-1795697481-8023-1795697553.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=aJzv4TWAvuF3meVrGa6vXw",
-"source": "VnExpress",
-"cat": "mxh",
-"published": "2026-11-26T21:23:59+07:00",
-"found": "2026-11-27T10:36:16+07:00"
-},
-{
-"id": "5ccc9c9edb72",
-"title": "Bắt 6 cựu cán bộ cấp 7 sổ đỏ trái quy định ở Sơn La",
-"link": "https://thanhnien.vn/bat-6-cuu-can-bo-cap-7-so-do-trai-quy-dinh-o-son-la-185261126210439803.htm",
-"summary": "Công an tỉnh Sơn La xác định 6 cựu cán bộ, lãnh đạo xã Lóng Luông cũ (nay thuộc xã Vân Hồ, Sơn La) và của Chi nhánh Văn phòng đăng ký đất đai huyện Vân Hồ cũ đã cấp 7 sổ đỏ trái quy định.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/11/26/17957006459898042260834845660481g908739084431255239098214ad3cb4a25ae3ff9ffe832c3f02c-1795701673214645912746-0-0-794-1270-crop-1795701831365731308516.jpg",
-"source": "Thanh Niên",
-"cat": "xh",
-"published": "2026-11-26T21:22:00+07:00",
-"found": "2026-11-26T21:33:29+07:00"
-},
-{
-"id": "669c99f68cef",
-"title": "Nạn nhân hiếp dâm được tuyên nhận bồi thường kỷ lục hơn 98 triệu USD",
-"link": "https://vnexpress.net/nan-nhan-hiep-dam-duoc-tuyen-nhan-boi-thuong-ky-luc-hon-98-trieu-usd-5149361.html",
-"summary": "Bác sĩ Frederick hiếp dâm bạn thân nhất của vợ 37 năm trước, không bị xét xử vì hết thời hiệu, song bị tuyên phải bồi thường dân sự kỷ lục 98,25 triệu USD cho nạn nhân.",
-"image": "https://vcdn1-vnexpress.vnecdn.net/2026/11/26/tanzer-frederickc793cb4a945b29-7036-8511-1795699557.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=IxrJk9LO45cchoZsD1X32Q",
-"source": "VnExpress",
-"cat": "xh",
-"published": "2026-11-26T21:21:42+07:00",
-"found": "2026-11-26T22:18:56+07:00"
-},
-{
-"id": "45c65a25dc61",
-"title": "u-17 maroc đấu với u-17 tây ban nha",
-"link": "https://bongdaplus.vn/u17-world-cup/nhan-dinh-bong-da-u17-trung-quoc-vs-u17-fiji-22h00-ngay-26-11-chien-thang-cho-u17-trung-quoc-5299922611.html",
-"summary": "Nhận định bóng đá U17 Trung Quốc vs U17 Fiji, 22h00 ngày 26/11: Chiến thắng cho U17 Trung Quốc (Tạp chí Bóng đá)",
-"image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSR0hG1PYo4nmdEL1PnTRaFzajQ85BFGH4Hxv--4fqPEs5IZ6Jpzn_sP9mtgcA",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-11-26T21:20:00+07:00",
-"traffic": "500+",
-"found": "2026-11-26T21:47:49+07:00"
-},
-{
-"id": "88e6485e01db",
-"title": "mbappe",
-"link": "https://www.24h.com.vn/bong-da/dua-pha-luoi-cup-c1-nghet-tho-3-ngoi-sao-dong-hang-mbappe-so-tai-suarez-c48a1814207.html",
-"summary": "Đua phá lưới Cúp C1 nghẹt thở: 3 ngôi sao đồng hạng, Mbappe so tài Suarez (Tin tức 24h)",
-"image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSw1lNySbj3i6YTH3f_vtcwK0cWLb4Rt6A9C0TgY8nLOpKy8oxYmrNzdGkW2Sk",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-11-26T21:20:00+07:00",
-"traffic": "100+",
-"found": "2026-11-26T21:47:49+07:00"
-},
-{
-"id": "75c15bb8ce6e",
-"title": "Thủ tướng chỉ đạo 7 tỉnh, thành ứng phó với mưa lớn, ngập lụt, lũ quét, sạt lở",
-"link": "https://vietnamnet.vn/7-tinh-thanh-ung-pho-voi-mua-lon-ngap-lut-lu-quet-sat-lo-2579060.html",
-"summary": "Phó Thủ tướng Chính phủ Hồ Quốc Dũng ký Công điện số 76/CĐ-TTg ngày 26/11/2026 về việc chủ động ứng phó với mưa lớn, lũ, ngập lụt, lũ quét, sạt lở đất tại khu vực Nam Trung Bộ - Tây Nguyên.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/11/26/thu-tuong-chi-dao-7-tinh-thanh-ung-pho-voi-mua-lon-ngap-lut-lu-quet-sat-lo-3114.jpg?width=0&s=Cr2UEZzhiXSWho-lsF-a3g",
-"source": "VietnamNet",
-"cat": "xh",
-"published": "2026-11-26T21:19:20+07:00",
-"found": "2026-11-26T21:33:29+07:00"
-},
-{
-"id": "affb8e84253a",
-"title": "Năm 2027, Hà Nội đánh giá cán bộ theo sản phẩm, kết quả phục vụ nhân dân",
-"link": "https://thanhnien.vn/nam-2027-ha-noi-danh-gia-can-bo-theo-san-pham-ket-qua-phuc-vu-nhan-dan-185261126195412728.htm",
-"summary": "Bí thư Thành ủy Hà Nội Trần Đức Thắng cho biết, năm 2027 sẽ đánh giá cán bộ theo OKR, KPI phải dựa trên sản phẩm và kết quả phục vụ nhân dân, từ đó làm căn cứ cho quy hoạch, bổ nhiệm, luân chuyển, sàng lọc cán bộ.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/11/26/tu14-1795693634512-17956936347721086834621-17956976061571409687929-69-0-1097-1644-crop-17956976132931901293522.jpg",
-"source": "Thanh Niên",
-"cat": "xh",
-"published": "2026-11-26T21:11:00+07:00",
-"found": "2026-11-26T21:18:18+07:00"
-},
-{
-"id": "b9f2f8a9f1e1",
-"title": "Thương mại điện tử mùa Tết: áo dài, hoa cảnh bán chạy",
-"link": "https://dantri.com.vn/kinh-doanh/thuong-mai-dien-tu-mua-tet-ao-dai-hoa-canh-ban-chay-20261126204052281.htm",
-"summary": "(Dân trí) - Mùa Tết 2026, áo dài ghi nhận hàng triệu đơn hàng trực tuyến. Bước vào Tết 2027, nhiều mặt hàng phục vụ năm mới đã sớm xuất hiện tín hiệu được người tiêu dùng quan tâm.",
-"image": "https://cdnphoto.dantri.com.vn/XrKqHHyu9staayS2_tRdfCYt5fg=/2026/11/26/img1857-1795699686839.jpg",
-"source": "Dân Trí",
-"cat": "tc",
-"published": "2026-11-26T21:10:43+07:00",
-"found": "2026-11-26T21:47:49+07:00"
-},
-{
-"id": "fb4987e8235a",
-"title": "Xử phạt người loan tin \"người lạ dụ dỗ, bắt cóc học sinh\" ở Phú Thọ",
-"link": "https://dantri.com.vn/phap-luat/xu-phat-nguoi-loan-tin-nguoi-la-du-do-bat-coc-hoc-sinh-o-phu-tho-20261126210041048.htm",
-"summary": "(Dân trí) - Người phụ nữ ở Phú Thọ bị xử phạt 12,5 triệu đồng vì đăng thông tin trên Facebook không đúng sự thật về việc có hai người lạ đến cổng trường tiểu học dụ dỗ, bắt cóc học sinh.",
-"image": "https://cdnphoto.dantri.com.vn/5uVbui-4uGkD6LHGtZGn8XozJB4=/2026/11/26/cong-an-xa-tam-duong-cropped-1795701229920.jpg",
-"source": "Dân Trí",
-"cat": "xh",
-"published": "2026-11-26T21:08:02+07:00",
-"found": "2026-11-26T21:33:29+07:00"
-},
-{
-"id": "b1c66f453e09",
-"title": "Khai trừ 3 đảng viên, kỷ luật nhiều tổ chức đảng liên quan cuốn 'Chuyện với Thanh'",
-"link": "https://thanhnien.vn/khai-tru-3-dang-vien-ky-luat-nhieu-to-chuc-dang-lien-quan-cuon-chuyen-voi-thanh-18526112620073672.htm",
-"summary": "Ủy ban Kiểm tra T.Ư đã quyết định khai trừ 3 đảng viên, cách tất cả chức vụ trong Đảng đối với đảng viên; cảnh cáo, khiển trách nhiều tổ chức đảng và đảng viên liên quan cuốn sách 'Chuyện với Thanh - Lời kể mới về ánh sáng'.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/11/21/img0184-1768560752543310649758-0-0-960-1536-crop-17896254212161520092726-1794397764211168522042-1795227458485429346613.jpg",
-"source": "Thanh Niên",
-"cat": "xh",
-"published": "2026-11-26T21:06:00+07:00",
-"found": "2026-11-26T21:18:18+07:00"
-},
-{
-"id": "cbc85a33035d",
-"title": "TPHCM phát triển bãi đỗ xe ngầm hiện đại tại một số công viên",
-"link": "https://cafef.vn/tphcm-phat-trien-bai-do-xe-ngam-hien-dai-tai-mot-so-cong-vien-188261126200412894.chn",
-"summary": "Trao đổi với cử tri về phát triển bãi đỗ xe công cộng, Bí thư Thành ủy TPHCM Trần Lưu Quang thông tin, tới đây, thành phố phát triển các bãi đỗ xe ngầm hiện đại tại một số công viên, như Công viên Lê Văn Tám, Công viên Tao Đàn, Công viên 23-9…",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/11/26/avatar1795698203385-1795698204375989533812.webp",
-"source": "CafeF",
-"cat": "bds",
-"published": "2026-11-26T21:03:00+07:00",
-"found": "2026-11-26T21:18:18+07:00"
 }
 ]
 }
