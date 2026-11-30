@@ -1,6 +1,6 @@
 {
-"updated": "2026-11-30T21:15:21+07:00",
-"new": 7,
+"updated": "2026-11-30T21:30:38+07:00",
+"new": 8,
 "sources": [
 {
 "name": "VnExpress",
@@ -161,7 +161,7 @@
 "cat": "xh",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=(%22b%E1%BB%A9c+x%C3%BAc%22+OR+%22nh%E1%BB%A9c+nh%E1%BB%91i%22+OR+%22ph%E1%BA%ABn+n%E1%BB%99%22+OR+%22g%C3%A2y+x%C3%B4n+xao%22)+when:2d",
 "ok": true,
-"count": 25
+"count": 24
 },
 {
 "name": "Kenh14",
@@ -213,6 +213,72 @@
 "fix_kenh14_tz": true,
 "items": [
 {
+"id": "8fd4fa6c44d0",
+"title": "Sửa quy định về nhận biết khách hàng trong phòng, chống rửa tiền",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaTJkb2JyOUpmaWo2V1REZG1nZ2hFTnA0djU0ZThJOGtMSzRneHBXMHVBRnJiMXJyV0oxczNXbllWYXVBQ1F5UW53TmNzYmRDblF6eVVCUUV4Y2pUaURSSDIycXRIMEY3bS0tNzhyNS1MSW8xMkY4U2xabDNKMUxGX21aaC05a2UwMEFlNVo5bW9SVk93UmpwbWpSOE4?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-11-30T21:27:00+07:00",
+"found": "2026-11-30T21:30:38+07:00"
+},
+{
+"id": "3b05245ac770",
+"title": "Hà Nội lên phương án tái định cư sau vụ nổ khí gas",
+"link": "https://thanhnien.vn/ha-noi-len-phuong-an-tai-dinh-cu-sau-vu-no-khi-gas-185261130205718086.htm",
+"summary": "Chủ tịch UBND TP.Hà Nội Vũ Đại Thắng yêu cầu khẩn trương xây dựng quỹ nhà, phương án tái định cư cho các hộ dân phải di dời sau vụ nổ khí gas tại khu tập thể Vĩnh Hồ, đồng thời lập phương án cải tạo hai tòa E3, E4 không còn bảo đảm an toàn.",
+"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/11/30/anh-man-hinh-2026-11-30-luc-205320-1796046834350271699031-32-0-736-1127-crop-1796046882222958716419.png",
+"source": "Thanh Niên",
+"cat": "xh",
+"published": "2026-11-30T21:27:00+07:00",
+"found": "2026-11-30T21:30:38+07:00"
+},
+{
+"id": "329e12b2550e",
+"title": "Bộ Văn hóa đề xuất lấy tên danh nhân đặt tên phố sau 20 năm qua đời",
+"link": "https://cafef.vn/bo-van-hoa-de-xuat-lay-ten-danh-nhan-dat-ten-pho-sau-20-nam-qua-doi-188261130212446498.chn",
+"summary": "Bộ Văn hóa, Thể thao và Du lịch đề xuất xem xét sử dụng tên danh nhân để đặt cho đường phố, công trình công cộng sau khi người đó qua đời 20 năm. Trường hợp đặc biệt có thể được xem xét trước thời hạn này nhưng ít nhất phải đủ 10 năm sau khi qua đời.",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/11/30/avatar1796046515964-1796046516341478963320.webp",
+"source": "CafeF",
+"cat": "bds",
+"published": "2026-11-30T21:22:00+07:00",
+"found": "2026-11-30T21:30:38+07:00"
+},
+{
+"id": "dc2ec902386d",
+"title": "Học sinh lớp 9 lao ra cứu bạn đuối nước, cả 2 cùng tử vong",
+"link": "https://thanhnien.vn/hoc-sinh-lop-9-lao-ra-cuu-ban-duoi-nuoc-ca-2-cung-tu-vong-185261130205453449.htm",
+"summary": "Một học sinh lớp 9 bị đuối nước khi tắm sông Hà Thanh, bạn cùng lớp phát hiện bơi ra cứu nhưng cả 2 đều bị chìm, tử vong.",
+"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/11/30/img20261130204954-17960466501721384951300-250-0-1500-2000-crop-1796046847522780230762.jpg",
+"source": "Thanh Niên",
+"cat": "xh",
+"published": "2026-11-30T21:22:00+07:00",
+"found": "2026-11-30T21:30:38+07:00"
+},
+{
+"id": "674074520f04",
+"title": "Một cổ phiếu HoSE bất ngờ lao dốc gần 44% sau 8 phiên \"lau sàn\", chuyện gì đây?",
+"link": "https://cafef.vn/mot-co-phieu-hose-bat-ngo-lao-doc-gan-44-sau-8-phien-lau-san-chuyen-gi-day-188261130163106118.chn",
+"summary": "Đi cùng đà giảm sâu của thị giá là sự sụt giảm mạnh về thanh khoản của cổ phiếu.",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/11/30/avatar1787562110234-1787562110708849922888-17960310388571585511099-0-0-400-640-crop-17960310421611155226157.jpeg",
+"source": "CafeF",
+"cat": "tc",
+"published": "2026-11-30T21:20:00+07:00",
+"found": "2026-11-30T21:30:38+07:00"
+},
+{
+"id": "6e449b092551",
+"title": "Lập hợp đồng mua bán 'khống', lừa ngân hàng 12 tỷ đồng",
+"link": "https://cafef.vn/lap-hop-dong-mua-ban-khong-lua-ngan-hang-12-ty-dong-188261130211234684.chn",
+"summary": "Với cáo buộc lập các hợp đồng mua bán hạt nhựa \"khống\" để lừa ngân hàng, bị cáo Nguyễn Đức Hiếu và Phạm Đăng Cao bị phạt tổng mức án 18 năm tù.",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/11/30/avatar1796047901300-17960479029471073263200.webp",
+"source": "CafeF",
+"cat": "tc",
+"published": "2026-11-30T21:12:00+07:00",
+"found": "2026-11-30T21:30:38+07:00"
+},
+{
 "id": "44a0ec016af0",
 "title": "Độc đáo thiết bị biến khí thải nhà kính thành dòng điện liên tục",
 "link": "https://vietnamnet.vn/doc-dao-thiet-bi-bien-khi-thai-nha-kinh-thanh-dong-dien-lien-tuc-2579686.html",
@@ -233,6 +299,18 @@
 "cat": "bds",
 "published": "2026-11-30T21:07:00+07:00",
 "found": "2026-11-30T21:15:21+07:00"
+},
+{
+"id": "9070f269bc5e",
+"title": "100 day of deception",
+"link": "https://www.imdb.com/news/ni66133105/?ref_=int_nwr_1",
+"summary": "‘100 Days of Deception’ Ending Explained & Finale Recap: Do Any Of The Gugukdan Members Survive? (IMDb)",
+"image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKDKQab81h_ZPxUZxKeYIbhA0e5IfPHtD-uEFKp8MGzOctymWc5j5vJIgg7wM",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-11-30T21:00:00+07:00",
+"traffic": "2000+",
+"found": "2026-11-30T21:30:38+07:00"
 },
 {
 "id": "48e143a935e9",
@@ -287,7 +365,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-11-30T20:50:00+07:00",
-"traffic": "1000+",
+"traffic": "2000+",
 "found": "2026-11-30T21:15:21+07:00"
 },
 {
@@ -322,6 +400,17 @@
 "cat": "bds",
 "published": "2026-11-30T20:46:00+07:00",
 "found": "2026-11-30T21:00:12+07:00"
+},
+{
+"id": "dc76f5e7c16c",
+"title": "Yếu tố khiến giá vàng chưa thể bứt phá trở lại",
+"link": "https://dantri.com.vn/kinh-doanh/yeu-to-khien-gia-vang-chua-the-but-pha-tro-lai-20261130194847346.htm",
+"summary": "(Dân trí) - Dù được nâng đỡ bởi lực mua bền bỉ từ các ngân hàng trung ương, giá vàng thế giới khó sớm bứt phá trở lại khi áp lực bán gom tiền mặt và chính sách tiền tệ thắt chặt vẫn đang bủa vây.",
+"image": "https://cdnphoto.dantri.com.vn/FVUYQP-Fh7illetZLPqRvhfDHKo=/2026/11/30/gold-1024x778-cropped-1796042505943.jpg",
+"source": "Dân Trí",
+"cat": "tc",
+"published": "2026-11-30T20:41:37+07:00",
+"found": "2026-11-30T21:30:38+07:00"
 },
 {
 "id": "63aea7d6e744",
@@ -19230,18 +19319,6 @@
 "found": "2026-11-28T22:28:45+07:00"
 },
 {
-"id": "64aeb3cf4910",
-"title": "100 day of deception",
-"link": "https://www.thereviewgeek.com/100daysofdeception-e16releasedate/",
-"summary": "100 Days of Deception Episode 16 Preview: Release Date, Time & Where To Watch (The Review Geek)",
-"image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRc4zANweV6GyJ3pE70ShZZ1mSKjm7O9Ox963kqKnLqNxJDV2zzokApysW6WmQ",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-11-28T22:10:00+07:00",
-"traffic": "200+",
-"found": "2026-11-28T22:28:45+07:00"
-},
-{
 "id": "cae6c5146cf8",
 "title": "callum wilson",
 "link": "https://vnexpress.net/co-che-lam-nen-suc-huy-diet-cua-ve-tinh-dau-dan-hat-nhan-5149262.html",
@@ -28020,86 +28097,6 @@
 "cat": "mxh",
 "published": "2026-11-28T04:00:00+07:00",
 "found": "2026-11-28T10:53:00+07:00"
-},
-{
-"id": "c048e82f485f",
-"title": "Tin tức sáng 28-11: TP.HCM rà kết quả tháo gỡ các dự án; Đẩy nhanh bồi thường mở rộng đường Tôn Thất Thuyết",
-"link": "https://tuoitre.vn/tin-tuc-sang-28-11-tphcm-ra-ket-qua-thao-go-cac-du-an-day-nhanh-boi-thuong-mo-rong-duong-ton-that-thuyet-100261127210929615.htm",
-"summary": "Tin tức đáng chú ý: TP.HCM rà lại kết quả tháo gỡ các dự án; Đẩy nhanh bồi thường mở rộng đường Tôn Thất Thuyết; Tăng trợ cấp hằng tháng với thanh niên xung phong cơ sở miền Nam...",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/11/27/nha-179578823228085623781-0-0-1600-2560-crop-17957885225891920259661.jpg",
-"source": "Tuổi Trẻ",
-"cat": "xh",
-"published": "2026-11-28T03:55:00+07:00",
-"found": "2026-11-28T05:22:00+07:00"
-},
-{
-"id": "517ee3901498",
-"title": "Biến sự gắn kết của các nước Mekong thành sức mạnh phát triển chung",
-"link": "https://tuoitre.vn/bien-su-gan-ket-cua-cac-nuoc-mekong-thanh-suc-manh-phat-trien-chung-100261127214950847.htm",
-"summary": "Bộ trưởng Ngoại giao Lê Hoài Trung chia sẻ điều mà Việt Nam mong muốn thúc đẩy trong hợp tác Mekong qua hai hội nghị ngày 28-11 tại Hà Nội.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/11/27/thu-tuong-timor-leste-le-don-3-1780998579098565568312-0-323-1260-2340-crop-1795791821403740096350.jpg",
-"source": "Tuổi Trẻ",
-"cat": "xh",
-"published": "2026-11-28T03:50:00+07:00",
-"found": "2026-11-28T05:22:00+07:00"
-},
-{
-"id": "ce66dca55c57",
-"title": "HIEUTHUHAI xây dựng 'ngôi nhà chung' mà fandom nào cũng mơ ước",
-"link": "https://www.msn.com/vi-vn/entertainment/news/hieuthuhai-x%C3%A2y-d%E1%BB%B1ng-ng%C3%B4i-nh%C3%A0-chung-m%C3%A0-fandom-n%C3%A0o-c%C5%A9ng-m%C6%A1-%C6%B0%E1%BB%9Bc/ar-AA2ioxlv",
-"summary": "Nguồn: Báo Tiền Phong on MSN",
-"image": "",
-"source": "Google News",
-"cat": "xh",
-"published": "2026-11-28T03:44:20+07:00",
-"found": "2026-11-28T13:23:40+07:00"
-},
-{
-"id": "5e6699e00a72",
-"title": "chelsea fc",
-"link": "https://www.theguardian.com/football/2026/nov/27/liam-delap-struggles-damaging-chelsea-churn",
-"summary": "Liam Delap’s struggles are symbolic of damaging Chelsea churn (The Guardian)",
-"image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQm8olD9aNgF0QolzUEB-Oq78cK3R1DB29m_FdMRPS1y2uCRv3qCcV16l6JJ6Y",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-11-28T03:30:00+07:00",
-"traffic": "200+",
-"found": "2026-11-28T04:36:32+07:00"
-},
-{
-"id": "dc4f5a774d79",
-"title": "Phẫn nộ tài xế ô tô 35B-019.15 tông CSGT rồi bỏ chạy trên lối vào cao tốc",
-"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeUJ4dTByUnVMaDdJNEtpWVczNVY1SmtwV3dlUUpqWUE2aDZROTY5YjJyVnlQVGVPc2RQb3Iwa0RKUGR4R1dTQ3VjOEpPYUVmeDRWaXozU1BGYldqQ1RUTk5OWDM5NHRvYU1rcXgzenAwbks1VHFKQ3E2dWxOWjhQV0lQdS1oTVRuQ1hkT3k5QVNMR016ZDhVVG5yeHJxVS1vT0tFOWMxYw?oc=5",
-"summary": "Nguồn: SOHA",
-"image": "",
-"source": "Google News",
-"cat": "xh",
-"published": "2026-11-28T03:26:23+07:00",
-"found": "2026-11-27T14:10:57+07:00"
-},
-{
-"id": "42fb8ab19210",
-"title": "venezia đấu với bologna",
-"link": "https://bongdaplus.vn/serie-a/nhan-dinh-bong-da-venezia-vs-bologna-02h45-ngay-28-11-khach-tiep-da-thang-hoa-5300292611.html",
-"summary": "Nhận định bóng đá Venezia vs Bologna, 02h45 ngày 28/11: Khách tiếp đà thăng hoa (Tạp chí Bóng đá)",
-"image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTj62SvtvZZ3Ph8l0JFonTPJ-dUs94SbcYMWFcj1gHmyFnlSIjZQZo7kYUG1MY",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-11-28T03:10:00+07:00",
-"traffic": "200+",
-"found": "2026-11-28T03:38:18+07:00"
-},
-{
-"id": "a87e2507187f",
-"title": "xe",
-"link": "https://cafef.vn/honda-tang-doanh-so-xe-may-dien-481-selex-motors-tang-nhanh-gap-13-lan-dat-bike-cu-3-xe-may-ban-ra-o-viet-nam-co-1-xe-may-dien-188261126214920611.chn",
-"summary": "Cứ 3 xe máy bán ra ở Việt Nam có 1 xe máy điện (CafeF)",
-"image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR919CIxVarNMY10hgtDcI5VJl9vQ1QdND97jfE6dVo2RUXHPSbX6dJzq1Qf5M",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-11-28T03:00:00+07:00",
-"traffic": "500+",
-"found": "2026-11-28T03:23:08+07:00"
 }
 ]
 }
