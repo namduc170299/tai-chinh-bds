@@ -1,6 +1,6 @@
 {
-"updated": "2026-11-30T21:30:38+07:00",
-"new": 8,
+"updated": "2026-11-30T21:45:53+07:00",
+"new": 10,
 "sources": [
 {
 "name": "VnExpress",
@@ -161,7 +161,7 @@
 "cat": "xh",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=(%22b%E1%BB%A9c+x%C3%BAc%22+OR+%22nh%E1%BB%A9c+nh%E1%BB%91i%22+OR+%22ph%E1%BA%ABn+n%E1%BB%99%22+OR+%22g%C3%A2y+x%C3%B4n+xao%22)+when:2d",
 "ok": true,
-"count": 24
+"count": 38
 },
 {
 "name": "Kenh14",
@@ -212,6 +212,61 @@
 },
 "fix_kenh14_tz": true,
 "items": [
+{
+"id": "3c6464f12074",
+"title": "Đồng AUD hướng tới tháng giảm mạnh nhất trong 4 năm",
+"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTy02WGdPZmFsQ3pJWTJTSm9kanVYVS0yeURiazdQUUlwMkRBall4T0xlWW5MRndaTEd5enBGSTRiSVBCSUdDNTNaczRrSDJtay1uRnpBYzUyRW4xNUhDR1hTLTI3Q3djLXNMZDVRVkkwLWZqcGFuVGRiUHNpbkVISE9wMk9VOENGSU5pVw?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-11-30T21:42:36+07:00",
+"found": "2026-11-30T21:45:53+07:00"
+},
+{
+"id": "b350976c3d35",
+"title": "Hưng Thịnh Land thanh toán thêm tiền gốc, tất toán 10 lô trái phiếu quá hạn",
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUFJ6ZWJmQ0Vhd1FBajlhTGFUTUxuVHRMZFRwRGpkUm9PNnNlOWhqdC1uRGtZVktzLVNnTV9xQ0QwcUVTOTZvR0J4QVpVWnlmLVp4MVdtRDRxOW1zV01NRWk5OVZiTnV3Snl1OGpSTnRUbGpKRGJpN2w3MFpuTzFYN2JrOUYzeFMyaGRHR2NBU1Z4WXR5ZmJyS29iZnU0ZVJhejNRdVlveHczdGc?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-11-30T21:42:00+07:00",
+"found": "2026-11-30T21:45:53+07:00"
+},
+{
+"id": "89efc076a75c",
+"title": "Vinhomes dự kiến thành lập công ty bất động sản vốn 3.693 tỷ đồng",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSzc4U25ScHM0SE0zeUQyNHBYOHhQb2Z5OThNbFAtMHBwX3JnR1IxTnRZTzlGV3E3d2U0aGEtYy1CZE85Mlo3M1l6Y3lhV24zSTRxa2Qwb2VzSS1zY05POU1MTkZBZUF0S3hLZktlX21ISW5VMnJEb0V0UVBuNW1xVEZJWGh4ZVpvYURreTFka1pzcUVjV2FRNHlDZjVmX3M?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "bds",
+"published": "2026-11-30T21:41:00+07:00",
+"found": "2026-11-30T21:45:53+07:00"
+},
+{
+"id": "731670ba43ca",
+"title": "Đóng mã số thuế: Đề xuất giảm tiền phạt cho hộ kinh doanh vùng dân tộc thiểu số",
+"link": "https://vietnamnet.vn/dong-ma-so-thue-de-xuat-giam-tien-phat-cho-ho-kinh-doanh-vung-dan-toc-thieu-so-2580335.html",
+"summary": "Bộ Dân tộc và Tôn giáo đề nghị ưu tiên giảm mức phạt vi phạm hành chính về thuế đối với người nộp thuế, hộ và cá nhân kinh doanh ở vùng đồng bào dân tộc thiểu số, miền núi.",
+"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/11/30/dong-ma-so-thue-de-xuat-giam-tien-phat-cho-ho-kinh-doanh-vung-dan-toc-thieu-so-3586.jpg?width=0&s=nndGm1Co5MB6Jvl4lbXYTw",
+"source": "VietnamNet",
+"cat": "tc",
+"published": "2026-11-30T21:39:14+07:00",
+"found": "2026-11-30T21:45:53+07:00"
+},
+{
+"id": "8488835c30c2",
+"title": "Thi hành lệnh bắt tạm giam Châu Thị Ngọc Diễm SN 1991 để điều tra số tiền 1.850.000 đồng",
+"link": "https://kenh14.vn/thi-hanh-lenh-bat-tam-giam-chau-thi-ngoc-diem-sn-1991-de-dieu-tra-so-tien-1850000-dong-21526113020303148.chn",
+"summary": "Bị can Châu Thị Ngọc Diễm bị tạm giam về hành vi can tội trộm cắp tài sản.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/11/30/avatar1796045392317-17960453932891320075466.jpg",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-11-30T21:32:00+07:00",
+"found": "2026-11-30T21:45:53+07:00"
+},
 {
 "id": "8fd4fa6c44d0",
 "title": "Sửa quy định về nhận biết khách hàng trong phòng, chống rửa tiền",
@@ -301,6 +356,17 @@
 "found": "2026-11-30T21:15:21+07:00"
 },
 {
+"id": "b3e537eac3eb",
+"title": "Quy định mới về kinh doanh casino",
+"link": "https://dantri.com.vn/kinh-doanh/quy-dinh-moi-ve-kinh-doanh-casino-20261130205710361.htm",
+"summary": "(Dân trí) - Nghị định mới về kinh doanh casino quy định người Việt Nam đủ điều kiện tham gia phải từ 21 tuổi, mua vé 2,5 triệu đồng/24 giờ hoặc 50 triệu đồng/tháng.",
+"image": "https://cdnphoto.dantri.com.vn/ZcgFKc4Duk0HeJA7LSQgFb23BZA=/2026/11/16/casino-crop-1676113454896-1794832308627.png",
+"source": "Dân Trí",
+"cat": "tc",
+"published": "2026-11-30T21:04:25+07:00",
+"found": "2026-11-30T21:45:53+07:00"
+},
+{
 "id": "9070f269bc5e",
 "title": "100 day of deception",
 "link": "https://www.imdb.com/news/ni66133105/?ref_=int_nwr_1",
@@ -309,7 +375,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-11-30T21:00:00+07:00",
-"traffic": "2000+",
+"traffic": "500+",
 "found": "2026-11-30T21:30:38+07:00"
 },
 {
@@ -521,7 +587,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-11-30T20:20:00+07:00",
-"traffic": "200+",
+"traffic": "500+",
 "found": "2026-11-30T21:00:12+07:00"
 },
 {
@@ -558,6 +624,17 @@
 "found": "2026-11-30T20:23:13+07:00"
 },
 {
+"id": "5bc5f184a916",
+"title": "Công bố quyết định về sắp xếp các Học viện, trường Công an nhân dân",
+"link": "https://tuoitre.vn/cong-bo-quyet-dinh-ve-sap-xep-cac-hoc-vien-truong-cong-an-nhan-dan-100261130162816847.htm",
+"summary": "Ngày 30-11, Bộ Công an tổ chức Lễ công bố quyết định của Thủ tướng Chính phủ, các quyết định của Bộ trưởng Bộ Giáo dục và Đào tạo, quyết định của Bộ Công an về sắp xếp các Học viện, trường Công an nhân dân.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/11/30/library-20261130135557-695501a3-9485-45f2-b7ca-f1a3c920d0cf-nap-9669-17960300882271278876894-591-645-972-1255-crop-1796044448733107773237.jpeg",
+"source": "Tuổi Trẻ",
+"cat": "xh",
+"published": "2026-11-30T20:07:00+07:00",
+"found": "2026-11-30T21:45:53+07:00"
+},
+{
 "id": "c18cf970879c",
 "title": "Những vụ thao túng giá vàng bị phanh phui: Nhiều ngân hàng quốc tế phải trả giá",
 "link": "https://vietnamnet.vn/nhung-vu-thao-tung-gia-vang-bi-phanh-phui-ngan-hang-lon-tung-tra-gia-2579895.html",
@@ -589,6 +666,17 @@
 "cat": "xh",
 "published": "2026-11-30T20:05:00+07:00",
 "found": "2026-11-30T20:23:13+07:00"
+},
+{
+"id": "f412ba9f051b",
+"title": "Vanuatu mong doanh nghiệp Việt đẩy mạnh đầu tư",
+"link": "https://tuoitre.vn/vanuatu-mong-doanh-nghiep-viet-day-manh-dau-tu-100261130192043533.htm",
+"summary": "Tại cuộc hội đàm ngày 30-11 tại Hà Nội, Thủ tướng Lê Minh Hưng và Thủ tướng Vanuatu Jotham Napat nhất trí khai thác tốt hơn tiềm năng và lợi thế bổ trợ của hai nền kinh tế, tạo chuyển biến đột phá.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/11/30/thu-tuong-copy-1796044097705209529727-39-0-1289-2000-crop-17960442361811648789415.jpg",
+"source": "Tuổi Trẻ",
+"cat": "xh",
+"published": "2026-11-30T20:04:00+07:00",
+"found": "2026-11-30T21:45:53+07:00"
 },
 {
 "id": "c8238510fb84",
@@ -634,6 +722,17 @@
 "cat": "tc",
 "published": "2026-11-30T19:59:00+07:00",
 "found": "2026-11-30T21:00:12+07:00"
+},
+{
+"id": "83dbb891427c",
+"title": "Chủ tịch Hà Nội yêu cầu xây dựng phương án cải tạo 2 tòa nhà xảy ra vụ nổ khí gas làm 7 người chết",
+"link": "https://tuoitre.vn/chu-tich-ha-noi-yeu-cau-xay-dung-phuong-an-cai-tao-2-toa-nha-xay-ra-vu-no-khi-gas-lam-7-nguoi-chet-100261130185856074.htm",
+"summary": "Chủ tịch UBND TP Hà Nội Vũ Đại Thắng yêu cầu các đơn vị xây dựng phương án cải tạo hai tòa E3, E4 khu tập thể Vĩnh Hồ, trình HĐND TP trong tháng 12-2026, làm cơ sở xem xét áp dụng đối với các trường hợp tương tự.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/11/30/chu-tich-hanoi-1796047816323537544017-29-390-620-1336-crop-17960478600351308710671.jpg",
+"source": "Tuổi Trẻ",
+"cat": "xh",
+"published": "2026-11-30T19:58:00+07:00",
+"found": "2026-11-30T21:45:53+07:00"
 },
 {
 "id": "5ad9f5699fee",
@@ -16445,6 +16544,17 @@
 "found": "2026-11-29T09:09:09+07:00"
 },
 {
+"id": "0717e5050694",
+"title": "Quy hoạch gần 4.200ha đất công nghiệp ở Đồng Nai, dự kiến đón 120.000 lao động",
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbmZqWk93ZXMtb0VfWmdiTWowSnpRcXlMLTlUUUo1dU5HMzNtZk1CTGNGMTBrcy1Jb1d4ZHRwZVcxNzhUcjlqYXFvQl9pckV3T0NZTGlSb1BZSFB2STRkcXA1TGI0RF9pU3BRc0tNeE0xUGFRWEtsaDliNE5VMzBYWE5PQ1U0a3FnenNWSl96aXY4WE0tdlgxVkNKN2J3dFVqOHRyNE5iRjVPSmZuWWh3?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "bds",
+"published": "2026-11-29T08:56:00+07:00",
+"found": "2026-11-30T21:45:53+07:00"
+},
+{
 "id": "ba933348018c",
 "title": "Lạm phát cao, người Mỹ vẫn chi kỷ lục 13 tỉ USD mua sắm trực tuyến ngày Black Friday",
 "link": "https://tuoitre.vn/lam-phat-cao-nguoi-my-van-chi-ky-luc-13-ti-usd-mua-sam-truc-tuyen-ngay-black-friday-100261129084139515.htm",
@@ -27980,123 +28090,6 @@
 "published": "2026-11-28T04:50:00+07:00",
 "traffic": "200+",
 "found": "2026-11-28T05:22:00+07:00"
-},
-{
-"id": "23ebae84297e",
-"title": "bologna",
-"link": "https://www.legaseriea.it/serie-a/news/venezia-bologna-2026-2027-0-0-cronaca-risultato-gol",
-"summary": "Venezia-Bologna 0-0, Stankovic e Skorupski protagonisti (Lega Serie A)",
-"image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLAJkpOLXz7O2PkAm1Bs7mP3wK3_Vm1RmXZDQYAxV5jE_WtajKGct3Tf5lwvo",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-11-28T04:40:00+07:00",
-"traffic": "200+",
-"found": "2026-11-28T05:06:51+07:00"
-},
-{
-"id": "8adc47467a9d",
-"title": "27 trường hợp xây nhà ở, công trình trái phép tại xã Mỹ Hương - Cần Thơ sẽ bị xử lý nghiêm",
-"link": "https://www.msn.com/vi-vn/news/other/27-tr%C6%B0%E1%BB%9Dng-h%E1%BB%A3p-x%C3%A2y-nh%C3%A0-%E1%BB%9F-c%C3%B4ng-tr%C3%ACnh-tr%C3%A1i-ph%C3%A9p-t%E1%BA%A1i-x%C3%A3-m%E1%BB%B9-h%C6%B0%C6%A1ng-c%E1%BA%A7n-th%C6%A1-s%E1%BA%BD-b%E1%BB%8B-x%E1%BB%AD-l%C3%BD-nghi%C3%AAm/ar-AA2ipovw",
-"summary": "Nguồn: Tuổi Trẻ on MSN",
-"image": "",
-"source": "Google News",
-"cat": "xh",
-"published": "2026-11-28T04:33:00+07:00",
-"found": "2026-11-28T13:23:40+07:00"
-},
-{
-"id": "cc6faa55c37f",
-"title": "nottm forest vs chelsea",
-"link": "https://baonghean.vn/en/truc-tiep-nottingham-forest-vs-chelsea-nottingham-forest-noi-rong-cach-biet-3-1-10356765.html",
-"summary": "Nottingham Forest vs Chelsea Live: Nottingham Forest extend their lead to 3-1 (Báo Nghệ An)",
-"image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjAYsGclilwhUkPOAlU5a0ofOxCjAxRK6N32Q0lJJW_ThCkPKC_pAW_8BO6v0",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-11-28T04:30:00+07:00",
-"traffic": "100+",
-"found": "2026-11-28T04:51:42+07:00"
-},
-{
-"id": "14cf59bc7dc6",
-"title": "eo biển",
-"link": "https://cafef.vn/tin-vui-den-toan-the-gioi-tu-eo-bien-hormuz-188261126235933605.chn",
-"summary": "Tin vui đến toàn thế giới từ eo biển Hormuz (CafeF)",
-"image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRH-Rq2VXnqWx7cL2kDHrQOR0-Xgr5Sy-J33ErpGo7R3DFPrK7HCsJYbZeBxJo",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-11-28T04:20:00+07:00",
-"traffic": "1000+",
-"found": "2026-11-28T04:36:32+07:00"
-},
-{
-"id": "ee7ccbe936eb",
-"title": "sân bay",
-"link": "https://laodong.vn/xa-hoi/ca-mau-khoi-phuc-4-duong-bay-ket-noi-ha-noi-va-tphcm-tu-ngay-1812-1807571.ldo",
-"summary": "Cà Mau khôi phục 4 đường bay, kết nối Hà Nội và TPHCM từ ngày 18.12 (Laodong.vn)",
-"image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIQHfTcCQ33ZnvVdqFNy6UBDcP5s6YRFkrmKQ2e0-qnCSyoKJENA48pz0MZLk",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-11-28T04:20:00+07:00",
-"traffic": "2000+",
-"found": "2026-11-28T04:36:32+07:00"
-},
-{
-"id": "c97076a0034f",
-"title": "bính ngọ",
-"link": "https://trangtraiviet.danviet.vn/top-4-con-giap-tien-bac-rung-rinh-nhat-tu-gio-den-cuoi-nam-binh-ngo-2026-d1478336.html",
-"summary": "Top 4 con giáp tiền bạc rủng rỉnh nhất từ giờ đến cuối năm Bính Ngọ 2026 (Trang Trại Việt)",
-"image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzTAipZYKOLnLhjZT-dJlUEsJ8fWx5HzwwuoygfX32QxXK7IKLEWS9fx6BCNQ",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-11-28T04:20:00+07:00",
-"traffic": "200+",
-"found": "2026-11-28T05:06:51+07:00"
-},
-{
-"id": "b9967697265a",
-"title": "bắt giữ",
-"link": "https://tuoitre.vn/bat-giu-ban-giao-10-nguoi-trung-quoc-bi-truy-na-lan-tron-o-da-nang-100261127152700224.htm",
-"summary": "Bắt giữ, bàn giao 10 người Trung Quốc bị truy nã lẩn trốn ở Đà Nẵng (Báo Tuổi Trẻ)",
-"image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSP1MIFc1RSQ4hOsE9Q4kSNYHHra1hrbeMopgowTX5eH0c4clBxfN4kdm-805Y",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-11-28T04:10:00+07:00",
-"traffic": "200+",
-"found": "2026-11-28T04:36:32+07:00"
-},
-{
-"id": "d39676dba42a",
-"title": "Thời tiết hôm nay 28-11: Huế tới Đắk Lắk còn mưa lớn, Nam Bộ mưa diện rộng",
-"link": "https://tuoitre.vn/thoi-tiet-hom-nay-28-11-hue-toi-dak-lak-con-mua-lon-nam-bo-mua-dien-rong-100261127194734205.htm",
-"summary": "Hôm nay 28-11, thời tiết các tỉnh từ Huế tới Đắk Lắk duy trì mưa lớn, chú ý lũ, sạt lở nguy hiểm. Nam Bộ mưa diện rộng, trời bớt oi nóng.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/11/27/mua-dong-tphcm-17268090564051061240427-182-133-1274-1880-crop-17957835659381542350214.jpg",
-"source": "Tuổi Trẻ",
-"cat": "xh",
-"published": "2026-11-28T04:00:00+07:00",
-"found": "2026-11-28T05:22:00+07:00"
-},
-{
-"id": "e824c639426f",
-"title": "levante vs",
-"link": "https://bongdaplus.vn/la-liga/nhan-dinh-bong-da-levante-vs-racing-03h00-ngay-28-11-cho-mua-ban-thang-tai-ciudad-de-valencia-5300192611.html",
-"summary": "Nhận định bóng đá Levante vs Racing, 03h00 ngày 28/11: Chờ mưa bàn thắng tại Ciudad de Valencia (Tạp chí Bóng đá)",
-"image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQx1UkHFvg-jQu8kS2A9pR0ph5_9-px_mQoXHOd2au70sz4XqaCM0hVvpbvdc0",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-11-28T04:00:00+07:00",
-"traffic": "100+",
-"found": "2026-11-28T05:22:00+07:00"
-},
-{
-"id": "d509236083fc",
-"title": "8 năm gắn bó của 'James Bond' Robert Pattinson và ca sĩ Anh",
-"link": "https://vnexpress.net/8-nam-gan-bo-cua-james-bond-robert-pattinson-va-ca-si-anh-5149452.html",
-"summary": "Vợ sắp cưới của tài tử Robert Pattinson - ca sĩ Suki Waterhouse - từng sáng tác một ca khúc về nỗi nhớ người yêu khi phải sống xa nhau.",
-"image": "https://vcdn1-giaitri.vnecdn.net/2026/11/27/afp-collinvani260317-npckz-v1-6871-9840-1795766196.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=utfEKEhud5vt_yuzwJXwdQ",
-"source": "VnExpress",
-"cat": "mxh",
-"published": "2026-11-28T04:00:00+07:00",
-"found": "2026-11-28T10:53:00+07:00"
 }
 ]
 }
