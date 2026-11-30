@@ -1,6 +1,6 @@
 {
-"updated": "2026-11-30T13:28:31+07:00",
-"new": 21,
+"updated": "2026-11-30T13:43:40+07:00",
+"new": 13,
 "sources": [
 {
 "name": "VnExpress",
@@ -161,7 +161,7 @@
 "cat": "xh",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=(%22b%E1%BB%A9c+x%C3%BAc%22+OR+%22nh%E1%BB%A9c+nh%E1%BB%91i%22+OR+%22ph%E1%BA%ABn+n%E1%BB%99%22+OR+%22g%C3%A2y+x%C3%B4n+xao%22)+when:2d",
 "ok": true,
-"count": 22
+"count": 21
 },
 {
 "name": "Kenh14",
@@ -213,6 +213,116 @@
 "fix_kenh14_tz": true,
 "items": [
 {
+"id": "3c4e79bcc4fe",
+"title": "Sunshine Group bổ nhiệm Tiến sĩ công nghệ Đinh Chí Hiếu làm Tổng giám đốc",
+"link": "https://cafef.vn/sunshine-group-bo-nhiem-tien-si-cong-nghe-dinh-chi-hieu-lam-tong-giam-doc-188261130133952539.chn",
+"summary": "Công ty Cổ phần Tập đoàn Sunshine (Mã chứng khoán: KSF) vừa công bố Nghị quyết của HĐQT về việc bổ nhiệm Tiến sĩ Đinh Chí Hiếu giữ chức vụ Tổng Giám đốc Tập đoàn, đồng thời miễn nhiệm chức danh Tổng Giám đốc đối với bà Nguyễn Thị Phương Loan.",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/11/30/avatar1796020775056-1796020775698711271298.png",
+"source": "CafeF",
+"cat": "tc",
+"published": "2026-11-30T13:40:00+07:00",
+"found": "2026-11-30T13:43:40+07:00"
+},
+{
+"id": "f4c56d75979e",
+"title": "Giám đốc chiếm đoạt hơn 37 tỷ đồng của nhà đầu tư rồi bỏ trốn",
+"link": "https://vietnamnet.vn/chiem-doat-hon-37-ty-dong-giam-doc-bo-tron-khong-ro-tung-tich-2580269.html",
+"summary": "Tổ chức hội nghị kêu gọi khách hàng góp vốn đầu tư vào các dự án nhà hàng, karaoke, bất động sản, kinh doanh dịch vụ tài chính...Đào Minh Hùng chiếm đoạt hơn 37 tỷ đồng của các nhà đầu tư rồi bỏ trốn.",
+"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/11/30/giam-doc-chiem-doat-hon-37-ty-dong-cua-nha-dau-tu-roi-bo-tron-1848.jpg?width=0&s=AwhmC6Ceuw-Oz5ZMIDwxBQ",
+"source": "VietnamNet",
+"cat": "xh",
+"published": "2026-11-30T13:38:33+07:00",
+"found": "2026-11-30T13:43:40+07:00"
+},
+{
+"id": "8b827e6b1584",
+"title": "Vinhomes lập công ty kinh doanh bất động sản vốn gần 3.700 tỷ đồng",
+"link": "https://cafef.vn/vinhomes-lap-cong-ty-kinh-doanh-bat-dong-san-von-gan-3700-ty-dong-18826113013351025.chn",
+"summary": "Công ty cổ phần Vinhomes (HoSE: VHM) vừa công bố nghị quyết thông qua chủ trương góp vốn thành lập công ty con hoạt động trong lĩnh vực kinh doanh bất động sản.",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/11/30/avatar1796020497532-17960204994811054454315.jpg",
+"source": "CafeF",
+"cat": "bds",
+"published": "2026-11-30T13:37:00+07:00",
+"found": "2026-11-30T13:43:40+07:00"
+},
+{
+"id": "5aa819bde706",
+"title": "Ngân hàng Nhà nước bơm ròng hơn 120.000 tỷ đồng trong tuần 23/11 - 27/11",
+"link": "https://cafef.vn/ngan-hang-nha-nuoc-bom-rong-hon-120000-ty-dong-trong-tuan-23-11-27-11-188261130133614439.chn",
+"summary": "Lãi suất VND trên thị trường liên ngân hàng tăng ở các kỳ hạn ngắn trong tuần cuối tháng 11, trong khi Ngân hàng Nhà nước bơm ròng hơn 120.228 tỷ đồng qua kênh thị trường mở.",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/11/30/avatar1796020527281-17960205318271569207084.jpg",
+"source": "CafeF",
+"cat": "tc",
+"published": "2026-11-30T13:36:00+07:00",
+"found": "2026-11-30T13:43:40+07:00"
+},
+{
+"id": "3dc08592490e",
+"title": "Điện Biên thắp sáng đường biên, lan tỏa tình yêu Tổ quốc",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVGpiaDNkYkZzeXpVeXJFOExmQkdUSV81M2NsRzZ3cVo5d3hnV1JOcmktWURiZ05JcFBBZ1RYRkdtZUdlLXRpdFdnMk5pbUtJdUJIQUt4TGdDcUV0Nk9JdkRFc3g3bVk5ZDY4U0ZnUmhmSHd3LU5mbjRSVUJZOFU3V0NqUUlfNjJReHBOLTVnTFVIZw?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-11-30T13:35:00+07:00",
+"found": "2026-11-30T13:43:40+07:00"
+},
+{
+"id": "967af2213de5",
+"title": "Chung tay chăm sóc sức khỏe cộng đồng, lan tỏa nghĩa tình vì nhân dân",
+"link": "https://thanhnien.vn/chung-tay-cham-soc-suc-khoe-cong-dong-lan-toa-nghia-tinh-vi-nhan-dan-185261130125145.htm",
+"summary": "Ngày 28.11, Phòng An ninh chính trị nội bộ, Công an TP.HCM phối hợp Bệnh viện Đại học Y Dược TP.HCM, Ủy ban MTTQ Việt Nam xã Phú Giáo cùng Công an xã Phú Giáo tổ chức chương trình khám bệnh, cấp thuốc và tặng quà miễn phí cho người dân trên địa bàn.",
+"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/11/30/pa03-4-17960178106171187509488-332-224-1342-1841-crop-17960178339592098472510.jpg",
+"source": "Thanh Niên",
+"cat": "xh",
+"published": "2026-11-30T13:31:00+07:00",
+"found": "2026-11-30T13:43:40+07:00"
+},
+{
+"id": "70653181cd1a",
+"title": "Việt Nam nâng thành công hơn 250 tấn thép lên độ cao gần 200 m, dùng 4.000 bu lông liên kết các bộ phận: Lắp ráp công trình thuộc dạng hiếm trên thế giới, kỹ thuật được hội đồng chuyên môn Mỹ đánh giá cao",
+"link": "https://kenh14.vn/viet-nam-nang-thanh-cong-hon-250-tan-thep-len-do-cao-gan-200-m-dung-4000-bu-long-lien-ket-cac-bo-phan-lap-rap-cong-trinh-thuoc-dang-hiem-tren-the-gioi-ky-thuat-duoc-hoi-dong-chuyen-mon-my-danh-gia-cao-215261130120120135.chn",
+"summary": "Để hoàn thiện công trình này, các đơn vị tham gia mất gần 1 năm chuẩn bị, từ tìm kiếm nguyên vật liệu, chế tạo đến vận chuyển.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/11/30/avatar1796014857493-1796014857773665943881.png",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-11-30T13:31:00+07:00",
+"found": "2026-11-30T13:43:40+07:00"
+},
+{
+"id": "6a4ca7b4a02a",
+"title": "Tăng trợ cấp cho sĩ quan công an nghỉ hưu trước tuổi",
+"link": "https://vnexpress.net/tang-tro-cap-cho-si-quan-cong-an-nghi-huu-truoc-tuoi-5150469.html",
+"summary": "Sĩ quan, hạ sĩ quan công an nghỉ hưu trước tuổi do dôi dư, sắp xếp bộ máy hoặc không đủ tiêu chuẩn sức khỏe được trợ cấp 5 tháng lương cho mỗi năm nghỉ sớm, thay vì 3 tháng như trước.",
+"image": "https://vcdn1-vnexpress.vnecdn.net/2026/11/30/dong0125-jpg-1796012298-7940-1796012535.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=UxTyX1BGMHuQy5pCtYjckQ",
+"source": "VnExpress",
+"cat": "xh",
+"published": "2026-11-30T13:30:14+07:00",
+"found": "2026-11-30T13:43:40+07:00"
+},
+{
+"id": "62d52dc8bac4",
+"title": "Nhộn nhịp trên công trường Đảo Phượng Hoàng tại Aqua City",
+"link": "https://cafef.vn/nhon-nhip-tren-cong-truong-dao-phuong-hoang-tai-aqua-city-188261130133704915.chn",
+"summary": "Sau thời gian chờ điều chỉnh quy hoạch, những ngày này hàng nghìn công nhân, kỹ sư và nhiều nhà thầu ồ ạt đồng loạt thi công trên Đảo Phượng Hoàng thuộc dự án Aqua City.",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/11/30/photo1796011733368-17960117337271301667369-17960206278091282908714.jpg",
+"source": "CafeF",
+"cat": "bds",
+"published": "2026-11-30T13:30:00+07:00",
+"found": "2026-11-30T13:43:40+07:00"
+},
+{
+"id": "aa510905e143",
+"title": "Thi công Dự án Trạm biến áp 500kV Nam Định và đường dây đấu nối",
+"link": "https://vietnamnet.vn/thi-cong-du-an-tram-bien-ap-500kv-nam-dinh-va-duong-day-dau-noi-2580251.html",
+"summary": "Ngày 28/11/2026, Tổng công ty Truyền tải điện Quốc gia (EVNNPT), Ban Quản lý dự án các công trình điện miền Bắc (NPMB) phối hợp với chính quyền xã Hải Thịnh (tỉnh Ninh Bình) triển khai thi công Dự án Trạm biến áp 500kV Nam Định và đường dây đấu nối.",
+"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/11/30/anh-2-1696.jpg?width=0&s=TT40bH9sru4BKPX1a1w8pw",
+"source": "VietnamNet",
+"cat": "tc",
+"published": "2026-11-30T13:30:00+07:00",
+"found": "2026-11-30T13:43:40+07:00"
+},
+{
 "id": "1953c52f09d2",
 "title": "Nhà chung cư phải bố trí khu vực sạc xe điện thành khoang cháy riêng",
 "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZWU5dXNoZ1RNVzN5c0VJTURyYVhKSldkaEJzZ0FhYWt6TVZCT3lHMWpIRnVKVTlRbjJyVENnOUlEUFpVRHdmdmgyc3psUHRZT202Q1NYaFR3MmgxdEpPa3AwOTc4OTYwM0dkcGZ4MjhkTWs1NEJad1RrOTViUUdXcGI1ZDA4WlRIdC1Wa09aRmJFbzBwNXpPdk41d09LV1RqcjRZ?oc=5",
@@ -222,6 +332,28 @@
 "cat": "bds",
 "published": "2026-11-30T13:24:00+07:00",
 "found": "2026-11-30T13:28:31+07:00"
+},
+{
+"id": "090680fcf0b4",
+"title": "Chồng dùng xà beng đánh vợ ngất xỉu rồi dí điện vào nạn nhân",
+"link": "https://dantri.com.vn/phap-luat/chong-dung-xa-beng-danh-vo-ngat-xiu-roi-di-dien-vao-nan-nhan-20261130105644117.htm",
+"summary": "(Dân trí) - Bị vợ ly thân rồi từ chối hàn gắn tình cảm, Trần Mạnh Hà (ở Vĩnh Long) dùng xà beng đánh nạn nhân ngất xỉu rồi lấy dây điện dí vào người.",
+"image": "https://cdnphoto.dantri.com.vn/VVnljUlrVU64rOiGFra60jFWjEI=/2026/11/30/gn-edited-1796010667134.jpg",
+"source": "Dân Trí",
+"cat": "xh",
+"published": "2026-11-30T13:22:30+07:00",
+"found": "2026-11-30T13:43:40+07:00"
+},
+{
+"id": "7e4ecc98ff12",
+"title": "Người dân được bắn súng mô phỏng tại triển lãm quốc phòng quốc tế",
+"link": "https://vnexpress.net/nguoi-dan-duoc-ban-sung-mo-phong-tai-trien-lam-quoc-phong-quoc-te-5147912.html",
+"summary": "Người dân đến triển lãm quốc phòng tại sân bay Gia Lâm ngày 12-13/12 có thể trải nghiệm bắn súng mô phỏng, kỹ thuật đặc công, xem chó nghiệp vụ trình diễn.",
+"image": "https://vcdn1-vnexpress.vnecdn.net/2026/11/29/Screenshot20261129at212513-179-4199-7267-1795964694.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=1-gHEQZQoWn9AAjZS8sAIw",
+"source": "VnExpress",
+"cat": "xh",
+"published": "2026-11-30T13:20:33+07:00",
+"found": "2026-11-30T13:43:40+07:00"
 },
 {
 "id": "49204cb7c415",
@@ -277,6 +409,17 @@
 "cat": "bds",
 "published": "2026-11-30T13:07:52+07:00",
 "found": "2026-11-30T13:28:31+07:00"
+},
+{
+"id": "395e8bf912ba",
+"title": "Báo Thanh Niên tổ chức gặp gỡ, chia sẻ kinh nghiệm với những KOL ‘triệu view’",
+"link": "https://thanhnien.vn/bao-thanh-nien-to-chuc-gap-go-chia-se-kinh-nghiem-voi-nhung-kol-trieu-view-18526113013092705.htm",
+"summary": "Sau đêm tôn vinh, những nhà sáng tạo nội dung số tích cực trên mạng xã hội đã gặp nhau tại Báo Thanh Niên. Với trách nhiệm và khát khao được cống hiến của mình, những KOL đã cùng các chuyên gia, đơn vị chia sẻ kinh nghiệm, góp chung vào sự phát triển của Mạng lưới các nhà sáng…",
+"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/11/30/tnw-179601923864735504566341632224923550456634163222492a07391a281cc3b8412809383100bbabf-1796019610611886553721-0-160-1322-2275-crop-17960203067031806027955.jpg",
+"source": "Thanh Niên",
+"cat": "mxh",
+"published": "2026-11-30T13:07:00+07:00",
+"found": "2026-11-30T13:43:40+07:00"
 },
 {
 "id": "d2f02c96f34f",
@@ -751,7 +894,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-11-30T12:20:00+07:00",
-"traffic": "200+",
+"traffic": "500+",
 "found": "2026-11-30T12:37:59+07:00"
 },
 {
@@ -763,7 +906,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-11-30T12:20:00+07:00",
-"traffic": "100+",
+"traffic": "200+",
 "found": "2026-11-30T12:37:59+07:00"
 },
 {
@@ -27964,149 +28107,6 @@
 "cat": "tc",
 "published": "2026-11-27T15:37:07+07:00",
 "found": "2026-11-27T13:35:55+07:00"
-},
-{
-"id": "0bc0ba5a3aff",
-"title": "Phí vận chuyển chỉ 50.000 đồng nhưng khách chuyển khoản 50 triệu lúc 21h52, ngay sau đó tài xế SN 1989 làm việc với công an",
-"link": "https://kenh14.vn/phi-van-chuyen-chi-50000-dong-nhung-khach-chuyen-khoan-50-trieu-luc-21h52-ngay-sau-do-tai-xe-sn-1989-lam-viec-voi-cong-an-215261127153141549.chn",
-"summary": "Phát hiện khách hàng chuyển khoản nhầm 50 triệu đồng thay vì 50.000 đồng tiền dịch vụ vận chuyển, một tài xế đã chủ động trình báo Công an nhờ hỗ trợ xác minh để hoàn trả toàn bộ số tiền cho người chuyển nhầm.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/11/27/avatar1795768260618-1795768261013294384988.jpeg",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-11-27T15:36:00+07:00",
-"found": "2026-11-27T15:49:46+07:00"
-},
-{
-"id": "b037db273a8b",
-"title": "Người đàn ông để hai con trên cầu Cửa Hội, nghi nhảy sông tự tử",
-"link": "https://kenh14.vn/nguoi-dan-ong-de-hai-con-tren-cau-cua-hoi-nghi-nhay-song-tu-tu-215261127144655699.chn",
-"summary": "Một người đàn ông chở hai con lên cầu Cửa Hội (cầu nối Nghệ An với Hà Tĩnh) rồi nghi nhảy xuống sông. Lực lượng chức năng cùng các đội thiện nguyện đang nỗ lực tìm kiếm.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/11/27/avatar1795765561616-17957655620801515080854.webp",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-11-27T15:36:00+07:00",
-"found": "2026-11-27T15:49:46+07:00"
-},
-{
-"id": "897968ef457f",
-"title": "Bảo vệ môi trường khu dân cư",
-"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9LbU94bnFOVmlyQ055NFJHV1I3VEkwcnVHbi1qdjJLWEE0MVA1XzRYLVNWdVZ6S0diODVleUFiQXUybVBLRWRRU1pzVnlPV2JUTWFWMkU3bHlhUkN6ZEJnSFlxWEt0ZDFZbFlaaDV3?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "bds",
-"published": "2026-11-27T15:36:00+07:00",
-"found": "2026-11-27T15:49:46+07:00"
-},
-{
-"id": "ba2756e8a1eb",
-"title": "Thời đại AI agent, kỹ năng viết câu lệnh không còn đủ nữa, người trẻ cần chuẩn bị gì?",
-"link": "https://tuoitre.vn/thoi-dai-ai-agent-ky-nang-viet-cau-lenh-khong-con-du-nua-nguoi-tre-can-chuan-bi-gi-100261127114250447.htm",
-"summary": "Sự phát triển của AI và những thay đổi trong yêu cầu tuyển dụng đang đặt ra nhiều đòi hỏi mới với người trẻ, từ tư duy hệ thống, kỹ năng số đến khả năng làm việc đa nhiệm và quản lý đội nhóm.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/11/27/17957496268542155000047228196216805041984088642472a2ab7a09f2f98985264a5fcc7fe4614b-17957539268631147827481-67-0-1526-2334-crop-17957540039411011892234.jpg",
-"source": "Tuổi Trẻ",
-"cat": "mxh",
-"published": "2026-11-27T15:36:00+07:00",
-"found": "2026-11-27T16:05:14+07:00"
-},
-{
-"id": "6224d735a06a",
-"title": "Cổ phiếu dầu khí bùng nổ",
-"link": "https://vnexpress.net/co-phieu-dau-khi-bung-no-5149677.html",
-"summary": "BSR, PVS và PVD tăng trần, cùng nhiều cổ phiếu dầu khí ghi nhận lực cầu lớn, trở thành nhóm dẫn dắt giúp chứng khoán cải thiện hơn 24 điểm.",
-"image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/11/27/233a7339-1795766337-8138-1795767154.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=XgwntIzAQo_D-Q6d8joFbQ",
-"source": "VnExpress",
-"cat": "tc",
-"published": "2026-11-27T15:35:14+07:00",
-"found": "2026-11-27T16:05:14+07:00"
-},
-{
-"id": "554d0f0e8d94",
-"title": "Cổ phiếu dầu khí bất ngờ nóng, khối ngoại “xuống tiền” mạnh",
-"link": "https://vneconomy.vn/co-phieu-dau-khi-bat-ngo-nong-khoi-ngoai-xuong-tien-manh.htm",
-"summary": "Đà trượt giảm của phiên sáng được chặn lại chiều nay, thậm chí dòng tiền có dấu hiệu chủ động hơn. Độ rộng thậm chí xác nhận đà tăng giá cải thiện, mặt bằng giá cao hơn hẳn phiên sáng, trong đó cổ phiếu dầu khí nhiều mã kịch trần. Khối ngoại ghi nhận mua ròng gấp gần 10 lần…",
-"image": "https://premedia.vneconomy.vn/files/uploads/2026/11/27/3513b590660c42aaa2c2ba47450ebb81-139287.png?w=1200&h=630&mode=crop",
-"source": "VnEconomy",
-"cat": "tc",
-"published": "2026-11-27T15:33:40+07:00",
-"found": "2026-11-27T15:34:17+07:00"
-},
-{
-"id": "a41c0f59078b",
-"title": "Tình trạng bất ổn của Trịnh Sảng sau khi vào viện điều trị tâm lý",
-"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYTB0MGFBT2dlTmd6S045ektxQmctZzJmV2FVTkl0UTZkRm41YUFSN1NHa3NBNUVzVExGc3FWMmJIaW8wLVJtM3ZwTldzN2NIc1k3RU1qRlNCVFVVZnZRQXpHQ1hvdUViMG9YRU95azJ2VzV0TTloZG4xeVhRM19BaFF0cWl5MWwxei1BVklVQllDX193bkhhRkt3c3NFc3pCRDJucmQ0azZhazQ?oc=5",
-"summary": "Nguồn: aFamily",
-"image": "",
-"source": "Google News",
-"cat": "xh",
-"published": "2026-11-27T15:33:00+07:00",
-"found": "2026-11-28T12:56:28+07:00"
-},
-{
-"id": "cba119c1d8ba",
-"title": "Hy hữu: Chuyển khoản nhầm 450 triệu cho người có nợ xấu, 120 triệu đã bị trích nợ tự động, không thể kiện ngân hàng đòi lại tiền",
-"link": "https://kenh14.vn/hy-huu-chuyen-khoan-nham-450-trieu-cho-nguoi-co-no-xau-120-trieu-da-bi-trich-no-tu-dong-khong-the-kien-ngan-hang-doi-lai-tien-215261127153720323.chn",
-"summary": "Người chuyển khoản nhầm khởi kiện và từng được tòa sơ thẩm chấp nhận yêu cầu hoàn tiền, nhưng phán quyết đã bất ngờ thay đổi tại cấp phúc thẩm.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/11/27/avatar1795768610057-17957686106842035134832.jpg",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-11-27T15:30:00+07:00",
-"found": "2026-11-27T15:49:46+07:00"
-},
-{
-"id": "2afa9001db7d",
-"title": "Cách Qtopia Phước Hải, TP.HCM phát triển “căn nhà oxy tươi” trước biển, sau núi, gần rừng",
-"link": "https://cafef.vn/cach-qtopia-phuoc-hai-tphcm-phat-trien-can-nha-oxy-tuoi-truoc-bien-sau-nui-gan-rung-188261127144028296.chn",
-"summary": "Nằm trước biển Phước Hải - TP.HCM, phía sau là núi Minh Đạm và gần những cánh rừng xanh, \"Thành phố cuối tuần\" Qtopia Phước Hải sở hữu lợi thế kết nối với thiên nhiên hiếm có.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/11/27/photo1795745201335-1795745201526648962889-1795765230817948019928.jpg",
-"source": "CafeF",
-"cat": "bds",
-"published": "2026-11-27T15:30:00+07:00",
-"found": "2026-11-27T15:34:17+07:00"
-},
-{
-"id": "ec6539db5ec0",
-"title": "Áp lực 55.800 tỷ đồng trái phiếu đáo hạn tháng 12",
-"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSDNBdzBaNDNzUE9UeWxxRm1uZWZfV2xSS0tqczNwYzQxYnV3RXRzbzFnSmFKMWhNd3E4QmlHSUhtQmMwSWRHVDRNUmRSUUdrSzFXLWhfeFhWWHFSb0FWTGMtVWFNcGRuWTZvRzZXaG53WUZ0OEVGZ0xMS05mdnZ5WVRSbGU1UUxfZlE?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-11-27T15:29:00+07:00",
-"found": "2026-11-27T15:49:46+07:00"
-},
-{
-"id": "7a1697c1a814",
-"title": "Phát động sân chơi hát ca để học sinh nói lời yêu thương",
-"link": "https://tuoitre.vn/phat-dong-san-choi-hat-ca-de-hoc-sinh-noi-loi-yeu-thuong-100261127140300526.htm",
-"summary": "Ngày 27-11, Hội đồng Đội Trung ương phát động sân chơi 'Hát ca cùng LOF Matcha' năm học 2026-2027.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/11/27/hoi-dong-doi-trung-uong-17957619306081404947223-0-0-1600-2560-crop-1795762462989157168058.jpg",
-"source": "Tuổi Trẻ",
-"cat": "mxh",
-"published": "2026-11-27T15:29:00+07:00",
-"found": "2026-11-27T15:49:46+07:00"
-},
-{
-"id": "d3455cdfc445",
-"title": "Hơn 1.700 hồ sơ đất đai quá hạn, Chủ tịch UBND tỉnh Quảng Ngãi chỉ đạo xử lý dứt điểm",
-"link": "https://tuoitre.vn/hon-1700-ho-so-dat-dai-qua-han-chu-tich-ubnd-tinh-quang-ngai-chi-dao-xu-ly-dut-diem-100261127142457265.htm",
-"summary": "1.736/5.561 hồ sơ đất đai các xã đang xử lý đã quá hạn, trong đó xã Đông Sơn có tỉ lệ trễ hẹn hơn 86%. Chủ tịch UBND tỉnh Quảng Ngãi yêu cầu rà soát từng hồ sơ, xử lý.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/11/27/quang-ngai-thu-tuc-hanh-chinh-dat-dai-7-17957640142531711227589-0-0-1326-2121-crop-1795764131200483246079.jpg",
-"source": "Tuổi Trẻ",
-"cat": "xh",
-"published": "2026-11-27T15:26:00+07:00",
-"found": "2026-11-27T17:23:44+07:00"
-},
-{
-"id": "5bf1298c6f1d",
-"title": "TP HCM đông đúc, Hà Nội trầm lắng ngày Black Friday",
-"link": "https://vnexpress.net/tp-hcm-dong-duc-ha-noi-tram-lang-ngay-black-friday-5149598.html",
-"summary": "Trong khi các trung tâm thương mại tại TP HCM đông đúc khách mua sắm dịp Black Friday, nhiều gian hàng ở Hà Nội khá vắng vẻ dù tung ra mức giảm giá đến 70%.",
-"image": "https://vcdn1-vnexpress.vnecdn.net/2026/11/27/IMG-1859-1795756726.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=s0lTmMCymLlf7_P9-tRPGw",
-"source": "VnExpress",
-"cat": "tc",
-"published": "2026-11-27T15:20:42+07:00",
-"found": "2026-11-27T16:05:14+07:00"
 }
 ]
 }
