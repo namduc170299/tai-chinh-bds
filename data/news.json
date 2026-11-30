@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-01T04:44:48+07:00",
-"new": 2,
+"updated": "2026-12-01T05:00:02+07:00",
+"new": 3,
 "sources": [
 {
 "name": "VnExpress",
@@ -161,7 +161,7 @@
 "cat": "xh",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=(%22b%E1%BB%A9c+x%C3%BAc%22+OR+%22nh%E1%BB%A9c+nh%E1%BB%91i%22+OR+%22ph%E1%BA%ABn+n%E1%BB%99%22+OR+%22g%C3%A2y+x%C3%B4n+xao%22)+when:2d",
 "ok": true,
-"count": 26
+"count": 34
 },
 {
 "name": "Kenh14",
@@ -213,6 +213,17 @@
 "fix_kenh14_tz": true,
 "items": [
 {
+"id": "2dab09a1b543",
+"title": "Hôm nay, Shark Thủy hầu tòa, hơn 10.000 người bị hại được triệu tập",
+"link": "https://vietnamnet.vn/hom-nay-shark-thuy-hau-toa-hon-10-000-nguoi-bi-hai-duoc-trieu-tap-2580447.html",
+"summary": "Hôm nay (1/12), TAND TP Hà Nội đưa ông Nguyễn Ngọc Thủy (Shark Thủy, Chủ tịch Tập đoàn Egroup) và 28 bị cáo khác ra xét xử theo trình tự sơ thẩm về tội Lừa đảo chiếm đoạt tài sản và Nhận hối lộ.",
+"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/11/30/hom-nay-shark-thuy-hau-toa-hon-10-3863.jpg?width=0&s=lgg2CucKFmZvaVlElNkzAA",
+"source": "VietnamNet",
+"cat": "xh",
+"published": "2026-12-01T05:00:00+07:00",
+"found": "2026-12-01T05:00:02+07:00"
+},
+{
 "id": "2d5ec2c14c4a",
 "title": "Người nước ngoài tái phạm quá hạn tạm trú tại Việt Nam có thể bị phạt tù?",
 "link": "https://thanhnien.vn/nguoi-nuoc-ngoai-tai-pham-qua-han-tam-tru-tai-viet-nam-co-the-bi-phat-tu-185261130153858201.htm",
@@ -222,6 +233,18 @@
 "cat": "xh",
 "published": "2026-12-01T04:33:00+07:00",
 "found": "2026-12-01T04:44:48+07:00"
+},
+{
+"id": "c4e9536b7ed3",
+"title": "benfica đấu với famalicão",
+"link": "https://baonghean.vn/truc-tiep-benfica-vs-famalicao-hiep-2-bat-dau-benfica-dan-1-0-10356975.html",
+"summary": "Trực tiếp Benfica vs Famalicao: Hiệp 2 bắt đầu, Benfica dẫn 1-0 (Báo Nghệ An)",
+"image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOkNvJM7-Z5S3R1FWXOzV7_HbbGvKraqWLw6DM3P52MykEF5ISX4-dXuDvbwA",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-01T04:30:00+07:00",
+"traffic": "200+",
+"found": "2026-12-01T05:00:02+07:00"
 },
 {
 "id": "6283a7677bee",
@@ -256,6 +279,17 @@
 "cat": "xh",
 "published": "2026-12-01T04:06:00+07:00",
 "found": "2026-12-01T04:14:06+07:00"
+},
+{
+"id": "406e4d730f9c",
+"title": "Hồ Kẻ Gỗ sau gần hai năm 'thay áo mới'",
+"link": "https://vnexpress.net/ho-ke-go-sau-gan-hai-nam-thay-ao-moi-5150685.html",
+"summary": "Sau gần hai năm thi công, dự án nâng cấp hồ Kẻ Gỗ với tổng vốn 350 tỷ đồng sắp hoàn thành, điểm nhấn là tràn xả lũ mới được xây dựng trên nền tràn sự cố cũ.",
+"image": "https://vcdn1-vnexpress.vnecdn.net/2026/11/30/ho-ke-go-jpg-1796052786.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=gm5Y5ZJFdcqdS-P1r55bjA",
+"source": "VnExpress",
+"cat": "xh",
+"published": "2026-12-01T04:00:00+07:00",
+"found": "2026-12-01T05:00:02+07:00"
 },
 {
 "id": "89eef88c2c5c",
@@ -28053,39 +28087,6 @@
 "cat": "xh",
 "published": "2026-11-28T07:37:00+07:00",
 "found": "2026-11-28T07:58:22+07:00"
-},
-{
-"id": "ab7a753ed725",
-"title": "'Cơ ngơi' kinh doanh của thầy dạy làm giàu Master Anh Đức vừa bị bắt, giàu cỡ nào?",
-"link": "https://tuoitre.vn/co-ngoi-kinh-doanh-cua-thay-day-lam-giau-master-anh-duc-vua-bi-bat-giau-co-nao-100261127225704488.htm",
-"summary": "Trước khi bị bắt về hành vi trốn thuế, Nguyễn Anh Đức (thường được biết đến với tên gọi Master Anh Đức) đã tham gia sáng lập ít nhất 4 doanh nghiệp trong lĩnh vực bất động sản và đào tạo, với tổng vốn điều lệ đăng ký qua các lần công bố đạt 22 tỉ đồng.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/11/27/anh-duc-17957946402511877550920-0-0-1125-1800-crop-1795794674668188546281.jpeg",
-"source": "Tuổi Trẻ",
-"cat": "xh",
-"published": "2026-11-28T07:36:00+07:00",
-"found": "2026-11-28T07:58:22+07:00"
-},
-{
-"id": "3ba73b9315c9",
-"title": "Kiếm 750 triệu đồng/năm, người vợ 37 tuổi vẫn canh cánh khoản nợ 350 triệu, xin lời khuyên với 2 cây vàng",
-"link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNc1ZUbE5OY3Q1ZmNQYnljR0ZCcXFTUjZwYTJEdnVYUHhQZThIYjZoOHRjMFMwQklSdFJtQnBjelM5ZDJYV21YWUdwMm90WHhVVHhxVTlIdTMyNXdKOWpIXzVEVWZmbzJLNV96cEpyWDR3QU9LVV9Na2tDUjR4MFFlZERKb2ZTWnNIQmszWXlRcFB5X2lnSXhaZzA2UW1JdzJBUUZXYXoyY2VTNlRsSFNjRFI0NmFPcFMyeXFuaTcwdklKX1Z4eDRWdmZ5Yk9GSHE4d1E?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-11-28T07:36:00+07:00",
-"found": "2026-11-28T12:12:05+07:00"
-},
-{
-"id": "337b97027508",
-"title": "Đẩy nhanh bồi thường, tái định cư dự án đường sắt tốc độ cao Bắc - Nam",
-"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMFJ2N0VzNTZpVDRtUW9UNW42eVdlejBfVXNCVXVzVjRTSTJveGFvd0pweXNVSHdFNkYtTXNvME9aSUVPV3ZQemtyWXJZajRSRDZpRG41TmRoYU16UW5mbDE1MS1YY0RSN0xqS25NUHZJUG9ENjd6NlJTZHdzUDMtN1JRTllRTWMtbVlIc01aWDU2NGs4Wl9mZnp6b2pSUXRXdWc?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "bds",
-"published": "2026-11-28T07:35:00+07:00",
-"found": "2026-11-28T08:25:49+07:00"
 }
 ]
 }
