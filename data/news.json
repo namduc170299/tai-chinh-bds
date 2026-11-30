@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-01T05:12:07+07:00",
-"new": 6,
+"updated": "2026-12-01T05:27:19+07:00",
+"new": 7,
 "sources": [
 {
 "name": "VnExpress",
@@ -161,7 +161,7 @@
 "cat": "xh",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=(%22b%E1%BB%A9c+x%C3%BAc%22+OR+%22nh%E1%BB%A9c+nh%E1%BB%91i%22+OR+%22ph%E1%BA%ABn+n%E1%BB%99%22+OR+%22g%C3%A2y+x%C3%B4n+xao%22)+when:2d",
 "ok": true,
-"count": 34
+"count": 25
 },
 {
 "name": "Kenh14",
@@ -212,6 +212,40 @@
 },
 "fix_kenh14_tz": true,
 "items": [
+{
+"id": "b20df71edac3",
+"title": "Dự báo thời tiết 1/12/2026: Không khí lạnh suy yếu, miền Bắc mưa rải rác",
+"link": "https://vietnamnet.vn/du-bao-thoi-tiet-1-12-2026-khong-khi-lanh-suy-yeu-mien-bac-mua-2572274.html",
+"summary": "Không khí lạnh suy yếu và dịch chuyển dần ra phía đông, miền Bắc nhiều mây, có mưa tại đồng bằng và ven biển Đông Bắc Bộ. Trung Bộ chỉ còn mưa to cục bộ. VietNamNet cập nhật những diễn biến mới nhất về thời tiết trên cả nước.",
+"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/11/30/2026-khong-khi-lanh-suy-yeu-mien-bac-mua-rai-rac-3921.jpg?width=0&s=R8wKdKOM81Q4RXqo3OSb7Q",
+"source": "VietnamNet",
+"cat": "xh",
+"published": "2026-12-01T05:15:00+07:00",
+"found": "2026-12-01T05:27:19+07:00"
+},
+{
+"id": "3b6b5f45fc13",
+"title": "ninh dương lan ngọc",
+"link": "https://www.techz.vn/187-1126-5-ninh-duong-lan-ngoc-bao-tin-vui-ylt719059.html",
+"summary": "Ninh Dương Lan Ngọc báo tin vui (Techz.vn)",
+"image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQE7VB_5bNMoVCTb3Idu5eRoERbRfctnjCFZO7NUdnG_8PgSqq8uQReoqprOQ",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-01T05:10:00+07:00",
+"traffic": "100+",
+"found": "2026-12-01T05:27:19+07:00"
+},
+{
+"id": "0c03f2309d7b",
+"title": "VinFast mua nhà máy sản xuất xe ôtô tại Mexico",
+"link": "https://vnexpress.net/vinfast-mua-nha-may-san-xuat-xe-oto-tai-mexico-5150752.html",
+"summary": "VinFast đã mua lại toàn bộ cổ phần của công ty Cooperation Manufacturing Plant Aguascalientes, S.A.P.I. de C.V. (COMPAS) - đơn vị sở hữu nhà máy sản xuất ôtô Mercedes-Benz và Nissan ở Aguascalientes, Mexico.",
+"image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/11/30/937645197-n-1796052703-8740-1796052769.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=1x4vSOY_Gnt4glp4hvNP4A",
+"source": "VnExpress",
+"cat": "tc",
+"published": "2026-12-01T05:06:51+07:00",
+"found": "2026-12-01T05:27:19+07:00"
+},
 {
 "id": "156f5b60a090",
 "title": "Người lính từng bắn rơi 13 máy bay Mỹ kể 3 lần bị loại khỏi danh sách nhập ngũ",
@@ -277,7 +311,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-01T04:50:00+07:00",
-"traffic": "500+",
+"traffic": "2000+",
 "found": "2026-12-01T05:12:07+07:00"
 },
 {
@@ -323,7 +357,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-01T04:20:00+07:00",
-"traffic": "500+",
+"traffic": "1000+",
 "found": "2026-12-01T04:44:48+07:00"
 },
 {
@@ -415,7 +449,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-01T03:00:00+07:00",
-"traffic": "100+",
+"traffic": "200+",
 "found": "2026-12-01T03:39:21+07:00"
 },
 {
@@ -725,6 +759,17 @@
 "published": "2026-11-30T23:40:00+07:00",
 "traffic": "2000+",
 "found": "2026-12-01T00:00:52+07:00"
+},
+{
+"id": "f5a1447f8c36",
+"title": "[Video] Chuẩn hóa dữ liệu, làm sạch mã số thuế trong quý II/2028",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWTVuT2dRQWc2SHdIMlRlcnF5a3JxdjZOUWVjVjN0M3VZSlROOWJINmJubWx3bWNoYTZjalRYNjVkYzRnNktVVXJsUERZT1VhR2dXdG9vWmd5bEQzZGtDUGtoTV96UV9jM0ZxWEp5WktsTFJ0d05CNWNxVXBtc19QWTI4QlhndXhGcXYwSnF2c05kd3kyRU5mRTdn?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-11-30T23:30:00+07:00",
+"found": "2026-12-01T05:27:19+07:00"
 },
 {
 "id": "18a725f934ee",
@@ -1112,6 +1157,17 @@
 "cat": "tc",
 "published": "2026-11-30T21:49:00+07:00",
 "found": "2026-11-30T22:12:58+07:00"
+},
+{
+"id": "66c64559f027",
+"title": "Kế hoạch năm 2027: Kiên định mục tiêu tăng trưởng kinh tế 10% trở lên",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa2ZPcFNTLURKeEd1T25NR3pScXA3UHlyOG8tR2k2MGdwZ0M2UlVtanI1MHA1YW1WcjdNUmJDTXBfZVQ2bGk1d3IzTVNkN292dXpuSkpiX3I0NGYtWUl4SXNocGJyUVNReWF5clBFRmlqWHdHeUJwbnUteHZ6OGRpNThxX25NRkc2a0FyNTFTVVAxc3dhcnloM2kwS1lsa25yN2c?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-11-30T21:48:00+07:00",
+"found": "2026-12-01T05:27:19+07:00"
 },
 {
 "id": "7d152cd82eec",
@@ -2181,6 +2237,17 @@
 "found": "2026-11-30T19:37:31+07:00"
 },
 {
+"id": "d2ab668101d1",
+"title": "Kế hoạch năm 2027: Chọn đúng việc trọng tâm, đột phá, kiên định mục tiêu tăng trưởng 10% trở lên",
+"link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSG5ta0pjRnkzV0t5QVRtXzZFY0hUbU5XVFBXdkV0WFpLdWpoZHY1U2hKd0g1bVlpalp4bzBUeFA3UFFrZUhsejdzUG10YUxkaXVYWTNhR3ZMZkpsN21KZ2FNLTJCd0ZhaTdrS0pRQlFFdm1Gbk5KVjR2RkRldDhxZV9XejFnUkpZa2xjallLUnBqaWJSYXUybF9QRVJTMnZKdmRxQzhDaUNSRzRKemZhYXo1NnZRUXVEci1xMlJnZG5FbmM?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-11-30T19:11:00+07:00",
+"found": "2026-12-01T05:27:19+07:00"
+},
+{
 "id": "ba408c6031c8",
 "title": "Hành khách giao nộp đồng hồ Rolex gần 600 triệu đồng khi máy bay hạ cánh",
 "link": "https://vnexpress.net/hanh-khach-giao-nop-dong-ho-rolex-gan-600-trieu-dong-khi-may-bay-ha-canh-5150707.html",
@@ -2542,6 +2609,17 @@
 "cat": "tc",
 "published": "2026-11-30T18:41:00+07:00",
 "found": "2026-11-30T18:50:42+07:00"
+},
+{
+"id": "b03080773ee4",
+"title": "Xây dựng và Thiết bị CC1 (CC1) thoái vốn công ty con",
+"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObENCbXhHQUVaS1V4Q0Z4VGF4cjlLWVRQY2FCbW1uWlhzM3l5MGZ2RW1CQ3FLc3JneVloYkFySUJCdnFtSHh6dzh5dGl1czl0VzJtbFgyeFFQWXNfNVFsVDkzUmY3VVFpS0tNbHE3VnNQTmFsTnF2RklqTWRBU29sYnktYkU5UDBwbjh3?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-11-30T18:41:00+07:00",
+"found": "2026-12-01T05:27:19+07:00"
 },
 {
 "id": "2e93caa97e86",
@@ -10782,18 +10860,6 @@
 "cat": "xh",
 "published": "2026-11-30T06:41:38+07:00",
 "found": "2026-11-30T05:15:45+07:00"
-},
-{
-"id": "488b2bde41ae",
-"title": "ninh dương lan ngọc",
-"link": "https://www.saostar.vn/giai-tri/ninh-duong-lan-ngoc-cong-bo-tin-vui-o-tuoi-36-202611292242408352.html",
-"summary": "Ninh Dương Lan Ngọc công bố tin vui ở tuổi 36 (Tạp chí Saostar)",
-"image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRw3Ebal3uPLO64yRuVXsIe45Y-2n0auIbxs95BmqPa_J_MRTmpZgV7jzKL8FQ",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-11-30T06:40:00+07:00",
-"traffic": "500+",
-"found": "2026-11-30T07:03:25+07:00"
 },
 {
 "id": "81f5a72791a2",
@@ -28019,74 +28085,6 @@
 "cat": "tc",
 "published": "2026-11-28T07:52:00+07:00",
 "found": "2026-11-28T08:25:49+07:00"
-},
-{
-"id": "f587effe78d6",
-"title": "Khơi thông những dự án đình trệ, tạo cú hích cho kinh tế – du lịch Đà Nẵng",
-"link": "https://baomoi.com/khoi-thong-nhung-du-an-dinh-tre-tao-cu-hich-cho-kinh-te-du-lich-da-nang-c56622913.epi",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "bds",
-"published": "2026-11-28T07:51:00+07:00",
-"found": "2026-11-29T10:15:38+07:00"
-},
-{
-"id": "c82eb25f1820",
-"title": "lịch cúp điện cần thơ",
-"link": "https://bnews.vn/lich-cat-dien-can-tho-ngay-mai-27-11-cap-nhat-moi-nhat/445670.html",
-"summary": "Lịch cắt điện Cần Thơ ngày mai 27/11 cập nhật mới nhất (Bnews.vn)",
-"image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ-TSxf2Ng5kkxJkPFOzjA0CAiPoMsrep9UsTBf8evJmpHC4AM0mqJLGqKZ85Q",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-11-28T07:50:00+07:00",
-"traffic": "200+",
-"found": "2026-11-28T08:25:49+07:00"
-},
-{
-"id": "8ef41a303332",
-"title": "Từng gây xôn xao với Trường Giang, Khánh My hiện sở hữu khối tài sản “khủng“ ra sao?",
-"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSTcxMFFLUEpjZGFmTXF3cVVRNWt0X1Y1anFQTElRT0tVSkJ2eHY2RVNDVnJFNWtidkhsUTJ6dHB0bG1SSmhRTU1tYWw3TFZfSWhLRi1DWmxtUkZ2N2h6LTJwMnp2cjYxalNaSHR0NHpxWV9PelBZXzdjU1VlV0EtVzU3N2pMdS1lLTJGcE5CSG9oVnRNbHlwbG5CM3paZ0JHQzJOZ01YQmdndw?oc=5",
-"summary": "Nguồn: tin.skydoor.net",
-"image": "",
-"source": "Google News",
-"cat": "xh",
-"published": "2026-11-28T07:49:46+07:00",
-"found": "2026-11-28T12:12:05+07:00"
-},
-{
-"id": "bf9124798acd",
-"title": "Đất vườn hết hạn sử dụng, trường hợp nào được tiếp tục sử dụng mà không phải gia hạn?",
-"link": "https://cafef.vn/dat-vuon-het-han-su-dung-truong-hop-nao-duoc-tiep-tuc-su-dung-ma-khong-phai-gia-han-188261128064955263.chn",
-"summary": "Đất vườn ghi trên sổ đỏ đã hết thời hạn sử dụng, người dân có phải làm thủ tục gia hạn hay chỉ cần xác nhận tiếp tục sử dụng đất?",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/11/27/avatar1795823372187-1795823372501872362674.png",
-"source": "CafeF",
-"cat": "bds",
-"published": "2026-11-28T07:49:00+07:00",
-"found": "2026-11-28T07:58:22+07:00"
-},
-{
-"id": "1b59ad4c02ba",
-"title": "Người dân hào hứng xem triển lãm Quy hoạch TPHCM tầm nhìn 100 năm",
-"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNc2FTandPMktCNnhDT3VOY1V4MENTbTMxQ1NHX0tacHduUEwyeVQydDdYNllzRHpMdHZadi1tOHNlWjI0VEppQ3lMME1wNFctSk9XdjBTbndXWlFXQUNsUks1YlJZNDRsd2txRXlxNzFiX3p1TnVkOE1EQzRKSTlRQVR1UWM2Y0lBR3owdXI1SVByelE4VU1ScU5NRzNmNjg?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "bds",
-"published": "2026-11-28T07:46:00+07:00",
-"found": "2026-11-28T14:42:54+07:00"
-},
-{
-"id": "c3ed3aec0be3",
-"title": "inter miami",
-"link": "https://www.goal.com/en-in/originals/playing-the-long-ball-exploiting-the-spaces-and-a-bit-of-luck-how-columbus-crew-battered-inter-miami/blt631e393de9d56095",
-"summary": "Talking Tactics: Long balls, intricate passing and exploiting space - how Laurent Courtois' Columbus Crew dismantled Lionel Messi's Inter Miami (Goal.com)",
-"image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1Wkem1xbPniRbZWgB4xamh9VquqryMuAMDltcg0ftOeVIVepq8sqZ8ujBVZA",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-11-28T07:40:00+07:00",
-"traffic": "2000+",
-"found": "2026-11-28T07:58:22+07:00"
 }
 ]
 }
