@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-01T15:58:29+07:00",
-"new": 105,
+"updated": "2026-12-01T16:13:39+07:00",
+"new": 10,
 "sources": [
 {
 "name": "VnExpress",
@@ -161,7 +161,7 @@
 "cat": "xh",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=(%22b%E1%BB%A9c+x%C3%BAc%22+OR+%22nh%E1%BB%A9c+nh%E1%BB%91i%22+OR+%22ph%E1%BA%ABn+n%E1%BB%99%22+OR+%22g%C3%A2y+x%C3%B4n+xao%22)+when:2d",
 "ok": true,
-"count": 30
+"count": 31
 },
 {
 "name": "Kenh14",
@@ -213,6 +213,28 @@
 "fix_kenh14_tz": true,
 "items": [
 {
+"id": "f9aaf99c9f43",
+"title": "TP.HCM thu hồi hai khu đất 'khủng'",
+"link": "https://thanhnien.vn/tphcm-thu-hoi-hai-khu-dat-khung-185261201154507538.htm",
+"summary": "UBND TP.HCM vừa quyết định thu hồi hai khu đất rộng hàng chục ngàn mét vuông cho các công ty thuê nay đã hết hạn.",
+"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/1/img-1849-1796114560686456294843-0-0-1250-2000-crop-1796114567955206623917.jpeg",
+"source": "Thanh Niên",
+"cat": "tc",
+"published": "2026-12-01T16:08:00+07:00",
+"found": "2026-12-01T16:13:39+07:00"
+},
+{
+"id": "8ac21900dd1a",
+"title": "Gỡ vướng cho thuê ngắn ngày tại chung cư",
+"link": "https://cafef.vn/go-vuong-cho-thue-ngan-ngay-tai-chung-cu-188261201160304126.chn",
+"summary": "Việc căn hộ chung cư được phép cho thuê ngắn ngày bảo đảm quyền sử dụng đối với tài sản hợp pháp của người dân, đáp ứng nhu cầu đa dạng của thị trường cho thuê lưu trú.",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/1/avatar1796115735709-17961157367271265035470-0-121-762-1340-crop-17961157514711309155518.jpg",
+"source": "CafeF",
+"cat": "bds",
+"published": "2026-12-01T16:02:00+07:00",
+"found": "2026-12-01T16:13:39+07:00"
+},
+{
 "id": "2d59b8f45808",
 "title": "Bị mạo danh thông tin thành lập DN, hộ kinh doanh: Liên hệ cơ quan nào?",
 "link": "https://vietnamnet.vn/bi-mao-danh-thong-tin-thanh-lap-dn-ho-kinh-doanh-lien-he-co-quan-nao-2580752.html",
@@ -222,6 +244,17 @@
 "cat": "tc",
 "published": "2026-12-01T15:57:48+07:00",
 "found": "2026-12-01T15:58:29+07:00"
+},
+{
+"id": "c084ba31620f",
+"title": "Người Indonesia phẫn nộ vì vụ nữ sinh tử vong do bạo lực học đường",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUTZnQjB5Sm1xU0lCbzJBSEgzWHhPbVpvOHBxSGhBMDlfSE96N0g3NjdYWFlVOFRDa0VraXZxR0hpT1NMN1ppcDdhTnhMT0loWmpNWnYzOXJhNWhZSkp5OTNkMWlNcFFvbF9tYW80MXA0RFVTajA2NS1QTUgzMllPb3dVczk1bEsydTAzV3hzTQ?oc=5",
+"summary": "Nguồn: TAMDA MEDIA",
+"image": "",
+"source": "Google News",
+"cat": "xh",
+"published": "2026-12-01T15:57:27+07:00",
+"found": "2026-12-01T16:13:39+07:00"
 },
 {
 "id": "fa85844e5db9",
@@ -244,6 +277,17 @@
 "cat": "xh",
 "published": "2026-12-01T15:54:42+07:00",
 "found": "2026-12-01T15:58:29+07:00"
+},
+{
+"id": "95bef19b71ce",
+"title": "Đi lấy củi, 3 học sinh ở Ninh Bình phát hiện vật thể gần 20kg trong hang, 32 năm sau mới rõ tung tích",
+"link": "https://kenh14.vn/di-lay-cui-3-hoc-sinh-o-ninh-binh-phat-hien-vat-the-gan-20kg-trong-hang-32-nam-sau-moi-ro-tung-tich-215261201155517606.chn",
+"summary": "Trong lúc đi lấy củi, 3 học sinh ở Ninh Bình tình cờ phát hiện một vật thể mà 32 năm sau mới biết rõ giá trị.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/1/avatar1796115220385-17961152226151431826863-0-6-419-676-crop-17961152838832009208330.jpg",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-01T15:53:00+07:00",
+"found": "2026-12-01T16:13:39+07:00"
 },
 {
 "id": "d51a35eedd61",
@@ -412,6 +456,17 @@
 "found": "2026-12-01T15:58:29+07:00"
 },
 {
+"id": "f8f2a6a8120a",
+"title": "Khơi thông dòng tiền kinh doanh với giải pháp bảo lãnh doanh nghiệp linh hoạt",
+"link": "https://vneconomy.vn/khoi-thong-dong-tien-kinh-doanh-voi-giai-phap-bao-lanh-doanh-nghiep-linh-hoat.htm",
+"summary": "Chủ đầu tư và đối tác ngày càng yêu cầu thư bảo lãnh ngân hàng cho mọi giai đoạn hợp đồng. Với doanh nghiệp nhỏ, tỷ lệ ký quỹ cao khiến một khoản tiền mặt lớn bị phong tỏa suốt nhiều tháng.",
+"image": "https://premedia.vneconomy.vn/files/uploads/2026/11/25/bae3edd99b9d481686714eed295a77c9-138574.jpg?w=1200&h=630&mode=crop",
+"source": "VnEconomy",
+"cat": "tc",
+"published": "2026-12-01T15:30:00+07:00",
+"found": "2026-12-01T16:13:39+07:00"
+},
+{
 "id": "d7c69d18869a",
 "title": "NƠXH Thanh Hà - nơi sẽ đón cư dân các dự án sai phạm của Mường Thanh mở bán, giá bao nhiêu?",
 "link": "https://cafef.vn/noxh-thanh-ha-noi-se-don-cu-dan-cac-du-an-sai-pham-cua-muong-thanh-mo-ban-gia-bao-nhieu-188261201143427996.chn",
@@ -445,6 +500,17 @@
 "found": "2026-12-01T15:58:29+07:00"
 },
 {
+"id": "5932ad9d8177",
+"title": "Hai người Trung Quốc bị tạm giữ vì đánh người ở Bãi Cháy",
+"link": "https://vnexpress.net/hai-nguoi-trung-quoc-bi-tam-giu-vi-danh-nguoi-o-bai-chay-5151043.html",
+"summary": "Sau mâu thuẫn với tài xế taxi, nhóm người Trung Quốc xảy ra xô xát tại quán cà phê ở Bãi Cháy, dùng điếu cày, chổi tre đánh cả những người đến can ngăn.",
+"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/01/1796111408742f6bad78a01db4d2c5-4086-1520-1796114602.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=1jnjN-o_TR1sWAY2qBH32Q",
+"source": "VnExpress",
+"cat": "xh",
+"published": "2026-12-01T15:27:30+07:00",
+"found": "2026-12-01T16:13:39+07:00"
+},
+{
 "id": "59b4f78b0146",
 "title": "Giá vàng bật tăng chiều 1.12",
 "link": "https://thanhnien.vn/gia-vang-bat-tang-chieu-112-185261201151356349.htm",
@@ -476,6 +542,17 @@
 "cat": "xh",
 "published": "2026-12-01T15:26:00+07:00",
 "found": "2026-12-01T15:58:29+07:00"
+},
+{
+"id": "a81666c4b4b2",
+"title": "Thanh Hóa dự kiến chi hơn 18.000 tỷ đồng phát triển bãi đỗ xe",
+"link": "https://vnexpress.net/thanh-hoa-du-kien-chi-hon-18-000-ty-dong-phat-trien-bai-do-xe-5150997.html",
+"summary": "Hệ thống hơn 150 bãi đỗ xe với khoảng 75.500 chỗ được đề xuất xây dựng, cải tạo tại trung tâm đô thị Thanh Hóa đến năm 2040, nhằm giảm áp lực giao thông.",
+"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/01/xe-jpeg-1796107764-4425-1796108023.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=EU0TCbe9J4fV1lVwHsoT9A",
+"source": "VnExpress",
+"cat": "xh",
+"published": "2026-12-01T15:23:17+07:00",
+"found": "2026-12-01T16:13:39+07:00"
 },
 {
 "id": "ffc23215028e",
@@ -965,6 +1042,17 @@
 "found": "2026-12-01T15:58:29+07:00"
 },
 {
+"id": "98d59ddf8e40",
+"title": "Tổng Bí thư, Chủ tịch nước: Không vì sợ mất lòng mà né tránh việc có lợi cho đất nước",
+"link": "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-khong-vi-so-mat-long-ma-ne-tranh-viec-co-loi-cho-dat-nuoc-5150984.html",
+"summary": "Tổng Bí thư, Chủ tịch nước Tô Lâm yêu cầu người đứng đầu khắc phục tâm lý giữ biên chế, ngại va chạm khi sắp xếp đội ngũ cán bộ, lấy lợi ích của đất nước, nhân dân làm trọng.",
+"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/01/hinh-anh-1796107925-1696-1796108794.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=lW1WTkfYo9oUBGa6_O-9xg",
+"source": "VnExpress",
+"cat": "xh",
+"published": "2026-12-01T14:37:22+07:00",
+"found": "2026-12-01T16:13:39+07:00"
+},
+{
 "id": "dadce8f7fea5",
 "title": "Lương cao nhưng người giỏi vẫn dứt áo ra đi: Bài học thực chiến cho các CEO",
 "link": "https://dantri.com.vn/kinh-doanh/luong-cao-nhung-nguoi-gioi-van-dut-ao-ra-di-bai-hoc-thuc-chien-cho-cac-ceo-20261201112451234.htm",
@@ -1040,6 +1128,17 @@
 "cat": "xh",
 "published": "2026-12-01T14:31:16+07:00",
 "found": "2026-12-01T15:58:29+07:00"
+},
+{
+"id": "099991eb3a36",
+"title": "Hai lần hẹn xem căn hộ rồi khống chế chủ nhà, cướp tài sản",
+"link": "https://vnexpress.net/hai-lan-hen-xem-can-ho-roi-khong-che-chu-nha-cuop-tai-san-5151010.html",
+"summary": "Thua hết tiền ở casino, Wang Wei, quốc tịch Trung Quốc, giả khách thuê căn hộ, hai lần hẹn gặp nữ chủ nhà để tìm cơ hội khống chế, cướp tiền, vàng.",
+"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/01/nghiphamj-1796109400-5620-1796109429.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=fc7o89Ty9SzZrO8TDWY8iA",
+"source": "VnExpress",
+"cat": "xh",
+"published": "2026-12-01T14:31:16+07:00",
+"found": "2026-12-01T16:13:39+07:00"
 },
 {
 "id": "2ea7f6e3cc50",
@@ -2347,6 +2446,17 @@
 "cat": "tc",
 "published": "2026-12-01T12:24:00+07:00",
 "found": "2026-12-01T13:24:39+07:00"
+},
+{
+"id": "4082d22ff650",
+"title": "Điện Máy Xanh lấy tài sản gì để bảo đảm phát hành 100 tỷ đồng trái phiếu kèm chứng quyền?",
+"link": "https://cafef.vn/dien-may-xanh-lay-tai-san-gi-de-bao-dam-phat-hanh-100-ty-dong-trai-phieu-kem-chung-quyen-188261201100141829.chn",
+"summary": "Điện Máy Xanh lấy ý kiến cổ đông về việc bổ sung tài sản bảo đảm cho nghĩa vụ phát hành 100 tỷ đồng trái phiếu kèm chứng quyền riêng lẻ.",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/1/avatar1796115930169-1796115932251933990773.jpg",
+"source": "CafeF",
+"cat": "tc",
+"published": "2026-12-01T12:23:00+07:00",
+"found": "2026-12-01T16:13:39+07:00"
 },
 {
 "id": "367ed66e56fc",
@@ -27965,120 +28075,6 @@
 "source": "Tuổi Trẻ",
 "cat": "xh",
 "published": "2026-11-28T21:11:00+07:00",
-"found": "2026-11-28T21:26:36+07:00"
-},
-{
-"id": "b53bfbd9d6aa",
-"title": "Loạt doanh nghiệp của 'thầy dạy làm giàu' Master Anh Đức vừa bị bắt",
-"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYi12M0hNdDVoTEZ1YWhheXZtZkM3Y0I3SUZSUFI2SENBaVB4V01xLWlWQnNVdG5qVi1VbDBTZ0lvNGZMYzRzRlRvUlFaRlBuNWhVa05vYmcxZ1AtU21qSFJmY3R1UWl4LUZrVFhQRXB2Ukp2QVAwYm9GYlM2cG5KZnllT3VIOTEyMmMtTEJCUm02RzVvUHoyZGxEYzRTakcyMkE4d1N3T3o?oc=5",
-"summary": "Nguồn: CafeF",
-"image": "",
-"source": "Google News",
-"cat": "xh",
-"published": "2026-11-28T21:11:00+07:00",
-"found": "2026-11-28T21:26:36+07:00"
-},
-{
-"id": "d64f942e14d6",
-"title": "west ham đấu với stoke",
-"link": "https://www.bbc.com/sport/football/articles/cry49dpy9zdyo",
-"summary": "EFL preview: Happy Potters and the deathly Hammers (BBC)",
-"image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSugf8agVTfMRns5hUT5ytp53117GPImK9CFC2iNc43bIvtsDL7iXriaTBNQio",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-11-28T21:10:00+07:00",
-"traffic": "500+",
-"found": "2026-11-28T21:26:36+07:00"
-},
-{
-"id": "b5325351348e",
-"title": "al-nassr",
-"link": "https://bongdaplus.vn/bong-da-the-gioi/nhan-dinh-bong-da-al-hazem-vs-al-nassr-19h15-ngay-28-11-xu-dep-con-moi-quen-5301482611.html",
-"summary": "Nhận định bóng đá Al Hazem vs Al Nassr, 19h15 ngày 28/11: Xử đẹp 'con mồi' quen (Tạp chí Bóng đá)",
-"image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSpRL9uAuJJ2a2XLYIsvhpnQduxpseyQ3BWMmtkDrAdcqSFZbQyc4MkvcyZNXs",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-11-28T21:10:00+07:00",
-"traffic": "100+",
-"found": "2026-11-28T21:42:08+07:00"
-},
-{
-"id": "88da7231c9c0",
-"title": "Tìm thấy 37 hài cốt liệt sĩ tại trụ sở xã cũ ở Cần Thơ",
-"link": "https://vietnamnet.vn/can-tho-tim-thay-37-hai-cot-liet-si-tai-tru-so-xa-phu-an-cu-2579801.html",
-"summary": "Sau 14 ngày tìm kiếm tại khu vực trụ sở xã Phú An cũ, lực lượng chức năng TP Cần Thơ đã quy tập được 37 hài cốt liệt sĩ cùng một số di vật.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/11/28/tim-thay-37-hai-cot-liet-si-tai-tru-so-xa-cu-o-can-tho-2924.jpg?width=0&s=Bp46kullsqd1ZRjSEUoylA",
-"source": "VietnamNet",
-"cat": "xh",
-"published": "2026-11-28T21:09:40+07:00",
-"found": "2026-11-28T21:11:03+07:00"
-},
-{
-"id": "a62da8becf9b",
-"title": "Việt Nam nỗ lực đưa thuế hàng xuất sang Mỹ về mức trung bình châu Á",
-"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOHVpVGRndDRUWkJoZXFCMlNEbFZmeUtnQTF3RU1sQU1iRjFyS2JBM01tZlVqTDRpWG9jMDZjNkJpWEotY19mRVo4dXVfaTYxdEMxQW1tcmoxWDg5dFQ5M19iYmtYS1l6cmRqa1psTXJ6MWhyeXZ0QXJHMU9HMGY3d0FvTlVvR0VBSk9hc3c3aEJyWjcyWHQtdWhNVnV6OXFqVHc?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-11-28T21:08:23+07:00",
-"found": "2026-11-28T21:26:36+07:00"
-},
-{
-"id": "dd906e2ffa07",
-"title": "Tỷ phú Phạm Nhật Vượng tiến thêm một bước xây nhà máy xe điện 500 triệu USD tại Philippines",
-"link": "https://kenh14.vn/ty-phu-pham-nhat-vuong-tien-them-mot-buoc-xay-nha-may-xe-dien-500-trieu-usd-tai-philippines-215261128211558216.chn",
-"summary": "Vingroup vừa ký thỏa thuận nguyên tắc về thuê đất tại Philippines, chuẩn bị cho kế hoạch xây dựng nhà máy xe điện có công suất 200.000 xe mỗi năm, dự kiến khởi công vào quý I/2027.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/11/28/avatar1795875280192-17958752806621081098103.jpg",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-11-28T21:08:00+07:00",
-"found": "2026-11-28T21:26:36+07:00"
-},
-{
-"id": "d1857f561268",
-"title": "Khu vực sắp có mưa rất lớn trong 2 ngày liên tục",
-"link": "https://kenh14.vn/khu-vuc-sap-co-mua-rat-lon-trong-2-ngay-lien-tuc-21526112819544887.chn",
-"summary": "Không khí lạnh tăng cường kết hợp với nhiễu động trong đới gió Đông trên cao khiến khu vực từ TP Huế đến Khánh Hòa có mưa lớn diện rộng từ chiều 28/11 đến sáng 30/11. Lượng mưa tại một số nơi có thể vượt 450mm, nguy cơ xảy ra ngập úng, lũ quét và sạt lở đất.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/11/28/avatar1795870440983-17958704419691978344831.png",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-11-28T21:05:00+07:00",
-"found": "2026-11-28T21:26:36+07:00"
-},
-{
-"id": "fc3bf7fad7a9",
-"title": "Máy bay Nga khổng lồ gần 100 tấn vừa đáp xuống Việt Nam: Cao gần 15 m, 4 động cơ phản lực 64 tấn, có cần cẩu nâng 12 tấn ngay trong khoang hàng",
-"link": "https://kenh14.vn/may-bay-nga-khong-lo-gan-100-tan-vua-dap-xuong-viet-nam-cao-gan-15-m-4-dong-co-phan-luc-64-tan-co-can-cau-nang-12-tan-ngay-trong-khoang-hang-215261128211100354.chn",
-"summary": "Dòng máy bay này có thiết kế bắt nguồn từ thời Liên Xô, được hiện đại hóa để phục vụ vận chuyển hàng hóa siêu trường, siêu trọng.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/11/28/avatar1795874927447-1795874927818694491573.jpg",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-11-28T21:03:00+07:00",
-"found": "2026-11-28T21:26:36+07:00"
-},
-{
-"id": "fc2c3662b0d2",
-"title": "man utd đấu với brentford",
-"link": "https://vnexpress.net/pochettino-toi-khong-phai-hlv-de-tinh-5148919.html",
-"summary": "Pochettino: 'Tôi không phải HLV dễ tính' (VnExpress)",
-"image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjDSqsKisjgqFs2W0J5CM0LxNHBs7SYZg7QATj31qQjVBid7lK3rR_PTAxSXg",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-11-28T21:00:00+07:00",
-"traffic": "100000+",
-"found": "2026-11-28T21:26:36+07:00"
-},
-{
-"id": "db7903adec38",
-"title": "leeds đấu với coventry",
-"link": "https://bongdaplus.vn/ngoai-hang-anh/nhan-dinh-bong-da-leeds-vs-coventry-22h00-ngay-28-11-tiep-da-hung-phan-5300852611.html",
-"summary": "Nhận định bóng đá Leeds vs Coventry, 22h00 ngày 28/11: Tiếp đà hưng phấn (Tạp chí Bóng đá)",
-"image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRmxLfWeU8rXjxAK_zn40_aozDD5yCHfUjyp8E7cT1EoQr9jorEBZIlgnXiOKA",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-11-28T21:00:00+07:00",
-"traffic": "2000+",
 "found": "2026-11-28T21:26:36+07:00"
 }
 ]
