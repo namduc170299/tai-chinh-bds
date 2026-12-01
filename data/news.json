@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-01T09:33:43+07:00",
-"new": 14,
+"updated": "2026-12-01T09:48:52+07:00",
+"new": 8,
 "sources": [
 {
 "name": "VnExpress",
@@ -161,7 +161,7 @@
 "cat": "xh",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=(%22b%E1%BB%A9c+x%C3%BAc%22+OR+%22nh%E1%BB%A9c+nh%E1%BB%91i%22+OR+%22ph%E1%BA%ABn+n%E1%BB%99%22+OR+%22g%C3%A2y+x%C3%B4n+xao%22)+when:2d",
 "ok": true,
-"count": 35
+"count": 26
 },
 {
 "name": "Kenh14",
@@ -213,6 +213,50 @@
 "fix_kenh14_tz": true,
 "items": [
 {
+"id": "b30d9c477e9c",
+"title": "Sacombank dành 10.000 tỉ đồng cho vay nhà ở với lãi suất từ 10,35%/năm",
+"link": "https://thanhnien.vn/sacombank-danh-10000-ti-dong-cho-vay-nha-o-voi-lai-suat-tu-1035-nam-185261201091310739.htm",
+"summary": "Ngân hàng TMCP Sài Gòn Tài Lộc (Sacombank) dành 10.000 tỉ đồng cho khách hàng vay mua nhà với lãi suất từ 10,35%/năm trong khoảng thời gian cố định 3 năm.",
+"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/1/hoi-so-sacombank-o-tphcm-17960910522811765487291-0-0-1230-1968-crop-17960911007621305607775.jpeg",
+"source": "Thanh Niên",
+"cat": "bds",
+"published": "2026-12-01T09:46:00+07:00",
+"found": "2026-12-01T09:48:52+07:00"
+},
+{
+"id": "6a5bc4e5803c",
+"title": "Giá vàng miếng, vàng nhẫn trơn sáng 1/12 tại SJC, PNJ, DOJI, Bảo Tín Mạnh Hải, Bảo Tín Minh Châu đồng loạt giảm mạnh",
+"link": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-sang-1-12-tai-sjc-pnj-doji-bao-tin-manh-hai-bao-tin-minh-chau-dong-loat-giam-manh-188261130233856014.chn",
+"summary": "Hiện giá bán ra vàng miếng phổ biến ở mức 134,9 triệu đồng/lượng.",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/1/avatar1796092996145-17960929966301355773871.png",
+"source": "CafeF",
+"cat": "tc",
+"published": "2026-12-01T09:43:00+07:00",
+"found": "2026-12-01T09:48:52+07:00"
+},
+{
+"id": "feed41709bad",
+"title": "Hình ảnh Shark Thủy xuất hiện tại tòa sau màn lừa hơn 8.459 tỷ đồng",
+"link": "https://vietnamnet.vn/shark-thuy-tai-phien-toa-sau-man-lua-tien-cua-10-123-nha-dau-tu-2580448.html",
+"summary": "Hôm nay (1/12), bị cáo Nguyễn Ngọc Thủy (Shark Thủy, Chủ tịch Tập đoàn Egroup) và 28 bị cáo khác bị đưa ra xét xử theo trình tự sơ thẩm về tội Lừa đảo chiếm đoạt tài sản và Nhận hối lộ.",
+"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/1/hinh-anh-shark-thuy-xuat-hien-tai-toa-sau-man-lua-hon-8459-ty-dong-cua-10-217.jpeg?width=0&s=l4UqwRKh4qdsU4tEknfgDA",
+"source": "VietnamNet",
+"cat": "xh",
+"published": "2026-12-01T09:35:32+07:00",
+"found": "2026-12-01T09:03:23+07:00"
+},
+{
+"id": "f6b3f7d8de41",
+"title": "NHTW Nhật sẽ tăng lãi suất trong tháng 12, thêm 3 lần nữa vào năm tới?",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbjJwLUNBMm5rRmRtbzdNTFFxQllVbzMxU1h2QkR3eGJJS2ZCaWNTcDZuVEhRRC04b2EwbWliSFZsZ2ZmdDNKNHkzdHkyOXQzb0F3Z0IxdS1zQWdzbHJYSHd0Rk9zNVR2QzBHQzhjS2IyTzE0d1hfWTc1YlE3NThvSmJYMVRpTG1YUGdSR3BmNGx5MUVSNkpaMm1fUE5NWU43SWFF?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-12-01T09:30:35+07:00",
+"found": "2026-12-01T09:48:52+07:00"
+},
+{
 "id": "593d9e44730b",
 "title": "Chứng khoán Mỹ giảm điểm mạnh trong tháng 11, giá dầu cũng 'bốc hơi' 21% cả tháng",
 "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSElreEpNamZqZEZQWjI4Rzc5anYtaTVuRG5fS1lZQ3ZEUzVBLXd3THdZSjZQZm5rSzczeEJrYWN4OVk4aDE5d0RMRlhHd0xVVU1zODF1MXZYanNvZ1FYNmZWOFNwcnFOZ3J6TURHaVhyeUZxQmdzRjNPcjZZQmdVaG9iT3U2dDZNOHZaQ3RXWGdPM2NPd2h1OWFFNlRPTUtmWjVtanFRa281OXdXXzAw?oc=5",
@@ -222,6 +266,17 @@
 "cat": "tc",
 "published": "2026-12-01T09:28:34+07:00",
 "found": "2026-12-01T09:33:43+07:00"
+},
+{
+"id": "112ef71e2b87",
+"title": "Thi hành lệnh bắt tạm giam Lê Khánh Duy SN 1999",
+"link": "https://kenh14.vn/thi-hanh-lenh-bat-tam-giam-le-khanh-duy-sn-1999-215261201085600519.chn",
+"summary": "Đối tượng bị bắt tạm giam để điều tra, làm rõ về hành vi can tội cướp giật tài sản.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/1/avatar1796090126926-17960901277121859710630.jpeg",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-01T09:28:00+07:00",
+"found": "2026-12-01T09:48:52+07:00"
 },
 {
 "id": "47542d82b18e",
@@ -257,6 +312,17 @@
 "found": "2026-12-01T09:33:43+07:00"
 },
 {
+"id": "b0190b11e255",
+"title": "Vụ lừa đảo hơn 8.400 tỉ: 3 anh em Shark Thủy mới nộp 2,08 tỉ khắc phục, một nữ nhân viên nộp gấp 3",
+"link": "https://tuoitre.vn/vu-lua-dao-hon-8400-ti-3-anh-em-shark-thuy-moi-nop-208-ti-khac-phuc-mot-nu-nhan-vien-nop-gap-3-100261201002229237.htm",
+"summary": "Trong vụ án lừa đảo hơn 8.459 tỉ đồng của hơn 10.000 bị hại, Shark Thủy đã nộp 2,02 tỉ đồng khắc phục hậu quả, hai em ruột mỗi người nộp 30 triệu đồng. Người nộp nhiều tiền nhất lại là một nữ quản lý kinh doanh Công ty Egame.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/1/shark-thuy-1-17960877700721893340185-162-346-1397-2322-crop-17960885177791308987209.jpg",
+"source": "Tuổi Trẻ",
+"cat": "xh",
+"published": "2026-12-01T09:22:00+07:00",
+"found": "2026-12-01T09:48:52+07:00"
+},
+{
 "id": "b48884dce470",
 "title": "Hà Nội quy hoạch 28 vị trí nhà ga trên 5 tuyến metro hơn 873.000 tỷ đồng được giao cho liên danh của tỷ phú Phạm Nhật Vượng: Savills chỉ ra yếu tố quyết định giá trị BĐS",
 "link": "https://cafef.vn/ha-noi-quy-hoach-28-vi-tri-nha-ga-tren-5-tuyen-metro-hon-873000-ty-dong-duoc-giao-cho-lien-danh-cua-ty-phu-pham-nhat-vuong-savills-chi-ra-yeu-to-quyet-dinh-gia-tri-bds-18826120109233274.chn",
@@ -290,15 +356,16 @@
 "found": "2026-12-01T09:33:43+07:00"
 },
 {
-"id": "feed41709bad",
-"title": "Hình ảnh Shark Thủy xuất hiện tại tòa sau màn lừa hơn 8.459 tỷ đồng",
-"link": "https://vietnamnet.vn/shark-thuy-tai-phien-toa-sau-man-lua-tien-cua-10-123-nha-dau-tu-2580448.html",
-"summary": "Hôm nay (1/12), bị cáo Nguyễn Ngọc Thủy (Shark Thủy, Chủ tịch Tập đoàn Egroup) và 28 bị cáo khác bị đưa ra xét xử theo trình tự sơ thẩm về tội Lừa đảo chiếm đoạt tài sản và Nhận hối lộ.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/1/hinh-anh-shark-thuy-xuat-hien-tai-toa-sau-man-lua-hon-8459-ty-dong-cua-10-217.jpeg?width=0&s=l4UqwRKh4qdsU4tEknfgDA",
-"source": "VietnamNet",
-"cat": "xh",
-"published": "2026-12-01T09:19:38+07:00",
-"found": "2026-12-01T09:03:23+07:00"
+"id": "327c17beb4de",
+"title": "đại hội thể thao toàn quốc",
+"link": "http://vov.vn/the-thao/lich-thi-dau-va-truc-tiep-bong-chuyen-nu-hom-nay-112-post1354465.vov",
+"summary": "Lịch thi đấu và trực tiếp bóng chuyền nữ hôm nay 1/12 (VOV.VN)",
+"image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTS9okE9yASzbJUTFrExeAXVQGyszmjhSuzR_XSoxpm7Z3YwYNJp7Fidgezp54",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-01T09:20:00+07:00",
+"traffic": "100+",
+"found": "2026-12-01T09:48:52+07:00"
 },
 {
 "id": "d96a9ace21af",
@@ -542,6 +609,17 @@
 "cat": "mxh",
 "published": "2026-12-01T09:00:00+07:00",
 "found": "2026-12-01T09:18:33+07:00"
+},
+{
+"id": "ba13e5b30ddf",
+"title": "Bất động sản ven sông khu Nam TP HCM hưởng lợi từ hạ tầng",
+"link": "https://vnexpress.net/bat-dong-san-ven-song-khu-nam-tp-hcm-huong-loi-tu-ha-tang-5150810.html",
+"summary": "Dự án mở rộng đường Nguyễn Tất Thành, xây cầu Thủ Thiêm 4 và nâng cấp đường Đào Trí giúp cải thiện khả năng kết nối khu Nam TP HCM, mở thêm dư địa bất động sản khu vực.",
+"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/01/1-1796088273-7115-1796088400.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=NHDUAFSs1KdfRg_iFykhsA",
+"source": "VnExpress",
+"cat": "bds",
+"published": "2026-12-01T09:00:00+07:00",
+"found": "2026-12-01T09:48:52+07:00"
 },
 {
 "id": "f677d0bd121c",
@@ -852,7 +930,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-01T08:30:00+07:00",
-"traffic": "100+",
+"traffic": "200+",
 "found": "2026-12-01T09:03:23+07:00"
 },
 {
@@ -966,6 +1044,18 @@
 "published": "2026-12-01T08:20:00+07:00",
 "traffic": "200+",
 "found": "2026-12-01T09:03:23+07:00"
+},
+{
+"id": "20ba0420bed4",
+"title": "shark thủy",
+"link": "https://vnexpress.net/shark-thuy-khac-phuc-2-ty-dong-trong-vu-lua-dao-8-459-ty-5150739.html",
+"summary": "Shark Thủy khắc phục 2 tỷ đồng trong vụ lừa đảo 8.459 tỷ (VnExpress)",
+"image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRVcyehKtrMHSQRiRG0DglitzGr1woN42HSkH2JIoGY-ZkUuq-lcgOZrxtWLfU",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-01T08:20:00+07:00",
+"traffic": "5000+",
+"found": "2026-12-01T09:48:52+07:00"
 },
 {
 "id": "1d3f6639ded8",
@@ -7007,18 +7097,6 @@
 "link": "https://bocongan.gov.vn/bai-viet/hanh-trinh-ve-nguon-cua-doan-cuu-hoc-vien-d6-an-ninh-nhan-dan-tai-khudi-tich-lich-su-ban-an-ninh-trung-uong-cuc-mien-nam-1795857579",
 "summary": "Đoàn cựu học viên Khóa D6 Học viện An ninh nhân dân về nguồn, tri ân các Anh hùng liệt sĩ tại “địa chỉ đỏ” Tây Ninh (Cổng Thông tin điện tử Bộ Công an)",
 "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQolJV0vUPypV-5N2bXcMngfUoOuOQ0VagSy8r119NvRLNU8I9h9U9F71HlfUs",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-11-30T15:20:00+07:00",
-"traffic": "500+",
-"found": "2026-11-30T16:01:38+07:00"
-},
-{
-"id": "6cb5c1cec903",
-"title": "shark thủy",
-"link": "https://www.24h.com.vn/tin-tuc-trong-ngay/toa-dung-rap-khung-phuc-vu-hon-10000-bi-hai-vu-shark-thuy-c46a1815249.html",
-"summary": "Tòa dựng rạp 'khủng' phục vụ hơn 10.000 bị hại vụ Shark Thủy (Tin tức 24h)",
-"image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgBlVzcQ-_LEdGZjr-C-X_17gsKCW9CJbXfr0xjDkgITLYauVRM5tq8CBEyUk",
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-11-30T15:20:00+07:00",
@@ -19771,18 +19849,6 @@
 "found": "2026-11-29T09:52:30+07:00"
 },
 {
-"id": "6d61d511c456",
-"title": "đại hội thể thao toàn quốc",
-"link": "https://laodong.vn/bong-chuyen/bong-chuyen-viet-nam-ngay-2811-vai-tro-moi-cua-vi-thi-nhu-quynh-1808182.ldo",
-"summary": "Bóng chuyền Việt Nam ngày 28.11: Vai trò mới của Vi Thị Như Quỳnh (Laodong.vn)",
-"image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQs5PZQOMZKU7sbHR-mQHtVfuZwS1sAdEOvfAv6pi1NveTthKr-YXBXxEngXbs",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-11-29T09:10:00+07:00",
-"traffic": "500+",
-"found": "2026-11-29T11:41:44+07:00"
-},
-{
 "id": "cc61459a46de",
 "title": "Công an Khánh Hoà xử lý nhiều tài khoản dùng ảnh mưa lũ năm 2025 để câu view",
 "link": "https://kenh14.vn/cong-an-khanh-hoa-xu-ly-nhieu-tai-khoan-dung-anh-mua-lu-nam-2025-de-cau-view-215261129085735961.chn",
@@ -28034,73 +28100,6 @@
 "cat": "bds",
 "published": "2026-11-28T10:56:26+07:00",
 "found": "2026-11-28T11:25:36+07:00"
-},
-{
-"id": "650089677cb7",
-"title": "Từ 15-12, chung cư phải có hệ thống báo cháy, chữa cháy tự động tại khu vực sạc xe điện",
-"link": "https://tuoitre.vn/tu-15-12-chung-cu-phai-co-he-thong-bao-chay-chua-chay-tu-dong-tai-khu-vuc-sac-xe-dien-100261128095836796.htm",
-"summary": "Từ tháng 12-2026, nhiều chính sách mới chính thức có hiệu lực, như yêu cầu an toàn khu vực sạc xe điện trong chung cư, ngân hàng được làm đại lý quản lý tài sản bảo đảm của trái phiếu doanh nghiệp, bổ sung các trường hợp người nước ngoài không phải xin giấy phép lao động...",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/11/28/cc-my-phuc-phu-dinh-sac-ngoai-troi-1775350739776545277661-62-0-1627-2504-crop-1795834614636670985762.jpg",
-"source": "Tuổi Trẻ",
-"cat": "xh",
-"published": "2026-11-28T10:55:00+07:00",
-"found": "2026-11-28T11:41:08+07:00"
-},
-{
-"id": "ec5e4dff9661",
-"title": "Ba thế hệ gìn giữ nghề dệt thổ cẩm M'nông",
-"link": "https://tuoitre.vn/ba-the-he-gin-giu-nghe-det-tho-cam-mnong-100261128091305803.htm",
-"summary": "Từ khung cửi bên bếp lửa, ba thế hệ phụ nữ M'nông truyền nhau nghề dệt thổ cẩm và tìm cách đưa những hoa văn của buôn làng đến với người trẻ.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/11/28/9bec3cdcbf513f0f6640-1795830896987649270445-101-0-1701-2560-crop-17958315067772009176768.jpg",
-"source": "Tuổi Trẻ",
-"cat": "mxh",
-"published": "2026-11-28T10:55:00+07:00",
-"found": "2026-11-28T12:12:05+07:00"
-},
-{
-"id": "34cc458f7f07",
-"title": "Thủ tướng Thái Lan đến Hà Nội, tham dự Hội nghị cấp cao ACMECS lần thứ 11",
-"link": "https://tuoitre.vn/thu-tuong-thai-lan-den-ha-noi-tham-du-hoi-nghi-cap-cao-acmecs-lan-thu-11-100261128103414091.htm",
-"summary": "Thủ tướng Thái Lan Anutin Charnvirakul cùng Phu nhân đến Hà Nội sáng 28-11 và sẽ tham dự Hội nghị cấp cao ACMECS lần thứ 11 chiều cùng ngày.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/11/28/thu-tuong-thai-lan-1-17958368761211305677952-0-33-478-799-crop-1795836910260390835816.png",
-"source": "Tuổi Trẻ",
-"cat": "xh",
-"published": "2026-11-28T10:53:00+07:00",
-"found": "2026-11-28T11:08:11+07:00"
-},
-{
-"id": "c8993f645237",
-"title": "ngày thương binh liệt sĩ",
-"link": "https://dantri.com.vn/thoi-su/ket-luan-cua-bo-chinh-tri-ve-ngay-nghi-le-toan-quoc-moi-20261127212103758.htm",
-"summary": "Kết luận của Bộ Chính trị về \"ngày nghỉ lễ toàn quốc\" mới (Báo Dân trí)",
-"image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ8FVer4twg3U2OMVi6eSADRXo8IMJnm5MNV9N47pQIuQQvjQuMHkD69t8YuS0",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-11-28T10:50:00+07:00",
-"traffic": "1000+",
-"found": "2026-11-28T11:08:11+07:00"
-},
-{
-"id": "619822226d7d",
-"title": "Hai lần lên máy bay đến 2h sáng, hơn 200 khách vẫn không được bay, Vietravel hỗ trợ 300.000 đồng",
-"link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRkJmQjY2NUNUQVF6WFk0b3dlazJFRG0tb1paMHYxSTI3amZuYnRHX2NyZl9DMW5DdW5SVlZKbE1NUVN3dnZLcEx6Tm9Ob2tKR196aDNGUVNKdjJaaF9jdTZYZjN0Ml9qQnRzZWh1YjlHV3Z2Vk1jdDktQ0djVDlna0cwQlVXUVB3SGI5Z3d3dW1UZGk3NEZ2SzYzRmdoV1FTSmotdUhwdGFLMHR3bXNPandwSkJ5Y2E5dUVMODdVVER6d01pVUJMbTZUano?oc=5",
-"summary": "Nguồn: Báo Điện tử An ninh Thủ đô",
-"image": "",
-"source": "Google News",
-"cat": "xh",
-"published": "2026-11-28T10:49:00+07:00",
-"found": "2026-11-28T12:12:05+07:00"
-},
-{
-"id": "bca6efd08063",
-"title": "Việt Nam - Italia tăng cường hợp tác bảo hộ chỉ dẫn địa lý",
-"link": "https://vietnamnet.vn/viet-nam-italia-tang-cuong-hop-tac-bao-ho-chi-dan-dia-ly-2579635.html",
-"summary": "Việt Nam - Italia tăng cường hợp tác bảo hộ chỉ dẫn địa lý và thực thi quyền sở hữu trí tuệ, hướng tới nâng cao giá trị nông sản, bảo vệ quyền lợi người tiêu dùng và thúc đẩy thương mại bền vững.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/11/28/viet-nam-italia-tang-cuong-hop-tac-bao-ho-chi-dan-dia-ly-811.png?width=0&s=xwRnT05WudeoOhORgu288g",
-"source": "VietnamNet",
-"cat": "tc",
-"published": "2026-11-28T10:46:10+07:00",
-"found": "2026-11-28T10:53:00+07:00"
 }
 ]
 }
