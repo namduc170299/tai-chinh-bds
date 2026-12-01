@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-01T20:17:38+07:00",
-"new": 90,
+"updated": "2026-12-01T20:32:49+07:00",
+"new": 7,
 "sources": [
 {
 "name": "VnExpress",
@@ -161,7 +161,7 @@
 "cat": "xh",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=(%22b%E1%BB%A9c+x%C3%BAc%22+OR+%22nh%E1%BB%A9c+nh%E1%BB%91i%22+OR+%22ph%E1%BA%ABn+n%E1%BB%99%22+OR+%22g%C3%A2y+x%C3%B4n+xao%22)+when:2d",
 "ok": true,
-"count": 34
+"count": 37
 },
 {
 "name": "Kenh14",
@@ -212,6 +212,61 @@
 },
 "fix_kenh14_tz": true,
 "items": [
+{
+"id": "0bcf6faf6140",
+"title": "Giám đốc đầu tư VinFast: Chúng tôi đã xúc tiến mua lại nhà máy ở Mexico kể từ tháng 10/2025",
+"link": "https://cafef.vn/giam-doc-dau-tu-vinfast-chung-toi-da-xuc-tien-mua-lai-nha-may-o-mexico-ke-tu-thang-10-2025-188261201202715905.chn",
+"summary": "VinFast chọn Mexico cho giai đoạn mở rộng toàn cầu tiếp theo trong bối cảnh nhà máy tại Mỹ liên tục trì hoãn.",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/1/avatar1796131460312-17961314619421147173867.jpg",
+"source": "CafeF",
+"cat": "tc",
+"published": "2026-12-01T20:29:00+07:00",
+"found": "2026-12-01T20:32:49+07:00"
+},
+{
+"id": "a9677535370c",
+"title": "Thông tư 50/2026/TT-NHNN mở thêm dư địa cân đối nguồn vốn cho ngân hàng",
+"link": "https://cafef.vn/thong-tu-50-2026-tt-nhnn-mo-them-du-dia-can-doi-nguon-von-cho-ngan-hang-188261201202753499.chn",
+"summary": "Từ ngày 01/12/2026, Thông tư 50/2026/TT-NHNN quy định các giới hạn và tỷ lệ bảo đảm an toàn trong hoạt động của ngân hàng thương mại và chi nhánh ngân hàng nước ngoài chính thức có hiệu lực. Theo các chuyên gia, việc điều chỉnh cách tính tỷ lệ dư nợ cho vay so với tổng tiền gửi,…",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/1/avatar1796131591236-17961315918631175516114.jpg",
+"source": "CafeF",
+"cat": "tc",
+"published": "2026-12-01T20:27:00+07:00",
+"found": "2026-12-01T20:32:49+07:00"
+},
+{
+"id": "bff5fdbb6878",
+"title": "3 anh em khai tử 8 người thân để chiếm đoạt căn nhà do ông bà nội để lại",
+"link": "https://vietnamnet.vn/3-anh-em-khai-tu-8-nguoi-than-de-chiem-doat-can-thua-ke-2580831.html",
+"summary": "Với mục đích sang tên quyền sở hữu để chiếm đoạt căn nhà theo diện thừa kế đem bán chia nhau, 3 anh em cùng nhau khai tử một lúc 8 người thân.",
+"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/1/3-anh-em-khai-tu-8-nguoi-than-de-chiem-doat-can-nha-do-ong-ba-noi-de-lai-2900.jpg?width=0&s=Gwyh4MQogaoQwcEE4N3POw",
+"source": "VietnamNet",
+"cat": "xh",
+"published": "2026-12-01T20:25:22+07:00",
+"found": "2026-12-01T20:32:49+07:00"
+},
+{
+"id": "469617be19c0",
+"title": "Dời ga Hà Nội về 'ga tạm' Phú Xuyên: Lo ngại đứt gãy vận tải đường sắt",
+"link": "https://thanhnien.vn/doi-ga-ha-noi-ve-ga-tam-phu-xuyen-lo-ngai-dut-gay-van-tai-duong-sat-18526120114133113.htm",
+"summary": "Hà Nội đề xuất di dời ga Hà Nội và ga Giáp Bát về 'ga tạm' Phú Xuyên, song ngành đường sắt lo ngại nguy cơ đứt gãy chuỗi vận tải đường sắt quốc gia và hình thành các điểm tắc nghẽn.",
+"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/1/ga-ha-noi-178099961458828593309-0-0-1600-2560-crop-17961175696291498515361.jpg",
+"source": "Thanh Niên",
+"cat": "tc",
+"published": "2026-12-01T20:22:00+07:00",
+"found": "2026-12-01T20:32:49+07:00"
+},
+{
+"id": "9b9d670b925d",
+"title": "Muốn tác động vào thời tiết, phải thông báo cho người dân",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcHkzVkc5VV85ZkZ6djZWQ0QwdGlSVTd2ajVqMm03Ym5NOXZHc1l1ZWFkN09wQWtsZ3kzR2F5UzJjQWI5N1pJTFJXMkc4UEdJcHBYNUNzUU5sQUtrV1MyUy0xWEpybWZpVTVCb0YyaDdpd0U4aktRcENXcE9DMFhlRUhCWXltT3JlRGFnZFF0X184Tzg?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "bds",
+"published": "2026-12-01T20:21:00+07:00",
+"found": "2026-12-01T20:32:49+07:00"
+},
 {
 "id": "7bd9f276f07c",
 "title": "Đăng tin bán đất, người phụ nữ mất hơn 1,8 tỉ vì bị dụ đầu tư qua mạng",
@@ -658,6 +713,18 @@
 "found": "2026-12-01T20:17:38+07:00"
 },
 {
+"id": "2e93d9784039",
+"title": "xây dựng",
+"link": "https://danviet.vn/chu-tich-da-nang-lap-doan-kiem-tra-lien-nganh-ve-quan-ly-gia-vat-lieu-xay-dung-dat-da-cat-d1479255.html",
+"summary": "Chủ tịch Đà Nẵng lập đoàn kiểm tra liên ngành về quản lý giá vật liệu xây dựng đất, đá, cát (Báo Dân Việt)",
+"image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSnpqeYJWh7e3IMAfCFq7s-xAx-Jznq07qhFluO35ltolajWAP98wq4ANICfJY",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-01T19:30:00+07:00",
+"traffic": "500+",
+"found": "2026-12-01T20:32:49+07:00"
+},
+{
 "id": "56e44b0e5583",
 "title": "Một công ty bị phạt 380 triệu đồng, thu hồi giấy chứng nhận bán hàng đa cấp",
 "link": "https://dantri.com.vn/kinh-doanh/mot-cong-ty-bi-phat-380-trieu-dong-thu-hoi-giay-chung-nhan-ban-hang-da-cap-20261201181119125.htm",
@@ -845,7 +912,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-01T19:10:00+07:00",
-"traffic": "100+",
+"traffic": "200+",
 "found": "2026-12-01T20:17:38+07:00"
 },
 {
@@ -1046,6 +1113,17 @@
 "cat": "tc",
 "published": "2026-12-01T18:49:00+07:00",
 "found": "2026-12-01T18:59:06+07:00"
+},
+{
+"id": "2975c97acb1e",
+"title": "Chứng khoán ngày 1/12: Khởi sắc phiên đầu tháng, VN-Index hướng tới mốc 1.700 điểm",
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZWM5NFYtbzFhX1BfeHNxa2VJc25MNGNkVG4zUS00WUxEcExnXzU5aC1QNk5zd3dpdXlxZmctR3NNSmVmekIzR0o5X0NIbFJqNENNRUlwTDE2WmRqbFFzUVFNNk5helN4RnZWUGtrbExwYTlRTnRfQUhweXRPSnlhb2pjUG5VZXd1SUduRGhhZkJBbnZiRzF5WmRIbmFSVVFFRHJmbWdJRGpNV09mbFlUQ211UQ?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-12-01T18:49:00+07:00",
+"found": "2026-12-01T20:32:49+07:00"
 },
 {
 "id": "6223b2a8e4e7",
@@ -27942,84 +28020,6 @@
 "cat": "tc",
 "published": "2026-11-29T08:01:00+07:00",
 "found": "2026-11-29T11:41:44+07:00"
-},
-{
-"id": "3d01fde6eeb6",
-"title": "Doanh nghiệp tái chế rác điện tử gặp khó trong thu gom nguyên liệu",
-"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWXJKSzRUSEt2OTJ0YWlnOW5OSDQxeHNseWhDV1Z5QmxLR1ZLckttRURBRnlld0I0UlRfY3F6cjdodGwtM0dRMWNrSklkWU1jUFB4eDFySHM3MlQwbTk3NkYtRzU2Vk45Zk9SanZvSDRPT2NPRnhLbmJZM3lESTYyOF9MbGlmR2JSVUZMTVdZUkNJM0ptSEN5MGp5elRhdXhT?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-11-29T08:00:13+07:00",
-"found": "2026-11-29T08:22:37+07:00"
-},
-{
-"id": "06900a384222",
-"title": "Giá xăng dầu giảm mạnh, chuyển phát nhanh, vận tải bắt đầu giảm cước",
-"link": "https://vietnamnet.vn/gia-xang-dau-giam-manh-chuyen-phat-nhanh-van-tai-bat-dau-giam-cuoc-2579388.html",
-"summary": "Giá xăng dầu liên tiếp giảm giá kỷ lục đưa giá xăng E10 RON95-III xuống 19.056 đồng/lít, dầu diesel 0,05S xuống 24.965 đồng/lít. Diễn biến này khiến doanh nghiệp chuyển phát nhanh, vận tải hành khách giảm phụ phí nhiên liệu, cước chuyển phát, vé xe.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/11/29/gia-xang-dau-giam-manh-chuyen-phat-nhanh-van-tai-bat-dau-giam-cuoc-124.jpg?width=0&s=gDbNHZ5YHWTzEyEJuHS_Tw",
-"source": "VietnamNet",
-"cat": "tc",
-"published": "2026-11-29T08:00:00+07:00",
-"found": "2026-11-29T08:07:08+07:00"
-},
-{
-"id": "369abbb1fbd2",
-"title": "Chàng trai trồng nấm công nghệ cao doanh thu 1,5 - 2 tỉ đồng/năm",
-"link": "https://thanhnien.vn/chang-trai-trong-nam-cong-nghe-cao-doanh-thu-15-2-ti-dong-nam-185261128195918284.htm",
-"summary": "Sau 10 năm khởi nghiệp, anh Nguyễn Hữu Ngọc (33 tuổi, ở P.Nha Trang, Khánh Hòa) xây dựng mô hình trồng nấm công nghệ cao, đạt doanh thu 1,5 - 2 tỉ đồng/năm.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/11/28/tnw-anh-nguyen-huu-ngoc-khoi-nghiep-thanh-cong-voi-mo-hinh-trong-nam-cong-nghe-caoanh-ky-nam-17958691687311769056806-128-0-768-1024-crop-17958734763671384597821.jpg",
-"source": "Thanh Niên",
-"cat": "mxh",
-"published": "2026-11-29T08:00:00+07:00",
-"found": "2026-11-29T08:07:08+07:00"
-},
-{
-"id": "0a878f44347a",
-"title": "Chuyên gia dự báo giá vàng tăng trở lại vào tuần tới",
-"link": "https://vnexpress.net/chuyen-gia-du-bao-gia-vang-tang-tro-lai-vao-tuan-toi-5149847.html",
-"summary": "Giá vàng thế giới lấy lại mốc 3.600 USD một ounce sau khi chạm đáy 15 tháng, nhiều nhà phân tích nghiêng về kịch bản giá sẽ tăng trở lại.",
-"image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/11/29/afp-a7np2tr-v3-highres-uaeecon-9070-9711-1795912724.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=uSXtxfqnvAFs-gULPJf23Q",
-"source": "VnExpress",
-"cat": "tc",
-"published": "2026-11-29T08:00:00+07:00",
-"found": "2026-11-29T08:22:19+07:00"
-},
-{
-"id": "1fe6fc0e3b3b",
-"title": "KN Holdings khởi công dự án điện mặt trời nổi hơn 7.661 tỷ đồng",
-"link": "https://vnexpress.net/kn-holdings-khoi-cong-du-an-dien-mat-troi-noi-hon-7-661-ty-dong-5150096.html",
-"summary": "Nhà máy Điện mặt trời nổi KN Srêpốk 3 có công suất 304 MW, tổng vốn đầu tư hơn 7.661 tỷ đồng, dự kiến vận hành vào quý IV/2027.",
-"image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/11/28/hi-nh-anh-hu-ng-lao-do-ng-le-n-5760-3961-1795880953.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=JCuqRaWWfdRC5Gs4F03M4w",
-"source": "VnExpress",
-"cat": "tc",
-"published": "2026-11-29T08:00:00+07:00",
-"found": "2026-11-29T08:22:19+07:00"
-},
-{
-"id": "2c71fe13015c",
-"title": "xsmn hôm xổ số miền nam 27 11",
-"link": "https://laodong.vn/ldt/tin-tuc/ket-qua-xo-so-binh-duong-ngay-2711-1807642.ldo",
-"summary": "Kết quả xổ số Bình Dương ngày 27.11 (Laodong.vn)",
-"image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQozchZDZU4F6sKHkOeJQRM6Lr_QFfImDL5ntN_Y9oq09MBnyrkcj2_s6YfQzI",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-11-29T08:00:00+07:00",
-"traffic": "5000+",
-"found": "2026-11-29T08:22:19+07:00"
-},
-{
-"id": "f1f7ce1dd119",
-"title": "Chồng nguy kịch nơi đất khách, gia đình mong có tiền đưa về nước",
-"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOLWZJd1RqX0NYVzFZVG82NXRYLUcwMlVJdHhGdmFCTnNLbVY5SVhvY2RUcnhXc2hmNEpYam9KandzQmVOam9tcC1QSzZrb29SZGJqY3RrcHQ5SzNXeDduN3hfWnY4aWRFcGMwcmxRY0F0d2dyLWpPWWEwS0doZjhLUWc4OG52SFpUWnMzeHBrU3FMQnRZU0NYR2pxMjE?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-11-29T08:00:00+07:00",
-"found": "2026-11-30T06:32:19+07:00"
 }
 ]
 }
