@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-02T14:01:26+07:00",
-"new": 12,
+"updated": "2026-12-02T14:16:56+07:00",
+"new": 15,
 "sources": [
 {
 "name": "VnExpress",
@@ -161,7 +161,7 @@
 "cat": "xh",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=(%22b%E1%BB%A9c+x%C3%BAc%22+OR+%22nh%E1%BB%A9c+nh%E1%BB%91i%22+OR+%22ph%E1%BA%ABn+n%E1%BB%99%22+OR+%22g%C3%A2y+x%C3%B4n+xao%22)+when:2d",
 "ok": true,
-"count": 41
+"count": 34
 },
 {
 "name": "Kenh14",
@@ -213,6 +213,105 @@
 "fix_kenh14_tz": true,
 "items": [
 {
+"id": "161cc9f2d9b8",
+"title": "2 cách tra cứu thông tin tạm hoãn xuất cảnh trước khi ra sân bay",
+"link": "https://vietnamnet.vn/2-cach-tra-cuu-thong-tin-tam-hoan-xuat-canh-truoc-khi-ra-san-bay-2580902.html",
+"summary": "Người nộp thuế có thể tự tra cứu thông tin tạm hoãn xuất cảnh qua website Cục Thuế hoặc ứng dụng eTax Mobile để chủ động kiểm tra tình trạng nghĩa vụ thuế trước khi ra nước ngoài.",
+"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/2/2-cach-tra-cuu-thong-tin-tam-hoan-xuat-canh-truoc-khi-ra-san-bay-684.jpg?width=0&s=I_6wJswoTF0y9YdKZT2rPA",
+"source": "VietnamNet",
+"cat": "tc",
+"published": "2026-12-02T14:14:38+07:00",
+"found": "2026-12-02T09:48:23+07:00"
+},
+{
+"id": "0f9b1f7f680c",
+"title": "Diễn biến mới vụ nổ súng khiến 1 người chết, 2 người bị thương ở Hải Phòng",
+"link": "https://vietnamnet.vn/dien-bien-moi-vu-no-sung-khien-1-nguoi-chet-o-hai-phong-2581010.html",
+"summary": "Công an Hải Phòng đang đấu tranh, làm rõ đối tượng nổ súng khiến 1 người tử vong, 2 người bị thương. Hiện, những người bị thương đã qua cơn nguy kịch.",
+"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/2/dien-bien-moi-vu-no-sung-khien-1-nguoi-chet-2-nguoi-bi-thuong-o-hai-phong-1430.jpg?width=0&s=UnnSRBxvsy3qgrhhZwZ8tg",
+"source": "VietnamNet",
+"cat": "xh",
+"published": "2026-12-02T14:09:24+07:00",
+"found": "2026-12-02T12:22:59+07:00"
+},
+{
+"id": "da38fafe6de2",
+"title": "Chứng khoán Bảo Việt chốt ngày trả cổ tức tỷ lệ 10% bằng tiền",
+"link": "https://cafef.vn/chung-khoan-bao-viet-chot-ngay-tra-co-tuc-ty-le-10-bang-tien-18826120214083258.chn",
+"summary": "Chứng khoán Bảo Việt sẽ trả cổ tức năm 2025 bằng tiền với tỷ lệ 10% trong tháng 12/2026.",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/2/avatar1796195282197-1796195284044734046056.jpg",
+"source": "CafeF",
+"cat": "tc",
+"published": "2026-12-02T14:08:00+07:00",
+"found": "2026-12-02T14:16:56+07:00"
+},
+{
+"id": "f2d708693775",
+"title": "Triển lãm FEEX 2027: Kết nối công nghệ, thúc đẩy chuyển dịch năng lượng",
+"link": "https://vietnamnet.vn/trien-lam-feex-2027-ket-noi-cong-nghe-thuc-day-chuyen-dich-nang-luong-2581011.html",
+"summary": "Diễn đàn năng lượng quốc tế quy mô gần 1.000 đại biểu tại Hà Nội mở đầu chuỗi hoạt động kết nối công nghệ, đầu tư và hợp tác doanh nghiệp hướng tới triển lãm FEEX 2027.",
+"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/2/trien-lam-feex-2027-ket-noi-cong-nghe-thuc-day-chuyen-dich-nang-luong-1272.png?width=0&s=X7m4olu3Xli4iQwUIn4mlA",
+"source": "VietnamNet",
+"cat": "tc",
+"published": "2026-12-02T14:07:39+07:00",
+"found": "2026-12-02T13:45:55+07:00"
+},
+{
+"id": "162ccd36b626",
+"title": "Y tế Việt Nhật bị xử phạt và truy thu thuế hơn 5,5 tỷ đồng",
+"link": "https://cafef.vn/y-te-viet-nhat-bi-xu-phat-va-truy-thu-thue-hon-55-ty-dong-188261202140656124.chn",
+"summary": "Y tế Việt Nhật phải nộp hơn 5,5 tỷ đồng vào NSNN sau khi bị Thuế TP.Hà Nội xử phạt do vi phạm về thuế và hóa đơn.",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/2/avatar1796195170025-1796195171117311571770.png",
+"source": "CafeF",
+"cat": "tc",
+"published": "2026-12-02T14:06:00+07:00",
+"found": "2026-12-02T14:16:56+07:00"
+},
+{
+"id": "2672f90eb48a",
+"title": "Người Hà Nội chật vật đi giữa màn sương mù, tắc đường và ô nhiễm",
+"link": "https://cafef.vn/nguoi-ha-noi-chat-vat-di-giua-man-suong-mu-tac-duong-va-o-nhiem-188261202134616796.chn",
+"summary": "Người Hà Nội chật vật đi giữa màn sương mù, tắc đường và ô nhiễm",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/2/avatar1796193859242-17961938598431829625194.gif",
+"source": "CafeF",
+"cat": "bds",
+"published": "2026-12-02T14:05:00+07:00",
+"found": "2026-12-02T14:16:56+07:00"
+},
+{
+"id": "eab052c468ed",
+"title": "Lãi suất cho vay mua nhà cuối năm thế nào?",
+"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BSUdPVTZrRk92ZmR6RnJ3bEt5NzFzQnFUdXI4eFRJOHpMUWlYWWNVOHVyc3pWT1hkTnVxZEpha1kwYi1aanRtZlQzMWwycGU3bF9nLUJERjRrNXJ2LU5jemNxanJ4V1NjN2d2UmtTY1puZ3FDZjJBQUpSRnVhc00?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-12-02T14:04:35+07:00",
+"found": "2026-12-02T14:16:56+07:00"
+},
+{
+"id": "f7644c1c64e9",
+"title": "Nhóm quỹ ngoại trở thành cổ đông lớn tại Idico",
+"link": "https://cafef.vn/nhom-quy-ngoai-tro-thanh-co-dong-lon-tai-idico-188261202140439222.chn",
+"summary": "Sau khi 2 quỹ thành viên mua vào 262.200 cổ phiếu IDC, nhóm quỹ ngoại Dragon Capital đã tăng sở hữu lên 5,0156% vốn và trở thành cổ đông lớn tại Idico.",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/2/avatar1796195057204-179619506012457739526.jpg",
+"source": "CafeF",
+"cat": "tc",
+"published": "2026-12-02T14:04:00+07:00",
+"found": "2026-12-02T14:16:56+07:00"
+},
+{
+"id": "d3fffd8599a5",
+"title": "USD cao nhất 21 tháng nhờ kỳ vọng Fed tăng lãi suất, yên Nhật trước nguy cơ can thiệp",
+"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQVlaQzRxbE9qa2g1b0tPVFVxT2gyNHpVZ1FvbVlmb0oycUpremhTNWJ4cFJ3VlFrRTZuaEp2TWJxa2gxNlV5NW82eGNpVXZjVVlWcXpNRDhxekNvQnhGLTMxX1FEQ1luSjhJbmk4Vjh6dEhUX2RhWHhNNU5QVHlvRl9uM2diYmVycDAzRzRyTm8xVmhxVmJ3RkZKcXc2REwxbVRJVnNVcVAwd20tQm8zY3hleHBJUHNT?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-12-02T14:00:13+07:00",
+"found": "2026-12-02T14:16:56+07:00"
+},
+{
 "id": "29e44b63b196",
 "title": "Giải mã sức hút của đại đô thị 150.000 cư dân phía Đông Thủ đô",
 "link": "https://vietnamnet.vn/giai-ma-suc-hut-cua-dai-do-thi-150-000-cu-dan-phia-dong-thu-do-2581046.html",
@@ -246,6 +345,28 @@
 "found": "2026-12-02T14:01:26+07:00"
 },
 {
+"id": "13eaf5931ce4",
+"title": "Cựu Chủ tịch BMC lấy tiền công ty mua 14 lô đất, trả nợ 18 biệt thự, lo cho con riêng",
+"link": "https://vnexpress.net/cuu-chu-tich-bmc-lay-tien-cong-ty-mua-14-lo-dat-tra-no-18-biet-thu-lo-cho-con-rieng-5151356.html",
+"summary": "Ông Nguyễn Văn Ngọc bị cáo buộc chiếm đoạt hơn 208 tỷ đồng của BMC để mua đất, trả nợ biệt thự, đầu tư riêng, chi tiền cho người tình và đóng học phí cho con riêng.",
+"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/02/du-an-trung-tam-thuong-mai-min-1775-7258-1796186604.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=FJadf80w9YeTERvZA9ALVg",
+"source": "VnExpress",
+"cat": "xh",
+"published": "2026-12-02T14:00:00+07:00",
+"found": "2026-12-02T14:16:56+07:00"
+},
+{
+"id": "e9bd5bf4cc43",
+"title": "Triết lý quản trị giúp Warren Buffett xây dựng đế chế hơn 1.200 tỷ USD",
+"link": "https://dantri.com.vn/kinh-doanh/triet-ly-quan-tri-giup-warren-buffett-xay-dung-de-che-hon-1200-ty-usd-20261202101243453.htm",
+"summary": "(Dân trí) - Bằng cách trao quyền tự chủ tối đa cho cấp dưới nhưng siết chặt đạo đức và quyền quyết định dòng tiền, Warren Buffett đã tạo dựng đế chế nghìn tỷ USD đứng vững trước mọi phép thử.",
+"image": "https://cdnphoto.dantri.com.vn/0uNEapuEIx1h-pZ7p4GJAL1PCGc=/2026/12/02/image-of-warren-buffettshutterstock-1796180447780.jpg",
+"source": "Dân Trí",
+"cat": "tc",
+"published": "2026-12-02T13:59:34+07:00",
+"found": "2026-12-02T14:16:56+07:00"
+},
+{
 "id": "a1eb9da7a619",
 "title": "Hạ tầng giao thông Đèo Cả dự chi 370 tỷ đồng để tăng sở hữu tại ICV Việt Nam",
 "link": "https://cafef.vn/ha-tang-giao-thong-deo-ca-du-chi-370-ty-dong-de-tang-so-huu-tai-icv-viet-nam-188261202135329387.chn",
@@ -266,6 +387,17 @@
 "cat": "xh",
 "published": "2026-12-02T13:56:49+07:00",
 "found": "2026-12-02T10:18:53+07:00"
+},
+{
+"id": "4b73a75cfe8e",
+"title": "Hãng bay do con dâu tỷ phú Hồ Hùng Anh làm Chủ tịch đổi tên",
+"link": "https://vnexpress.net/hang-bay-do-con-dau-ty-phu-ho-hung-anh-lam-chu-tich-doi-ten-5151404.html",
+"summary": "Công ty Hàng không Hải Âu, hãng hàng không do bà Bùi Ngọc Bích Phương làm Chủ tịch đã đổi tên thành Hàng không Masterise.",
+"image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/02/mai-1796192977-5816-1796193137.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=dnzoafIPbUxgUKIE1BWgUg",
+"source": "VnExpress",
+"cat": "tc",
+"published": "2026-12-02T13:56:05+07:00",
+"found": "2026-12-02T14:16:56+07:00"
 },
 {
 "id": "b14fdfe66999",
@@ -290,6 +422,41 @@
 "found": "2026-12-02T14:01:26+07:00"
 },
 {
+"id": "251c33669d56",
+"title": "lạm phát",
+"link": "https://cafef.vn/grdp-31-34-tinh-thanh-uoc-tang-tren-10-trong-quy-4-2026-bo-truong-bo-tai-chinh-noi-gi-ve-kha-nang-dat-muc-tieu-gdp-tang-125-cua-viet-nam-trong-quy-cuoi-cung-cua-nam-188261202103728789.chn",
+"summary": "GRDP 31/34 tỉnh, thành ước tăng trên 10% trong quý 4/2026, Bộ trưởng Bộ Tài chính nói gì về khả năng đạt mục tiêu GDP tăng 12,5% của Việt Nam trong quý cuối cùng của năm? (CafeF)",
+"image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQkpfRFL46DUi4xTRAC00oMKd6wlg1BcJRS0efxtk-3HUyDC0atZ44OY1OvOsg",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-02T13:50:00+07:00",
+"traffic": "200+",
+"found": "2026-12-02T14:16:56+07:00"
+},
+{
+"id": "e31c8ba09327",
+"title": "masterise air",
+"link": "https://cafef.vn/xuat-hien-hang-hang-khong-masterise-air-do-con-dau-sn-1995-cua-ty-phu-ho-hung-anh-lam-chu-tich-188261202084138808.chn",
+"summary": "Xuất hiện hãng hàng không Masterise Air do con dâu SN 1995 của tỷ phú Hồ Hùng Anh làm Chủ tịch (CafeF)",
+"image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQn0NW89XBUPHQxM2nrUCroy3ipGRP9roe1pNdxa1cjZ_jciuus6f8AHE9P9s8",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-02T13:50:00+07:00",
+"traffic": "200+",
+"found": "2026-12-02T14:16:56+07:00"
+},
+{
+"id": "58db1ddf887c",
+"title": "Cuốn sổ tay của nữ thủ quỹ hé lộ vụ tham ô hơn 208 tỷ đồng",
+"link": "https://dantri.com.vn/phap-luat/cuon-so-tay-cua-nu-thu-quy-he-lo-vu-tham-o-hon-208-ty-dong-20261202133946144.htm",
+"summary": "(Dân trí) - Những khoản tiền hàng trăm tỷ đồng được rút khỏi quỹ Công ty BMC không có phiếu chi, không được hạch toán trên sổ sách kế toán mà chỉ được ký nhận trong sổ tay của nữ thủ quỹ.",
+"image": "https://cdnphoto.dantri.com.vn/TEdbMQXEJtLR_Y49RO4IUUeoit4=/2026/12/02/chu-tich-bmc-cropped-1796194161364.jpg",
+"source": "Dân Trí",
+"cat": "xh",
+"published": "2026-12-02T13:49:57+07:00",
+"found": "2026-12-02T14:16:56+07:00"
+},
+{
 "id": "f19b1f23f9ce",
 "title": "Đào 1 cái hố ở vườn, vài ngày sau người đàn ông khiến ai đến chơi nhà cũng phải trầm trồ",
 "link": "https://cafef.vn/dao-1-cai-ho-o-vuon-vai-ngay-sau-nguoi-dan-ong-khien-ai-den-choi-nha-cung-phai-tram-tro-188261202134927888.chn",
@@ -299,6 +466,17 @@
 "cat": "bds",
 "published": "2026-12-02T13:49:00+07:00",
 "found": "2026-12-02T14:01:26+07:00"
+},
+{
+"id": "53d55ead04f3",
+"title": "Lời khuyên những năm cuối đời của Warren Buffett",
+"link": "https://vnexpress.net/loi-khuyen-nhung-nam-cuoi-doi-cua-warren-buffett-5151429.html",
+"summary": "Dành hơn sáu thập kỷ theo đuổi các thương vụ giá trị, Warren Buffett trong những năm cuối để lại nhiều lời khuyên về 'lòng tốt cũng sinh lãi kép'.",
+"image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/02/afp-avalon-warrenbu171214-npez-8648-4680-1796193585.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=UyqwFAGJjem3uMUXVVAn1g",
+"source": "VnExpress",
+"cat": "tc",
+"published": "2026-12-02T13:48:27+07:00",
+"found": "2026-12-02T14:16:56+07:00"
 },
 {
 "id": "a65eaebf56ce",
@@ -354,6 +532,17 @@
 "cat": "tc",
 "published": "2026-12-02T13:41:00+07:00",
 "found": "2026-12-02T14:01:26+07:00"
+},
+{
+"id": "8dd2418276a4",
+"title": "Shark Thủy khai bước ngoặt khiến giấc mơ \"doanh nghiệp tỷ USD\" tan vỡ",
+"link": "https://dantri.com.vn/phap-luat/shark-thuy-khai-buoc-ngoat-khien-giac-mo-doanh-nghiep-ty-usd-tan-vo-20261202132743371.htm",
+"summary": "(Dân trí) - Đứng trước tòa, Shark Thủy khai từng kỳ vọng đưa doanh nghiệp đạt giá trị 1 tỷ USD, nhưng đại dịch Covid-19 bùng phát là bước ngoặt lớn khiến doanh nghiệp khốn đốn, mọi kế hoạch đổ vỡ.",
+"image": "https://cdnphoto.dantri.com.vn/4HlSUAb2FIBggCGaIpZfGOFzN6s=/2026/12/02/avar-1796192236603.jpg",
+"source": "Dân Trí",
+"cat": "xh",
+"published": "2026-12-02T13:39:34+07:00",
+"found": "2026-12-02T14:16:56+07:00"
 },
 {
 "id": "ef5b026aa5d9",
@@ -419,17 +608,6 @@
 "source": "Tuổi Trẻ",
 "cat": "xh",
 "published": "2026-12-02T13:33:00+07:00",
-"found": "2026-12-02T13:45:55+07:00"
-},
-{
-"id": "f2d708693775",
-"title": "Triển lãm FEEX 2027: Kết nối công nghệ, thúc đẩy chuyển dịch năng lượng",
-"link": "https://vietnamnet.vn/trien-lam-feex-2027-ket-noi-cong-nghe-thuc-day-chuyen-dich-nang-luong-2581011.html",
-"summary": "Diễn đàn năng lượng quốc tế quy mô gần 1.000 đại biểu tại Hà Nội mở đầu chuỗi hoạt động kết nối công nghệ, đầu tư và hợp tác doanh nghiệp hướng tới triển lãm FEEX 2027.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/2/trien-lam-feex-2027-ket-noi-cong-nghe-thuc-day-chuyen-dich-nang-luong-1272.png?width=0&s=X7m4olu3Xli4iQwUIn4mlA",
-"source": "VietnamNet",
-"cat": "tc",
-"published": "2026-12-02T13:30:00+07:00",
 "found": "2026-12-02T13:45:55+07:00"
 },
 {
@@ -872,7 +1050,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-02T12:50:00+07:00",
-"traffic": "200+",
+"traffic": "500+",
 "found": "2026-12-02T13:30:26+07:00"
 },
 {
@@ -1051,17 +1229,6 @@
 "cat": "bds",
 "published": "2026-12-02T12:26:00+07:00",
 "found": "2026-12-02T12:38:09+07:00"
-},
-{
-"id": "0f9b1f7f680c",
-"title": "Diễn biến mới vụ nổ súng khiến 1 người chết, 2 người bị thương ở Hải Phòng",
-"link": "https://vietnamnet.vn/dien-bien-moi-vu-no-sung-khien-1-nguoi-chet-o-hai-phong-2581010.html",
-"summary": "Công an Hải Phòng đang đấu tranh, làm rõ đối tượng nổ súng khiến 1 người tử vong, 2 người bị thương. Hiện, những người bị thương đã qua cơn nguy kịch.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/2/dien-bien-moi-vu-no-sung-khien-1-nguoi-chet-2-nguoi-bi-thuong-o-hai-phong-1430.jpg?width=0&s=UnnSRBxvsy3qgrhhZwZ8tg",
-"source": "VietnamNet",
-"cat": "xh",
-"published": "2026-12-02T12:23:48+07:00",
-"found": "2026-12-02T12:22:59+07:00"
 },
 {
 "id": "eb3a012be28e",
@@ -3216,17 +3383,6 @@
 "cat": "tc",
 "published": "2026-12-02T09:50:00+07:00",
 "found": "2026-12-02T10:03:39+07:00"
-},
-{
-"id": "161cc9f2d9b8",
-"title": "2 cách tra cứu thông tin tạm hoãn xuất cảnh trước khi ra sân bay",
-"link": "https://vietnamnet.vn/2-cach-tra-cuu-thong-tin-tam-hoan-xuat-canh-truoc-khi-ra-san-bay-2580902.html",
-"summary": "Người nộp thuế có thể tự tra cứu thông tin tạm hoãn xuất cảnh qua website Cục Thuế hoặc ứng dụng eTax Mobile để chủ động kiểm tra tình trạng nghĩa vụ thuế trước khi ra nước ngoài.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/2/2-cach-tra-cuu-thong-tin-tam-hoan-xuat-canh-truoc-khi-ra-san-bay-684.jpg?width=0&s=I_6wJswoTF0y9YdKZT2rPA",
-"source": "VietnamNet",
-"cat": "tc",
-"published": "2026-12-02T09:45:18+07:00",
-"found": "2026-12-02T09:48:23+07:00"
 },
 {
 "id": "1ba4a158bb3b",
@@ -7801,6 +7957,17 @@
 "cat": "tc",
 "published": "2026-12-01T20:12:00+07:00",
 "found": "2026-12-01T22:35:25+07:00"
+},
+{
+"id": "193fa0695114",
+"title": "Giám đốc bóng đá Jason Wilcox rời Man Utd",
+"link": "https://vnexpress.net/giam-doc-bong-da-jason-wilcox-roi-man-utd-5151180.html",
+"summary": "Jason Wilcox, người chịu nhiều chỉ trích vì công tác chuyển nhượng thiếu hiệu quả của Man Utd những năm gần đây, chia tay đội bóng thành Manchester.",
+"image": "https://vcdn1-thethao.vnecdn.net/2026/12/01/37c4533740c149139c53c88a518491-9992-6349-1796130401.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=JaQrXeP4YZSOTNSLsE5j4w",
+"source": "VnExpress",
+"cat": "mxh",
+"published": "2026-12-01T20:11:29+07:00",
+"found": "2026-12-02T14:16:56+07:00"
 },
 {
 "id": "e8d1a4461795",
@@ -27778,171 +27945,6 @@
 "cat": "tc",
 "published": "2026-11-30T08:58:00+07:00",
 "found": "2026-11-30T09:09:31+07:00"
-},
-{
-"id": "796c16ed5fb0",
-"title": "Giá vàng hôm nay 30.11.2026: Vừa mua đã lỗ 6 triệu đồng/lượng",
-"link": "https://thanhnien.vn/gia-vang-hom-nay-30112026-vua-mua-da-lo-6-trieu-dong-luong-185261130085312283.htm",
-"summary": "Khoảng cách giữa giá mua và bán vàng miếng SJC từ 5 – 6 triệu đồng mỗi lượng. Kim loại quý thế giới tăng mạnh sau đợt giảm giá vừa qua, trong khi giá vàng trong nước ít thay đổi khiến mức đắt đỏ được rút ngắn còn 20,5 triệu đồng/lượng.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/11/30/edit-2612-17949659934141624066424-187-0-1787-2560-crop-1796003477444751818199.jpeg",
-"source": "Thanh Niên",
-"cat": "tc",
-"published": "2026-11-30T08:57:00+07:00",
-"found": "2026-11-30T09:09:31+07:00"
-},
-{
-"id": "c80682282ea6",
-"title": "Giá vàng tại châu Á tăng hơn 1% trước thềm báo cáo việc làm của Mỹ",
-"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQU1dUVTRmdXFrWDRLbEIxRW5zWWVQZGZ5X05FUjFKcFdyZ29tMEYzbE1DTEpSYjBpaUI3b3M4Zm5yekFYOHVSNG5iZDhtb20xZFh2MEMxS0RyTmdaaVR3UUFST1UxQ3hURDNBb2UzWW1Jcjl1QU8tQ2hFeTRfUklobHBwQVVIMGVZbkhReW9vSGtGODhJVV9MY2VzVE5ZTU0?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-11-30T08:56:00+07:00",
-"found": "2026-11-30T09:33:48+07:00"
-},
-{
-"id": "02df5223df4a",
-"title": "Giá USD hôm nay 30.11.2026: Neo cao đẩy euro, bảng Anh quay đầu giảm",
-"link": "https://thanhnien.vn/gia-usd-hom-nay-30112026-neo-cao-day-euro-bang-anh-quay-dau-giam-185261130074712328.htm",
-"summary": "Giá USD trong các ngân hàng đứng yên ở mức cao đẩy nhiều ngoại tệ khác quay đầu giảm.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/11/30/tnw-usd-dnttqhrxfii-16782379535062137541039-17959997834631649048895-24-0-437-660-crop-1795999809637433950019.jpg",
-"source": "Thanh Niên",
-"cat": "tc",
-"published": "2026-11-30T08:54:00+07:00",
-"found": "2026-11-30T09:09:31+07:00"
-},
-{
-"id": "8cec451f10df",
-"title": "Sau mưa lớn, thủy điện ở Đà Nẵng vẫn 'đói' nước",
-"link": "https://tuoitre.vn/sau-mua-lon-thuy-dien-o-da-nang-van-doi-nuoc-100261130082340889.htm",
-"summary": "Điều khá kỳ lạ, trong khi nhiều thủy điện ở Đà Nẵng đầy hồ phải xả xuống hạ du, 2 thủy điện lớn ở thành phố này vẫn đang thiếu hàng trăm triệu m³ nước.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/11/30/thoi-tiet-thuy-dien-da-nang-edit-1796004082418621204678-107-0-1707-2560-crop-1796004123839206370887.jpg",
-"source": "Tuổi Trẻ",
-"cat": "xh",
-"published": "2026-11-30T08:54:00+07:00",
-"found": "2026-11-30T09:33:48+07:00"
-},
-{
-"id": "0fd80c38e1c4",
-"title": "Hà Nội: Xe tải lật ngang sau tai nạn liên hoàn, Vành đai 3 trên cao ùn tắc",
-"link": "https://vietnamnet.vn/ha-noi-xe-tai-lat-ngang-sau-tai-nan-lien-hoan-tai-vanh-dai-3-tren-cao-2580119.html",
-"summary": "Vụ va chạm liên hoàn giữa 3 ô tô trên Vành đai 3 trên cao, hướng cầu Thanh Trì đi Linh Đàm (Hà Nội), khiến một xe tải lật ngang, giao thông ùn tắc kéo dài trong giờ cao điểm sáng 30/11.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/11/30/939721909-4617392988582254-5163158286675556758-n-576.jpg?width=0&s=VzrKzH8U1stn-zVjBj1sXw",
-"source": "VietnamNet",
-"cat": "xh",
-"published": "2026-11-30T08:52:10+07:00",
-"found": "2026-11-30T08:54:19+07:00"
-},
-{
-"id": "2a2f1daa9da8",
-"title": "Vật thể lạ đường kính 1m dạt vào bờ biển, Quảng Ngãi cấm người dân lại gần",
-"link": "https://kenh14.vn/vat-the-la-duong-kinh-1m-dat-vao-bo-bien-quang-ngai-cam-nguoi-dan-lai-gan-215261130081134395.chn",
-"summary": "Một vật thể lạ hình tròn, đường kính khoảng 1m được người dân phát hiện trôi dạt vào bờ biển xã Khánh Cường tỉnh Quảng Ngãi. Chính quyền địa phương đã giăng dây, cắm biển cảnh báo, không cho người dân đến gần để đảm bảo an toàn.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/11/30/avatar1796001045973-17960010480441401834860.webp",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-11-30T08:52:00+07:00",
-"found": "2026-11-30T09:09:31+07:00"
-},
-{
-"id": "bc9b750004cd",
-"title": "Xe tải lật sau vụ tai nạn giữa 3 ô tô, vành đai 3 trên cao ở Hà Nội kẹt cứng sáng đầu tuần",
-"link": "https://tuoitre.vn/xe-tai-lat-sau-vu-tai-nan-giua-3-o-to-vanh-dai-3-tren-cao-o-ha-noi-ket-cung-sang-dau-tuan-100261130083629949.htm",
-"summary": "Vụ tai nạn giữa 3 ô tô khiến phần đường vành đai 3 trên cao hướng đi Linh Đàm (Hà Nội) tê liệt vào sáng 30-11. Nhiều tài xế qua cầu Thanh Trì được hướng dẫn đi xuống đường dưới thấp để tránh đi vào điểm ùn tắc.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/11/30/chan-duong-oto-edit-17960044759122080359612-0-57-1440-2361-crop-17960046343141352025129.jpg",
-"source": "Tuổi Trẻ",
-"cat": "xh",
-"published": "2026-11-30T08:52:00+07:00",
-"found": "2026-11-30T09:33:48+07:00"
-},
-{
-"id": "23a0b214bb3e",
-"title": "Thần thái tự tin của 'cậu bé AI' khi gặp Tổng thống Nga Putin khiến thế giới trầm trồ",
-"link": "https://tuoitre.vn/than-thai-tu-tin-cua-cau-be-ai-khi-gap-tong-thong-nga-putin-khien-the-gioi-tram-tro-100261129152137699.htm",
-"summary": "Raul John Aju, 16 tuổi, được biết đến tại Ấn Độ với biệt danh 'AI Kid of India', thu hút sự chú ý sau khi video em tự tin trao đổi với Tổng thống Nga Vladimir Putin trong phòng họp tại Matxcơva xuất hiện trên mạng.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/11/29/cau-be-16-tuoi-khien-gioi-ai-chu-y-sau-cuoc-gap-ong-putin-1795940221610467571255.jpg",
-"source": "Tuổi Trẻ",
-"cat": "mxh",
-"published": "2026-11-30T08:43:00+07:00",
-"found": "2026-11-30T10:20:12+07:00"
-},
-{
-"id": "b68dea6b33a8",
-"title": "Tín dụng bất động sản hướng tới chất",
-"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5QemxVMVNlVzB2X0F5cW5ZdUR3cWJFc3RlYlpDaU16SHFsb0stbG9Qc3RpbVd6SFdEcV80SjMyQkhPalF3bkhFWnIwX3JDc2ZlcnZGLWNLRUp0ZzV1SkdraGJ3dHhfNkpZWHJTUXFTX1JmUTZOcXRGUQ?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "bds",
-"published": "2026-11-30T08:40:18+07:00",
-"found": "2026-11-30T08:54:19+07:00"
-},
-{
-"id": "e2964a93331e",
-"title": "Tất cả người dân mua, bán xổ số chú ý mức phạt đến 140 triệu đồng áp dụng từ hôm nay",
-"link": "https://kenh14.vn/tat-ca-nguoi-dan-mua-ban-xo-so-chu-y-muc-phat-den-140-trieu-dong-ap-dung-tu-hom-nay-215261130083348715.chn",
-"summary": "Khung xử phạt mới trong lĩnh vực kinh doanh xổ số chính thức có hiệu lực từ ngày 30/11/2026 theo Nghị định 389/2026/NĐ-CP.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/11/30/avatar1796002413079-17960024136211016291147.webp",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-11-30T08:40:00+07:00",
-"found": "2026-11-30T08:54:19+07:00"
-},
-{
-"id": "7b952d856634",
-"title": "VN-Index kỳ vọng nối dài nhịp hồi phục, thận trọng quản trị danh mục",
-"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONXJ2Y2hCeV9NM1J1V2lTcDNFdWJUWEZZWUctMG8tREdkVEx4V0NYV0JPclpwaC00bV9vMmtRVk1Lei1NZTZ4X1QzMkZBYm5XSUt2dk95NEJoSS02R1NIYWpWdV9Ra1JjdHZpZXR3Rl9VUjRCdzRCSml0SG1Eck92aTVsaE11b05wcW42NERwc0dKdzlhMzhDNjl3NWxsS2hSdXc?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-11-30T08:39:40+07:00",
-"found": "2026-11-30T08:54:19+07:00"
-},
-{
-"id": "706b7767f7c5",
-"title": "Giới phân tích giữ quan điểm thận trọng dù giá vàng giữ đà phục hồi mạnh",
-"link": "https://vneconomy.vn/gioi-phan-tich-giu-quan-diem-than-trong-du-gia-vang-giu-da-phuc-hoi-manh.htm",
-"summary": "Giá vàng thế giới duy trì đà tăng mạnh trong phiên sáng nay (30/11) tại thị trường châu Á, nối tiếp sự hồi phục trong tuần trước và tiến gần hơn tới mốc 3.700 USD/oz...",
-"image": "https://premedia.vneconomy.vn/files/uploads/2026/11/30/8290624f41af49288575ace5da50b45e-139679.png?w=1200&h=630&mode=crop",
-"source": "VnEconomy",
-"cat": "tc",
-"published": "2026-11-30T08:38:55+07:00",
-"found": "2026-11-30T08:39:09+07:00"
-},
-{
-"id": "09c8cba1eabe",
-"title": "Đại đô thị tích hợp mở rộng không gian kinh tế biển TP HCM",
-"link": "https://vnexpress.net/dai-do-thi-tich-hop-mo-rong-khong-gian-kinh-te-bien-tp-hcm-5150281.html",
-"summary": "Các dự án đô thị tích hợp nhà ở, thương mại, lưu trú và giải trí được kỳ vọng bổ sung hệ thống dịch vụ, khai thác lợi thế kinh tế biển phía Đông Nam TP HCM.",
-"image": "https://vcdn1-vnexpress.vnecdn.net/2026/11/29/tien-do-blanca-city-1795959411-9136-1795959482.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=piMGFxZ9pP1Uhy0WeGe7JA",
-"source": "VnExpress",
-"cat": "bds",
-"published": "2026-11-30T08:37:00+07:00",
-"found": "2026-11-30T09:33:48+07:00"
-},
-{
-"id": "a7d5952fca22",
-"title": "Lịch chốt quyền trả cổ tức trong tuần từ ngày 30/11-4/12, tỷ lệ cao nhất 32%",
-"link": "https://cafef.vn/lich-chot-quyen-tra-co-tuc-trong-tuan-tu-ngay-30-11-4-12-ty-le-cao-nhat-32-188261130073625752.chn",
-"summary": "Trong tuần từ ngày 30/11/2026 đến ngày 4/12/2026, trên các sàn chứng khoán, có khoảng 11 doanh nghiệp chốt quyền trả cổ tức với tỷ lệ cao nhất là 32%.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/11/30/avatar1795998954093-1795998954586644230191.jpg",
-"source": "CafeF",
-"cat": "tc",
-"published": "2026-11-30T08:36:00+07:00",
-"found": "2026-11-30T08:54:19+07:00"
-},
-{
-"id": "0bafbcca5642",
-"title": "Hơn 132 tỷ đồng nâng cấp Trường THPT Phạm Phú Thứ",
-"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMkM1bklzbjFJLTNjcG42SjQzYXh4Z3RNbFFCX2lGVVZwTlN2UC1YY3RTTXJsOEotV2h1dUh2Nnl6SXRBeWpmSHZiVFFNREVoVWh5NkI1S1VYNnBQdzZwZlBjeC1CTHk5LWIwRmhkY3hlRHlSUk1oWXpWTXNoUVNXOXV1bU9NbkFQaFE?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "bds",
-"published": "2026-11-30T08:35:00+07:00",
-"found": "2026-11-30T08:39:09+07:00"
 }
 ]
 }
