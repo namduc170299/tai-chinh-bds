@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-02T23:27:09+07:00",
-"new": 3,
+"updated": "2026-12-02T23:42:37+07:00",
+"new": 4,
 "sources": [
 {
 "name": "VnExpress",
@@ -161,7 +161,7 @@
 "cat": "xh",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=(%22b%E1%BB%A9c+x%C3%BAc%22+OR+%22nh%E1%BB%A9c+nh%E1%BB%91i%22+OR+%22ph%E1%BA%ABn+n%E1%BB%99%22+OR+%22g%C3%A2y+x%C3%B4n+xao%22)+when:2d",
 "ok": true,
-"count": 30
+"count": 49
 },
 {
 "name": "Kenh14",
@@ -213,6 +213,28 @@
 "fix_kenh14_tz": true,
 "items": [
 {
+"id": "dc2d6427da6a",
+"title": "Công an rà soát, xác minh loạt giao dịch chuyển khoản từ 2.000.000 đồng đến 1.000.000.000 đồng của người dân",
+"link": "https://kenh14.vn/cong-an-ra-soat-xac-minh-loat-giao-dich-chuyen-khoan-tu-2000000-dong-den-1000000000-dong-cua-nguoi-dan-215261202233407239.chn",
+"summary": "Trong nửa cuối tháng 11/2026, Công an nhiều địa phương đã hỗ trợ người dân xác minh, xử lý nhiều vụ chuyển khoản nhầm.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/2/avatar1796229191509-17962291936271943963743.png",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-02T23:26:00+07:00",
+"found": "2026-12-02T23:42:37+07:00"
+},
+{
+"id": "09a33e5073ea",
+"title": "Thông báo mới từ cơ quan Thuế: Tất cả những cá nhân có tên sau đây có thể bị tạm hoãn xuất cảnh ngay trong tháng này",
+"link": "https://kenh14.vn/thong-bao-moi-tu-co-quan-thue-tat-ca-nhung-ca-nhan-co-ten-sau-day-co-the-bi-tam-hoan-xuat-canh-ngay-trong-thang-nay-215261202233158019.chn",
+"summary": "Cơ quan thuế tại Vĩnh Long thông báo sẽ áp dụng biện pháp tạm hoãn xuất cảnh đối với 22 người đại diện theo pháp luật của doanh nghiệp và 20 chủ hộ kinh doanh nếu người nộp thuế chưa xử lý tình trạng mã số thuế hoặc khoản nợ theo yêu cầu sau 30 ngày.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/2/avatar1796229042119-17962290425281587206555.jpg",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-02T23:24:00+07:00",
+"found": "2026-12-02T23:42:37+07:00"
+},
+{
 "id": "dd620e33982e",
 "title": "Diễn viên Trương Ngọc Ánh bị truy tố vì lạm dụng tín nhiệm chiếm đoạt tài sản",
 "link": "https://thanhnien.vn/dien-vien-truong-ngoc-anh-bi-truy-to-vi-lam-dung-tin-nhiem-chiem-doat-tai-san-185261202223652941.htm",
@@ -224,6 +246,17 @@
 "found": "2026-12-02T23:27:09+07:00"
 },
 {
+"id": "98a69629327d",
+"title": "Truy tìm tài xế ô tô tông xe CSGT rồi bỏ chạy ở Nha Trang",
+"link": "https://kenh14.vn/truy-tim-tai-xe-o-to-tong-xe-csgt-roi-bo-chay-o-nha-trang-215261202232701015.chn",
+"summary": "Chiếc ô tô hai lần tông vào xe mô tô đặc chủng khi bị CSGT ra hiệu lệnh dừng kiểm tra ở Nha Trang, khiến một cán bộ ngã xuống đường và bị thương.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/2/avatar1796228779988-1796228780335411444283.webp",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-02T23:19:00+07:00",
+"found": "2026-12-02T23:42:37+07:00"
+},
+{
 "id": "8b25e155731e",
 "title": "leverkusen đấu với leipzig",
 "link": "https://bongdaplus.vn/cup-quoc-gia-duc/nhan-dinh-bong-da-leverkusen-vs-rb-leipzig-00h00-ngay-3-12-giat-ve-tu-tay-khach-5304182611.html",
@@ -232,7 +265,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-02T23:10:00+07:00",
-"traffic": "200+",
+"traffic": "500+",
 "found": "2026-12-02T23:27:09+07:00"
 },
 {
@@ -21138,6 +21171,17 @@
 "found": "2026-12-01T11:05:25+07:00"
 },
 {
+"id": "300873841355",
+"title": "Vụ chủ quầy trái cây bị hành hung ở Quảng Trị: Nạn nhân kể lại sự việc trước đó",
+"link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSDZQNzhiSWpRTkdzakgyZGFBSzc2OFB4MTR0aUtYVFVsUHlSb1RtMWMzWFlhUXc1YW9kTUJXZmJ3di0yNEFoa0ZGUzdjMndXZGlVb2hRYU52a2h4YnItNXRXTVl3dVlJNzBzNFNyRElQRnVaY051Z1RoX1dVVThGRzdrOXBWRURkTXFfQ0xxVTdsNzF2SW5HUHdXTHlEeXhJMmxMSXFldDQycWVjQjk4d09QSmgzbXpkZWo2RF93ejBKTzg?oc=5",
+"summary": "Nguồn: Techz.vn",
+"image": "",
+"source": "Google News",
+"cat": "xh",
+"published": "2026-12-01T09:03:23+07:00",
+"found": "2026-12-02T23:42:37+07:00"
+},
+{
 "id": "2a72ceeb7a2b",
 "title": "Nghệ sĩ, hoa hậu cùng người sống chung HIV/AIDS lan tỏa thông điệp 'sống trọn vẹn'",
 "link": "https://thanhnien.vn/nghe-si-hoa-hau-cung-nguoi-song-chung-hiv-aids-lan-toa-thong-diep-song-tron-ven-185261201072457082.htm",
@@ -27910,51 +27954,6 @@
 "source": "Tuổi Trẻ",
 "cat": "tc",
 "published": "2026-11-30T15:22:00+07:00",
-"found": "2026-11-30T16:01:38+07:00"
-},
-{
-"id": "92a245f3095c",
-"title": "Chuỗi sự kiện quy mô truyền thông dự phòng, giảm kỳ thị người bệnh HIV",
-"link": "https://tuoitre.vn/chuoi-su-kien-quy-mo-truyen-thong-du-phong-giam-ky-thi-nguoi-benh-hiv-100261130143454101.htm",
-"summary": "Lần đầu tiên tại Đồng bằng sông Cửu Long, diễn ra sự kiện \"Sống trọn vẹn 2026 - Chung sức Cửu Long cùng cộng đồng chấm dứt AIDS\".",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/11/30/trien-lam-anh-danh-thuc-edit-17960271709011054003686-320-0-1920-2560-crop-17960272465152120749352.jpg",
-"source": "Tuổi Trẻ",
-"cat": "mxh",
-"published": "2026-11-30T15:22:00+07:00",
-"found": "2026-11-30T16:31:56+07:00"
-},
-{
-"id": "2d82f56208ad",
-"title": "Chứng khoán Mỹ giao dịch 23 giờ mỗi ngày từ tháng 12",
-"link": "https://dantri.com.vn/kinh-doanh/chung-khoan-my-giao-dich-23-gio-moi-ngay-tu-thang-12-20261130145642316.htm",
-"summary": "(Dân trí) - Từ tháng 12, Nasdaq và NYSE dự kiến kéo dài thời gian khớp lệnh lên gần 23 tiếng mỗi ngày, chứng khoán Mỹ mở thêm cánh cửa đón dòng vốn quốc tế, đặc biệt từ khu vực châu Á.",
-"image": "https://cdnphoto.dantri.com.vn/iOKRGBPeBjteLT0foY1TMrpi_Jg=/2026/11/30/ck-cropped-1796025265498.jpg",
-"source": "Dân Trí",
-"cat": "tc",
-"published": "2026-11-30T15:21:09+07:00",
-"found": "2026-11-30T16:01:38+07:00"
-},
-{
-"id": "92ff1d4f61e1",
-"title": "Hà Nội ghi nhận 3 ca bệnh mắc đậu mùa khỉ đầu tiên trong năm",
-"link": "https://tuoitre.vn/ha-noi-ghi-nhan-3-ca-benh-mac-dau-mua-khi-dau-tien-trong-nam-100261130142012122.htm",
-"summary": "Trong tuần từ ngày 20 đến 27-11, Hà Nội ghi nhận 3 trường hợp mắc bệnh đậu mùa khỉ (Mpox), trong đó có hai anh em sống cùng nhà tại phường Hoàng Mai.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2023/9/27/dau-mua-khi-1695792842820600766217.png",
-"source": "Tuổi Trẻ",
-"cat": "xh",
-"published": "2026-11-30T15:21:00+07:00",
-"found": "2026-11-30T16:01:38+07:00"
-},
-{
-"id": "ef165c24095a",
-"title": "phó hiệu trưởng",
-"link": "https://cafef.vn/nu-giao-su-tre-nhat-viet-nam-2019-giu-chuc-pho-hieu-truong-dai-hoc-phu-xuan-188261130141111007.chn",
-"summary": "Nữ giáo sư trẻ nhất Việt Nam 2019 giữ chức Phó Hiệu trưởng Đại học Phú Xuân (CafeF)",
-"image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZtAC90U8IpYPvS74VE1737c-SeVSukJRO8X3YJXRSMlMjlzWJOiaOo-4SH0c",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-11-30T15:20:00+07:00",
-"traffic": "2000+",
 "found": "2026-11-30T16:01:38+07:00"
 }
 ]
