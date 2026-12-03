@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-03T19:02:39+07:00",
-"new": 4,
+"updated": "2026-12-03T19:17:51+07:00",
+"new": 14,
 "sources": [
 {
 "name": "VnExpress",
@@ -161,7 +161,7 @@
 "cat": "xh",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=(%22b%E1%BB%A9c+x%C3%BAc%22+OR+%22nh%E1%BB%A9c+nh%E1%BB%91i%22+OR+%22ph%E1%BA%ABn+n%E1%BB%99%22+OR+%22g%C3%A2y+x%C3%B4n+xao%22)+when:2d",
 "ok": true,
-"count": 52
+"count": 53
 },
 {
 "name": "Kenh14",
@@ -213,6 +213,39 @@
 "fix_kenh14_tz": true,
 "items": [
 {
+"id": "fe2462575627",
+"title": "Bị phạt 19 triệu vì lái ô tô vượt barie khiến cả đoàn tàu phải dừng lại",
+"link": "https://thanhnien.vn/bi-phat-19-trieu-vi-lai-o-to-vuot-barie-khien-ca-doan-tau-phai-dung-lai-185261203182649852.htm",
+"summary": "Nam tài xế bị phạt 19 triệu đồng, tước bằng lái 2 tháng vì cố tình vượt đường ngang khi đèn tín hiệu đã bật đỏ, cần chắn đang dịch chuyển, khiến phương tiện mắc kẹt và cả đoàn tàu phải dừng lại.",
+"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/3/ds-1796296947401717348465-0-79-1437-2378-crop-1796297113124968111318.jpg",
+"source": "Thanh Niên",
+"cat": "xh",
+"published": "2026-12-03T19:17:00+07:00",
+"found": "2026-12-03T19:17:51+07:00"
+},
+{
+"id": "e5e5608e000a",
+"title": "Nhà thầu làm dự án 500 tỷ đồng, lợi nhuận dự kiến từ 30 tỷ chỉ còn 3 tỷ",
+"link": "https://vietnamnet.vn/nha-thau-xay-dung-lam-du-an-500-ty-lai-thuc-te-chi-hon-3-ty-2581482.html",
+"summary": "Với gói thầu xây lắp trị giá 500 tỷ đồng, khoản thu nhập chịu thuế tính trước là 30 tỷ đồng. Tuy nhiên, sau khi nhà thầu tính các khoản chi phí quản lý vượt dự toán, trượt giá, lãi vay và bảo lãnh ngân hàng, lợi nhuận chỉ còn khoảng 3 tỷ đồng.",
+"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/3/nha-thau-lam-du-an-500-ty-dong-loi-nhuan-du-kien-tu-30-ty-chi-con-3-ty-2650.jpg?width=0&s=KsqjPNeHRG5KiEchOHgO_w",
+"source": "VietnamNet",
+"cat": "bds",
+"published": "2026-12-03T19:15:00+07:00",
+"found": "2026-12-03T19:17:51+07:00"
+},
+{
+"id": "916046a08047",
+"title": "Nhà mẫu Vịnh Ngọc sắp ra mắt, hé lộ không gian sống bên biển Cần Giờ",
+"link": "https://vietnamnet.vn/nha-mau-vinh-ngoc-sap-ra-mat-he-lo-khong-gian-song-ben-bien-can-gio-2581541.html",
+"summary": "Nhà mẫu Vịnh Ngọc tại Vinhomes Green Paradise dự kiến khai trương ngày 10/12, mang đến cho khách hàng cơ hội trực tiếp cảm nhận chuẩn sống nghỉ dưỡng bên biển, tựa rừng ngay trong lòng TP.HCM.",
+"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/3/nha-mau-vinh-ngoc-sap-ra-mat-he-lo-khong-gian-song-ben-bien-can-gio-2795.jpg?width=0&s=mDS_qZnp9Az70PGhRukXkQ",
+"source": "VietnamNet",
+"cat": "bds",
+"published": "2026-12-03T19:15:00+07:00",
+"found": "2026-12-03T19:17:51+07:00"
+},
+{
 "id": "7b4b02441077",
 "title": "Vietnam Airlines tiên phong đưa bình đẳng giới vào thực tiễn doanh nghiệp",
 "link": "https://thanhnien.vn/vietnam-airlines-tien-phong-dua-binh-dang-gioi-vao-thuc-tien-doanh-nghiep-185261203172412781.htm",
@@ -222,6 +255,17 @@
 "cat": "tc",
 "published": "2026-12-03T19:00:00+07:00",
 "found": "2026-12-03T19:02:39+07:00"
+},
+{
+"id": "f7c1fd015840",
+"title": "Công an xác minh nhiều túi xách, tài sản giá trị tại sân bay Tân Sơn Nhất: Có cả vàng, ngoại tệ và đồng hồ Rolex 585 triệu đồng",
+"link": "https://kenh14.vn/cong-an-xac-minh-nhieu-tui-xach-tai-san-gia-tri-tai-san-bay-tan-son-nhat-co-ca-vang-ngoai-te-va-dong-ho-rolex-585-trieu-dong-21526120318571938.chn",
+"summary": "Liên tiếp phát hiện tài sản hành khách để quên tại sân bay, cán bộ chiến sĩ Công an cửa khẩu Cảng hàng không đã khẩn trương xác minh, trao trả nguyên vẹn túi xách chứa vàng, hàng trăm triệu đồng ngoại tệ cùng chiếc đồng hồ Rolex trị giá khoảng 585 triệu đồng cho chủ sở hữu.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/3/avatar1796299014484-1796299014860777115935.png",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-03T18:59:00+07:00",
+"found": "2026-12-03T19:17:51+07:00"
 },
 {
 "id": "8d0b3c60ebe5",
@@ -246,6 +290,28 @@
 "found": "2026-12-03T19:02:39+07:00"
 },
 {
+"id": "8989ceddd064",
+"title": "Gặp \"người hùng\" lao ra đường ray cứu người trước mũi tàu hỏa: \"Nếu chậm thêm một giây nữa, cả hai chắc đã không xong rồi”",
+"link": "https://kenh14.vn/gap-nguoi-hung-lao-ra-duong-ray-cuu-nguoi-truoc-mui-tau-hoa-neu-cham-them-mot-giay-nua-ca-hai-chac-da-khong-xong-roi-215261203185618586.chn",
+"summary": "Không kịp nghĩ đến sự an toàn của bản thân, ông Thân Nhơn (Đà Nẵng) lao ra đường ray cứu người trong gang tấc. Đến khi sự việc qua đi, người đàn ông 59 tuổi vẫn rùng mình khi nhớ lại khoảnh khắc ấy.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/3/avatar1796298953682-17962989539261218490792.png",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-03T18:56:00+07:00",
+"found": "2026-12-03T19:17:51+07:00"
+},
+{
+"id": "06cb87f33173",
+"title": "Đề xuất miễn thuế TNCN cho người kinh doanh suất ăn trường học, bệnh viện",
+"link": "https://dantri.com.vn/kinh-doanh/de-xuat-mien-thue-tncn-cho-nguoi-kinh-doanh-suat-an-truong-hoc-benh-vien-20261203182354145.htm",
+"summary": "(Dân trí) - Bộ Tài chính đề xuất miễn thuế thu nhập cá nhân (TNCN) đối với thu nhập từ kinh doanh cung cấp suất ăn cho cơ sở giáo dục, cơ sở khám bệnh, chữa bệnh.",
+"image": "https://cdnphoto.dantri.com.vn/DQc0yUjNbeVB8ZQLyifgSpW19WY=/2026/11/06/vnd-ngan-hang-tien-matthanh-dong-23-1793961191025.jpg",
+"source": "Dân Trí",
+"cat": "tc",
+"published": "2026-12-03T18:53:12+07:00",
+"found": "2026-12-03T19:17:51+07:00"
+},
+{
 "id": "c08bb3c88672",
 "title": "Bitcoin lao dốc xuống đáy hai năm",
 "link": "https://vnexpress.net/bitcoin-lao-doc-xuong-day-hai-nam-5152072.html",
@@ -255,6 +321,18 @@
 "cat": "tc",
 "published": "2026-12-03T18:50:51+07:00",
 "found": "2026-12-03T19:02:39+07:00"
+},
+{
+"id": "3f81f27da093",
+"title": "kết quả vietlott",
+"link": "https://laodong.vn/ban-doc/ket-qua-xo-so-vietlott-ngay-312-power-655-va-max-3d-pro-1811035.ldo",
+"summary": "Kết quả xổ số Vietlott ngày 3.12: Power 6/55 và Max 3D Pro (Laodong.vn)",
+"image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQeP3qLegydm5LvTs4xYAVuGOXMBHmUG3JqCb4gB1NmfSaaenI5pD3DC7y1RNM",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-03T18:50:00+07:00",
+"traffic": "100+",
+"found": "2026-12-03T19:17:51+07:00"
 },
 {
 "id": "d3292fc40480",
@@ -310,6 +388,18 @@
 "cat": "bds",
 "published": "2026-12-03T18:30:00+07:00",
 "found": "2026-12-03T18:47:27+07:00"
+},
+{
+"id": "8f8125d528b6",
+"title": "xsmb",
+"link": "https://vietnamnet.vn/ket-qua-xo-so-mien-bac-hom-nay-ngay-3-12-2026-xsmb-thu-nam-3-12-2581089.html",
+"summary": "Kết quả xổ số miền Bắc hôm nay ngày 3/12/2026: XSMB thứ Năm 3/12 (Báo VietNamNet)",
+"image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTaYhRBXVilax5-8Xj0c_mzLtxBun44COSPZfx_fSYaw57mO1IyqdtT5PmWC7M",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-03T18:30:00+07:00",
+"traffic": "100000+",
+"found": "2026-12-03T19:17:51+07:00"
 },
 {
 "id": "1246083d9766",
@@ -388,6 +478,17 @@
 "cat": "xh",
 "published": "2026-12-03T18:18:00+07:00",
 "found": "2026-12-03T18:47:27+07:00"
+},
+{
+"id": "7ac2924e33de",
+"title": "Tài xế ôtô dùng gậy bóng chày đánh người đi đường sau va chạm",
+"link": "https://vnexpress.net/tai-xe-oto-dung-gay-bong-chay-danh-nguoi-di-duong-sau-va-cham-5152060.html",
+"summary": "Sau va chạm giao thông, người đàn ông lái ôtô dùng gậy bóng chày đánh liên tiếp tài xế giao hàng, khiến nạn nhân gục giữa đường, phải nhập viện cấp cứu.",
+"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/03/179629329134521486803112921729-7128-8721-1796293757.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=OZEENufVzyYPWCjDjOOFzg",
+"source": "VnExpress",
+"cat": "xh",
+"published": "2026-12-03T18:17:35+07:00",
+"found": "2026-12-03T19:17:51+07:00"
 },
 {
 "id": "b0d00456964d",
@@ -486,7 +587,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-03T18:10:00+07:00",
-"traffic": "200+",
+"traffic": "500+",
 "found": "2026-12-03T18:47:27+07:00"
 },
 {
@@ -841,6 +942,18 @@
 "cat": "xh",
 "published": "2026-12-03T17:40:30+07:00",
 "found": "2026-12-03T18:47:27+07:00"
+},
+{
+"id": "5fde278d2e39",
+"title": "afc champions league two",
+"link": "https://vnexpress.net/the-cong-noi-dai-chuoi-ngay-den-toi-5151617.html",
+"summary": "Thể Công nối dài chuỗi ngày đen tối (VnExpress)",
+"image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLQBUvpqm-KhoW0JHHLSP3neEjc2nQhTdDaWwmxQVAK7P79IFiWvjcpJu42tA",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-03T17:40:00+07:00",
+"traffic": "500+",
+"found": "2026-12-03T19:17:51+07:00"
 },
 {
 "id": "9b894c6e5263",
@@ -7352,6 +7465,17 @@
 "found": "2026-12-03T09:20:52+07:00"
 },
 {
+"id": "108adeeb7287",
+"title": "Gánh nợ, tán gia bại sản vì cho anh em Shark Thủy mượn nhà",
+"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdkJSbmIxY3M0XzAtLV9EWkZELW8ydDQxc2ZybXZwZzNiRVF6X2s4M0pkZFdGeE4tMXB3RVhySE9IMEkweUJIZFQ3RS1ianh5eE5NZjlvTUdHaXFRdGw2UXRQLVllMEJsU2Y2bnZxNml4dkF3WFBNTlA3SkpVSTZ5LWtmeDB3R1NIVFVFZF9JMVFILXc0?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "bds",
+"published": "2026-12-03T09:16:00+07:00",
+"found": "2026-12-03T19:17:51+07:00"
+},
+{
 "id": "cb37d1f20ffe",
 "title": "Những 'siêu dự án' bất động sản 'chết' giữa lòng đô thị: Hàng trăm nghìn tỷ đồng chờ... 'rã băng': Kỳ cuối: Giải pháp nào chữa dứt 'trọng bệnh' hoang phế?",
 "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQekhsS0d3a3NFQXZaYS1HZUNKalcwS2tDbXpxNjhRR1gtOC02VkYwaGdMZUVJV0REN3pBVWtjd0JLQWhnU29abUdZV1JVbl8xaHZ6LWF2c09HVGl3VndacnhFaXRxRllPbnZBTGV2TFdkTklvNV9xT1pqWUNad0p2S0xmd3JGYndjaWozQ0pYM1pRNzJQS3N2SjdHMFZRaVc2QjlwZ25SNHMtQzlGUDdmbkQwdXZrMmRITDZQQmRSOFVPVlJwZTdYekFLalRmUlJRTXI2VnFqRFpKeUV2Ym1QeWpheDVBdzhaMjgyVVdXMXJzNnlUcktFZHp5WFhkQWlNQnc?oc=5",
@@ -10947,6 +11071,17 @@
 "found": "2026-12-02T21:29:42+07:00"
 },
 {
+"id": "9f3b8021e24b",
+"title": "Cựu học viên HAGL đánh nhau tại giải hạng Nhất",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMWtiRzh3SWV4NjZVSEt0eWR4ZzBTYUo0VUhvZ29UeGtEYmZDbW1BTW1LSnIxVFQ2b25yMlhpV1lPNi0wTThHcEtfbUw5ZlFnZ3VUUTBtaEk5QjRTOF9jdWNRcWZ3SW1NVTdRajdlS1R6QlplQjhxcUdLN2xYYVpyZkpZWl9lRlRfX1c1TENYMGJUVm0yeml2Mm4yWDFqanV2T0HSAacBQVVfeXFMUFNOS1lfaHdFRkNFc2UzTzh4WlcyMUlEOWFDME1mUkNpdTFDRGFXcGdEUVVtUWN2Mlo1QndRd1FZUFIwekRUOVpybVI3QkxDbWljV1c4cTdjckkxaHVmNVl6a3FDSy12a1BfV1cxc2lKd1RPa2xCTFB4Q0JVa0pkd1F6Z2JrY1pRcDdTWkhWZGluNFRndVFJUXhkc3c0MDJ4MnUzRHphc00?oc=5",
+"summary": "Nguồn: Bongda24h",
+"image": "",
+"source": "Google News",
+"cat": "xh",
+"published": "2026-12-02T21:22:44+07:00",
+"found": "2026-12-03T19:17:51+07:00"
+},
+{
 "id": "1fed8c523452",
 "title": "Đề xuất chuyển 100% 'xe ôm công nghệ' sang xe điện tại 9 thành phố lớn",
 "link": "https://thanhnien.vn/de-xuat-chuyen-100-xe-om-cong-nghe-sang-xe-dien-tai-9-thanh-pho-lon-185261202203040814.htm",
@@ -12932,18 +13067,6 @@
 "cat": "mxh",
 "published": "2026-12-02T17:20:00+07:00",
 "traffic": "500+",
-"found": "2026-12-02T18:54:54+07:00"
-},
-{
-"id": "afb5fa5a3de3",
-"title": "afc champions league two",
-"link": "https://bongdaplus.vn/afc-champions-league/nhan-dinh-bong-da-the-cong-vs-persib-bandung-17h00-ngay-2-12-chu-nha-co-tim-duoc-diem-5303962611.html",
-"summary": "Nhận định bóng đá Thể Công vs Persib Bandung, 17h00 ngày 2/12: Chủ nhà có tìm được điểm? (Tạp chí Bóng đá)",
-"image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR58mDyOz00ghFnKTU_mGbkcfFxKKcAo_6W-mdiu_kdWgQhCuXEI6CJCTvda9w",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-12-02T17:20:00+07:00",
-"traffic": "200+",
 "found": "2026-12-02T18:54:54+07:00"
 },
 {
@@ -15282,6 +15405,17 @@
 "cat": "bds",
 "published": "2026-12-02T14:15:35+07:00",
 "found": "2026-12-02T14:01:26+07:00"
+},
+{
+"id": "20587c5fa491",
+"title": "Niềm hy vọng một thời nay lại bị cả LPL \"căm ghét\"",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTENrMzlCSTNDQUcxVTk0WnJzSklHQ05qeThUeFNPM01OQ0ZoVjhQcl83MnhmZUZTOW5HMlRpZjBRX3RjMVVfcC1aUXgwbVJqcEdrc1VxN1lFYS1UT3ctNmVfMUdZVHltS0U5dHBHa19WY2VNR2pOTGlZcUxRaXJBci1hWmNrOENtS2NPZ0lna2R0UQ?oc=5",
+"summary": "Nguồn: m.gamek.vn",
+"image": "",
+"source": "Google News",
+"cat": "xh",
+"published": "2026-12-02T14:15:00+07:00",
+"found": "2026-12-03T19:17:51+07:00"
 },
 {
 "id": "161cc9f2d9b8",
@@ -23568,6 +23702,17 @@
 "found": "2026-12-02T02:28:33+07:00"
 },
 {
+"id": "1c7cc29a9ea9",
+"title": "Trọng tài gây phẫn nộ cho Man City bắt chính trận Newcastle - Man Utd",
+"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPY2ZiSTdTbHpGVEg2WV9BVTk3Yzk4RjBsVUsyb1hTU0xDN3hJemxrNGNzN1JWbEFWMllKbEtQV3hzOEJCclhGUjBaZEJJaEladDA3bTNSczRPYVVoMzZUR0VhUzBzWWlJMnR1azVkbV9nUUhldV9DTktzZWV4SUd6Rk5CRURDX3dXY2ZqZHN5aEk1MXNa?oc=5",
+"summary": "Nguồn: Vietnam.vn",
+"image": "",
+"source": "Google News",
+"cat": "xh",
+"published": "2026-12-01T19:57:48+07:00",
+"found": "2026-12-03T19:17:51+07:00"
+},
+{
 "id": "0e81fd3b7397",
 "title": "Vụ thừa kế nhà 77 tỉ đồng: Người đang sống bị tòa tuyên bố đã chết",
 "link": "https://thanhnien.vn/vu-thua-ke-nha-77-ti-dong-nguoi-dang-song-bi-toa-tuyen-bo-da-chet-185261201174237205.htm",
@@ -24235,17 +24380,6 @@
 "cat": "mxh",
 "published": "2026-12-01T19:10:00+07:00",
 "traffic": "200+",
-"found": "2026-12-01T20:17:38+07:00"
-},
-{
-"id": "9243e63cfb76",
-"title": "Trọng tài gây phẫn nộ cho Man City bắt chính trận Newcastle - Man Utd",
-"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZk9GcGFJeWtOOUNKdXcyR3ZHdF92ZG9QNnpocmJYSUlHRkI1VzRGZl9pcTJFRUF3bGtXYzlzSGxLbUhrYXRpdUtJWV9RY2hqRDhoOUZHS3czV3NOUGNGUm51SUVPQVVZa1IwbWx5SE9ZSmc0T3Y4R090V0t2VDdjbW1MY0xJUkkzTjlETURzTmVLOXBoT0w3OVUwcE4xcUt6RVdodEgxWWtnVVhKVDhPRUp3QWpUN0YyWEZscg?oc=5",
-"summary": "Nguồn: Báo Dân trí",
-"image": "",
-"source": "Google News",
-"cat": "xh",
-"published": "2026-12-01T19:09:00+07:00",
 "found": "2026-12-01T20:17:38+07:00"
 },
 {
@@ -27831,138 +27965,6 @@
 "cat": "tc",
 "published": "2026-12-01T14:26:00+07:00",
 "found": "2026-12-02T05:47:48+07:00"
-},
-{
-"id": "7bd60d69968d",
-"title": "Shark Thủy khai ‘không còn đồng nào khắc phục hậu quả’, xin tiếp tục kinh doanh",
-"link": "https://vietnamnet.vn/shark-thuy-thua-nhan-toi-xin-co-hoi-tiep-tuc-kinh-doanh-2580625.html",
-"summary": "Trả lời thẩm vấn tại tòa, bị cáo Nguyễn Ngọc Thủy (Shark Thủy, Chủ tịch Tập đoàn Egroup) trình bày muốn có cơ hội để làm lại, bị cáo có thể kinh doanh trong 20, 30 năm để &quot;cày&quot; tiền trả nợ cho bị hại...",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/1/shark-thuy-khai-khong-con-dong-nao-khac-phuc-hau-qua-xin-tiep-tuc-kinh-doanh-1254.png?width=0&s=XnGkFtsDnWLWNf47CVbuGQ",
-"source": "VietnamNet",
-"cat": "xh",
-"published": "2026-12-01T14:25:36+07:00",
-"found": "2026-12-01T13:24:39+07:00"
-},
-{
-"id": "ddfe10945be4",
-"title": "Trụ sở công bỏ không, trường học xuống cấp thành nơi chăn thả bò",
-"link": "https://cafef.vn/tru-so-cong-bo-khong-truong-hoc-xuong-cap-thanh-noi-chan-tha-bo-188261201135155226.chn",
-"summary": "Sau sáp nhập đơn vị hành chính, nhiều trụ sở công, trường học tại xã Lộc Hà (Hà Tĩnh) không còn được sử dụng, rơi vào cảnh cửa đóng then cài, cỏ dại phủ kín. Có điểm trường xuống cấp, bị bỏ hoang nhiều năm, thậm chí trở thành nơi người dân chăn thả bò.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/1/avatar1796107857225-1796107857566400202742.webp",
-"source": "CafeF",
-"cat": "bds",
-"published": "2026-12-01T14:25:00+07:00",
-"found": "2026-12-01T15:58:29+07:00"
-},
-{
-"id": "20b86f1a4e48",
-"title": "Moody's nâng hạng tín nhiệm: Thêm lợi thế cho ngân hàng Việt",
-"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeVJRa2k1WXZ4cVhHM1JIcDE1bDhOZkg4SktVRUFBSF9peDZsTGRpb0E4dU9LOExXMGJvTEV6S19JTnhPUXIzeTBya0lCendzWm1rWEMtUng2UTYzNThuNGtDNmQ5X2t1cUJRSlcyM1l3b1JBMTJ3dHNrOXp3S19LNXZqWXFoUUVfX2txd0NHb2VNaFM3VkpR?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-12-01T14:23:46+07:00",
-"found": "2026-12-01T15:58:29+07:00"
-},
-{
-"id": "e4a180f10f7b",
-"title": "Những ai đang nắm giữ khối tài sản hàng trăm tỉ USD ở Việt Nam?",
-"link": "https://tuoitre.vn/nhung-ai-dang-nam-giu-khoi-tai-san-hang-tram-ti-usd-o-viet-nam-100261201135815472.htm",
-"summary": "Tài sản tài chính cá nhân tại Việt Nam được dự báo đạt 600 tỉ USD vào năm 2027, trong khi số người sở hữu tài sản ròng từ 30 triệu USD trở lên tăng nhanh. Danh tính những người này không được công bố, song dữ liệu trên thị trường chứng khoán phần nào hé lộ khối tài sản nhiều cá…",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/1/ngoai-te-edit-giam-vang-17961114531661413957404-23-0-1648-2600-crop-17961114946301581212025.jpg",
-"source": "Tuổi Trẻ",
-"cat": "tc",
-"published": "2026-12-01T14:23:00+07:00",
-"found": "2026-12-01T15:58:29+07:00"
-},
-{
-"id": "84ec5766c559",
-"title": "Xử phạt chủ đầu tư dự án The Royal Đà Nẵng",
-"link": "https://cafef.vn/xu-phat-chu-dau-tu-du-an-the-royal-da-nang-188261201140350311.chn",
-"summary": "Chủ đầu tư dự án The Royal Đà Nẵng bị xử phạt hành chính do có hành vi không công bố đối với thông tin phải công bố theo quy định pháp luật.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/1/avatar1796108618805-17961086192381016939781.png",
-"source": "CafeF",
-"cat": "bds",
-"published": "2026-12-01T14:22:00+07:00",
-"found": "2026-12-01T15:58:29+07:00"
-},
-{
-"id": "eba78a787349",
-"title": "Công an TPHCM triệt phá 3 đường dây mua bán thận giá 1,5 tỷ đồng/ca",
-"link": "https://dantri.com.vn/phap-luat/cong-an-tphcm-triet-pha-3-duong-day-mua-ban-than-gia-15-ty-dongca-20261201131026463.htm",
-"summary": "(Dân trí) - Lợi dụng nhu cầu mua, bán thận, các đối tượng tổ chức môi giới để trục lợi. Mỗi ca ghép thận được rao với giá lên đến 1,5 tỷ đồng, nhưng người bán thận chỉ nhận được khoảng 1/3 số tiền.",
-"image": "https://cdnphoto.dantri.com.vn/mHOg6X3fSM_UTFSZut8LWcdFTHM=/2026/12/01/17960987917622142050282516734717214205028251673471715dcbb3e9ee6df40947a41a5e225579b-edited-edited-1796105262060.jpg",
-"source": "Dân Trí",
-"cat": "xh",
-"published": "2026-12-01T14:21:09+07:00",
-"found": "2026-12-01T15:58:29+07:00"
-},
-{
-"id": "d754c3fd2c85",
-"title": "Clip: Hú hồn với pha bẻ lái tránh ô tô ngược chiều đi lấn làn",
-"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRVM1QVRpWXdUeW9mZzd1dUp5Z0w5dlB0QVFndmQtenVIUkh5alc5d3NPS0h2QnBxYjZXaWFLWmN2QjJ6X1A3VjhJLVc2eXh4OFFlVl9QVE16LXk4UG4zZ0xsdldmNnpfeTJhY2JiaU9PUG5pLV9DR3o3dzU2anBJMmNBdFZWSF9lbVF1REJja216U000MU84?oc=5",
-"summary": "Nguồn: SOHA",
-"image": "",
-"source": "Google News",
-"cat": "xh",
-"published": "2026-12-01T14:18:56+07:00",
-"found": "2026-12-03T11:13:16+07:00"
-},
-{
-"id": "f93608ebfeb4",
-"title": "Thu thuế từ thương mại điện tử tăng 42%",
-"link": "https://vnexpress.net/thu-thue-tu-thuong-mai-dien-tu-tang-42-5150914.html",
-"summary": "Thu thuế từ thương mại điện tử đạt 241.000 tỷ đồng trong 10 tháng, tăng 42% so với cùng kỳ, theo Bộ Tài chính.",
-"image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/01/1796090146044-g100060507327583-7487-3583-1796105915.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=s4d5A_HywGEsSsobYxpiUA",
-"source": "VnExpress",
-"cat": "tc",
-"published": "2026-12-01T14:17:00+07:00",
-"found": "2026-12-01T15:58:29+07:00"
-},
-{
-"id": "c788c51f7e38",
-"title": "Hải Phòng: Đấu giá loạt lô ‘đất vàng’ dịp cuối năm",
-"link": "https://cafef.vn/hai-phong-dau-gia-loat-lo-dat-vang-dip-cuoi-nam-188261201134918211.chn",
-"summary": "Dịp cuối năm 2026, TP Hải Phòng phê duyệt phương án và giá khởi điểm hàng loạt thửa đất vàng, có vị trí đắc địa tại Trung tâm Chính trị - Hành chính và các tuyến phố trung tâm để thực hiện các dự án đô thị hỗn hợp, cao tầng, khu dân cư, thương mại liền kề.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/1/avatar1796107737846-17961077380961374962586.webp",
-"source": "CafeF",
-"cat": "bds",
-"published": "2026-12-01T14:17:00+07:00",
-"found": "2026-12-01T15:58:29+07:00"
-},
-{
-"id": "ee48d778beb8",
-"title": "Shark Thủy khai toàn bộ tài sản đã đổ vỡ, hứa tìm cách trả tiền cho 10.123 bị hại trong tương lai",
-"link": "https://kenh14.vn/shark-thuy-khai-toan-bo-tai-san-da-do-vo-hua-tim-cach-tra-tien-cho-10123-bi-hai-trong-tuong-lai-215261201141746551.chn",
-"summary": "Tại phiên tòa, Shark Thủy khai nâng khống vốn Egroup từ 32 tỷ đồng lên 962,5 tỷ đồng, dùng bất động sản của nhà đầu tư thế chấp ngân hàng và thừa nhận chưa có khả năng bồi thường 8.459 tỷ đồng cho các bị hại.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/1/avatar1796109388068-1796109389160420942754.jpg",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-01T14:17:00+07:00",
-"found": "2026-12-01T15:58:29+07:00"
-},
-{
-"id": "00a1457bbdec",
-"title": "21 dự án trọng điểm nào đang được triển khai tại Phú Quốc để đón APEC 2027?",
-"link": "https://cafef.vn/21-du-an-trong-diem-nao-dang-duoc-trien-khai-tai-phu-quoc-de-don-apec-2027-188261201141255237.chn",
-"summary": "Sân bay mở rộng, trung tâm hội nghị, tuyến tàu điện gần 18km cùng hàng loạt đại lộ, hồ chứa nước, hạ tầng đô thị đang được triển khai đồng loạt tại Phú Quốc để kịp đón APEC 2027.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/1/avatar1796109091418-1796109091951672765307.jpg",
-"source": "CafeF",
-"cat": "bds",
-"published": "2026-12-01T14:12:09+07:00",
-"found": "2026-12-01T15:58:29+07:00"
-},
-{
-"id": "be2890beea62",
-"title": "Vietcombank dành 1.360 vé Fan Meeting và đặc quyền Soundcheck tại TP.HCM cho khách hàng",
-"link": "https://thanhnien.vn/vietcombank-danh-1360-ve-fan-meeting-va-dac-quyen-soundcheck-tai-tphcm-cho-khach-hang-185261201142133096.htm",
-"summary": "Chi tiêu qua thẻ Vietcombank Visa Haha Collection hoặc gia tăng số dư tiền gửi, khách hàng có cơ hội góp mặt tại Hội làng Haha chặng phía nam và nhận vé độc quyền tham gia buổi Soundcheck trước thềm Fan Meeting.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/1/anh-kv-ctkm-17961094431722014291392-0-0-1250-2000-crop-17961095347391614888370.jpg",
-"source": "Thanh Niên",
-"cat": "tc",
-"published": "2026-12-01T14:12:00+07:00",
-"found": "2026-12-01T15:58:29+07:00"
 }
 ]
 }
