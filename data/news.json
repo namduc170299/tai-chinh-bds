@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-03T19:17:51+07:00",
-"new": 14,
+"updated": "2026-12-03T19:33:02+07:00",
+"new": 10,
 "sources": [
 {
 "name": "VnExpress",
@@ -161,7 +161,7 @@
 "cat": "xh",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=(%22b%E1%BB%A9c+x%C3%BAc%22+OR+%22nh%E1%BB%A9c+nh%E1%BB%91i%22+OR+%22ph%E1%BA%ABn+n%E1%BB%99%22+OR+%22g%C3%A2y+x%C3%B4n+xao%22)+when:2d",
 "ok": true,
-"count": 53
+"count": 25
 },
 {
 "name": "Kenh14",
@@ -213,6 +213,61 @@
 "fix_kenh14_tz": true,
 "items": [
 {
+"id": "969f2ddde3e9",
+"title": "Lái tàu kể khoảnh khắc sinh tử hãm phanh khẩn, cùng 'người hùng' cứu người",
+"link": "https://thanhnien.vn/lai-tau-ke-khoanh-khac-sinh-tu-ham-phanh-khan-cung-nguoi-hung-cuu-nguoi-185261203184450331.htm",
+"summary": "Nhờ kinh nghiệm lâu năm, lái tàu Trần Thanh Biên đã nhanh chóng hãm phanh khẩn cấp, giảm tốc độ đoàn tàu, cùng với 'người hùng' Thân Nhơn cứu người bị nạn trong tích tắc.",
+"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/3/17962970512358184887544899738697818488754489973869758a4708d2a87e2f6a5a82a548cf4b2f5-1796298014749184771138-4-0-679-1080-crop-17962982016071371511903.jpg",
+"source": "Thanh Niên",
+"cat": "xh",
+"published": "2026-12-03T19:21:00+07:00",
+"found": "2026-12-03T19:33:02+07:00"
+},
+{
+"id": "e1635e4d7c08",
+"title": "Hé lộ mức thưởng Tết 2027 cao nhất tại Huế",
+"link": "https://cafef.vn/he-lo-muc-thuong-tet-2027-cao-nhat-tai-hue-188261203184514649.chn",
+"summary": "Mức thưởng Tết Nguyên đán Đinh Mùi 2027 tại Huế bình quân hơn 8,3 triệu đồng/người, tăng 7,3% so với năm trước. Đáng chú ý, mức thưởng cao nhất là 200 triệu đồng/người.",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/3/avatar1796298239694-1796298239933772099943.webp",
+"source": "CafeF",
+"cat": "tc",
+"published": "2026-12-03T19:19:00+07:00",
+"found": "2026-12-03T19:33:02+07:00"
+},
+{
+"id": "d937ffc9b4c2",
+"title": "Chương Dương: Một tổ công tác vận động gần 95% hộ có đất ở tự nguyện ký đơn",
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbDMxekFSMkhzZlE2NnlBMFFzMFBTcXlWU3VJd04tSGlkcjVfZEJjY3lMNzA0STZEYlZDbXE4QnZhaUY2ZlZiZi1tdHFScGFDb3hqY0luaF9DSFpfdnZlSENrTnM0MDBFZ2t2QTJra2l4R25fZzRIU1F3T0o0cU4xMTlDdUwya0thSlkyV0lveWxPYUduU3dwN2V4YUdzWkw4d1A0OG1MdmdWdw?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "bds",
+"published": "2026-12-03T19:19:00+07:00",
+"found": "2026-12-03T19:33:02+07:00"
+},
+{
+"id": "205f57b355c7",
+"title": "Cố vượt đường sắt khi đèn đỏ, tài xế ô tô tại Hà Nội phải bế con tháo chạy",
+"link": "https://kenh14.vn/co-vuot-duong-sat-khi-den-do-tai-xe-o-to-tai-ha-noi-phai-be-con-thao-chay-21526120318575744.chn",
+"summary": "Tài xế Đ.T.Đ. (SN 1996, ở Hà Nội) vượt đường ngang khi đèn đỏ, khiến xe mắc kẹt trên đường ray, phải vội bế con nhỏ ra ngoài khi đoàn tàu đang lao tới.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/3/avatar1796299071413-1796299071796383208943.jpg",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-03T19:18:00+07:00",
+"found": "2026-12-03T19:33:02+07:00"
+},
+{
+"id": "74d58eaac12f",
+"title": "Lộ diện 20 địa phương tăng trưởng hai con số cả năm, 3 nơi vượt mốc 12%",
+"link": "https://dantri.com.vn/kinh-doanh/lo-dien-20-dia-phuong-tang-truong-hai-con-so-ca-nam-3-noi-vuot-moc-12-20261203190101511.htm",
+"summary": "(Dân trí) - Có 20/34 địa phương ước tính đạt mức tăng trưởng GRDP hai con số cho cả năm, trong đó 3 địa phương đạt mức tăng trên 12%.",
+"image": "https://cdnphoto.dantri.com.vn/Tyr60VfmHn1NS7HgPKqwV_tdQ5w=/2026/12/03/thumb-1796299074533.jpg",
+"source": "Dân Trí",
+"cat": "tc",
+"published": "2026-12-03T19:17:34+07:00",
+"found": "2026-12-03T19:33:02+07:00"
+},
+{
 "id": "fe2462575627",
 "title": "Bị phạt 19 triệu vì lái ô tô vượt barie khiến cả đoàn tàu phải dừng lại",
 "link": "https://thanhnien.vn/bi-phat-19-trieu-vi-lai-o-to-vuot-barie-khien-ca-doan-tau-phai-dung-lai-185261203182649852.htm",
@@ -222,6 +277,17 @@
 "cat": "xh",
 "published": "2026-12-03T19:17:00+07:00",
 "found": "2026-12-03T19:17:51+07:00"
+},
+{
+"id": "ce07113ecb5a",
+"title": "Cô giáo ở TPHCM bị tố dùng bút chì đâm vào tay học sinh lớp 1",
+"link": "https://kenh14.vn/co-giao-o-tphcm-bi-to-dung-but-chi-dam-vao-tay-hoc-sinh-lop-1-215261203190537705.chn",
+"summary": "Một phụ huynh ở TPHCM phản ánh con bị cô giáo dùng bút chì đâm vào tay vì không thuộc bài. Hiệu trưởng nhà trường xác nhận giáo viên có hành vi tác động vào học sinh, đồng thời nhận trách nhiệm về sự việc.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/3/avatar1796299497961-1796299498459447764440.webp",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-03T19:16:00+07:00",
+"found": "2026-12-03T19:33:02+07:00"
 },
 {
 "id": "e5e5608e000a",
@@ -244,6 +310,28 @@
 "cat": "bds",
 "published": "2026-12-03T19:15:00+07:00",
 "found": "2026-12-03T19:17:51+07:00"
+},
+{
+"id": "bd1ec67483ae",
+"title": "Hé lộ mức thưởng Tết 2027 cao nhất tại Huế",
+"link": "https://kenh14.vn/he-lo-muc-thuong-tet-2027-cao-nhat-tai-hue-215261203190446222.chn",
+"summary": "Mức thưởng Tết Nguyên đán Đinh Mùi 2027 tại Huế bình quân hơn 8,3 triệu đồng/người, tăng 7,3% so với năm trước. Đáng chú ý, mức thưởng cao nhất là 200 triệu đồng/người.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/3/avatar1796299459459-17962994597241205327514.webp",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-03T19:15:00+07:00",
+"found": "2026-12-03T19:33:02+07:00"
+},
+{
+"id": "54398b6c2bc6",
+"title": "Bị hại đề nghị truy tìm dòng tiền, không tin Shark Thủy chỉ còn 2 tỷ đồng",
+"link": "https://kenh14.vn/bi-hai-de-nghi-truy-tim-dong-tien-khong-tin-shark-thuy-chi-con-2-ty-dong-215261203190832964.chn",
+"summary": "Bị hại bày tỏ không tin Shark Thủy từng điều hành doanh nghiệp hàng nghìn tỷ đồng nay phải đi vay 2 tỷ để khắc phục hậu quả, bị hại đề nghị tòa truy tìm dòng tiền.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/3/avatar1796299707218-17962997082981704889411.jpg",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-03T19:13:00+07:00",
+"found": "2026-12-03T19:33:02+07:00"
 },
 {
 "id": "7b4b02441077",
@@ -344,6 +432,17 @@
 "cat": "tc",
 "published": "2026-12-03T18:40:00+07:00",
 "found": "2026-12-03T18:47:27+07:00"
+},
+{
+"id": "06d6c5dfddff",
+"title": "Người lao vào đường ray cứu nạn: 'Nếu đứng nhìn sẽ ân hận cả đời'",
+"link": "https://vnexpress.net/nguoi-lao-vao-duong-ray-cuu-nan-neu-dung-nhin-se-an-han-ca-doi-5152068.html",
+"summary": "Kéo được người gặp nạn khỏi đường ray chỉ một giây trước khi tàu lao tới, ông Thân Nhơn ngã ngửa, ôm chặt người này cho đến khi đoàn tàu dừng lại.",
+"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/03/1111111-1796294079-2315-1796294422.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=81FNNrZVZfFBm8GRfZcruQ",
+"source": "VnExpress",
+"cat": "xh",
+"published": "2026-12-03T18:35:22+07:00",
+"found": "2026-12-03T19:33:02+07:00"
 },
 {
 "id": "03ea65b51bb8",
@@ -647,6 +746,17 @@
 "found": "2026-12-03T18:47:27+07:00"
 },
 {
+"id": "9b5f2aba6f44",
+"title": "Đề xuất cơ chế bảo lãnh để được xuất cảnh khi nợ thuế",
+"link": "https://vneconomy.vn/de-xuat-co-che-bao-lanh-de-duoc-xuat-canh-khi-no-thue.htm",
+"summary": "Nghị quyết 63/2026/QH16 mở cơ chế xử lý một số khoản nợ lệ phí môn bài và tiền chậm nộp của người nộp thuế đã ngừng hoạt động. Cùng với đó, Bộ Tài chính dự kiến phối hợp với Bộ Công an nghiên cứu cơ chế bảo lãnh nghĩa vụ thuế, tạo thêm phương án tháo gỡ vướng mắc cho người đang…",
+"image": "https://premedia.vneconomy.vn/files/uploads/2026/10/29/ad7d12a2aa884704a7c8040ace3ffcd4-131137.jpg?w=1200&h=630&mode=crop",
+"source": "VnEconomy",
+"cat": "tc",
+"published": "2026-12-03T18:03:43+07:00",
+"found": "2026-12-03T16:19:45+07:00"
+},
+{
 "id": "65ba0a27a4c2",
 "title": "Nâng cao hiệu quả bảo vệ người gửi tiền",
 "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE94Um9jclhXU3NJN04yWU40OXE5OUNONkNhai1WZWJiOXJBU2MyZWtjazJJaUlUWUZaYjBhUTBDZHl5RXhRbGh2YjVxeFhydUduYno4R0hvUEVNYVlJMEVfODUtbGIyZzhQazhCdll2LS1fTGhtZ0t4MF9PTXY?oc=5",
@@ -667,6 +777,17 @@
 "cat": "xh",
 "published": "2026-12-03T18:01:00+07:00",
 "found": "2026-12-03T18:47:27+07:00"
+},
+{
+"id": "41fb5c849668",
+"title": "Sống Sạch - Sành - Xanh từ những lựa chọn nhỏ cùng Manulife Việt Nam",
+"link": "https://vneconomy.vn/song-sach-sanh-xanh-tu-nhung-lua-chon-nho-cung-manulife-viet-nam.htm",
+"summary": "10.000 người được khám sức khỏe miễn phí, những điều tưởng đã biết về sức khỏe được nhìn lại, và những thói quen tốt được đưa gần hơn vào cuộc sống hằng ngày. Bước sang năm thứ ba, chương trình “Sống Sạch – Sành – Xanh: Vì một Việt Nam thật khỏe” của Manulife Việt Nam đưa ba…",
+"image": "https://premedia.vneconomy.vn/files/uploads/2026/12/03/04840aa444d94e249e972d52cd9cc8af-140754.png?w=1200&h=630&mode=crop",
+"source": "VnEconomy",
+"cat": "tc",
+"published": "2026-12-03T18:00:00+07:00",
+"found": "2026-12-03T19:33:02+07:00"
 },
 {
 "id": "28d1ae66f300",
@@ -2184,17 +2305,6 @@
 "source": "Kenh14",
 "cat": "xh",
 "published": "2026-12-03T16:06:00+07:00",
-"found": "2026-12-03T16:19:45+07:00"
-},
-{
-"id": "9b5f2aba6f44",
-"title": "Đề xuất cơ chế bảo lãnh để được xuất cảnh khi nợ thuế",
-"link": "https://vneconomy.vn/de-xuat-co-che-bao-lanh-de-duoc-xuat-canh-khi-no-thue.htm",
-"summary": "Nghị quyết 63/2026/QH16 mở cơ chế xử lý một số khoản nợ lệ phí môn bài và tiền chậm nộp của người nộp thuế đã ngừng hoạt động. Cùng với đó, Bộ Tài chính dự kiến phối hợp với Bộ Công an nghiên cứu cơ chế bảo lãnh nghĩa vụ thuế, tạo thêm phương án tháo gỡ vướng mắc cho người đang…",
-"image": "https://premedia.vneconomy.vn/files/uploads/2026/10/29/ad7d12a2aa884704a7c8040ace3ffcd4-131137.jpg?w=1200&h=630&mode=crop",
-"source": "VnEconomy",
-"cat": "tc",
-"published": "2026-12-03T16:03:43+07:00",
 "found": "2026-12-03T16:19:45+07:00"
 },
 {
@@ -27855,116 +27965,6 @@
 "cat": "tc",
 "published": "2026-12-01T14:33:08+07:00",
 "found": "2026-12-01T15:58:29+07:00"
-},
-{
-"id": "891a29ef2e78",
-"title": "2.400 người tham gia sơ duyệt khai mạc Triển lãm Quốc phòng quốc tế Việt Nam",
-"link": "https://tuoitre.vn/2400-nguoi-tham-gia-so-duyet-khai-mac-trien-lam-quoc-phong-quoc-te-viet-nam-100261201122434681.htm",
-"summary": "Sáng 1-12, tại sân bay Gia Lâm (Hà Nội), Bộ Quốc phòng đã tổ chức sơ duyệt lễ khai mạc Triển lãm Quốc phòng quốc tế Việt Nam. Dự và chỉ đạo có Thượng tướng Lê Quang Đạo, Phó Tổng tham mưu trưởng Quân đội nhân dân Việt Nam.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/1/so-duyet-trien-lam-quoc-phong-10-17961017470371889487262-32-0-1312-2048-crop-1796102339886441759068.jpg",
-"source": "Tuổi Trẻ",
-"cat": "xh",
-"published": "2026-12-01T14:33:00+07:00",
-"found": "2026-12-01T15:58:29+07:00"
-},
-{
-"id": "70248d744518",
-"title": "Người đàn ông Trung Quốc hẹn xem căn hộ, khống chế chủ nhà cướp tài sản",
-"link": "https://vnexpress.net/nguoi-dan-ong-trung-quoc-hen-xem-can-ho-khong-che-chu-nha-cuop-tai-san-5151010.html",
-"summary": "Thua hết tiền ở casino, Wang Wei giả khách thuê căn hộ, hai lần hẹn gặp nữ chủ nhà để tìm cơ hội khống chế, cướp tiền, vàng và điện thoại.",
-"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/01/nghiphamj-1796109400-5620-1796109429.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=fc7o89Ty9SzZrO8TDWY8iA",
-"source": "VnExpress",
-"cat": "xh",
-"published": "2026-12-01T14:31:16+07:00",
-"found": "2026-12-01T15:58:29+07:00"
-},
-{
-"id": "099991eb3a36",
-"title": "Hai lần hẹn xem căn hộ rồi khống chế chủ nhà, cướp tài sản",
-"link": "https://vnexpress.net/hai-lan-hen-xem-can-ho-roi-khong-che-chu-nha-cuop-tai-san-5151010.html",
-"summary": "Thua hết tiền ở casino, Wang Wei, quốc tịch Trung Quốc, giả khách thuê căn hộ, hai lần hẹn gặp nữ chủ nhà để tìm cơ hội khống chế, cướp tiền, vàng.",
-"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/01/nghiphamj-1796109400-5620-1796109429.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=fc7o89Ty9SzZrO8TDWY8iA",
-"source": "VnExpress",
-"cat": "xh",
-"published": "2026-12-01T14:31:16+07:00",
-"found": "2026-12-01T16:13:39+07:00"
-},
-{
-"id": "2ea7f6e3cc50",
-"title": "Cô gái chặn xe cho đoàn chạy bộ ở Hà Nội gây tranh cãi",
-"link": "https://kenh14.vn/co-gai-chan-xe-cho-doan-chay-bo-o-ha-noi-gay-tranh-cai-215261201142305103.chn",
-"summary": "Đoạn clip ghi lại việc cô gái chặn các phương tiện trên đường cho đoàn chạy bộ trên phố Hà Nội gây tranh cãi trên mạng xã hội.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/1/avatar1796109755048-17961097589251311752273.webp",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-01T14:31:00+07:00",
-"found": "2026-12-01T15:58:29+07:00"
-},
-{
-"id": "cd86eb39db7e",
-"title": "Đặc công vận khí uốn cong sắt",
-"link": "https://vnexpress.net/dac-cong-van-khi-uon-cong-sat-5150982.html",
-"summary": "Sĩ quan Đặc công vận khí công uốn cong cùng lúc hai thanh sắt thành ba vòng quấn quanh cổ, chịu lực đập của sáu cây gậy gỗ trong lễ sơ duyệt Triển lãm Quốc phòng quốc tế, sáng 1/12.",
-"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/01/dsc-copy-1796109048.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=pp1xoOCrJVvJIdcbZCKJbw",
-"source": "VnExpress",
-"cat": "xh",
-"published": "2026-12-01T14:28:31+07:00",
-"found": "2026-12-01T15:58:29+07:00"
-},
-{
-"id": "0cc6c0b869ce",
-"title": "Điều tiết, hướng dẫn người dân lưu thông quanh ga Nguyễn Hồng Đào, TP.HCM",
-"link": "https://tuoitre.vn/dieu-tiet-huong-dan-nguoi-dan-luu-thong-quanh-ga-nguyen-hong-dao-tphcm-1002612011203529.htm",
-"summary": "Nhiều tuyến đường quanh khu vực thi công ga Nguyễn Hồng Đào (tuyến metro số 2) được điều chỉnh hướng lưu thông. Lực lượng chức năng tăng cường hướng dẫn, điều tiết giao thông nhằm giúp người dân sớm thích nghi với lộ trình mới.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/1/1-179609959698621951231-61-121-1585-2560-crop-1796101113287834064638.jpg",
-"source": "Tuổi Trẻ",
-"cat": "xh",
-"published": "2026-12-01T14:28:00+07:00",
-"found": "2026-12-01T15:58:29+07:00"
-},
-{
-"id": "e17b6195dbce",
-"title": "El Nino sẽ đe dọa hơn 250.000 ha lúa, tôm, cây ăn trái ở miền Tây",
-"link": "https://vnexpress.net/el-nino-se-de-doa-hon-250-000-ha-lua-tom-cay-an-trai-o-mien-tay-5150977.html",
-"summary": "Ảnh hưởng El Nino, hạn hán và xâm nhập mặn mùa khô 2026-2027 sẽ xuất hiện sớm, lấn sâu, đe dọa hơn 250.000 ha lúa, tôm và cây ăn trái ở Đồng bằng sông Cửu Long.",
-"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/01/81a-1796104261-3375-1796104629.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=1Hq4GOU-jFcFMqEFyFF4Cg",
-"source": "VnExpress",
-"cat": "xh",
-"published": "2026-12-01T14:26:59+07:00",
-"found": "2026-12-01T15:58:29+07:00"
-},
-{
-"id": "d70a90c0c364",
-"title": "Tự nguyện rút tiến độ thi công 1 năm, Tập đoàn Sơn Hải vẫn bị nhắc nhở",
-"link": "https://thanhnien.vn/tu-nguyen-rut-tien-do-thi-cong-1-nam-tap-doan-son-hai-van-bi-nhac-nho-185261201084711981.htm",
-"summary": "Sau khi UBND tỉnh Đắk Lắk ra văn bản về việc chấn chỉnh, đẩy nhanh tiến độ thi công dự án tuyến đường ven biển tỉnh Phú Yên (cũ), đoạn kết nối huyện Tuy An - TP.Tuy Hòa (giai đoạn 1), Công ty TNHH Tập đoàn Sơn Hải (gọi tắt là Tập đoàn Sơn Hải) đã có phản hồi.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/1/tnw-3-17960890286862124939086-0-14-886-1432-crop-17960891219141852944737.png",
-"source": "Thanh Niên",
-"cat": "tc",
-"published": "2026-12-01T14:26:00+07:00",
-"found": "2026-12-01T15:58:29+07:00"
-},
-{
-"id": "f86eae2bb12a",
-"title": "Tổng Bí thư, Chủ tịch nước Tô Lâm: Công tâm khi chọn người, tin tưởng khi giao việc và theo đến cùng kết quả",
-"link": "https://tuoitre.vn/tong-bi-thu-chu-tich-nuoc-to-lam-cong-tam-khi-chon-nguoi-tin-tuong-khi-giao-viec-va-theo-den-cung-ket-qua-100261201123900522.htm",
-"summary": "Sáng 1-12, tại Hà Nội, Bộ Chính trị tổ chức Hội nghị toàn quốc về hoàn thiện hệ thống vị trí việc làm trong hệ thống chính trị gắn với xây dựng đội ngũ cán bộ và quản lý biên chế.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/1/to-lam-01122026-edit-17961106315721494620233-202-0-1802-2560-crop-1796111048804195531766.jpg",
-"source": "Tuổi Trẻ",
-"cat": "xh",
-"published": "2026-12-01T14:26:00+07:00",
-"found": "2026-12-01T15:58:29+07:00"
-},
-{
-"id": "fe45bd1f15ea",
-"title": "Giá vàng hôm nay (chiều 1-12): Vàng nhẫn PNJ giảm sốc 2,1 triệu đồng/lượng",
-"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdmRoS2VhWnFoOWNjM2Q0c3JNS3ZDWjFKRGtXdFA0S1JxY3dFUExHVGNjY0hCdDc3RUNuSm0tVXAxZmozT0xGc0JTSU90UE1BNEkxWGNHZnhrMXN6UVVVVTl2VzIxbXBIN1hZdVBvOGIwYlBIc0JtdDVYRjJsX0hxYXZWQUpINDA2NjU5RXcxTXhYUGZ1LU5qTHBSNFZ3aFRXS3pYUWhJUQ?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-12-01T14:26:00+07:00",
-"found": "2026-12-02T05:47:48+07:00"
 }
 ]
 }
