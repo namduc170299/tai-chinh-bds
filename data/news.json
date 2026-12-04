@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-05T00:00:22+07:00",
-"new": 1,
+"updated": "2026-12-05T01:29:59+07:00",
+"new": 16,
 "sources": [
 {
 "name": "VnExpress",
@@ -161,7 +161,7 @@
 "cat": "xh",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=(%22b%E1%BB%A9c+x%C3%BAc%22+OR+%22nh%E1%BB%A9c+nh%E1%BB%91i%22+OR+%22ph%E1%BA%ABn+n%E1%BB%99%22+OR+%22g%C3%A2y+x%C3%B4n+xao%22)+when:2d",
 "ok": true,
-"count": 42
+"count": 23
 },
 {
 "name": "Kenh14",
@@ -213,6 +213,140 @@
 "fix_kenh14_tz": true,
 "items": [
 {
+"id": "ed0064ee2964",
+"title": "al nasr",
+"link": "https://vnexpress.net/ronaldo-hoi-hop-khi-con-trai-tap-cung-doi-mot-al-nassr-5151910.html",
+"summary": "Ronaldo hồi hộp khi con trai tập cùng đội một Al Nassr (VnExpress)",
+"image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJb3Jn8AuyLq68d6QpZHhYKjwlKj35dcYbeyz9C-EbfsF0JlOw_hCdhbHPJaY",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-05T01:10:00+07:00",
+"traffic": "100+",
+"found": "2026-12-05T01:29:59+07:00"
+},
+{
+"id": "06ac3b9dd8d3",
+"title": "Thanh niên cầm dao xông vào hiệu thuốc, đe dọa 2 nữ nhân viên để cướp tiền",
+"link": "https://vietnamnet.vn/thanh-nien-cam-dao-xong-vao-hieu-thuoc-cuop-tien-o-bac-ninh-2581778.html",
+"summary": "Công an phường Yên Phong (TP Bắc Ninh) đã tạm giữ đối tượng cầm dao xông vào một hiệu thuốc trên địa bàn, đe dọa hai nữ nhân viên để cướp tiền.",
+"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/4/nam-thanh-nien-cam-dao-xong-vao-hieu-thuoc-de-doa-2-nu-nhan-vien-de-cuop-tien-1099.gif?width=0&s=pkeABJzVJ8BsMXTS2oXcgw",
+"source": "VietnamNet",
+"cat": "xh",
+"published": "2026-12-05T00:19:59+07:00",
+"found": "2026-12-04T13:29:42+07:00"
+},
+{
+"id": "81d46c2428ff",
+"title": "Vàng tiến sát mốc 3.800 USD/ounce, dòng tiền tháo chạy khỏi bitcoin tìm nơi trú ẩn",
+"link": "https://dantri.com.vn/kinh-doanh/vang-tien-sat-moc-3800-usdounce-dong-tien-thao-chay-khoi-bitcoin-tim-noi-tru-an-20261205000839233.htm",
+"summary": "(Dân trí) - Giá kim loại quý thế giới leo lên sát mốc 3.800 USD/ounce và hướng tới tuần tăng thứ 2 liên tiếp khi thị trường việc làm Mỹ bất ngờ sụt giảm cùng làn sóng rút vốn khỏi tiền mã hóa.",
+"image": "https://cdnphoto.dantri.com.vn/i7ufjiIGka8A1m06YKZr-BvQpUw=/2026/12/05/goldbloomberg-1796403823927.webp",
+"source": "Dân Trí",
+"cat": "tc",
+"published": "2026-12-05T00:13:15+07:00",
+"found": "2026-12-05T01:29:59+07:00"
+},
+{
+"id": "593dcd2c71e1",
+"title": "Tổng thống Trump bênh vực ông Jensen Huang sau phiên điều trần sóng gió",
+"link": "https://dantri.com.vn/kinh-doanh/tong-thong-trump-benh-vuc-ong-jensen-huang-sau-phien-dieu-tran-song-gio-20261204234619856.htm",
+"summary": "(Dân trí) - Tổng thống Mỹ nói \"không thấy có gì mang tính phạm tội\" ở ông Huang sau ba giờ bị nghị sĩ cả hai đảng chất vấn gay gắt.",
+"image": "https://cdnphoto.dantri.com.vn/7f0oJw9UlLO0PsmZKQ5IjcJPQ0I=/2026/12/04/tong-thong-trump-benh-vuc-ong-jensen-huang-sau-phien-dieu-tran-song-gio-cropped-1796402701398.jpg",
+"source": "Dân Trí",
+"cat": "tc",
+"published": "2026-12-05T00:08:15+07:00",
+"found": "2026-12-05T01:29:59+07:00"
+},
+{
+"id": "7cf51efbd757",
+"title": "Lào Cai tập trung tháo gỡ vướng mắc, tăng tốc bàn giao mặt bằng dự án đường sắt",
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOV05MS3lwRkViZTVuT1dqWV9RVDFsWUczR09jTGlOU0s1T0NjUHBzM1FRRW10NVNocmVtR3ZNeFJHVXZ4MUZZaHBwNXN5OE9ZUjBNVUVndUttYVpoMndPSVViSlZENW1JU2NjU28xYU5vZXBaUF80X2dvZV8zaHpEclFQWEpncldyQ1Y2Y0pYZG1Eb1JGT3FVZXc5SzBuYkRLOFc4eDlfSmkyN0lGWnpRWg?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "bds",
+"published": "2026-12-05T00:05:00+07:00",
+"found": "2026-12-05T01:29:59+07:00"
+},
+{
+"id": "a133e0b8586a",
+"title": "Digiworld có thể lãi nghìn tỷ trong năm 2026, đâu là động lực tăng trưởng cho năm tới?",
+"link": "https://cafef.vn/digiworld-co-the-lai-nghin-ty-trong-nam-2026-dau-la-dong-luc-tang-truong-cho-nam-toi-188261204194124321.chn",
+"summary": "Theo Vietcap đánh giá, việc đẩy mạnh mở rộng sang các ngành hàng ngoài các mảng ICT, vốn có biên lợi nhuận cao hơn, sẽ là động lực thúc đẩy đà tăng trưởng lợi nhuận dài hạn của Digiworld.",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/4/digiworld-1777002646237930366306-1777005074950-1777005075149569082394-1796387994030153931502-0-0-1079-1726-crop-1796387998706717388707.jpg",
+"source": "CafeF",
+"cat": "tc",
+"published": "2026-12-05T00:01:00+07:00",
+"found": "2026-12-05T01:29:59+07:00"
+},
+{
+"id": "43d58e99f19d",
+"title": "Ngôi nhà có phòng ngủ phản chiếu biển trời",
+"link": "https://vnexpress.net/ngoi-nha-co-phong-ngu-phan-chieu-bien-troi-5152452.html",
+"summary": "Giải pháp tổ chức không gian theo ba cao độ giúp gia chủ vừa có nơi sinh hoạt kín đáo, vừa có những khoảng mở hướng biển.",
+"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/04/1-1796374353.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=IJyvPrkI-mtrtj039DM8ZQ",
+"source": "VnExpress",
+"cat": "bds",
+"published": "2026-12-05T00:00:00+07:00",
+"found": "2026-12-05T01:29:59+07:00"
+},
+{
+"id": "0c37660c0d6a",
+"title": "Có 12 tỷ ở tuổi 50, nên nghỉ hưu sớm không?",
+"link": "https://vnexpress.net/co-12-ty-o-tuoi-50-nen-nghi-huu-som-khong-5151892.html",
+"summary": "Chuyên gia khuyên không nên nghỉ hưu ngay mà nghỉ dần trong khoảng 2-3 năm, cân đối tài chính và phác họa cụ thể kế hoạch cho tuổi xế chiều.",
+"image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/03/l1240703-jpg-1796277693-4629-1796277833.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=8YQoPxWA4qS9YYi092Snsg",
+"source": "VnExpress",
+"cat": "tc",
+"published": "2026-12-05T00:00:00+07:00",
+"found": "2026-12-05T01:29:59+07:00"
+},
+{
+"id": "110296e43932",
+"title": "Các thành phố lớn tổ chức nhà ga trung tâm thế nào?",
+"link": "https://vnexpress.net/cac-thanh-pho-lon-to-chuc-nha-ga-trung-tam-the-nao-5152277.html",
+"summary": "Các đô thị lớn như Bắc Kinh, Tokyo, Seoul, Berlin hay Paris tổ chức một ga hoặc nhiều nhà ga tại trung tâm thành phố, kết nối chặt chẽ với đường sắt quốc gia, metro và xe buýt.",
+"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/04/beijing-south-railway-station-5790-3572-1796373523.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=kWx3kqH2Kzv1vN6IFpwlog",
+"source": "VnExpress",
+"cat": "xh",
+"published": "2026-12-05T00:00:00+07:00",
+"found": "2026-12-05T01:29:59+07:00"
+},
+{
+"id": "90c4926beded",
+"title": "15 người bị bắt sau vụ chém nhầm người ở Long Hải",
+"link": "https://vnexpress.net/chem-nguoi-o-xa-long-hai-5152553.html",
+"summary": "Mang hung khí đi tìm đối thủ để trả thù sau mâu thuẫn, nhóm thanh thiếu niên ở Long Hải nhận nhầm người, lao vào tấn công 6 thiếu niên, khiến một em bị thương.",
+"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/04/vne-1796391537-9727-1796391746.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=hXAmR2FiJnQs8xfANZ7Hlg",
+"source": "VnExpress",
+"cat": "xh",
+"published": "2026-12-05T00:00:00+07:00",
+"found": "2026-12-05T01:29:59+07:00"
+},
+{
+"id": "6afdd0c3abe4",
+"title": "21 ngày bị bắt cóc thay chồng của bà chủ chuỗi khách sạn",
+"link": "https://vnexpress.net/21-ngay-bi-bat-coc-thay-chong-cua-ba-chu-chuoi-khach-san-5152522.html",
+"summary": "Bốn kẻ đeo mặt nạ đột nhập giữa đêm để bắt cóc doanh nhân Gerrit van der Valk nhưng vợ ông đã nói dối để bảo vệ chồng và bị đưa đi thay, giam cầm suốt 21 ngày ở Bỉ.",
+"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/04/toos-van-der-valk-husbandab155-3387-3652-1796381148.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=m8zOG2PyYgnknPZKWzcbVw",
+"source": "VnExpress",
+"cat": "xh",
+"published": "2026-12-05T00:00:00+07:00",
+"found": "2026-12-05T01:29:59+07:00"
+},
+{
+"id": "f4e61613abe8",
+"title": "galatasaray",
+"link": "https://www.yozgatgazetesi.com/iha-haberleri/galatasaray-da-2-degisiklik-318683.html",
+"summary": "GALATASARAY’DA 2 DEĞİŞİKLİK (Yozgat Gazetesi)",
+"image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-X1ohhKzfDF0KmXFaF-IgiNV4hnWQkW-q3tM9Xj9ExN9LT0yD3C0K5U3kQe4",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-04T23:50:00+07:00",
+"traffic": "200+",
+"found": "2026-12-05T01:29:59+07:00"
+},
+{
 "id": "bd905afa4ab0",
 "title": "al-nassr đấu với al qadisiya",
 "link": "https://bongdaplus.vn/bong-da-the-gioi/nhan-dinh-bong-da-al-nassr-vs-al-qadsiah-00h30-ngay-5-12-5305382612.html",
@@ -221,8 +355,41 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-04T23:40:00+07:00",
-"traffic": "1000+",
+"traffic": "5000+",
 "found": "2026-12-05T00:00:22+07:00"
+},
+{
+"id": "3c36c20c29d3",
+"title": "Chủ tịch Hà Nội thị sát tiến độ dự án mở rộng quốc lộ 1 và sân vận động Trống Đồng",
+"link": "https://tuoitre.vn/chu-tich-ha-noi-thi-sat-tien-do-du-an-mo-rong-quoc-lo-1-va-san-van-dong-trong-dong-100261204225259707.htm",
+"summary": "Chiều 4-12, Chủ tịch UBND TP Hà Nội Vũ Đại Thắng kiểm tra thực địa 2 dự án đầu tư xây dựng trục không gian quốc lộ 1A, đoạn từ đường vành đai 1 đến nút giao Cầu Giẽ và Khu đô thị trung tâm thể thao quốc tế - Vinhomes Global Centre.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/4/kikk-1796399322315700227512-126-216-1000-1614-crop-17963996063771825051012.jpg",
+"source": "Tuổi Trẻ",
+"cat": "xh",
+"published": "2026-12-04T23:24:00+07:00",
+"found": "2026-12-05T01:29:59+07:00"
+},
+{
+"id": "0109b024f299",
+"title": "SpaceX muốn đưa Việt Nam thành trung tâm sản xuất thiết bị Starlink toàn cầu",
+"link": "https://tuoitre.vn/spacex-muon-dua-viet-nam-thanh-trung-tam-san-xuat-thiet-bi-starlink-toan-cau-100261204230859635.htm",
+"summary": "Phó Thủ tướng Hồ Quốc Dũng đánh giá việc cho phép SpaceX thí điểm có kiểm soát dịch vụ Internet vệ tinh tại Việt Nam là chủ trương mới.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/4/base64-179636173293753897085-1796400285923422134229-113-0-1363-2000-crop-17964003251451381164715-50-408-839-1671-crop-1796401526414758096205.png",
+"source": "Tuổi Trẻ",
+"cat": "tc",
+"published": "2026-12-04T23:22:00+07:00",
+"found": "2026-12-05T01:29:59+07:00"
+},
+{
+"id": "dfa319a28181",
+"title": "Thông báo thời điểm tiếp nhận hồ sơ đăng ký mua Nhà ở xãhội TNG Việt Bắc – Tháp 2",
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUXBCczg4QzlwUVNhS1pHNGw4WkdEZVEwdExHV3p3cWFuWFg1NnoyaDk0ZnZLQmJzWWNlbXc3ZDduQ3EzYnVYUDJQTVVTYVpuN2JVLUdBQ1VQNTNIRlVIY2k2YVJuUk5Ud2ZiMGVVbkRFRXl5TVFOOWxrM2pfU0pUS1B2RnVQWWtva29ra2hFaUctLTFiY2lOclAwXzVVZ1BjdzNEejA4V3JGZFZuWEdZeTRn?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "bds",
+"published": "2026-12-04T23:17:00+07:00",
+"found": "2026-12-05T01:29:59+07:00"
 },
 {
 "id": "a3e34e2f8b81",
@@ -234,6 +401,17 @@
 "cat": "tc",
 "published": "2026-12-04T23:15:00+07:00",
 "found": "2026-12-04T23:29:53+07:00"
+},
+{
+"id": "a28f30a83f9b",
+"title": "Thị trường UPCoM tháng 11 ghi nhận sự thu hẹp về thanh khoản",
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaHpBcWdiY3lXdGpybXNVNVNGRzNsaEgxMEJRRDh2NHpUX011d000d3I0ZFVHWW5MYjVuV1dZU0VXMEJ2SFR1X001X0x6UGJFWmNLMWs3U3NvaFJxbE9TMkhyNHdkOGNkWXVyOVJMMzRhR1hnMnVaQjN6Uk95X1NjUkxPTFlyczFUMDNqVzJtOW8yT3pkNHR5aw?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-12-04T23:08:00+07:00",
+"found": "2026-12-05T01:29:59+07:00"
 },
 {
 "id": "19768684748e",
@@ -277,7 +455,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-04T22:50:00+07:00",
-"traffic": "100+",
+"traffic": "200+",
 "found": "2026-12-04T23:14:43+07:00"
 },
 {
@@ -444,7 +622,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-04T21:50:00+07:00",
-"traffic": "500+",
+"traffic": "1000+",
 "found": "2026-12-04T23:14:43+07:00"
 },
 {
@@ -1212,6 +1390,17 @@
 "cat": "bds",
 "published": "2026-12-04T20:00:00+07:00",
 "found": "2026-12-04T23:14:43+07:00"
+},
+{
+"id": "13c319ae0299",
+"title": "Hà Nội xử lý mảnh đất tam giác 1,7m² sau GPMB đường Vành đai 2,5 thế nào?",
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZU1RY1M4Rmg4UWdZRm93Y3FEV0pocklVZXNBX1g5Mll5WmRwa0NvSm1qYjVVZkNMSFB5WFczeXJBamtycUZFYmlTTXB6NnlwaDBMQkZNYkI4eDNrTmlvWlZGckVYTUgtQUFpai1rNjlsYlZuMDNSdElKTElPVldmNllDNTUwVkUxWUpScFhUYU02V3RxcGFWMW54V2ZXRlNTWEExQTkyalQ?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "bds",
+"published": "2026-12-04T20:00:00+07:00",
+"found": "2026-12-05T01:29:59+07:00"
 },
 {
 "id": "47b33ff3a543",
@@ -3648,17 +3837,6 @@
 "cat": "bds",
 "published": "2026-12-04T15:33:54+07:00",
 "found": "2026-12-04T19:29:52+07:00"
-},
-{
-"id": "06ac3b9dd8d3",
-"title": "Thanh niên cầm dao xông vào hiệu thuốc, đe dọa 2 nữ nhân viên để cướp tiền",
-"link": "https://vietnamnet.vn/thanh-nien-cam-dao-xong-vao-hieu-thuoc-cuop-tien-o-bac-ninh-2581778.html",
-"summary": "Công an phường Yên Phong (TP Bắc Ninh) đã tạm giữ đối tượng cầm dao xông vào một hiệu thuốc trên địa bàn, đe dọa hai nữ nhân viên để cướp tiền.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/4/nam-thanh-nien-cam-dao-xong-vao-hieu-thuoc-de-doa-2-nu-nhan-vien-de-cuop-tien-1099.gif?width=0&s=pkeABJzVJ8BsMXTS2oXcgw",
-"source": "VietnamNet",
-"cat": "xh",
-"published": "2026-12-04T15:33:45+07:00",
-"found": "2026-12-04T13:29:42+07:00"
 },
 {
 "id": "9225a8c59812",
@@ -27745,182 +27923,6 @@
 "cat": "tc",
 "published": "2026-12-02T14:24:25+07:00",
 "found": "2026-12-02T14:47:56+07:00"
-},
-{
-"id": "8842cebae71c",
-"title": "Thưởng Tết Nguyên đán 2027 cao nhất hơn 1,84 tỷ đồng",
-"link": "https://kenh14.vn/thuong-tet-nguyen-dan-2027-cao-nhat-hon-184-ty-dong-215261202142406215.chn",
-"summary": "Mức thưởng Tết Nguyên đán 2027 bình quân đạt 8,91 triệu đồng/người (tăng 4% so với năm trước), cao nhất là 1,843 tỷ đồng tại một doanh nghiệp FDI ở TP.HCM.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/2/avatar1796196197651-17961961979041054739569.jpg",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-02T14:24:00+07:00",
-"found": "2026-12-02T14:47:56+07:00"
-},
-{
-"id": "ee0d24fbbdd6",
-"title": "Doanh nhân Việt Nam đầu tiên được trao tặng Huân chương Pushkin",
-"link": "https://dantri.com.vn/kinh-doanh/doanh-nhan-viet-nam-dau-tien-duoc-trao-tang-huan-chuong-pushkin-20261202122239875.htm",
-"summary": "(Dân trí) - Doanh nhân, nhà hảo tâm Phạm Nhật Vũ vinh dự được trao tặng Huân chương Pushkin của Liên bang Nga.",
-"image": "https://cdnphoto.dantri.com.vn/mKhCIqoETmtHcdkoZrgnhL04EQs=/2026/12/02/pham-nhat-vu-sputnik11zon-edited-1796188844959.jpg",
-"source": "Dân Trí",
-"cat": "tc",
-"published": "2026-12-02T14:23:09+07:00",
-"found": "2026-12-02T15:03:07+07:00"
-},
-{
-"id": "f2d708693775",
-"title": "Triển lãm FEEX 2027: Kết nối công nghệ, thúc đẩy chuyển dịch năng lượng",
-"link": "https://vietnamnet.vn/trien-lam-feex-2027-ket-noi-cong-nghe-thuc-day-chuyen-dich-nang-luong-2581011.html",
-"summary": "Diễn đàn năng lượng quốc tế quy mô gần 1.000 đại biểu tại Hà Nội mở đầu chuỗi hoạt động kết nối công nghệ, đầu tư và hợp tác doanh nghiệp hướng tới triển lãm FEEX 2027.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/2/trien-lam-feex-2027-ket-noi-cong-nghe-thuc-day-chuyen-dich-nang-luong-1272.png?width=0&s=X7m4olu3Xli4iQwUIn4mlA",
-"source": "VietnamNet",
-"cat": "tc",
-"published": "2026-12-02T14:22:38+07:00",
-"found": "2026-12-02T13:45:55+07:00"
-},
-{
-"id": "54b6f97fd790",
-"title": "Bị quy kết nhận gần 32 tỷ từ Shark Thủy, nữ giám đốc nói 'chưa biết đúng hay sai', nhờ tòa xem xét",
-"link": "https://cafef.vn/bi-quy-ket-nhan-gan-32-ty-tu-shark-thuy-nu-giam-doc-noi-chua-biet-dung-hay-sai-nho-toa-xem-xet-188261202142212886.chn",
-"summary": "Trả lời về cáo buộc nhận hối lộ giúp công ty của Shark Thủy tạo dòng tiền khống, bị cáo Tống Thị Kim Liên khai quanh co, không nhận tội mà đề nghị Tòa giải thích rõ hành vi.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/2/avatar1796196125638-1796196126117793155127.webp",
-"source": "CafeF",
-"cat": "tc",
-"published": "2026-12-02T14:22:00+07:00",
-"found": "2026-12-02T14:32:46+07:00"
-},
-{
-"id": "dea980f8a20d",
-"title": "Chính sách nhà ở mở rộng cơ hội an cư và lựa chọn tiêu chuẩn sống",
-"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQUFiQ2E5bTNNcmQtaDRfZHJWVTFrcHRORkdrWGhnZm1iTkxQX2VGMUVqbktsMXdCUE9qSFR1VnZDc2RUSXpjZEFZYTJFcVFyT3c2NjZSWUEzbG9hRzJLV3k3b0NMeUNNWGZ3bENEOTRNaW93QjlVX1dxLU1ibFhLMTFZWW5ERTNpd2tkcUtGQ0tJUFdDMldZSlo0bDlMSkE?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "bds",
-"published": "2026-12-02T14:22:00+07:00",
-"found": "2026-12-02T14:32:46+07:00"
-},
-{
-"id": "a312deab405f",
-"title": "Bắc Ninh tổ chức Lễ hội trái cây 2026, mở rộng đầu ra cho nông sản",
-"link": "https://vietnamnet.vn/bac-ninh-to-chuc-le-hoi-trai-cay-2026-mo-rong-dau-ra-cho-nong-san-2580767.html",
-"summary": "Lễ hội trái cây Bắc Ninh 2026 diễn ra từ ngày 4-7/12, quy tụ nhiều sản phẩm nông sản đặc trưng, kết nối tiêu thụ, quảng bá thương hiệu và phát triển du lịch nông nghiệp.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/1/bac-ninh-to-chuc-le-hoi-trai-cay-2026-mo-rong-dau-ra-cho-nong-san-2127.jpg?width=0&s=ZtjA8OjQG7Nhhv3wT_vvmg",
-"source": "VietnamNet",
-"cat": "tc",
-"published": "2026-12-02T14:20:45+07:00",
-"found": "2026-12-02T08:11:32+07:00"
-},
-{
-"id": "446518f1e39e",
-"title": "Ông Warren Buffett qua đời, tài sản để lại không chỉ là hàng nghìn tỷ USD",
-"link": "https://cafef.vn/ong-warren-buffett-qua-doi-tai-san-de-lai-khong-chi-la-hang-nghin-ty-usd-188261202141942883.chn",
-"summary": "TPO - Warren Buffett được Phố Wall nhớ đến như một thiên tài đầu tư với khả năng biến Berkshire Hathaway thành đế chế nghìn tỷ USD. Nhưng với những người từng có cơ hội tìm hiểu và quan sát ông, di sản lớn nhất của nhà đầu tư huyền thoại không chỉ nằm ở tiền bạc, mà còn ở nhân…",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/2/avatar1796195940960-1796195941435173207531.webp",
-"source": "CafeF",
-"cat": "tc",
-"published": "2026-12-02T14:20:00+07:00",
-"found": "2026-12-02T14:32:46+07:00"
-},
-{
-"id": "37c20f043f07",
-"title": "Vợ ca sĩ Khánh Phương sắp hầu tòa trong vụ án có hơn 43.000 bị hại",
-"link": "https://cafef.vn/vo-ca-si-khanh-phuong-sap-hau-toa-trong-vu-an-co-hon-43000-bi-hai-188261202141722291.chn",
-"summary": "Theo cáo trạng, bà Vũ Thị Thúy cùng các đồng phạm đã huy động hơn 9.100 tỷ đồng thông qua các hợp đồng hợp tác đầu tư kinh doanh, trong đó gần 5.000 tỷ đồng bị cáo buộc chiếm đoạt.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/2/screen-shot-2023-07-05-at-17-08-11-1796195786165196643831-0-0-750-1200-crop-17961958008901364272851.png",
-"source": "CafeF",
-"cat": "tc",
-"published": "2026-12-02T14:20:00+07:00",
-"found": "2026-12-02T14:32:46+07:00"
-},
-{
-"id": "ce416583d703",
-"title": "Hơn 300 nhà phân phối Amway được cấp chứng chỉ Huấn luyện viên kiểm soát cân nặng",
-"link": "https://thanhnien.vn/hon-300-nha-phan-phoi-amway-duoc-cap-chung-chi-huan-luyen-vien-kiem-soat-can-nang-185261202143148205.htm",
-"summary": "Amway Việt Nam, thương hiệu hàng đầu về chăm sóc sức khỏe và sắc đẹp, vừa tổ chức Lễ tốt nghiệp Tư vấn viên quản lý cân nặng BodyKey (BodyKey Mentor) 2026, ghi nhận 309 nhà phân phối hoàn tất 6 tháng học tập và 60 ngày thực hành.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/2/1-17961960377331650702979-0-0-3750-6000-crop-17961962027181205489370.jpg",
-"source": "Thanh Niên",
-"cat": "tc",
-"published": "2026-12-02T14:20:00+07:00",
-"found": "2026-12-02T16:39:10+07:00"
-},
-{
-"id": "cdd1bae64307",
-"title": "Đóng điện đường dây 500 kV Ô Môn – Thốt Nốt",
-"link": "https://vietnamnet.vn/dong-dien-duong-day-500-kv-o-mon-thot-not-2580924.html",
-"summary": "Đường dây 500 kV Ô Môn – Thốt Nốt, có tổng mức đầu tư 1.032 tỷ đồng, được đóng điện lúc 8h20 ngày 1/12/2026, góp phần tăng cường khả năng bảo đảm cung cấp điện cho khu vực Tây Nam Bộ.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/2/dong-dien-duong-day-500-kv-o-mon-thot-not-441.jpg?width=0&s=PDzXO5t8LDfR85hutRe07A",
-"source": "VietnamNet",
-"cat": "tc",
-"published": "2026-12-02T14:19:31+07:00",
-"found": "2026-12-02T09:48:23+07:00"
-},
-{
-"id": "a11d882ea236",
-"title": "PPL giữ vững vị thế Top đầu vận tải siêu trường, siêu trọng",
-"link": "https://vietnamnet.vn/ppl-giu-vung-vi-the-top-dau-van-tai-sieu-truong-sieu-trong-2580973.html",
-"summary": "Công ty TNHH MTV Thương mại và Tiếp vận Bảo Tín (PPL) tiếp tục đứng thứ hai trong nhóm vận tải siêu trường – siêu trọng tại bảng xếp hạng Top 5 Công ty uy tín ngành Logistics năm 2026 của Vietnam Report.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/2/ppl-giu-vung-vi-the-top-dau-van-tai-sieu-truong-sieu-trong-986.jpeg?width=0&s=-Te6XVTA6yPtAoEdJ6DdcQ",
-"source": "VietnamNet",
-"cat": "tc",
-"published": "2026-12-02T14:18:37+07:00",
-"found": "2026-12-02T11:52:40+07:00"
-},
-{
-"id": "048d2b9e9a7f",
-"title": "Tây Ninh đón 200 hài cốt liệt sĩ hy sinh tại Campuchia về nước",
-"link": "https://vnexpress.net/tay-ninh-don-200-hai-cot-liet-si-hy-sinh-tai-campuchia-ve-nuoc-5151462.html",
-"summary": "200 hài cốt liệt sĩ quân tình nguyện và chuyên gia Việt Nam hy sinh tại Campuchia được tìm kiếm, quy tập đưa về nước ngày 2/12.",
-"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/02/179619302570771592866629029954-1634-7088-1796194317.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=44SimYEbxYwM3PHM3I5-Ww",
-"source": "VnExpress",
-"cat": "xh",
-"published": "2026-12-02T14:18:02+07:00",
-"found": "2026-12-02T14:47:56+07:00"
-},
-{
-"id": "acf4396bd90d",
-"title": "Shark Thủy: Trả nợ là nghĩa vụ, lời xin lỗi không thể thay thế hoàn trả tiền",
-"link": "https://cafef.vn/shark-thuy-tra-no-la-nghia-vu-loi-xin-loi-khong-the-thay-the-hoan-tra-tien-18826120214172037.chn",
-"summary": "Nợ hàng tỷ đồng, Shark Thủy thừa nhận đây là nghĩa vụ phải thực hiện và cho rằng lời xin lỗi nhà đầu tư không thể thay thế việc hoàn trả tiền.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/2/avatar1796195784254-17961957846781792051916.jpg",
-"source": "CafeF",
-"cat": "tc",
-"published": "2026-12-02T14:18:00+07:00",
-"found": "2026-12-02T14:32:46+07:00"
-},
-{
-"id": "9a8d561aeb98",
-"title": "Một phường TP.HCM công khai giá bồi thường metro Bến Thành - Cần Giờ, gần 285,3 triệu/m²",
-"link": "https://thanhnien.vn/mot-phuong-tphcm-cong-khai-gia-boi-thuong-metro-ben-thanh-can-gio-gan-2853-trieu-m-185261202135716376.htm",
-"summary": "Phường Xóm Chiếu (TP.HCM) công khai giá bồi thường đất làm metro Bến Thành - Cần Giờ và các địa điểm bố trí tái định cư cho người dân.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/2/tnw-duong-nguyen-tat-thanh-17935971691681076905577-110-0-1710-2560-crop-17961946070071226971344.jpg",
-"source": "Thanh Niên",
-"cat": "xh",
-"published": "2026-12-02T14:17:00+07:00",
-"found": "2026-12-02T14:17:36+07:00"
-},
-{
-"id": "d9d09b564be6",
-"title": "Một phường TP.HCM công khai giá bồi thường metro Bến Thành - Cần Giờ, hơn 285 triệu/m²",
-"link": "https://thanhnien.vn/mot-phuong-tphcm-cong-khai-gia-boi-thuong-metro-ben-thanh-can-gio-hon-285-trieu-m-185261202135716376.htm",
-"summary": "Phường Xóm Chiếu (TP.HCM) công khai giá bồi thường đất làm metro Bến Thành - Cần Giờ và các địa điểm bố trí tái định cư cho người dân.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/2/tnw-duong-nguyen-tat-thanh-17935971691681076905577-110-0-1710-2560-crop-17961946070071226971344.jpg",
-"source": "Thanh Niên",
-"cat": "xh",
-"published": "2026-12-02T14:17:00+07:00",
-"found": "2026-12-02T16:39:10+07:00"
-},
-{
-"id": "aca694c5e57e",
-"title": "Siberian Wellness tặng 540 phần quà và 3 xuồng cứu hộ tại Lạng Sơn",
-"link": "https://vietnamnet.vn/siberian-wellness-tang-540-phan-qua-va-3-xuong-cuu-ho-tai-lang-son-2580993.html",
-"summary": "Ngày 25-26/11/2026, Công ty TNHH Siberian Health Quốc tế phối hợp với Hội Chữ thập đỏ tỉnh Lạng Sơn trao 540 phần quà cho học sinh và các hộ gia đình có hoàn cảnh khó khăn tại xã Ba Sơn với tổng trị giá 475 triệu đồng.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/2/siberian-wellness-tang-540-phan-qua-va-3-xuong-cuu-ho-tai-lang-son-1151.jpg?width=0&s=D3kzOgiN98PCFlDJBFxf1g",
-"source": "VietnamNet",
-"cat": "tc",
-"published": "2026-12-02T14:16:40+07:00",
-"found": "2026-12-02T13:30:26+07:00"
 }
 ]
 }
