@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-05T14:00:12+07:00",
-"new": 7,
+"updated": "2026-12-05T14:15:31+07:00",
+"new": 6,
 "sources": [
 {
 "name": "VnExpress",
@@ -161,7 +161,7 @@
 "cat": "xh",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=(%22b%E1%BB%A9c+x%C3%BAc%22+OR+%22nh%E1%BB%A9c+nh%E1%BB%91i%22+OR+%22ph%E1%BA%ABn+n%E1%BB%99%22+OR+%22g%C3%A2y+x%C3%B4n+xao%22)+when:2d",
 "ok": true,
-"count": 36
+"count": 37
 },
 {
 "name": "Kenh14",
@@ -213,6 +213,61 @@
 "fix_kenh14_tz": true,
 "items": [
 {
+"id": "e2223483611e",
+"title": "Nhà thiết kế đòi bồi thường gần 18 tỉ vì bị học viên dùng ChatGPT sao chép mẫu",
+"link": "https://thanhnien.vn/nha-thiet-ke-doi-boi-thuong-gan-18-ti-vi-bi-hoc-vien-dung-chatgpt-sao-chep-mau-185261205123030353.htm",
+"summary": "Một cựu học viên của nhà thiết kế Đỗ Trịnh Hoài Nam bị cáo buộc dùng ChatGPT sao chép mẫu áo dài để sản xuất, kinh doanh và bị yêu cầu bồi thường gần 18 tỉ đồng.",
+"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/5/doi-thiet-ke-2-17964475303191816126941-134-0-929-1272-crop-17964479454871224150982.png",
+"source": "Thanh Niên",
+"cat": "xh",
+"published": "2026-12-05T14:09:00+07:00",
+"found": "2026-12-05T14:15:31+07:00"
+},
+{
+"id": "d45ed333e878",
+"title": "TP.HCM chi 2.800 tỉ cải tạo kênh Trần Quang Cơ qua 3 phường, xã",
+"link": "https://thanhnien.vn/tphcm-chi-2800-ti-cai-tao-kenh-tran-quang-co-qua-3-phuong-xa-185261205123404645.htm",
+"summary": "TP.HCM duyệt chủ trương đầu tư 2.800 tỉ đồng cải tạo kênh Trần Quang Cơ cùng 2 rạch nhánh dài khoảng 4 km qua xã Đông Thạnh và 2 phường Thới An, Tân Thới Hiệp.",
+"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/5/tnw-tphcm-chinh-trang-kenh-rach-sy-dong-1796452457139643349398-0-0-1535-2456-crop-1796452677234582501352-17964527413122084991450.jpg",
+"source": "Thanh Niên",
+"cat": "xh",
+"published": "2026-12-05T14:04:00+07:00",
+"found": "2026-12-05T14:15:31+07:00"
+},
+{
+"id": "4befb6d47a2e",
+"title": "Công an TPHCM thông tin nguyên nhân ban đầu vụ cháy nổ gây sập quán ăn",
+"link": "https://vietnamnet.vn/cong-an-tphcm-thong-tin-vu-hoa-hoan-quan-an-lam-5-nguoi-bi-thuong-2582178.html",
+"summary": "Cơ quan công an nhận định bước đầu vụ hỏa hoạn quán ăn ở phường Thạnh Mỹ Tây (TPHCM) nghi do rò rỉ gas tại khu vực bếp nấu ăn tiếp xúc với nguồn lửa.",
+"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/5/cong-an-tphcm-thong-tin-nguyen-nhan-ban-dau-vu-chay-no-gay-sap-quan-an-823.jpg?width=0&s=xFLwP3U7Mp0HTsYhy9t06g",
+"source": "VietnamNet",
+"cat": "xh",
+"published": "2026-12-05T14:02:56+07:00",
+"found": "2026-12-05T13:29:51+07:00"
+},
+{
+"id": "2836b1d74a9d",
+"title": "Dự án 5 nút giao thông trọng điểm gần 1.200 tỉ ở Cần Thơ cần gỡ khó về mặt bằng",
+"link": "https://thanhnien.vn/du-an-5-nut-giao-thong-trong-diem-gan-1200-ti-o-can-tho-can-go-kho-ve-mat-bang-185261204191447445.htm",
+"summary": "Dự án cải tạo, mở rộng 5 nút giao thông trọng điểm ở thành phố Cần Thơ, tổng vốn gần 1.200 tỉ đồng, mới có khoảng 42,8% mặt bằng; hiện có 3 nút giao vẫn chưa có mặt bằng dù hợp đồng thi công sắp hết hạn.",
+"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/4/tnw-can-tho-nut-giao-1-17963858206731979456784-9-0-1609-2560-crop-1796386200507781747138.jpg",
+"source": "Thanh Niên",
+"cat": "xh",
+"published": "2026-12-05T14:02:00+07:00",
+"found": "2026-12-05T14:15:31+07:00"
+},
+{
+"id": "20e4f6fedf28",
+"title": "Người cứu nạn trước mũi tàu hỏa từ chối nhận quyên góp",
+"link": "https://vnexpress.net/nguoi-cuu-nan-truoc-mui-tau-hoa-tu-choi-nhan-quyen-gop-5152705.html",
+"summary": "Được nhiều nhà hảo tâm ngỏ ý quyên góp sau khi lao vào đường ray cứu người, ông Thân Nhơn, 59 tuổi, bày tỏ lòng biết ơn nhưng xin không nhận vì gia đình vẫn đủ sống.",
+"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/05/1796390190261e749e46b0818ada1b-9815-2089-1796452119.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Bk423efyuwuXKgbLD-DtvQ",
+"source": "VnExpress",
+"cat": "xh",
+"published": "2026-12-05T13:55:12+07:00",
+"found": "2026-12-05T14:15:31+07:00"
+},
+{
 "id": "39b1a002bf6d",
 "title": "Công an TP.HCM thông tin vụ cháy trong hẻm 294 Xô Viết Nghệ Tĩnh: Do rò rỉ gas",
 "link": "https://thanhnien.vn/cong-an-tphcm-thong-tin-vu-chay-trong-hem-294-xo-viet-nghe-tinh-do-ro-ri-gas-185261205125314747.htm",
@@ -257,6 +312,17 @@
 "found": "2026-12-05T14:00:12+07:00"
 },
 {
+"id": "bb16ab42f82f",
+"title": "Hà Nội sắp làm Tổ hợp công nghiệp đường sắt, có Vingroup tham gia",
+"link": "https://dantri.com.vn/bat-dong-san/ha-noi-sap-lam-to-hop-cong-nghiep-duong-sat-co-vingroup-tham-gia-20261205131729617.htm",
+"summary": "(Dân trí) - Chủ tịch UBND TP Hà Nội Vũ Đại Thắng yêu cầu đẩy nhanh công tác chuẩn bị đầu tư, giải phóng mặt bằng, phấn đấu bàn giao mặt bằng để triển khai Tổ hợp công nghiệp đường sắt ngay từ đầu năm 2027.",
+"image": "https://cdnphoto.dantri.com.vn/TPevw16OPK9kxe6zB3IgrS6lSJU=/2026/09/28/ha-noi-du-kien-boi-thuong-dat-gap-2-lan-cho-7-du-an-duong-sat-edited-1790572694799.jpg",
+"source": "Dân Trí",
+"cat": "bds",
+"published": "2026-12-05T13:45:52+07:00",
+"found": "2026-12-05T14:15:31+07:00"
+},
+{
 "id": "7e7234845bb5",
 "title": "Cà Mau kiểm điểm cán bộ tại 17 đơn vị chậm giải ngân vốn đầu tư công",
 "link": "https://thanhnien.vn/ca-mau-kiem-diem-can-bo-tai-17-don-vi-cham-giai-ngan-von-dau-tu-cong-185261205131142695.htm",
@@ -277,6 +343,17 @@
 "cat": "bds",
 "published": "2026-12-05T13:41:00+07:00",
 "found": "2026-12-05T13:45:01+07:00"
+},
+{
+"id": "84a2769024eb",
+"title": "Tìm người liên quan vụ án cho vay lãi nặng ở Tây Ninh",
+"link": "https://dantri.com.vn/phap-luat/tim-nguoi-lien-quan-vu-an-cho-vay-lai-nang-o-tay-ninh-20261205132555144.htm",
+"summary": "(Dân trí) - Công an tỉnh Tây Ninh thông báo những người từng vay tiền hoặc có liên quan đến hoạt động cho vay lãi nặng của Vũ Văn Chinh, liên hệ cơ quan điều tra để cung cấp thông tin, phục vụ công tác điều tra.",
+"image": "https://cdnphoto.dantri.com.vn/Xta7g9sBNb75bxpFvjnpcj3YATs=/2026/12/05/1-1796451795977.jpg",
+"source": "Dân Trí",
+"cat": "xh",
+"published": "2026-12-05T13:38:25+07:00",
+"found": "2026-12-05T14:15:31+07:00"
 },
 {
 "id": "27886df36c8d",
@@ -310,17 +387,6 @@
 "cat": "mxh",
 "published": "2026-12-05T13:29:00+07:00",
 "found": "2026-12-05T14:00:12+07:00"
-},
-{
-"id": "4befb6d47a2e",
-"title": "Công an TPHCM thông tin nguyên nhân ban đầu vụ cháy nổ gây sập quán ăn",
-"link": "https://vietnamnet.vn/cong-an-tphcm-thong-tin-vu-hoa-hoan-quan-an-lam-5-nguoi-bi-thuong-2582178.html",
-"summary": "Cơ quan công an nhận định bước đầu vụ hỏa hoạn quán ăn ở phường Thạnh Mỹ Tây (TPHCM) nghi do rò rỉ gas tại khu vực bếp nấu ăn tiếp xúc với nguồn lửa.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/5/cong-an-tphcm-thong-tin-nguyen-nhan-ban-dau-vu-chay-no-gay-sap-quan-an-823.jpg?width=0&s=xFLwP3U7Mp0HTsYhy9t06g",
-"source": "VietnamNet",
-"cat": "xh",
-"published": "2026-12-05T13:27:10+07:00",
-"found": "2026-12-05T13:29:51+07:00"
 },
 {
 "id": "e636370b5fa6",
@@ -464,7 +530,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-05T13:00:00+07:00",
-"traffic": "5000+",
+"traffic": "10000+",
 "found": "2026-12-05T13:29:51+07:00"
 },
 {
@@ -1275,7 +1341,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-05T11:00:00+07:00",
-"traffic": "2000+",
+"traffic": "5000+",
 "found": "2026-12-05T11:33:36+07:00"
 },
 {
@@ -27876,73 +27942,6 @@
 "source": "CafeF",
 "cat": "bds",
 "published": "2026-12-02T20:00:00+07:00",
-"found": "2026-12-02T20:43:09+07:00"
-},
-{
-"id": "0fac9890c794",
-"title": "Gửi tiết kiệm Vikki, thêm 30 khách hàng may mắn trúng vàng",
-"link": "https://cafef.vn/gui-tiet-kiem-vikki-them-30-khach-hang-may-man-trung-vang-188261202200048144.chn",
-"summary": "Thêm 30 khách hàng may mắn trúng vàng SJC trong kỳ quay số Tuần 4 chương trình \"TIẾT KIỆM Vikki - Trúng VÀNG Nguyên Ký\". Với hơn 96.000 giải thưởng và quà tặng có tổng giá trị hơn 19 tỷ đồng, Ngân hàng Số Vikki (Vikki Digital Bank) tiếp tục mang đến nhiều cơ hội trúng thưởng cho…",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/2/photo1796208463818-17962084640131647092782-1796216461874725547440.jpg",
-"source": "CafeF",
-"cat": "tc",
-"published": "2026-12-02T20:00:00+07:00",
-"found": "2026-12-02T20:43:09+07:00"
-},
-{
-"id": "0a747b9a4269",
-"title": "Dự án NƠXH Rice City Long Châu mở bán thêm căn hộ",
-"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQS3RqOXN4NTh2NklqTEhWME1Pc0c3blRONEhrUXZIOTgwdUxBeVhmSVBYN1NZTkw0WEg0UGpmVWtPcDktTndmRkNJWkFBZ3FoQVhLVUFlcE10dDZHclFzUWRuaFJBaEpHVzBTY2EyYmxLUUo0MHd3NU9sdTY0YkxGS29CbTd6N3dCTWc?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "bds",
-"published": "2026-12-02T20:00:00+07:00",
-"found": "2026-12-02T20:43:09+07:00"
-},
-{
-"id": "c7e68c402370",
-"title": "Trường hợp nào công ty bắt buộc thưởng Tết Đinh Mùi cho nhân viên?",
-"link": "https://vnexpress.net/truong-hop-nao-cong-ty-bat-buoc-thuong-tet-dinh-mui-cho-nhan-vien-5151433.html",
-"summary": "Công ty thông báo do doanh thu năm 2026 giảm nên Tết Đinh Mùi năm nay sẽ không thưởng Tết, cũng không \"trả lương tháng 13\" theo hợp đồng lao động.",
-"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/02/huy-1796193945-8966-1796193965.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=hC9pUZ7X3RFCbv8DImGVjg",
-"source": "VnExpress",
-"cat": "xh",
-"published": "2026-12-02T20:00:00+07:00",
-"found": "2026-12-02T20:58:40+07:00"
-},
-{
-"id": "e5a5e3954690",
-"title": "port fc",
-"link": "https://bongdaplus.vn/afc-champions-league/nhan-dinh-bong-da-port-fc-vs-kashima-antlers-19h15-ngay-2-12-thi-uy-suc-manh-5304192611.html",
-"summary": "Nhận định bóng đá Port FC vs Kashima Antlers, 19h15 ngày 2/12: Thị uy sức mạnh (Tạp chí Bóng đá)",
-"image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSfKwOS6qqDX1O4CG6-j04KbzSMbEQ3T09F3sGPFx27GrL91Ld9p1YXo2xdIMA",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-12-02T20:00:00+07:00",
-"traffic": "200+",
-"found": "2026-12-02T21:29:42+07:00"
-},
-{
-"id": "acd213fb5d21",
-"title": "Chủ đầu tư tăng ưu đãi, kích cầu thị trường bất động sản",
-"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRjF2VWg3My16eG8zamF6YlY4eW9Ia2kxcVJPUjVkdS13RTIwdVZWdk5UQUZhWjdsOEhoWmtaTWR2QWNHdUdkRHFBbm84WS0wQ09lM0MtX0RnVWxsQTF1V09IR1RGZnNFdXk1dG50WjZ0a1dkWUhqWlpFLWU4S2haWWoweFprSWhLT19PMm9Fd0dZdw?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "bds",
-"published": "2026-12-02T20:00:00+07:00",
-"found": "2026-12-02T22:56:23+07:00"
-},
-{
-"id": "67f0c157d55e",
-"title": "Techcombank huy động thành công 1,45 tỉ USD, thu hút nguồn vốn quốc tế vào Việt Nam",
-"link": "https://thanhnien.vn/techcombank-huy-dong-thanh-cong-145-ti-usd-thu-hut-nguon-von-quoc-te-vao-viet-nam-185261202202246226.htm",
-"summary": "Ngày 2.12, Ngân hàng Thương mại cổ phần Kỹ thương Việt Nam (Techcombank, HoSE: TCB) chính thức công bố hoàn tất khoản vay hợp vốn quốc tế trị giá 1,45 tỉ USD - khoản vay hợp vốn quốc tế có quy mô lớn nhất thị trường Việt Nam năm 2026.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/2/1-1796217007476269386799-51-0-1014-1540-crop-17962175314841839775498.jpg",
-"source": "Thanh Niên",
-"cat": "tc",
-"published": "2026-12-02T19:59:00+07:00",
 "found": "2026-12-02T20:43:09+07:00"
 }
 ]
