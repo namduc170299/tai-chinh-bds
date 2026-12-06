@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-07T01:44:59+07:00",
-"new": 2,
+"updated": "2026-12-07T02:00:11+07:00",
+"new": 12,
 "sources": [
 {
 "name": "VnExpress",
@@ -161,7 +161,7 @@
 "cat": "xh",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=(%22b%E1%BB%A9c+x%C3%BAc%22+OR+%22nh%E1%BB%A9c+nh%E1%BB%91i%22+OR+%22ph%E1%BA%ABn+n%E1%BB%99%22+OR+%22g%C3%A2y+x%C3%B4n+xao%22)+when:2d",
 "ok": true,
-"count": 48
+"count": 46
 },
 {
 "name": "Kenh14",
@@ -213,6 +213,18 @@
 "fix_kenh14_tz": true,
 "items": [
 {
+"id": "dcd2ceb0efd0",
+"title": "b52",
+"link": "https://www.aflcmc.af.mil/NEWS/Article/4662599/first-b-52-arrives-at-boeing-san-antonio-for-cerp-modification/",
+"summary": "First B-52 arrives at Boeing San Antonio for CERP modification (Department of the Air Force (.mil))",
+"image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQLoibKGgmqW5ro0DnzC5EEUIHv5fdcos4JA5ig6VFmiyJEWYVPTB6IO3fdCNo",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-07T01:40:00+07:00",
+"traffic": "200+",
+"found": "2026-12-07T02:00:11+07:00"
+},
+{
 "id": "4bca80b3ad15",
 "title": "‘Vẽ’ báo giá sửa ô tô đắt hơn cả giá xe, khách bức xúc kiện đại lý và hãng Ford",
 "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE15Y1hiVXZxa2VTZ0dSMWdwQ2UxbXRpWllYOV90Tmc5RUNOa2lpeUVjaTBZaDJ5MHdBRUhHaU5lbXFqN0ZFSW03cDVzNGU1ODBvTXZJ?oc=5",
@@ -236,6 +248,17 @@
 "found": "2026-12-07T01:29:49+07:00"
 },
 {
+"id": "3fe094f0c811",
+"title": "Hà Nội có thể hạn chế đăng ký mới ôtô, xe máy cá nhân",
+"link": "https://vnexpress.net/ha-noi-co-the-han-che-dang-ky-moi-oto-xe-may-ca-nhan-5153048.html",
+"summary": "Để làm chậm sự gia tăng xe cơ giới, phát triển phương tiện giao thông công cộng, Hà Nội dự kiến nghiên cứu hạn chế đăng ký mới với xe cá nhân.",
+"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/06/untacuongNCT-1796572089-7345-1796572543.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=JrtsLqfJgFygJ1G0BccM4w",
+"source": "VnExpress",
+"cat": "xh",
+"published": "2026-12-07T00:49:39+07:00",
+"found": "2026-12-07T02:00:11+07:00"
+},
+{
 "id": "607ccfcf77ff",
 "title": "getafe đấu với valencia",
 "link": "https://bongdaplus.vn/la-liga/nhan-dinh-bong-da-getafe-vs-valencia-00h30-ngay-7-12-niu-chan-nhau-5308272612.html",
@@ -244,7 +267,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-07T00:40:00+07:00",
-"traffic": "100+",
+"traffic": "200+",
 "found": "2026-12-07T01:29:49+07:00"
 },
 {
@@ -3266,6 +3289,17 @@
 "found": "2026-12-06T13:44:55+07:00"
 },
 {
+"id": "80e430990e2f",
+"title": "An Giang tháo gỡ khó khăn, đẩy nhanh tiến độ 21 dự án phục vụ APEC 2027",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWG9iTXl1RGFvbUxBQjllbmJXOC1pdmQ3LW5JZVRsa2VSa2tIajA0X3Qtd24wbnZ3c3lDVGZZMkZ1SDRUQUFNTjU1NHVXV2c1WHJTb0k5WUlzTHYyTVU0cjZnLUI4LXA0YUNFS0djakt2Wjk2TThnU0toN3lGNTVrSVZlemhhUTFZem9BWWh5Sk9mLTFDT1o2OUdKWWJqNWZlQVZHVTRR?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "bds",
+"published": "2026-12-06T13:18:00+07:00",
+"found": "2026-12-07T02:00:11+07:00"
+},
+{
 "id": "e1bfd41e9056",
 "title": "Sếp Vinamilk, Sabeco kể chuyện tiết kiệm nước, dùng điện mặt trời",
 "link": "https://dantri.com.vn/kinh-doanh/sep-vinamilk-sabeco-ke-chuyen-tiet-kiem-nuoc-dung-dien-mat-troi-20261102103147298.htm",
@@ -4013,6 +4047,17 @@
 "found": "2026-12-06T13:29:44+07:00"
 },
 {
+"id": "c0d7c8ad82b4",
+"title": "Vì sao chuyên gia Nhật không muốn tạo ra những khu vườn Nhật tại Việt Nam? - Tạp chí Nhà Quản Trị - TheLEADER",
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWTUwYWFfSThiZ01Ic0xJQkVSV0l5Q2Rtc295ajdSZ25IQTVic1d0c3pJSHU2dUVMQTR6dUhWcFh3aEZNeXJhakVrRExTWVpfRGNmLTBxOUFtOHBpZUYzdGhBamhFM3d6VHdyZUR6dThWOUxWN2x2VFdkcVRxS3V2ZUp3YkVKSjNtcFgzcVZYYTljQnplT3NBTjBzRTFzNVRFaUlZc2psWGFfdw?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "bds",
+"published": "2026-12-06T11:13:00+07:00",
+"found": "2026-12-07T02:00:11+07:00"
+},
+{
 "id": "68e226cbaf43",
 "title": "Dự báo thời tiết từ 6 đến 12-12: Giữa tuần một số vùng mưa rào",
 "link": "https://tuoitre.vn/du-bao-thoi-tiet-tu-6-den-12-12-giua-tuan-mot-so-vung-mua-rao-100261205153749411.htm",
@@ -4132,6 +4177,17 @@
 "cat": "xh",
 "published": "2026-12-06T10:57:00+07:00",
 "found": "2026-12-06T13:29:44+07:00"
+},
+{
+"id": "50a841b25967",
+"title": "Lắng nghe ý kiến người dân về giải phóng mặt bằng dự án cao tốc",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxON2Y5TE1wTEs3aUI3eGtubjNNbFh2WmRoR3ZkeUNLVkt1cXdIWlVmdkU1ZFRXRDRUQjJQRk1YbWhBWDFrbVZBbDlUdVJmOThiS1hVeExETENpckJYVlhHcTRLZExpakZvZVhXcGZvY3pmUHlGN2pDdW8yeHRCUktSa1djdjZuYngtVURRM19BbUFzTEV6bFRSQUdFY24?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "bds",
+"published": "2026-12-06T10:57:00+07:00",
+"found": "2026-12-07T02:00:11+07:00"
 },
 {
 "id": "754aff80f6a4",
@@ -4528,6 +4584,17 @@
 "cat": "bds",
 "published": "2026-12-06T10:11:59+07:00",
 "found": "2026-12-06T10:30:29+07:00"
+},
+{
+"id": "a32ecbffd627",
+"title": "Tập trung tháo gỡ vướng mắc giải phóng mặt bằng các dự án",
+"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQckRHajJFVEF4eGpNN0NwLUQ3MXpCMWJlamZ4aTRFZEw2VFVzT094NEN0VDhkMWl3bU1GQXhCYnRVbmlBNXJtRGtkLU4xVmFKa2pMSkkyTGRSUnJKMkRHNUpybk85TGRvQVNuaWh3T3R5TXZZZjJmZ2hPNTVvTFVJb3k5cklRNl9HS0ViWThZcWVYRkNV?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "bds",
+"published": "2026-12-06T10:10:54+07:00",
+"found": "2026-12-07T02:00:11+07:00"
 },
 {
 "id": "1d7b66204e98",
@@ -7947,6 +8014,17 @@
 "found": "2026-12-05T19:29:47+07:00"
 },
 {
+"id": "e973e2127fea",
+"title": "Xã Đông Anh đấu giá thành công 14 thửa đất",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQW1hVWxRV0trQnhDN29mWmQxV0N3XzN3dC1MTE9RZUZHeURpdzNrU2g3TnUxakI1VnIwMUcxYkNzb1hZMUdjLVNWajBkWFRzZmMxUG9CTEQ3bnlyRkZWYWo2b3BlZmx1dy1LdEF0NHBFYkN4VGpCbHJUeUp3al9ybQ?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "bds",
+"published": "2026-12-05T18:21:00+07:00",
+"found": "2026-12-07T02:00:11+07:00"
+},
+{
 "id": "f172abea2cb4",
 "title": "Hà Nội đặt hạn xử lý các dự án chậm triển khai",
 "link": "https://dantri.com.vn/bat-dong-san/ha-noi-dat-han-xu-ly-cac-du-an-cham-trien-khai-20261205181307626.htm",
@@ -8047,6 +8125,17 @@
 "cat": "bds",
 "published": "2026-12-05T18:11:00+07:00",
 "found": "2026-12-05T19:29:47+07:00"
+},
+{
+"id": "1ce264d01049",
+"title": "Diện mạo Khu công nghiệp lâu đời nhất Việt Nam sau 3 năm giải phóng mặt bằng",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRzB0QjhER3Vzdmhmd1JWMTVLV1dmZlJ2ZjU1MkI3OUYyV3pLWFFNSXdqWWpZdVlmN1F4VF9HQkpIZERSRU9pSUQxVDA0bm9CQ3VEOTdCaWl0Z3lsY2g1VWJpek9OSXd4elFySEdXS2kwVlJEMUNrSlVOMndscWhXNGJRUGYwRHNxRHBjSnNZaUU0RkxrYjNveFJpTzVGNHl0OXZUMHN2UGFNejhBU0E?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "bds",
+"published": "2026-12-05T18:09:00+07:00",
+"found": "2026-12-07T02:00:11+07:00"
 },
 {
 "id": "716b354a13f6",
@@ -9237,6 +9326,17 @@
 "cat": "xh",
 "published": "2026-12-05T15:00:00+07:00",
 "found": "2026-12-07T01:44:59+07:00"
+},
+{
+"id": "232760f0e2e7",
+"title": "Kỳ lạ đường biên giới cắt ngang phòng khách nhà dân, nhiều căn nhà 2 'quốc tịch'",
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeUt0TkoyZ1otVU90RXZjZmJTeU96eU1jbEh4dk9LQXU1dGM4VFFhQm5sZ2FPb19kNzFxVEduS2EzejBwN1pxd2pkcHk1NThnM19OTWc2Z3RoQkdfWEV6YU8yOU5sX1NoeXRDb0FaWlNqYS1wWnczS3NSMXl1aHcwZ2RkTEJSOGRDZXV0WlJ0UjRoWHJCQlE3YS1MVmZfLTRVcHh1YTZDVW13WVE1RGJJ?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "bds",
+"published": "2026-12-05T15:00:00+07:00",
+"found": "2026-12-07T02:00:11+07:00"
 },
 {
 "id": "29d2ec5f5ac4",
@@ -12239,6 +12339,17 @@
 "found": "2026-12-05T11:33:36+07:00"
 },
 {
+"id": "acf803691003",
+"title": "Phú Thọ tăng tốc phát triển nhà ở xã hội, hướng tới mục tiêu 64.400 căn hộ vào năm 2030",
+"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUUNzOUZrTzZIRF82UHN4VjRCVEYxZjc4S0EtV1gwX3pXb0F3QnROblg3dXdvclZiYjlWeV9JVFdQY0JxaVZQLUNzTVQ4RF84V2dDUnM2MzQxRHlsZkRoRThFY2JzX0N6RGJ4ZUVLa1BjVjFtbGxyRGxDdVRvdDYtLUptVTBKUmt1TEZHZGhGVFB5QlJPdUN2Z2w0MlY5YzFBOF9pWllndE1yNTUzZjcyTW9aRXNpUmZNaGJr?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "bds",
+"published": "2026-12-05T08:10:45+07:00",
+"found": "2026-12-07T02:00:11+07:00"
+},
+{
 "id": "8f3da186bfe5",
 "title": "Hành trình chuyển mình của xe buýt TP.HCM: Khi người dân trở thành trung tâm của chính sách",
 "link": "https://tuoitre.vn/hanh-trinh-chuyen-minh-cua-xe-buyt-tphcm-khi-nguoi-dan-tro-thanh-trung-tam-cua-chinh-sach-10026120417562873.htm",
@@ -12523,6 +12634,17 @@
 "cat": "tc",
 "published": "2026-12-05T07:38:00+07:00",
 "found": "2026-12-05T11:33:36+07:00"
+},
+{
+"id": "37e008318b43",
+"title": "\"Mắt xích\" quan trọng của Cocobay, nơi Ronaldo mua căn hộ bị đề nghị phá sản",
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWk8xdFlEMFAxOUtGQmlJRUtRbUNaUVhzSkF2UTlPTVBpNlNaLVdaLXlBNWdhS01UVW5aRjlEX25wbnFHN213cGowMjhVV2xIRWJVUlZwdGtLakY5MHNLNmh4WlU4OWlpcTNsSU1sZnNLdTZ4empRWDhpNng0aXFZeGVHZUdnLUtKeGJBVGVwTWYta2M1SmFWN1hvcUNvTVJiQU1zeTlOVV83Zw?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "bds",
+"published": "2026-12-05T07:37:00+07:00",
+"found": "2026-12-07T02:00:11+07:00"
 },
 {
 "id": "037d7d62dad9",
@@ -14535,6 +14657,17 @@
 "cat": "xh",
 "published": "2026-12-04T20:44:00+07:00",
 "found": "2026-12-04T23:14:43+07:00"
+},
+{
+"id": "0980e24c6507",
+"title": "Chiết khấu cao, khách hàng vẫn cần thận trọng khi mua BĐS",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVjEycEk5cVpvNmgxaHRCcFk4Wm4zMFRPdmdFNWd5TVhBUE9GS0QtQmRNX1VNQ1FHNG1KcURaUDBkWmRpUzZuR01SS2g4YTNxdVhXNFI5NjZtZkhwNnBYbmtzV3lzUkZnSDAwY2h1RUF1cndBLVRVeE1VdmhuMzMtclJNc0ROUzU3Y3NwbUQ5NFpMSHc?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "bds",
+"published": "2026-12-04T20:44:00+07:00",
+"found": "2026-12-07T02:00:11+07:00"
 },
 {
 "id": "af687e1d281b",
@@ -27819,139 +27952,6 @@
 "source": "VnExpress",
 "cat": "bds",
 "published": "2026-12-03T16:53:00+07:00",
-"found": "2026-12-03T18:47:27+07:00"
-},
-{
-"id": "c8c51d01fbc5",
-"title": "Phường Yên Nghĩa: Người dân mong sớm tháo gỡ những bất cập về hạ tầng dân sinh",
-"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdzRnb19ab0VpTUZfcjNyM3hoVjRyWU5nNW5RSXBMR3c0ZXRqOUktZXhTSlBKNXpzU2Fub2dhemg2QlJ2VEhNdThKekY0Z1VCTUF2S1BIVVhVQjgzSUxCMzBDTFY5ZjN6LWxqVU1TclFaTEtYYmo5NEJBam1FLUFJRDk1OUJ6Q2lod0g0Y0dHQ0JZMmh2cEF3bHFwVFRNMk5CV2dpRmJybnRlbnBDaHl3?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "bds",
-"published": "2026-12-03T16:51:00+07:00",
-"found": "2026-12-03T18:47:27+07:00"
-},
-{
-"id": "5a7b6f185d68",
-"title": "Những bài học để lại của tỉ phú Warren Buffett: Hiểu rõ bản thân và lựa chọn cộng sự",
-"link": "https://tuoitre.vn/nhung-bai-hoc-de-lai-cua-ti-phu-warren-buffett-hieu-ro-ban-than-va-lua-chon-cong-su-100261203150408859.htm",
-"summary": "Hành trình của ông Warren Buffett để lại nhiều bài học giúp người trẻ xây dựng sự nghiệp bền vững.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/3/06klnl28riwsg8lfl-17961801233741291329145-0-270-524-1108-crop-179629201968642906486.jpeg",
-"source": "Tuổi Trẻ",
-"cat": "mxh",
-"published": "2026-12-03T16:51:00+07:00",
-"found": "2026-12-03T18:47:27+07:00"
-},
-{
-"id": "760668876228",
-"title": "Hải Phòng đẩy mạnh thu hút đầu tư công nghệ cao từ Trung Quốc",
-"link": "https://vietnamnet.vn/hai-phong-day-manh-thu-hut-dau-tu-cong-nghe-cao-tu-trung-quoc-2581491.html",
-"summary": "Nhằm thúc đẩy thu hút đầu tư công nghệ cao vào Hải Phòng, Bí thư Thành ủy Lê Ngọc Châu cùng Đoàn công tác đã có chuyến thăm, làm việc với hai tập đoàn lớn của Trung Quốc là Autel và Biel Crystal.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/3/hai-phong-day-manh-thu-hut-dau-tu-cong-nghe-cao-tu-trung-quoc-2379.jpg?width=0&s=mYEs8vmuMo5m6Ws5iaIzWQ",
-"source": "VietnamNet",
-"cat": "tc",
-"published": "2026-12-03T16:50:17+07:00",
-"found": "2026-12-03T17:05:19+07:00"
-},
-{
-"id": "67c6b8e043c4",
-"title": "Ninh Bình khởi tố 74 bị can về tham nhũng, tiêu cực trong năm 2026",
-"link": "https://thanhnien.vn/ninh-binh-khoi-to-74-bi-can-ve-tham-nhung-tieu-cuc-trong-nam-2026-18526120316164794.htm",
-"summary": "Đây là một trong những thông tin được ông Trần Song Tùng, Phó chủ tịch thường trực UBND tỉnh Ninh Bình, trình bày tại kỳ họp thường lệ cuối năm 2026 của tỉnh Ninh Bình diễn ra hôm nay 3.12.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/3/base64-1796290544368498017093-0-0-795-1272-crop-17962905645141569897933.jpeg",
-"source": "Thanh Niên",
-"cat": "xh",
-"published": "2026-12-03T16:50:00+07:00",
-"found": "2026-12-03T17:05:19+07:00"
-},
-{
-"id": "552f2c7a6e5b",
-"title": "zelvia đấu với tampines",
-"link": "https://thethao247.vn/63-nhan-dinh-machida-zelvia-vs-tampines-rovers-chu-nha-tim-lai-nhip-tan-cong-17h00-ngay-03-12-2026-c288-d448557.html",
-"summary": "Nhận định Machida Zelvia vs Tampines Rovers: Chủ nhà tìm lại nhịp tấn công, 17h00 ngày 03/12/2026 (Thể Thao 247)",
-"image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ71XPzFSJPVGG5WRyL2UMczgXoKUH2UYXp91ZDWl6ATWSlhdCf6JS-Kq23kJo",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-12-03T16:50:00+07:00",
-"traffic": "200+",
-"found": "2026-12-03T17:05:19+07:00"
-},
-{
-"id": "31ca3c47549a",
-"title": "Chứng khoán châu Á tiếp tục khởi sắc trong phiên giao dịch ngày 3/12",
-"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMXZqY09PQ1hmbmVtRk5qX1JMUlF3TXUxSG9yRWRJb3dNWXB5Ykl1cV9TYTBxWFp6N3lSRFJvRjdLRjVvNmF4R1VyVUpBQmx0Rl9ncXd1cHVJblUzb0x3ZGd5SWZ4S0puT0UwQXc5N2RURnRCZGpONkxHNTNEOTduRDJsNlBMVUNmWWdLRFNoVEx5dTNyUjRzWC1uWV9nU2RrUTR3?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-12-03T16:50:00+07:00",
-"found": "2026-12-03T18:47:27+07:00"
-},
-{
-"id": "906a8ff4a40b",
-"title": "Công an thu hồi lư hương bị mất trộm tại Hội quán Nghĩa An ở TPHCM",
-"link": "https://dantri.com.vn/phap-luat/cong-an-thu-hoi-lu-huong-bi-mat-trom-tai-hoi-quan-nghia-an-o-tphcm-20261203161654920.htm",
-"summary": "(Dân trí) - Chiếc lư hương men gốm bị mất trộm tại từ đường Hội quán Nghĩa An đã được Công an phường An Đông (TPHCM) nhanh chóng truy tìm, thu hồi và trao trả cho đơn vị quản lý.",
-"image": "https://cdnphoto.dantri.com.vn/tBKWHQJnFFObec50UZw6mRVtOZ0=/2026/12/03/lu2-1796288721029.jpg",
-"source": "Dân Trí",
-"cat": "xh",
-"published": "2026-12-03T16:49:33+07:00",
-"found": "2026-12-03T18:47:27+07:00"
-},
-{
-"id": "01b52b33f828",
-"title": "Kiến nghị xem xét kỷ luật Đảng nguyên Thứ trưởng, nguyên Phó Chủ tịch TPHCM",
-"link": "https://vietnamnet.vn/kien-nghi-ky-luat-dang-nguyen-thu-truong-pho-chu-tich-tphcm-2581473.html",
-"summary": "Trong vụ án sai phạm tại Công ty BMC, Ngân hàng SCB, ngoài truy tố 27 bị can, cơ quan chức năng còn kiến nghị xem xét xử lý kỷ luật về Đảng, hành chính nhiều cá nhân.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/3/kien-nghi-xem-xet-ky-luat-dang-nguyen-thu-truong-nguyen-pho-chu-tich-tphcm-2245.jpg?width=0&s=EAkG5uXnIgsHxeOlyMA8Lg",
-"source": "VietnamNet",
-"cat": "xh",
-"published": "2026-12-03T16:49:17+07:00",
-"found": "2026-12-03T16:50:04+07:00"
-},
-{
-"id": "486732655c5a",
-"title": "TPHCM giới thiệu 83 dự án quy mô lớn, đón dòng vốn đầu tư toàn cầu",
-"link": "https://cafef.vn/tphcm-gioi-thieu-83-du-an-quy-mo-lon-don-dong-von-dau-tu-toan-cau-188261203154750418.chn",
-"summary": "TPHCM đang tập trung giới thiệu 83 dự án quy mô lớn thuộc 9 lĩnh vực, đồng thời phát triển không gian kinh tế đa cực, đẩy mạnh đầu tư hạ tầng nhằm nâng cao năng lực cạnh tranh trong thu hút dòng vốn đầu tư toàn cầu.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/3/avatar1796287623216-1796287624352717066932.webp",
-"source": "CafeF",
-"cat": "bds",
-"published": "2026-12-03T16:47:00+07:00",
-"found": "2026-12-03T16:50:04+07:00"
-},
-{
-"id": "6fb00233b594",
-"title": "Vành đai 1, Vành đai 4, metro Nhổn - ga Hà Nội đang làm tới đâu?",
-"link": "https://dantri.com.vn/bat-dong-san/vanh-dai-1-vanh-dai-4-metro-nhon-ga-ha-noi-dang-lam-toi-dau-20261203154200518.htm",
-"summary": "(Dân trí) - Nhiều dự án giao thông trọng điểm tại Hà Nội đang tăng tốc thi công, trong đó Vành đai 1 đặt mục tiêu hoàn thành cuối năm, còn metro Nhổn - ga Hà Nội tiếp tục triển khai đoạn ngầm.",
-"image": "https://cdnphoto.dantri.com.vn/EVGlFTcdxn8MjrdTjpJSI98y9Ug=/2026/12/03/ga-s12-metro-nhon-ga-ha-noithanh-dong-26-1776334815074-1796287205561.jpg",
-"source": "Dân Trí",
-"cat": "bds",
-"published": "2026-12-03T16:46:25+07:00",
-"found": "2026-12-03T18:47:27+07:00"
-},
-{
-"id": "babc96d571d2",
-"title": "Khởi công 3 công trình lưới điện trung hạ thế phục vụ APEC 2027",
-"link": "https://tuoitre.vn/khoi-cong-3-cong-trinh-luoi-dien-trung-ha-the-phuc-vu-apec-2027-100261203160650029.htm",
-"summary": "Tổng công ty Điện lực miền Nam (EVNSPC) tổ chức khởi công 3 công trình lưới điện trung hạ thế với tổng mức đầu tư gần 387 tỉ đồng, nâng cao năng lực và độ tin cậy cung cấp điện phục vụ APEC 2027 ở đặc khu Phú Quốc (tỉnh An Giang).",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/3/179628713941390540358459724891099054035845972489109359446824caefc25eec7af077e8b0e7d-1796289126227810123763-49-0-811-1219-crop-17962891303441471331655.jpg",
-"source": "Tuổi Trẻ",
-"cat": "tc",
-"published": "2026-12-03T16:45:00+07:00",
-"found": "2026-12-03T18:47:27+07:00"
-},
-{
-"id": "6c6ce7cea5a6",
-"title": "Đề xuất đầu tư tuyến đường nối trung tâm tỉnh Bạc Liêu và Cà Mau cũ",
-"link": "https://tuoitre.vn/de-xuat-dau-tu-tuyen-duong-noi-trung-tam-tinh-bac-lieu-va-ca-mau-cu-100261203155811871.htm",
-"summary": "Trung tâm hành chính hai tỉnh Bạc Liêu và Cà Mau cũ kết nối nhau thông qua quốc lộ 1, nay tỉnh Cà Mau đề xuất đầu tư một tuyến đường khác dài gần 60km với tổng vốn đầu tư hơn 14.800 tỉ đồng để kết nối hai trung tâm đô thị này.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/3/quoc-lo-12-1796287600072937387597-183-0-1783-2560-crop-17962881196911499873916.jpg",
-"source": "Tuổi Trẻ",
-"cat": "xh",
-"published": "2026-12-03T16:45:00+07:00",
 "found": "2026-12-03T18:47:27+07:00"
 }
 ]
