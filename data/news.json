@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-07T08:46:28+07:00",
-"new": 10,
+"updated": "2026-12-07T09:01:43+07:00",
+"new": 16,
 "sources": [
 {
 "name": "VnExpress",
@@ -161,7 +161,7 @@
 "cat": "xh",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=(%22b%E1%BB%A9c+x%C3%BAc%22+OR+%22nh%E1%BB%A9c+nh%E1%BB%91i%22+OR+%22ph%E1%BA%ABn+n%E1%BB%99%22+OR+%22g%C3%A2y+x%C3%B4n+xao%22)+when:2d",
 "ok": true,
-"count": 52
+"count": 50
 },
 {
 "name": "Kenh14",
@@ -213,6 +213,83 @@
 "fix_kenh14_tz": true,
 "items": [
 {
+"id": "df45e59d86e9",
+"title": "Giá vàng hôm nay 7.12.2026: Vàng trong nước đắt hơn thế giới lên 18 triệu đồng/lượng",
+"link": "https://thanhnien.vn/gia-vang-hom-nay-7122026-vang-trong-nuoc-dat-hon-the-gioi-len-18-trieu-dong-luong-185261207085147663.htm",
+"summary": "Giá vàng trong nước ít thay đổi trong sáng đầu tuần bất chấp kim loại quý thế giới giảm mạnh. Điều này khiến vàng trong nước cao hơn thế giới 18 triệu đồng/lượng thay vì gần 17 triệu đồng/lượng trước đó.",
+"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/7/edit-dnt2494-1796608151782993995073-0-0-1600-2560-crop-1796608198311899290150.jpeg",
+"source": "Thanh Niên",
+"cat": "tc",
+"published": "2026-12-07T09:01:00+07:00",
+"found": "2026-12-07T09:01:43+07:00"
+},
+{
+"id": "8f9ea286d9fa",
+"title": "Giá vàng hôm nay 7/12: Thế giới bật tăng mạnh, vàng SJC lên cao",
+"link": "https://vietnamnet.vn/gia-vang-hom-nay-7-12-the-gioi-du-bao-tang-vang-sjc-o-muc-cao-2582443.html",
+"summary": "Giá vàng thế giới tiếp tục phục hồi trong tuần mới. Giới đầu tư dồn sự chú ý tới quyết định lãi suất của Fed vào ngày 9/12. Giá vàng miếng SJC dự kiến tăng cao.",
+"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/7/12-the-gioi-bat-tang-manh-vang-sjc-len-cao-287.jpg?width=0&s=6O-PnQ6OqijCfCFvPiMBHg",
+"source": "VietnamNet",
+"cat": "tc",
+"published": "2026-12-07T08:58:02+07:00",
+"found": "2026-12-07T07:30:03+07:00"
+},
+{
+"id": "73dad1b41cc7",
+"title": "Giá vàng thế giới nối dài đà phục hồi, vượt 3.800 USD/oz",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSjVsZHd3ZEdjVkI4c2VHS0F3czBNQjhFblpLQ2pubGdad0RqcnVfaVRPOFowWjlEODlsYTdickZiVW8yNHNweUZWMlphZlRaZWZTdU9qc0VOTHo0UFNzWkpRc05LenBfVlBmVGYwU0FXTUhQX2JBX1R3bnF2emVOV2tkSnZkdDR1THVTWlN5UGsxdw?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-12-07T08:56:16+07:00",
+"found": "2026-12-07T09:01:43+07:00"
+},
+{
+"id": "c2028512acf0",
+"title": "Hà Nội tính hạn chế xe đăng ký mới, tăng phí sử dụng xe cá nhân",
+"link": "https://vietnamnet.vn/ha-noi-tinh-han-che-xe-dang-ky-moi-tang-phi-su-dung-xe-ca-nhan-2582640.html",
+"summary": "Hà Nội nghiên cứu hạn chế số xe đăng ký mới hằng năm, tăng lệ phí đăng ký và chi phí đỗ xe, đồng thời xem xét lộ trình thu phí phương tiện vào khu vực dễ ùn tắc.",
+"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/7/ha-noi-tinh-han-che-xe-dang-ky-moi-tang-phi-su-dung-xe-ca-nhan-459.jpeg?width=0&s=Ch4bsDvcrNNg0nsYtuc7Ig",
+"source": "VietnamNet",
+"cat": "xh",
+"published": "2026-12-07T08:54:04+07:00",
+"found": "2026-12-07T09:01:43+07:00"
+},
+{
+"id": "8b6f6aa6dafa",
+"title": "Làm giả giấy tờ để đứng tên giám đốc, sau đó kiện công ty đòi hơn 5,4 tỷ đồng",
+"link": "https://vietnamnet.vn/gia-mao-ho-so-dang-ky-lam-giam-doc-kien-cong-ty-doi-5-4-ty-dong-2582110.html",
+"summary": "Ông J. (quốc tịch Hàn Quốc) bị xác định làm giả giấy tờ để đăng ký tư cách giám đốc. Sau đó, ông khởi kiện, yêu cầu công ty thanh toán hơn 5,4 tỷ đồng tiền lương, bảo hiểm và các khoản bồi thường nhưng không được tòa chấp nhận.",
+"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/7/lam-gia-giay-to-de-dung-ten-giam-doc-sau-do-kien-cong-ty-doi-hon-54-ty-dong-456.jpg?width=0&s=HS1oWVbn4gDj4B4rA7aL2A",
+"source": "VietnamNet",
+"cat": "tc",
+"published": "2026-12-07T08:53:54+07:00",
+"found": "2026-12-07T09:01:43+07:00"
+},
+{
+"id": "9ddeed351199",
+"title": "CĐV Arsenal bức xúc khi Madueke giúp Maddison thoát thẻ đỏ",
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQjY3LUpTak9QS1IySDhFUEE1RWRmSlo3dzVxeVpNd2VRTkt4UmFHbmNRaEF3dVAyYld6czl2d09PenJvODM3NERGTVlkRFdGQXc1TTBXcjRKNUlJUUpGcmd4ZG9TR1pKS2FMeGtHXy1GVGxnVkVDQ2MtMUNLc3ZwY1lSYlpNRUw2LVVwTGN2VWUwVGtFdy1EUQ?oc=5",
+"summary": "Nguồn: bongda.com.vn",
+"image": "",
+"source": "Google News",
+"cat": "xh",
+"published": "2026-12-07T08:50:44+07:00",
+"found": "2026-12-07T09:01:43+07:00"
+},
+{
+"id": "77e503225f00",
+"title": "Lãi suất ngân hàng hôm nay 7/12/2026: Nhân đôi lãi suất tháng đầu, cao nhất 12%/năm",
+"link": "https://vietnamnet.vn/lai-suat-ngan-hang-hom-nay-7-12-2026-bat-tang-len-12-nam-2582561.html",
+"summary": "Lãi suất ngân hàng hôm nay 7/12/2026, Shinhan Bank triển khai chương trình nhân đôi lãi suất tiền gửi trực tuyến, đưa mức lãi suất ưu đãi quy đổi lên 12%/năm ở kỳ hạn 18 tháng.",
+"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/7/nam-439.jpg?width=0&s=A97Zi7gdWnuTqQpgXYiupQ",
+"source": "VietnamNet",
+"cat": "tc",
+"published": "2026-12-07T08:49:08+07:00",
+"found": "2026-12-07T09:01:43+07:00"
+},
+{
 "id": "84db375da315",
 "title": "Cát Vạn Lợi cung ứng ống ruột gà chống cháy và vật tư cơ điện đạt chuẩn UL",
 "link": "https://vietnamnet.vn/cat-van-loi-cung-ung-ong-ruot-ga-chong-chay-va-vat-tu-co-dien-dat-chuan-ul-2581851.html",
@@ -233,6 +310,53 @@
 "cat": "tc",
 "published": "2026-12-07T08:41:00+07:00",
 "found": "2026-12-07T08:46:28+07:00"
+},
+{
+"id": "c75f9d46354e",
+"title": "Giá dầu giảm nhẹ đầu tuần, chuyên gia dự báo còn tiếp tục đi xuống",
+"link": "https://dantri.com.vn/kinh-doanh/gia-dau-giam-nhe-dau-tuan-chuyen-gia-du-bao-con-tiep-tuc-di-xuong-20261207065830385.htm",
+"summary": "(Dân trí) - Giá dầu thế giới sẽ tiếp tục chịu sức ép giảm trong những ngày tới, khi nguồn cung dồi dào lấn át các lo ngại gián đoạn vận tải.",
+"image": "https://cdnphoto.dantri.com.vn/3COBvr7TcBsubdnWYHo8Is4d1mU=/2026/11/09/oil-cropped-1794233361942.jpg",
+"source": "Dân Trí",
+"cat": "tc",
+"published": "2026-12-07T08:40:15+07:00",
+"found": "2026-12-07T09:01:43+07:00"
+},
+{
+"id": "56d336c3d651",
+"title": "chivas đấu với monterrey",
+"link": "https://thethao247.vn/63-nhan-dinh-guadalajara-vs-monterrey-rayados-phai-thang-o-akron-0907-ngay-07-12-2026-c288-d449409.html",
+"summary": "Nhận định Guadalajara vs Monterrey: Rayados phải thắng ở Akron, 09:07 ngày 07/12/2026 (Thể Thao 247)",
+"image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVvSpDC9Ni9b2uWRZKQsWI7FkKsILxp2bzCUYUoy1C_zyBVEBbvjsbRkK1msE",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-07T08:40:00+07:00",
+"traffic": "200+",
+"found": "2026-12-07T09:01:43+07:00"
+},
+{
+"id": "7f3da900fcf7",
+"title": "sầu riêng",
+"link": "https://www.24h.com.vn/thi-truong-tieu-dung/dong-thap-gia-sau-rieng-lap-dinh-moi-nha-vuon-lai-lon-c52a1816817.html",
+"summary": "Đồng Tháp: Giá sầu riêng lập đỉnh mới, nhà vườn lãi lớn (Tin tức 24h)",
+"image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRg8uylf5_BPVdIEUJ5a_4xaU8GJF2EMqWc87e1hgkr8R6Et9rJFCUoMraEzI",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-07T08:40:00+07:00",
+"traffic": "200+",
+"found": "2026-12-07T09:01:43+07:00"
+},
+{
+"id": "a1189df1dd95",
+"title": "giải vô địch bóng đá châu âu 2028",
+"link": "https://bongdaplus.vn/euro-cup-chau-au/boc-tham-vong-loai-euro-2028-anh-phap-duc-cho-xac-dinh-doi-thu-5310292612.html",
+"summary": "Bốc thăm vòng loại EURO 2028: Anh, Pháp, Đức chờ xác định đối thủ (Tạp chí Bóng đá)",
+"image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9lH8jFMEHUUrv45p_mFxLsgCQ3JcCNTutWLaAMZGkaifLTCLEfdu2jtvnymo",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-07T08:40:00+07:00",
+"traffic": "100+",
+"found": "2026-12-07T09:01:43+07:00"
 },
 {
 "id": "8069b9e03ec2",
@@ -301,6 +425,17 @@
 "found": "2026-12-07T07:45:15+07:00"
 },
 {
+"id": "6878b38bc287",
+"title": "\"Ông lớn\" bất động sản Nhật Bản nhắm đến mảng trung tâm luyện thi",
+"link": "https://dantri.com.vn/bat-dong-san/ong-lon-bat-dong-san-nhat-ban-nham-den-mang-trung-tam-luyen-thi-20261207080819506.htm",
+"summary": "(Dân trí) - Chi phí xây dựng và lãi suất leo thang đang đẩy Hulic, một trong những \"ông lớn\" bất động sản Nhật Bản, nhắm đến việc thâu tóm doanh nghiệp trong lĩnh vực giáo dục, bao gồm các trung tâm luyện thi.",
+"image": "https://cdnphoto.dantri.com.vn/gfTJ6_Gx3DBJtPGbD0kEzr7u6Q8=/2026/12/07/hulic-chairman-saburo-nishiura-cropped-1796605488100.jpg",
+"source": "Dân Trí",
+"cat": "bds",
+"published": "2026-12-07T08:25:39+07:00",
+"found": "2026-12-07T09:01:43+07:00"
+},
+{
 "id": "6e69f593d294",
 "title": "Từ ưu tiên đấu thầu đến mở rộng thị trường cho doanh nghiệp nhỏ và vừa",
 "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcEs3QWJJS1Nac2JVN0lST09Rb2c3OWNrWGE1UDdlcGtRWmFEMWZmdTczd1Q3TjFlTmtOUGwxUEFOSm5ISGx3eHk1VHo0M2hfeWZtemFJcWJMVTFXU1Jrb3FYTjEzRm5zWVI1a0YxbmVnNWdqQlExT1B0Y3FRWkptTlVTWmxjeWRkNDFGVTRMcV96My0wcGdpanJibGlpdGV3Tm9vemtR?oc=5",
@@ -365,6 +500,28 @@
 "cat": "tc",
 "published": "2026-12-07T08:23:02+07:00",
 "found": "2026-12-07T08:31:16+07:00"
+},
+{
+"id": "7a1c00597eba",
+"title": "Giá vàng miếng tăng gần 3 triệu đồng/lượng tuần qua",
+"link": "https://dantri.com.vn/kinh-doanh/gia-vang-mieng-tang-gan-3-trieu-dongluong-tuan-qua-20261207000421762.htm",
+"summary": "(Dân trí) - Giá vàng miếng SJC tăng 2,8 triệu đồng/lượng trong tuần qua, trong khi giá thế giới phục hồi 3,5%. Triển vọng tuần này phụ thuộc vào quyết định lãi suất của Fed và dữ liệu lạm phát Mỹ.",
+"image": "https://cdnphoto.dantri.com.vn/dUKSsZyBqT_jyyBGbsbUp-__IWc=/2026/12/07/vang-sjc-2-cropped-1796606325579.jpg",
+"source": "Dân Trí",
+"cat": "tc",
+"published": "2026-12-07T08:20:17+07:00",
+"found": "2026-12-07T09:01:43+07:00"
+},
+{
+"id": "e4476b8c7a61",
+"title": "Xe khách tông đàn voi ở Đồng Nai",
+"link": "https://vnexpress.net/xe-khach-tong-dan-voi-o-dong-nai-5153091.html",
+"summary": "Đang chở công nhân đi làm, xe khách bất ngờ tông vào đàn voi băng qua đường khiến nhiều công nhân hoảng hốt, một con voi bị thương, sáng 7/12.",
+"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/2aoborhkn6hsczuzuvvbeat9dvhm1w-2995-4860-1796606280.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Ne6JuuQfSWcx4kqkK7gxEA",
+"source": "VnExpress",
+"cat": "xh",
+"published": "2026-12-07T08:18:52+07:00",
+"found": "2026-12-07T09:01:43+07:00"
 },
 {
 "id": "ff8c60240317",
@@ -433,6 +590,18 @@
 "found": "2026-12-07T08:15:42+07:00"
 },
 {
+"id": "55470eaa0cbd",
+"title": "báo",
+"link": "https://vtv.vn/video/sat-lo-dat-tai-ecuador-108703810.htm",
+"summary": "Sạt lở đất tại Ecuador (VTV.vn)",
+"image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRk6ebTosZhhFwvf_harglbB0X_rG0lfQToKD_Pxb6xEPJSJj1ASodlJa1-nW0",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-07T08:10:00+07:00",
+"traffic": "100+",
+"found": "2026-12-07T09:01:43+07:00"
+},
+{
 "id": "87c55714bb50",
 "title": "Tìm thấy thi thể học sinh lớp 8 bị nước cuốn trôi trên sông Trà",
 "link": "https://thanhnien.vn/tim-thay-thi-the-hoc-sinh-lop-8-bi-nuoc-cuon-troi-tren-song-tra-185261207071841069.htm",
@@ -453,6 +622,17 @@
 "cat": "tc",
 "published": "2026-12-07T08:05:00+07:00",
 "found": "2026-12-07T08:15:42+07:00"
+},
+{
+"id": "6955d1b4009b",
+"title": "Nhiều ưu đãi cho người trẻ lập nghiệp, Côn Đảo tìm cách hút nhân lực",
+"link": "https://tuoitre.vn/nhieu-uu-dai-cho-nguoi-tre-lap-nghiep-con-dao-tim-cach-hut-nhan-luc-100261207013727985.htm",
+"summary": "Để phát triển thành đô thị du lịch sinh thái, nghỉ dưỡng chất lượng cao, Côn Đảo cần chính sách thu hút nhân lực từ đất liền ra đảo lập nghiệp lâu dài, với trọng tâm là điều kiện làm việc, thu nhập và nhà ở.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/7/lap-nghiep-uu-dai-edit-17966057886611205568461-605-1136-1391-2394-crop-179660591488697784900.jpg",
+"source": "Tuổi Trẻ",
+"cat": "tc",
+"published": "2026-12-07T08:02:00+07:00",
+"found": "2026-12-07T09:01:43+07:00"
 },
 {
 "id": "e3a23d369706",
@@ -589,6 +769,17 @@
 "found": "2026-12-07T08:46:28+07:00"
 },
 {
+"id": "e2f4bb59552e",
+"title": "Giá vàng hôm nay 7-12: Vàng vượt 3.800 USD/ounce trước giờ Fed quyết định lãi suất",
+"link": "https://tuoitre.vn/gia-vang-hom-nay-7-12-vang-vuot-3800-usd-ounce-truoc-gio-fed-quyet-dinh-lai-suat-100261207073136923.htm",
+"summary": "Giá vàng thế giới tăng hơn 61 USD/ounce ngay đầu tuần, nâng mức phục hồi từ đáy tuần trước lên khoảng 7%. Trong nước, giá vàng miếng SJC đang ở mốc 138 triệu đồng/lượng.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/7/gia-vang-sang-07122026-edit-17966060125831201126803-0-0-1600-2560-crop-17966060701421454854083.jpg",
+"source": "Tuổi Trẻ",
+"cat": "tc",
+"published": "2026-12-07T07:59:00+07:00",
+"found": "2026-12-07T09:01:43+07:00"
+},
+{
 "id": "a83a886b3238",
 "title": "Hội đồng Thẩm định nói gì về bộ tiêu chí Vietnam ESG Awards 2026?",
 "link": "https://dantri.com.vn/kinh-doanh/hoi-dong-tham-dinh-noi-gi-ve-bo-tieu-chi-vietnam-esg-awards-2026-20261206135751675.htm",
@@ -719,7 +910,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-07T07:40:00+07:00",
-"traffic": "100+",
+"traffic": "200+",
 "found": "2026-12-07T08:00:25+07:00"
 },
 {
@@ -743,7 +934,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-07T07:40:00+07:00",
-"traffic": "200+",
+"traffic": "100+",
 "found": "2026-12-07T08:15:42+07:00"
 },
 {
@@ -922,17 +1113,6 @@
 "source": "Thanh Niên",
 "cat": "xh",
 "published": "2026-12-07T07:09:00+07:00",
-"found": "2026-12-07T07:30:03+07:00"
-},
-{
-"id": "8f9ea286d9fa",
-"title": "Giá vàng hôm nay 7/12: Thế giới bật tăng mạnh, vàng SJC lên cao",
-"link": "https://vietnamnet.vn/gia-vang-hom-nay-7-12-the-gioi-du-bao-tang-vang-sjc-o-muc-cao-2582443.html",
-"summary": "Giá vàng thế giới tiếp tục phục hồi trong tuần mới. Giới đầu tư dồn sự chú ý tới quyết định lãi suất của Fed vào ngày 9/12. Giá vàng miếng SJC dự kiến tăng cao.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/7/12-the-gioi-bat-tang-manh-vang-sjc-len-cao-287.jpg?width=0&s=6O-PnQ6OqijCfCFvPiMBHg",
-"source": "VietnamNet",
-"cat": "tc",
-"published": "2026-12-07T07:05:37+07:00",
 "found": "2026-12-07T07:30:03+07:00"
 },
 {
@@ -27795,182 +27975,6 @@
 "cat": "xh",
 "published": "2026-12-03T19:21:00+07:00",
 "found": "2026-12-03T19:33:02+07:00"
-},
-{
-"id": "e1635e4d7c08",
-"title": "Hé lộ mức thưởng Tết 2027 cao nhất tại Huế",
-"link": "https://cafef.vn/he-lo-muc-thuong-tet-2027-cao-nhat-tai-hue-188261203184514649.chn",
-"summary": "Mức thưởng Tết Nguyên đán Đinh Mùi 2027 tại Huế bình quân hơn 8,3 triệu đồng/người, tăng 7,3% so với năm trước. Đáng chú ý, mức thưởng cao nhất là 200 triệu đồng/người.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/3/avatar1796298239694-1796298239933772099943.webp",
-"source": "CafeF",
-"cat": "tc",
-"published": "2026-12-03T19:19:00+07:00",
-"found": "2026-12-03T19:33:02+07:00"
-},
-{
-"id": "d937ffc9b4c2",
-"title": "Chương Dương: Một tổ công tác vận động gần 95% hộ có đất ở tự nguyện ký đơn",
-"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbDMxekFSMkhzZlE2NnlBMFFzMFBTcXlWU3VJd04tSGlkcjVfZEJjY3lMNzA0STZEYlZDbXE4QnZhaUY2ZlZiZi1tdHFScGFDb3hqY0luaF9DSFpfdnZlSENrTnM0MDBFZ2t2QTJra2l4R25fZzRIU1F3T0o0cU4xMTlDdUwya0thSlkyV0lveWxPYUduU3dwN2V4YUdzWkw4d1A0OG1MdmdWdw?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "bds",
-"published": "2026-12-03T19:19:00+07:00",
-"found": "2026-12-03T19:33:02+07:00"
-},
-{
-"id": "205f57b355c7",
-"title": "Cố vượt đường sắt khi đèn đỏ, tài xế ô tô tại Hà Nội phải bế con tháo chạy",
-"link": "https://kenh14.vn/co-vuot-duong-sat-khi-den-do-tai-xe-o-to-tai-ha-noi-phai-be-con-thao-chay-21526120318575744.chn",
-"summary": "Tài xế Đ.T.Đ. (SN 1996, ở Hà Nội) vượt đường ngang khi đèn đỏ, khiến xe mắc kẹt trên đường ray, phải vội bế con nhỏ ra ngoài khi đoàn tàu đang lao tới.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/3/avatar1796299071413-1796299071796383208943.jpg",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-03T19:18:00+07:00",
-"found": "2026-12-03T19:33:02+07:00"
-},
-{
-"id": "62ce450ed54f",
-"title": "Hơn 50 'ông lớn' công nghệ đến TP.HCM, bàn 'luồng xanh' cho bán dẫn",
-"link": "https://tuoitre.vn/hon-50-ong-lon-cong-nghe-den-tphcm-ban-luong-xanh-cho-ban-dan-100261203185237964.htm",
-"summary": "Với doanh thu dự kiến vượt 23 tỉ USD trong năm 2026, ngành bán dẫn Việt Nam đứng trước cơ hội đón làn sóng dịch chuyển chuỗi cung ứng toàn cầu.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/3/edit-business-leaders-discuss-secure-storage-technology-1796298499752418885310-70-103-744-1182-crop-1796298510820204105178.png",
-"source": "Tuổi Trẻ",
-"cat": "tc",
-"published": "2026-12-03T19:18:00+07:00",
-"found": "2026-12-04T01:30:26+07:00"
-},
-{
-"id": "74d58eaac12f",
-"title": "Lộ diện 20 địa phương tăng trưởng hai con số cả năm, 3 nơi vượt mốc 12%",
-"link": "https://dantri.com.vn/kinh-doanh/lo-dien-20-dia-phuong-tang-truong-hai-con-so-ca-nam-3-noi-vuot-moc-12-20261203190101511.htm",
-"summary": "(Dân trí) - Có 20/34 địa phương ước tính đạt mức tăng trưởng GRDP hai con số cho cả năm, trong đó 3 địa phương đạt mức tăng trên 12%.",
-"image": "https://cdnphoto.dantri.com.vn/Tyr60VfmHn1NS7HgPKqwV_tdQ5w=/2026/12/03/thumb-1796299074533.jpg",
-"source": "Dân Trí",
-"cat": "tc",
-"published": "2026-12-03T19:17:34+07:00",
-"found": "2026-12-03T19:33:02+07:00"
-},
-{
-"id": "fe2462575627",
-"title": "Bị phạt 19 triệu vì lái ô tô vượt barie khiến cả đoàn tàu phải dừng lại",
-"link": "https://thanhnien.vn/bi-phat-19-trieu-vi-lai-o-to-vuot-barie-khien-ca-doan-tau-phai-dung-lai-185261203182649852.htm",
-"summary": "Nam tài xế bị phạt 19 triệu đồng, tước bằng lái 2 tháng vì cố tình vượt đường ngang khi đèn tín hiệu đã bật đỏ, cần chắn đang dịch chuyển, khiến phương tiện mắc kẹt và cả đoàn tàu phải dừng lại.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/3/ds-1796296947401717348465-0-79-1437-2378-crop-1796297113124968111318.jpg",
-"source": "Thanh Niên",
-"cat": "xh",
-"published": "2026-12-03T19:17:00+07:00",
-"found": "2026-12-03T19:17:51+07:00"
-},
-{
-"id": "0da9e5766f4d",
-"title": "Nam thanh niên bị phạt 12,5 triệu vì đăng thông tin sai sự thật",
-"link": "https://tuoitre.vn/nam-thanh-nien-bi-phat-125-trieu-vi-dang-thong-tin-sai-su-that-100261203185816505.htm",
-"summary": "Công an xã Óc Eo (tỉnh An Giang) xử phạt vi phạm hành chính anh T.T.A. (30 tuổi, ở xã Óc Eo) với số tiền 12,5 triệu đồng về hành vi đăng tải, chia sẻ thông tin sai sự thật trên mạng xã hội.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/3/sai-su-that-17962988747491379506513-0-67-248-464-crop-1796302911768254784218.jpg",
-"source": "Tuổi Trẻ",
-"cat": "xh",
-"published": "2026-12-03T19:17:00+07:00",
-"found": "2026-12-04T01:30:26+07:00"
-},
-{
-"id": "ce07113ecb5a",
-"title": "Cô giáo ở TPHCM bị tố dùng bút chì đâm vào tay học sinh lớp 1",
-"link": "https://kenh14.vn/co-giao-o-tphcm-bi-to-dung-but-chi-dam-vao-tay-hoc-sinh-lop-1-215261203190537705.chn",
-"summary": "Một phụ huynh ở TPHCM phản ánh con bị cô giáo dùng bút chì đâm vào tay vì không thuộc bài. Hiệu trưởng nhà trường xác nhận giáo viên có hành vi tác động vào học sinh, đồng thời nhận trách nhiệm về sự việc.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/3/avatar1796299497961-1796299498459447764440.webp",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-03T19:16:00+07:00",
-"found": "2026-12-03T19:33:02+07:00"
-},
-{
-"id": "bd1ec67483ae",
-"title": "Hé lộ mức thưởng Tết 2027 cao nhất tại Huế",
-"link": "https://kenh14.vn/he-lo-muc-thuong-tet-2027-cao-nhat-tai-hue-215261203190446222.chn",
-"summary": "Mức thưởng Tết Nguyên đán Đinh Mùi 2027 tại Huế bình quân hơn 8,3 triệu đồng/người, tăng 7,3% so với năm trước. Đáng chú ý, mức thưởng cao nhất là 200 triệu đồng/người.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/3/avatar1796299459459-17962994597241205327514.webp",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-03T19:15:00+07:00",
-"found": "2026-12-03T19:33:02+07:00"
-},
-{
-"id": "e5e5608e000a",
-"title": "Nhà thầu làm dự án 500 tỷ đồng, lợi nhuận dự kiến từ 30 tỷ chỉ còn 3 tỷ",
-"link": "https://vietnamnet.vn/nha-thau-xay-dung-lam-du-an-500-ty-lai-thuc-te-chi-hon-3-ty-2581482.html",
-"summary": "Với gói thầu xây lắp trị giá 500 tỷ đồng, khoản thu nhập chịu thuế tính trước là 30 tỷ đồng. Tuy nhiên, sau khi nhà thầu tính các khoản chi phí quản lý vượt dự toán, trượt giá, lãi vay và bảo lãnh ngân hàng, lợi nhuận chỉ còn khoảng 3 tỷ đồng.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/3/nha-thau-lam-du-an-500-ty-dong-loi-nhuan-du-kien-tu-30-ty-chi-con-3-ty-2650.jpg?width=0&s=KsqjPNeHRG5KiEchOHgO_w",
-"source": "VietnamNet",
-"cat": "bds",
-"published": "2026-12-03T19:15:00+07:00",
-"found": "2026-12-03T19:17:51+07:00"
-},
-{
-"id": "916046a08047",
-"title": "Nhà mẫu Vịnh Ngọc sắp ra mắt, hé lộ không gian sống bên biển Cần Giờ",
-"link": "https://vietnamnet.vn/nha-mau-vinh-ngoc-sap-ra-mat-he-lo-khong-gian-song-ben-bien-can-gio-2581541.html",
-"summary": "Nhà mẫu Vịnh Ngọc tại Vinhomes Green Paradise dự kiến khai trương ngày 10/12, mang đến cho khách hàng cơ hội trực tiếp cảm nhận chuẩn sống nghỉ dưỡng bên biển, tựa rừng ngay trong lòng TP.HCM.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/3/nha-mau-vinh-ngoc-sap-ra-mat-he-lo-khong-gian-song-ben-bien-can-gio-2795.jpg?width=0&s=mDS_qZnp9Az70PGhRukXkQ",
-"source": "VietnamNet",
-"cat": "bds",
-"published": "2026-12-03T19:15:00+07:00",
-"found": "2026-12-03T19:17:51+07:00"
-},
-{
-"id": "742c0b3f92e7",
-"title": "Thành phố Hồ Chí Minh tăng tốc chỉnh trang đô thị",
-"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQLVpxbFpoem9hUXh1Z3Q0azNXVzhsa2tNNkJseTFheXZvQlY2YWg0czZFdExPeExCWHpQalpMeXk1NDhsd0FLcnlHZXUzc2Y5U2lvZk9mZFBpWWZHS1BRWjduQ3QtUGQwN2lrOHdySE1mWDREQ2I1RU9idk9GdkhDUk95ZURxSkYtMFE?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "bds",
-"published": "2026-12-03T19:15:00+07:00",
-"found": "2026-12-04T07:30:44+07:00"
-},
-{
-"id": "54398b6c2bc6",
-"title": "Bị hại đề nghị truy tìm dòng tiền, không tin Shark Thủy chỉ còn 2 tỷ đồng",
-"link": "https://kenh14.vn/bi-hai-de-nghi-truy-tim-dong-tien-khong-tin-shark-thuy-chi-con-2-ty-dong-215261203190832964.chn",
-"summary": "Bị hại bày tỏ không tin Shark Thủy từng điều hành doanh nghiệp hàng nghìn tỷ đồng nay phải đi vay 2 tỷ để khắc phục hậu quả, bị hại đề nghị tòa truy tìm dòng tiền.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/3/avatar1796299707218-17962997082981704889411.jpg",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-03T19:13:00+07:00",
-"found": "2026-12-03T19:33:02+07:00"
-},
-{
-"id": "598d503fcfc9",
-"title": "Anh Nguyễn Minh Triết: Ngăn người trẻ sập bẫy lừa đảo mạng, ma túy, cờ bạc online",
-"link": "https://tuoitre.vn/anh-nguyen-minh-triet-ngan-nguoi-tre-sap-bay-lua-dao-mang-ma-tuy-co-bac-online-100261203172910516.htm",
-"summary": "Bí thư thường trực Trung ương Đoàn Thanh niên cộng sản Hồ Chí Minh Nguyễn Minh Triết yêu cầu Hội Liên hiệp Thanh niên Việt Nam vào cuộc sớm ngăn người trẻ sập bẫy lừa đảo mạng, ma túy, cờ bạc online, bẫy độc hại trên mạng xã hội.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/3/2hgb6fqhy6g4p2zghed1nhej4key6shxvxbg-17962915215761891625268-517-558-1435-2026-crop-17963005247891473281125.jpg",
-"source": "Tuổi Trẻ",
-"cat": "mxh",
-"published": "2026-12-03T19:13:00+07:00",
-"found": "2026-12-04T01:30:26+07:00"
-},
-{
-"id": "d3d4849882bd",
-"title": "Việt Nam - Singapore công bố mô hình khu công nghiệp thế hệ mới VSIP 2.0",
-"link": "https://tuoitre.vn/viet-nam-singapore-cong-bo-mo-hinh-khu-cong-nghiep-the-he-moi-vsip-20-10026120318185088.htm",
-"summary": "Sau 30 năm hợp tác với Singapore, Việt Nam đã có 31 khu công nghiệp VSIP trên cả nước, tạo ra hơn 1 triệu việc làm trực tiếp và gián tiếp.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/3/thp07015-1796295598393140198068-270-461-1582-2560-crop-17962961410991773548921.jpg",
-"source": "Tuổi Trẻ",
-"cat": "tc",
-"published": "2026-12-03T19:11:00+07:00",
-"found": "2026-12-04T01:30:26+07:00"
-},
-{
-"id": "48781ee1fcdc",
-"title": "Vinhomes nói gì về tin đồn giãn tiến độ nhiều dự án do thiếu nguồn lực?",
-"link": "https://dantri.com.vn/bat-dong-san/vinhomes-noi-gi-ve-tin-don-gian-tien-do-nhieu-du-an-do-thieu-nguon-luc-20261203190022255.htm",
-"summary": "(Dân trí) - Ông Phạm Anh Khôi, Giám đốc Tài chính - Đầu tư Vinhomes, cho biết doanh nghiệp đang rà soát các hạng mục chưa bán để tối ưu nguồn lực, không thay đổi tiến độ bàn giao sản phẩm đã bán.",
-"image": "https://cdnphoto.dantri.com.vn/5xYaLG45IWgx-x4x2TY5H4t6Bh0=/2026/12/03/hinh-anh-shophouse-vinhomes-ocean-park-cap-nhat-bang-gia-moi-nhat-so-4-cropped-1796299127137.jpg",
-"source": "Dân Trí",
-"cat": "bds",
-"published": "2026-12-03T19:07:52+07:00",
-"found": "2026-12-04T01:30:26+07:00"
 }
 ]
 }
