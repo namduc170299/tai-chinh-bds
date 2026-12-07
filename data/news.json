@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-08T06:20:55+07:00",
-"new": 6,
+"updated": "2026-12-08T06:36:07+07:00",
+"new": 7,
 "sources": [
 {
 "name": "VnExpress",
@@ -161,7 +161,7 @@
 "cat": "xh",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=(%22b%E1%BB%A9c+x%C3%BAc%22+OR+%22nh%E1%BB%A9c+nh%E1%BB%91i%22+OR+%22ph%E1%BA%ABn+n%E1%BB%99%22+OR+%22g%C3%A2y+x%C3%B4n+xao%22)+when:2d",
 "ok": true,
-"count": 36
+"count": 35
 },
 {
 "name": "Kenh14",
@@ -212,6 +212,52 @@
 },
 "fix_kenh14_tz": true,
 "items": [
+{
+"id": "7234d06d3fb1",
+"title": "Sắp xét xử cựu Phó Chủ tịch UBND tỉnh Lào Cai (cũ) cùng 30 bị cáo",
+"link": "https://vietnamnet.vn/chuan-bi-xet-xu-cuu-pho-chu-tich-ubnd-tinh-lao-cai-cu-o-ha-noi-2582884.html",
+"summary": "TAND TP Hà Nội sẽ mở phiên tòa xét xử sơ thẩm cựu Phó Chủ tịch UBND tỉnh Lào Cai Lê Ngọc Hưng cùng 30 bị cáo trong vụ án xảy ra tại Công ty Việt Trung, Tổng Công ty Thép Việt Nam và các đơn vị liên quan.",
+"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/7/sap-xet-xu-cuu-pho-chu-tich-ubnd-tinh-lao-cai-cu-cung-30-bi-cao-3638.jpeg?width=0&s=Ft7g1-m4HhZRvhnvq2a-Ag",
+"source": "VietnamNet",
+"cat": "xh",
+"published": "2026-12-08T06:30:00+07:00",
+"found": "2026-12-08T06:36:07+07:00"
+},
+{
+"id": "158d99e2e8f6",
+"title": "Hà Nội: Dự án triển khai đồng loạt khiến tình trạng đổ trộm phế thải xây dựng thêm nhức nhối",
+"link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQNzk3UEpqYXBUaDNCSTdKcTZFelVqOC1wUHdYMGVieFNHbE8yWG1WWUpBTVIzNXFaT3ZKemFXVF83Yk01bVlaWkFjZHVYekJzc2Y0?oc=5",
+"summary": "Nguồn: شبكة تواصل الإخبارية",
+"image": "",
+"source": "Google News",
+"cat": "xh",
+"published": "2026-12-08T06:21:08+07:00",
+"found": "2026-12-08T06:36:07+07:00"
+},
+{
+"id": "5107ea7f6188",
+"title": "giáo sư",
+"link": "https://vnexpress.net/bo-truong-vu-hai-quan-bai-toan-lon-cua-khoa-hoc-co-the-bat-dau-tu-mot-dieu-rat-gan-5153217.html",
+"summary": "Bộ trưởng Vũ Hải Quân: 'Bài toán lớn của khoa học có thể bắt đầu từ một điều rất gần' (VnExpress)",
+"image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRy_t5ePLSlvVqifbvgMtqdANFFXnHmF-ixYwDsG7bdiv9STu4BDqFZJF2AwRc",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-08T06:20:00+07:00",
+"traffic": "200+",
+"found": "2026-12-08T06:36:07+07:00"
+},
+{
+"id": "de964e0f95ea",
+"title": "am lich",
+"link": "https://thanhnien.vn/hom-nay-812-la-ngay-cuoi-cung-cua-thang-10-am-lich-185261207091417626.htm",
+"summary": "Hôm nay 8.12 là ngày cuối cùng của tháng 10 âm lịch (Thanh Niên)",
+"image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRzrIP0c3XF68d8VBGE4jwCFAhvAQgDBLdwm134QAfdUjG4GvGyWVlfm3u-1oQ",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-08T06:10:00+07:00",
+"traffic": "2000+",
+"found": "2026-12-08T06:36:07+07:00"
+},
 {
 "id": "0040363d42b1",
 "title": "Điểm mặt loạt công trình vốn tăng, tiến độ ì ạch: Nghịch lý hạ tầng Đà Nẵng",
@@ -269,6 +315,17 @@
 "found": "2026-12-08T06:20:55+07:00"
 },
 {
+"id": "27f275826244",
+"title": "Người được Shark Thủy xin bồi thường thay vừa nộp tiền gấp đôi Shark Thủy",
+"link": "https://vnexpress.net/nguoi-duoc-shark-thuy-xin-boi-thuong-thay-vua-nop-tien-gap-doi-shark-thuy-5153444.html",
+"summary": "Nguyễn Mạnh Phú - cấp dưới của Shark Thủy, vừa nộp 5,1 tỷ đồng khắc phục hậu quả, trong khi ông Thủy mới vay được 2,02 tỷ đồng để nộp, còn xin bồi thường thay Phú 1.241 tỷ.",
+"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/wm1-wm1-b2544e1ab18631d868971-1796-9690-6514-1796659668.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=e_ahDDcmDmGkzBFFkv2pFQ",
+"source": "VnExpress",
+"cat": "xh",
+"published": "2026-12-08T06:00:00+07:00",
+"found": "2026-12-08T06:36:07+07:00"
+},
+{
 "id": "7e865a6fe498",
 "title": "Loạt ngân hàng hạ chỉ tiêu lợi nhuận vì giảm lãi suất",
 "link": "https://vnexpress.net/loat-ngan-hang-ha-chi-tieu-loi-nhuan-vi-giam-lai-suat-5153492.html",
@@ -300,6 +357,18 @@
 "cat": "tc",
 "published": "2026-12-08T05:51:05+07:00",
 "found": "2026-12-08T06:20:55+07:00"
+},
+{
+"id": "9ff6550b4c52",
+"title": "tin 24h",
+"link": "https://www.24h.com.vn/giai-tri/bom-sex-han-noi-ve-cuoc-song-co-don-trong-can-ho-xa-hoa-c731a1816313.html",
+"summary": "'Bom sex Hàn' nói về cuộc sống cô đơn trong căn hộ xa hoa (Tin tức 24h)",
+"image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQge2Oi2nM0aH-ett8vwdPVHKmwB8v1pIc6oaOMxGP5ypIfHBPkyIJCDwUmr6U",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-08T05:50:00+07:00",
+"traffic": "200+",
+"found": "2026-12-08T06:36:07+07:00"
 },
 {
 "id": "ec2c342de7ad",
@@ -343,7 +412,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-08T05:40:00+07:00",
-"traffic": "100+",
+"traffic": "200+",
 "found": "2026-12-08T06:05:44+07:00"
 },
 {
@@ -445,7 +514,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-08T05:10:00+07:00",
-"traffic": "500+",
+"traffic": "1000+",
 "found": "2026-12-08T05:49:21+07:00"
 },
 {
@@ -1851,17 +1920,6 @@
 "source": "Kenh14",
 "cat": "xh",
 "published": "2026-12-07T19:32:00+07:00",
-"found": "2026-12-07T19:44:58+07:00"
-},
-{
-"id": "259591f5ac91",
-"title": "Hà Nội: Dự án triển khai đồng loạt khiến tình trạng đổ trộm phế thải xây dựng thêm nhức nhối",
-"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOM1JPUjZCcDJSTDYwRTFodUEzdThSemZIUGhPYXlEWUVybmFYTE8wdXk2S1ZEMjBMRjBaYjh3N081dkpiMmhTV3Y2MDhKc3N3UUQweEwxaFg0ekszVWtQY1BtWUlkeWZoN1VVNEZPb0FBMDRVR2tRRFdob3dIbldFUXdITlVVWHVGdE1yZUtzYlFnakZObkJxMm1BNjVrV2VRaDkyeDZ2LUstdnBDTVBrcmFTbFU0TmVNTlQxYnduVEVJU1lIcC1j?oc=5",
-"summary": "Nguồn: Báo Tiền Phong",
-"image": "",
-"source": "Google News",
-"cat": "xh",
-"published": "2026-12-07T19:31:27+07:00",
 "found": "2026-12-07T19:44:58+07:00"
 },
 {
@@ -18689,6 +18747,17 @@
 "found": "2026-12-05T19:29:47+07:00"
 },
 {
+"id": "5991c291be5f",
+"title": "Đề xuất chính sách đặc biệt tháo gỡ các dự án chậm triển khai tại TPHCM",
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOM3dJUmE3end5eFZPQy1SN2JQZVF5dUxLX1NYWkpDeHBzV2wyWTVhVVFjZ1dTd2JOUm1zYUNWazhwNkZRdTlsQVNybEltbTMzMU92djF2S05LVEpPTlgzTWM5VFJuQ21hWnB4VThWbXpMaWRvRnBiUWFqSmFDdjlzdnBEMW9nR21xdDdpbFVrX1RQOE5Ya3lXVmRYNHB1bTlpSkw4WktTTQ?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "bds",
+"published": "2026-12-05T17:40:59+07:00",
+"found": "2026-12-08T06:36:07+07:00"
+},
+{
 "id": "4997ec2d0e97",
 "title": "Thu mua kim cương theo 'giá thị trường', khách hàng xem giá ở đâu?",
 "link": "https://tuoitre.vn/thu-mua-kim-cuong-theo-gia-thi-truong-khach-hang-xem-gia-o-dau-100261205155508407.htm",
@@ -27925,72 +27994,6 @@
 "source": "Dân Trí",
 "cat": "xh",
 "published": "2026-12-04T15:38:23+07:00",
-"found": "2026-12-04T19:29:52+07:00"
-},
-{
-"id": "7f33931807f9",
-"title": "Cổ phiếu bán lẻ thăng hoa, FRT tăng kịch trần",
-"link": "https://dantri.com.vn/kinh-doanh/co-phieu-ban-le-thang-hoa-frt-tang-kich-tran-20261204153408512.htm",
-"summary": "(Dân trí) - Cổ phiếu bán lẻ bứt phá với tâm điểm là FRT, giúp VN-Index hồi phục gần 10 điểm trong phiên cuối tuần 4/12. Dù vậy, thanh khoản ba sàn vẫn duy trì ở mức thấp, đạt khoảng 14.700 tỷ đồng.",
-"image": "https://cdnphoto.dantri.com.vn/NonGfnblyW1p49DaNJ7TRe8yrpk=/2025/07/29/tcbcfrtkqkd6m2025dt-1docx-1753803080939.jpeg",
-"source": "Dân Trí",
-"cat": "tc",
-"published": "2026-12-04T15:38:12+07:00",
-"found": "2026-12-04T19:29:52+07:00"
-},
-{
-"id": "3bc68c11cfa1",
-"title": "Xét xử Shark Thủy: Điều tra viên giải thích về dòng tiền hơn 8.000 tỷ đồng",
-"link": "https://vietnamnet.vn/xet-xu-shark-thuy-dieu-tra-vien-giai-thich-ve-dong-tien-2581798.html",
-"summary": "Tại phiên tòa xét xử vụ án Shark Thủy lừa đảo chiếm đoạt hơn 8.000 tỷ đồng của 10.123 nhà đầu tư, một số nhà đầu tư đề nghị làm rõ số tiền bị chiếm đoạt được cất giấu ở đâu. HĐXX đã triệu tập điều tra viên đến tòa để giải thích về dòng tiền.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/4/xet-xu-shark-thuy-dieu-tra-vien-giai-thich-ve-dong-tien-hon-8-1071.png?width=0&s=-_GqRt_igdgv85IG3wgSpA",
-"source": "VietnamNet",
-"cat": "xh",
-"published": "2026-12-04T15:37:17+07:00",
-"found": "2026-12-04T13:29:42+07:00"
-},
-{
-"id": "881e1cfcdd0c",
-"title": "Tại Ngày của Phở, từ những ông bà bán phở, chúng tôi tự hào trở thành người giữ gìn văn hóa",
-"link": "https://tuoitre.vn/tai-ngay-cua-pho-tu-nhung-ong-ba-ban-pho-chung-toi-tu-hao-tro-thanh-nguoi-giu-gin-van-hoa-100261204141400224.htm",
-"summary": "Hôm qua 3-12, do không ở TP.HCM để dự họp báo công bố chương trình Ngày của Phở 2026 nên vợ chồng anh Bùi Chí Thành - đại diện Phở Thìn Bờ Hồ - ‘hóng’ diễn biến từ xa và cập nhật thông tin thông qua một bà chị họ.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/4/d5c11181-e7a0-4617-a1e1-ff829e1c3e991201a-17963588595051992569054-76-283-1488-2542-crop-1796367721601195957617.jpeg",
-"source": "Tuổi Trẻ",
-"cat": "tc",
-"published": "2026-12-04T15:37:00+07:00",
-"found": "2026-12-04T19:29:52+07:00"
-},
-{
-"id": "fc76d2178592",
-"title": "Đề xuất mở rộng Quốc lộ 22 dành 6m làm metro, vốn tăng lên 11.371 tỷ đồng",
-"link": "https://vietnamnet.vn/mo-rong-quoc-lo-22-danh-6m-lam-metro-von-tang-len-11-371-ty-dong-2581868.html",
-"summary": "Sở Xây dựng TPHCM đề xuất phương án nâng cấp Quốc lộ 22 dành 6m dải phân cách ở giữa làm metro, chi phí BOT tăng hơn 1.030 tỷ đồng, thi công kéo dài lên 30 tháng.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/4/de-xuat-mo-rong-quoc-lo-22-danh-6m-lam-metro-von-tang-len-11-1784.jpg?width=0&s=GFknKB4S9FngWwmIj6gL2Q",
-"source": "VietnamNet",
-"cat": "xh",
-"published": "2026-12-04T15:36:52+07:00",
-"found": "2026-12-04T19:29:52+07:00"
-},
-{
-"id": "900a75c7130d",
-"title": "Chuyên gia SSI: “Lướt sóng ngắn hạn rủi ro cao, kiên nhẫn ngồi im trong năm qua mới là thành công nhất”",
-"link": "https://vneconomy.vn/chuyen-gia-ssi-luot-song-ngan-han-rui-ro-cao-kien-nhan-ngoi-im-trong-nam-qua-moi-la-thanh-cong-nhat.htm",
-"summary": "Có thể nói, sự kiên nhẫn và việc ngồi im trong một năm vừa qua mới là yếu tố thành công nhất. Nếu thực sự cố gắng tìm kiếm cơ hội ngắn hạn, rủi ro giai đoạn vừa qua sẽ lớn hơn đáng kể...",
-"image": "https://premedia.vneconomy.vn/files/uploads/2026/12/04/361cef88334d4319ae355997d25938e3-141069.png?w=1200&h=630&mode=crop",
-"source": "VnEconomy",
-"cat": "tc",
-"published": "2026-12-04T15:35:41+07:00",
-"found": "2026-12-04T19:29:52+07:00"
-},
-{
-"id": "17f49edcf450",
-"title": "Người hùng Thân Nhơn lao ra đường ray cứu người tiết lộ tuổi thật 62, hồi nhỏ từng cứu người đuối nước",
-"link": "https://tuoitre.vn/nguoi-hung-than-nhon-lao-ra-duong-ray-cuu-nguoi-tiet-lo-tuoi-that-62-hoi-nho-tung-cuu-nguoi-duoi-nuoc-100261204121135352.htm",
-"summary": "Sau khi dũng cảm lao ra đường ray cứu người đàn ông thoát chết trước mũi tàu hỏa, ông Thân Nhơn tiết lộ năm nay đã 62 tuổi. Ít ai biết, thuở thiếu niên, ông từng cứu người thoát khỏi đuối nước.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/4/edit-17963547011241536200434268025200153620043426802520079ab6447beaf698fbb4e75ef161b8909-1796359516941163811076-0-0-1077-1723-crop-17963595302431622250135.jpeg",
-"source": "Tuổi Trẻ",
-"cat": "xh",
-"published": "2026-12-04T15:35:00+07:00",
 "found": "2026-12-04T19:29:52+07:00"
 }
 ]
