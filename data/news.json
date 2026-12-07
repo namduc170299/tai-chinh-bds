@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-08T02:15:24+07:00",
-"new": 1,
+"updated": "2026-12-08T05:49:21+07:00",
+"new": 26,
 "sources": [
 {
 "name": "VnExpress",
@@ -76,8 +76,9 @@
 "name": "VnEconomy",
 "cat": "tc",
 "url": "https://vneconomy.vn/chung-khoan.rss",
-"ok": true,
-"count": 50
+"ok": false,
+"count": 0,
+"error": "URLError: <urlopen error timed out>"
 },
 {
 "name": "Thanh Niên",
@@ -161,7 +162,7 @@
 "cat": "xh",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=(%22b%E1%BB%A9c+x%C3%BAc%22+OR+%22nh%E1%BB%A9c+nh%E1%BB%91i%22+OR+%22ph%E1%BA%ABn+n%E1%BB%99%22+OR+%22g%C3%A2y+x%C3%B4n+xao%22)+when:2d",
 "ok": true,
-"count": 37
+"count": 36
 },
 {
 "name": "Kenh14",
@@ -213,6 +214,254 @@
 "fix_kenh14_tz": true,
 "items": [
 {
+"id": "ec2c342de7ad",
+"title": "Vốn đầu tư đạt kỷ lục kép",
+"link": "https://thanhnien.vn/von-dau-tu-dat-ky-luc-kep-185261207213338982.htm",
+"summary": "Vốn đầu tư nước ngoài đăng ký vào VN trong 11 tháng tăng 72,5%; trong khi tổng vốn đăng ký mới và tăng thêm của doanh nghiệp trong nước cũng tăng mạnh. Hai dòng vốn nội - ngoại cùng tăng tốc đang tạo thêm nguồn lực cho mục tiêu tăng trưởng hai con số.",
+"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/7/aaaaaaaaaa-1796654091608973226463-248-184-1364-1970-crop-17966541196681698536041.jpg",
+"source": "Thanh Niên",
+"cat": "tc",
+"published": "2026-12-08T05:49:00+07:00",
+"found": "2026-12-08T05:49:21+07:00"
+},
+{
+"id": "70177278417f",
+"title": "6 trường hợp được bồi thường về đất khi Nhà nước thu hồi đất từ 2027",
+"link": "https://vietnamnet.vn/6-truong-hop-duoc-boi-thuong-ve-dat-khi-nha-nuoc-thu-hoi-dat-tu-2027-2582803.html",
+"summary": "Luật Đất đai (sửa đổi) có hiệu lực từ 1/7/2027 quy định 6 trường hợp được bồi thường về đất khi Nhà nước thu hồi đất.",
+"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/7/6-truong-hop-duoc-boi-thuong-ve-dat-khi-nha-nuoc-thu-hoi-dat-tu-2027-1934.jpg?width=0&s=MJGH6I9m6BDHQWoM566S3Q",
+"source": "VietnamNet",
+"cat": "bds",
+"published": "2026-12-08T05:45:00+07:00",
+"found": "2026-12-08T05:49:21+07:00"
+},
+{
+"id": "e234edd2fb77",
+"title": "Hà Nội quy hoạch thêm 11 cầu vượt sông Hồng",
+"link": "https://cafef.vn/ha-noi-quy-hoach-them-11-cau-vuot-song-hong-188261208054218365.chn",
+"summary": "Hà Nội quy hoạch bổ sung 11 cầu vượt sông Hồng, bên cạnh 9 cầu đang khai thác và 7 cầu đang xây dựng, nhằm tăng kết nối giao thông, giảm áp lực cho các cầu hiện hữu.",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/7/avatar1796683321332-1796683321994130698071.jpg",
+"source": "CafeF",
+"cat": "bds",
+"published": "2026-12-08T05:42:00+07:00",
+"found": "2026-12-08T05:49:21+07:00"
+},
+{
+"id": "243a7cd206f4",
+"title": "Khối mái thép nặng 18.500 tấn, gấp 1,8 lần tháp Eiffel được nâng lên độ cao 40m, trở thành điểm nhấn kiến trúc của công trình 7,8 tỷ USD tại sân bay rộng gấp 2,2 lần Nội Bài",
+"link": "https://cafef.vn/khoi-mai-thep-nang-18500-tan-gap-18-lan-thap-eiffel-duoc-nang-len-do-cao-40m-tro-thanh-diem-nhan-kien-truc-cua-cong-trinh-78-ty-usd-tai-san-bay-rong-gap-22-lan-noi-bai-188261207160143378.chn",
+"summary": "Để dựng nên mái vòm khổng lồ cho nhà ga T5 tại sân bay Heathrow, các kỹ sư Anh đã sử dụng 16 kích cáp nâng từng nhóm kết cấu thép nặng hàng nghìn tấn lên độ cao gần 40m.",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/7/3x2a0f8688910650424-17966325119041982328455-49-0-904-1368-crop-1796632517124903392681.jpg",
+"source": "CafeF",
+"cat": "bds",
+"published": "2026-12-08T05:39:00+07:00",
+"found": "2026-12-08T05:49:21+07:00"
+},
+{
+"id": "af8f020f0b92",
+"title": "Bán 400m2 đất giá 1 triệu đồng bằng giấy viết tay, 20 năm sau đòi lại",
+"link": "https://vietnamnet.vn/ban-dat-400m2-gia-1-trieu-20-nam-sau-doi-lai-va-noi-chi-cho-thue-2580324.html",
+"summary": "Năm 2001, cặp vợ chồng ở Quảng Trị lập giấy viết tay bán 400m2 đất với giá 1 triệu đồng, hơn 20 năm sau đòi lại và cho rằng đây chỉ là giao dịch cho thuê. Tuy nhiên, Tòa án xác định các bên đã mua bán đất và công nhận hiệu lực giấy chuyển nhượng.",
+"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/7/ban-400m2-dat-gia-1-trieu-dong-bang-giay-viet-tay-20-nam-sau-doi-lai-1947.jpg?width=0&s=SbkLHXhozXHApFsF5vnEVw",
+"source": "VietnamNet",
+"cat": "bds",
+"published": "2026-12-08T05:35:00+07:00",
+"found": "2026-12-08T05:49:21+07:00"
+},
+{
+"id": "b306e79d8433",
+"title": "Chủ quán cà phê Hà Nội tăng tốc mở thêm quán kinh doanh dịp cuối năm",
+"link": "https://vietnamnet.vn/chu-quan-ca-phe-ha-noi-tang-toc-mo-quan-kinh-doanh-dip-cuoi-nam-2582442.html",
+"summary": "Bất chấp áp lực chi phí và cạnh tranh, một số chủ quán cà phê tại Hà Nội vẫn quyết định đầu tư thêm cửa hàng, kỳ vọng đón đầu nhu cầu tiêu dùng tăng trong mùa cao điểm cuối năm.",
+"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/7/chu-quan-ca-phe-ha-noi-tang-toc-mo-them-quan-kinh-doanh-dip-cuoi-nam-3555.jpg?width=0&s=0vUEX4zQW6li3hagprVNfA",
+"source": "VietnamNet",
+"cat": "tc",
+"published": "2026-12-08T05:30:00+07:00",
+"found": "2026-12-08T05:49:21+07:00"
+},
+{
+"id": "bd54b630ae74",
+"title": "Dự báo thời tiết 8/12/2026: Hà Nội vẫn nắng 33 độ trước khi đón không khí lạnh",
+"link": "https://vietnamnet.vn/du-bao-thoi-tiet-8-12-2026-ha-noi-sap-don-khong-khi-lanh-2582507.html",
+"summary": "Miền Bắc tiếp tục nắng mạnh bất thường trước khi đón không khí lạnh. Trung Bộ và Nam Bộ ngày nắng diện rộng, chiều tối có mưa rào và giông vài nơi. VietNamNet cập nhật những diễn biến mới nhất về thời tiết trên cả nước.",
+"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/7/2026-ha-noi-van-nang-33-do-truoc-khi-don-khong-khi-lanh-3198.jpg?width=0&s=L3fH-02EEwOlR5wZd3iYjQ",
+"source": "VietnamNet",
+"cat": "xh",
+"published": "2026-12-08T05:16:00+07:00",
+"found": "2026-12-08T05:49:21+07:00"
+},
+{
+"id": "5e586bbe1916",
+"title": "Toàn cảnh sân bay lớn nhất miền Bắc sau hơn một năm thi công",
+"link": "https://vietnamnet.vn/toan-canh-san-bay-lon-nhat-mien-bac-sau-hon-mot-nam-thi-cong-2581701.html",
+"summary": "Sau hơn một năm khởi công, diện mạo hiện đại của sân bay Gia Bình (Bắc Ninh) đã dần lộ diện khi các công trình cốt lõi đồng loạt bước vào giai đoạn khẩn trương hoàn thiện.",
+"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/7/toan-canh-san-bay-lon-nhat-mien-bac-sau-hon-mot-nam-thi-cong-3659.jpg?width=0&s=1TwnO8bzEi0WDMeJmpM6Gw",
+"source": "VietnamNet",
+"cat": "xh",
+"published": "2026-12-08T05:16:00+07:00",
+"found": "2026-12-08T05:49:21+07:00"
+},
+{
+"id": "e7ec5618b1ab",
+"title": "Chuyện về đàn cá tra lớn lên bằng bằng tình thương",
+"link": "https://thanhnien.vn/chuyen-ve-dan-ca-tra-lon-len-bang-bang-tinh-thuong-185261207151957125.htm",
+"summary": "Từ vài chục con cá tra tự nhiên tìm đến trú ngụ bên bờ kè An Thạnh, phường Hồng Ngự (Đồng Tháp), nay đàn cá đã sinh sôi hàng trăm tấn, có những con hơn chục ký.",
+"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/7/tnw-ca-tra-dong-thap-6-17966307885771196126377-0-14-1521-2447-crop-1796631449239552936827.jpg",
+"source": "Thanh Niên",
+"cat": "xh",
+"published": "2026-12-08T05:11:00+07:00",
+"found": "2026-12-08T05:49:21+07:00"
+},
+{
+"id": "039bcd6106bc",
+"title": "thứ hạng của fiorentina gặp cagliari",
+"link": "https://www.bbc.com/sport/football/live/c65y191znzg4t",
+"summary": "Fiorentina vs Cagliari: Italian Serie A stats & head-to-head (BBC)",
+"image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-08T05:10:00+07:00",
+"traffic": "500+",
+"found": "2026-12-08T05:49:21+07:00"
+},
+{
+"id": "421f9d902232",
+"title": "Việt Nam sẽ có thêm sân bay quốc tế tại tỉnh biên giới giáp Trung Quốc, quy mô 500ha, đón 2 triệu khách mỗi năm",
+"link": "https://kenh14.vn/viet-nam-se-co-them-san-bay-quoc-te-tai-tinh-bien-gioi-giap-trung-quoc-quy-mo-500ha-don-2-trieu-khach-moi-nam-215261207232735893.chn",
+"summary": "Cục Hàng không Việt Nam vừa trình Bộ Xây dựng thẩm định, phê duyệt đề cương lập quy hoạch chi tiết Cảng hàng không quốc tế Cao Bằng. Theo định hướng quy hoạch, sân bay có quy mô khoảng 500ha, đạt công suất 2 triệu hành khách/năm vào năm 2050.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/7/avatar1796660792828-1796660793103354998255.png",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-08T05:05:00+07:00",
+"found": "2026-12-08T05:49:21+07:00"
+},
+{
+"id": "0e8047fdae49",
+"title": "Bị thu hồi đất ở chưa xây nhà, có được bố trí tái định cư?",
+"link": "https://vietnamnet.vn/bi-thu-hoi-dat-o-chua-xay-nha-co-duoc-bo-tri-tai-dinh-cu-2582782.html",
+"summary": "Đất bị thu hồi hoàn toàn trong khi vẫn có nhà ở trên địa bàn phường khác, người dân băn khoăn liệu có được bố trí suất tái định cư, hỗ trợ tiền và ghi nợ nghĩa vụ tài chính về đất đai hay không.",
+"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/7/bi-thu-hoi-dat-o-chua-xay-nha-co-duoc-bo-tri-tai-dinh-cu-3680.jpg?width=0&s=CFMEGlTFbokYqP2drqCRqw",
+"source": "VietnamNet",
+"cat": "xh",
+"published": "2026-12-08T05:03:00+07:00",
+"found": "2026-12-08T05:49:21+07:00"
+},
+{
+"id": "9e63ee00d172",
+"title": "Trồng loại củ 2 sừng, lão nông Phú Thọ đút túi hơn 100 triệu mỗi vụ",
+"link": "https://vietnamnet.vn/lao-nong-phu-tho-thu-hoach-cu-au-dut-tui-hon-100-trieu-moi-vu-2580960.html",
+"summary": "Vỏ nâu đen, hai đầu nhọn như sừng trâu, củ ấu từng là món ăn giúp người dân vượt qua những năm tháng đói kém. Nay, loại nông sản dân dã này mang lại doanh thu hơn 100 triệu đồng mỗi vụ cho một lão nông ở Phú Thọ.",
+"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/7/trong-loai-cu-2-sung-lao-nong-phu-tho-dut-tui-hon-100-trieu-moi-vu-1923.jpg?width=0&s=rWHBOmLwPqWHFg1H6zmVZQ",
+"source": "VietnamNet",
+"cat": "tc",
+"published": "2026-12-08T05:00:00+07:00",
+"found": "2026-12-08T05:49:21+07:00"
+},
+{
+"id": "e9e629cae7a2",
+"title": "Giật mình với vi phạm tuổi học trò: Tàng trữ ma túy, mang theo hung khí...",
+"link": "https://thanhnien.vn/giat-minh-voi-vi-pham-tuoi-hoc-tro-tang-tru-ma-tuy-mang-theo-hung-khi-18526120708550424.htm",
+"summary": "Từ tàng trữ ma túy, tự chế pháo nổ đến mang theo hung khí, những vi phạm pháp luật nghiêm trọng đang xuất hiện ở một bộ phận học sinh tại Quảng Trị.",
+"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/7/111-17966081110361384977799-139-0-939-1280-crop-17966082792781581260869.jpg",
+"source": "Thanh Niên",
+"cat": "xh",
+"published": "2026-12-08T05:00:00+07:00",
+"found": "2026-12-08T05:49:21+07:00"
+},
+{
+"id": "8981b7184b32",
+"title": "HĐND TP.HCM bàn sắp xếp sở, xem xét hơn 100 nội dung tại kỳ họp cuối năm",
+"link": "https://thanhnien.vn/hdnd-tphcm-ban-sap-xep-so-xem-xet-hon-100-noi-dung-tai-ky-hop-cuoi-nam-185261207181603368.htm",
+"summary": "Sắp xếp sở, chính sách an sinh và điều chỉnh dự án đường vượt biển Cần Giờ - Vũng Tàu là những nội dung HĐND TP.HCM dự kiến xem xét tại kỳ họp khai mạc sáng 8.12.",
+"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/7/tnw-so-an-toan-thuc-pham-va-so-y-te-1796029517128352111309-0-198-1471-2552-crop-17966419491691802576867.jpg",
+"source": "Thanh Niên",
+"cat": "xh",
+"published": "2026-12-08T04:30:00+07:00",
+"found": "2026-12-08T05:49:21+07:00"
+},
+{
+"id": "5da5ec27a289",
+"title": "Gói Google AI Ultra bị người dùng tố giảm hạn mức tuần tới 40%, lập trình viên bức xúc",
+"link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1HaUxLWFJOeXphOTQyclNWM29pSXpxZGdRMnRaVWVSRkM5VlJzN2xUY2x1WXhtRUxDSlViUHk0Uk0yakt1ZTVaMVdPeXI3akRCbW1F?oc=5",
+"summary": "Nguồn: شبكة تواصل الإخبارية",
+"image": "",
+"source": "Google News",
+"cat": "xh",
+"published": "2026-12-08T04:29:06+07:00",
+"found": "2026-12-08T05:49:21+07:00"
+},
+{
+"id": "52a173b2c54f",
+"title": "thẻ căn cước",
+"link": "https://cafef.vn/quy-dinh-moi-nhat-ve-the-can-cuoc--cccd-ap-dung-trong-nam-2027-dac-biet-la-nguoi-sinh-vao-4-nam-duoi-day-188261207110606202.chn",
+"summary": "Quy định mới nhất về thẻ căn cước/ CCCD áp dụng trong năm 2027, đặc biệt là người sinh vào 4 năm dưới đây (CafeF)",
+"image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRU-PPtLzKzkPxo3gCGPHalSFhpjYqhBsqP1CkYQyAjMqd1r0FDOs8OFnYbXOg",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-08T04:20:00+07:00",
+"traffic": "1000+",
+"found": "2026-12-08T05:49:21+07:00"
+},
+{
+"id": "d2d1264406ca",
+"title": "a",
+"link": "https://www.1011now.com/2026/12/07/homestead-brings-farm-market-nebraska-brews-belgrade/",
+"summary": "The Homestead brings a farm market and Nebraska brews to Belgrade (KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE)",
+"image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfZQBf8XZoHo5vtAZTJThMfifUCro0RYx5RxPHCyA7bHsU7v7D5iIzFLix8Ww",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-08T04:20:00+07:00",
+"traffic": "100+",
+"found": "2026-12-08T05:49:21+07:00"
+},
+{
+"id": "cd314b197490",
+"title": "Gần 5 năm sau cuộc chia tay đình đám của hai bà chủ Bánh mì Huỳnh Hoa, giá bánh mì đã lên 100.000 đồng/ổ",
+"link": "https://kenh14.vn/gan-5-nam-sau-cuoc-chia-tay-dinh-dam-cua-hai-ba-chu-banh-mi-huynh-hoa-gia-banh-mi-da-len-100000-dong-o-215261207232616299.chn",
+"summary": "Từng gây xôn xao với mức giá 58.000 đồng/ổ, hai thương hiệu bánh mì nổi tiếng Sài Gòn hiện vẫn theo đuổi phân khúc giá cao.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/7/avatar1796660710593-17966607110431923587271.jpeg",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-08T03:04:00+07:00",
+"found": "2026-12-08T05:49:21+07:00"
+},
+{
+"id": "11849da439d7",
+"title": "sevilla đấu với malaga",
+"link": "https://www.bbc.com/sport/football/live/cxvg212md2g8t",
+"summary": "Sevilla vs Málaga: Spanish La Liga stats & head-to-head (BBC)",
+"image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-08T02:50:00+07:00",
+"traffic": "2000+",
+"found": "2026-12-08T05:49:21+07:00"
+},
+{
+"id": "c7ea0bcd6f54",
+"title": "fiorentina đấu với cagliari",
+"link": "https://bongdaplus.vn/serie-a/nhan-dinh-bong-da-fiorentina-vs-cagliari-02h45-ngay-8-12-lan-nay-tin-mau-tim-5309012612.html",
+"summary": "Nhận định bóng đá Fiorentina vs Cagliari, 02h45 ngày 8/12: Lần này tin màu tím (Tạp chí Bóng đá)",
+"image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRm3ov8kog-G3Je8Lc4o_x5XCNJS3clHc9iiSQiia0bcNmkSUesSyKEjNOSIcw",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-08T02:30:00+07:00",
+"traffic": "1000+",
+"found": "2026-12-08T05:49:21+07:00"
+},
+{
+"id": "cec6150e6364",
+"title": "sevilla",
+"link": "https://elpais.com/deportes/futbol/2026-12-07/el-sevilla-destroza-al-colista-malaga-y-pone-en-peligro-el-puesto-de-funes.html",
+"summary": "El Sevilla destroza al colista Málaga y pone en peligro el puesto de Funes (EL PAÍS)",
+"image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgpA3Bv7QutHlK2kNDJGe9_shoNBdSpoSeKYnxs0tbntaLPtr5BIiYT_e0cnM",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-08T02:30:00+07:00",
+"traffic": "200+",
+"found": "2026-12-08T05:49:21+07:00"
+},
+{
 "id": "bea9054bb98e",
 "title": "Bức ảnh 31 năm của 6 người bạn thân, nay 5/6 là ông chủ nổi tiếng Việt Nam: Người từng khởi nghiệp với 2 chỉ vàng, người từng bán thuốc lá vỉa hè, người từng là thầy giáo lại bỏ việc đi đóng giày",
 "link": "https://kenh14.vn/buc-anh-31-nam-cua-6-nguoi-ban-than-nay-5-6-la-ong-chu-noi-tieng-viet-nam-nguoi-tung-khoi-nghiep-voi-2-chi-vang-nguoi-tung-ban-thuoc-la-via-he-nguoi-tung-la-thay-giao-lai-bo-viec-di-dong-giay-215261207232441601.chn",
@@ -222,6 +471,17 @@
 "cat": "xh",
 "published": "2026-12-08T02:03:00+07:00",
 "found": "2026-12-08T02:15:24+07:00"
+},
+{
+"id": "b9b641606ef6",
+"title": "Thành Điện Hải - hệ thống phòng thủ kiên cố của triều Nguyễn",
+"link": "https://vnexpress.net/thanh-dien-hai-he-thong-phong-thu-kien-co-cua-trieu-nguyen-5152810.html",
+"summary": "Nằm ở cửa sông Hàn giáp vịnh Đà Nẵng, thành Điện Hải là \"cánh cửa thép\" trong thế trận phòng thủ trấn giữ phía Nam kinh thành Huế của triều Nguyễn.",
+"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/06/dsc07278-jpg-1796573721-6038-1796573922.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=KjrMiDQ1gWd5IVjxyhGXGA",
+"source": "VnExpress",
+"cat": "xh",
+"published": "2026-12-08T02:00:00+07:00",
+"found": "2026-12-08T05:49:21+07:00"
 },
 {
 "id": "62a13497b83c",
@@ -244,6 +504,18 @@
 "cat": "tc",
 "published": "2026-12-08T01:21:00+07:00",
 "found": "2026-12-08T01:29:53+07:00"
+},
+{
+"id": "17739587d869",
+"title": "đội tuyển bóng đá nữ quốc gia việt nam",
+"link": "https://thethao247.vn/426-chinh-thuc-dt-viet-nam-dung-so-1-dna-tai-bang-xep-hang-fifa-c1-d449842.html",
+"summary": "CHÍNH THỨC: ĐT Việt Nam đứng số 1 ĐNÁ tại bảng xếp hạng FIFA (Thể Thao 247)",
+"image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgMFYmmXT2P42iBZIcn9M1NuqyTPzVGrF6c7-gHNm34uUr0fXRLwOrayquHPc",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-08T01:20:00+07:00",
+"traffic": "500+",
+"found": "2026-12-08T05:49:21+07:00"
 },
 {
 "id": "a9b287edc69e",
@@ -310,7 +582,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-08T00:40:00+07:00",
-"traffic": "500+",
+"traffic": "1000+",
 "found": "2026-12-08T01:29:53+07:00"
 },
 {
@@ -499,7 +771,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-08T00:00:00+07:00",
-"traffic": "1000+",
+"traffic": "2000+",
 "found": "2026-12-08T01:29:53+07:00"
 },
 {
@@ -659,6 +931,17 @@
 "cat": "xh",
 "published": "2026-12-07T22:25:00+07:00",
 "found": "2026-12-08T01:29:53+07:00"
+},
+{
+"id": "cc492a0ddcbd",
+"title": "Diễn biến mới nhất về tuyến đường rộng gấp gần 4 lần đường băng sân bay, đang thành hình tại thành phố giàu nhất miền Bắc, nối Đại lộ đẹp nhất nước ta với cao tốc đi Tây Bắc",
+"link": "https://cafef.vn/dien-bien-moi-nhat-ve-tuyen-duong-rong-gap-gan-4-lan-duong-bang-san-bay-dang-thanh-hinh-tai-thanh-pho-giau-nhat-mien-bac-noi-dai-lo-dep-nhat-nuoc-ta-voi-cao-toc-di-tay-bac-188261207222447101.chn",
+"summary": "Dự án đã hoàn thành giải phóng mặt bằng, hai gói thầu xây lắp chính đạt khối lượng lần lượt 50,6% và 24,9%, phấn đấu thông xe kỹ thuật phần đường cao tốc trước ngày 31/12/2026.",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/7/cao-toc-dai-lo-thang-long-keo-dai-6-17930178726131982050591jpg-1796656947877642812365-42-0-1292-2000-crop-17966569950531977404926.webp",
+"source": "CafeF",
+"cat": "bds",
+"published": "2026-12-07T22:23:00+07:00",
+"found": "2026-12-08T05:49:21+07:00"
 },
 {
 "id": "e47f2f12c664",
@@ -2232,6 +2515,17 @@
 "published": "2026-12-07T18:20:00+07:00",
 "traffic": "200+",
 "found": "2026-12-07T19:29:49+07:00"
+},
+{
+"id": "ec0d73a9ffa4",
+"title": "Bạo lực học đường - Vấn đề nhức nhối của xã hội được đưa lên màn ảnh qua góc nhìn sinh viên",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOT0dKME1VUEJnUXlBcDFOcFN5U2ZrWDBvMTZJcTlVSTVycVUtSWdlaUEzT0Q4a2Z2WHJFOGg4QVFzWkdmdmpMX3BFTTU3M1NnNmIzOUl4X0M3NHY4QUVKbzBGeC0wdGRpU2NFVWlITFdqS2RiQTd1bTQ0TllQakJDS0JCeHU4bDhP?oc=5",
+"summary": "Nguồn: Giải Trí Văn Hóa",
+"image": "",
+"source": "Google News",
+"cat": "xh",
+"published": "2026-12-07T18:18:21+07:00",
+"found": "2026-12-08T05:49:21+07:00"
 },
 {
 "id": "94dde1700114",
@@ -27695,292 +27989,6 @@
 "cat": "tc",
 "published": "2026-12-04T15:26:00+07:00",
 "found": "2026-12-04T19:29:52+07:00"
-},
-{
-"id": "33844685716c",
-"title": "Mở bán 173 căn hộ nhà ở xã hội tại Nghệ An, giá từ hơn 19 triệu đồng/m2",
-"link": "https://dantri.com.vn/bat-dong-san/mo-ban-173-can-ho-nha-o-xa-hoi-tai-nghe-an-gia-tu-hon-19-trieu-dongm2-20261204143451858.htm",
-"summary": "(Dân trí) - 173 căn hộ nhà ở xã hội tại Nghệ An được mở bán có diện tích thông thủy từ 28,45m2 đến 70m2, giá bán thấp nhất hơn 19 triệu đồng/m2.",
-"image": "https://cdnphoto.dantri.com.vn/eQwCVcpoR9-GypOY2_QvWEfHDPw=/2026/12/04/phoicanhnhaoxahoi-nghean-edited-1796366539195.jpg",
-"source": "Dân Trí",
-"cat": "bds",
-"published": "2026-12-04T15:25:59+07:00",
-"found": "2026-12-04T19:29:52+07:00"
-},
-{
-"id": "893a1561318b",
-"title": "Điều tra viên giải đáp về dòng tiền lừa đảo mà Shark Thủy và đồng phạm đã sử dụng",
-"link": "https://cafef.vn/dieu-tra-vien-giai-dap-ve-dong-tien-lua-dao-ma-shark-thuy-va-dong-pham-da-su-dung-188261204151501882.chn",
-"summary": "Do nhiều bị hại thắc mắc muốn làm rõ dòng tiền Shark Thủy và đồng phạm sử dụng, HĐXX đã mời đại diện cơ quan điều tra giải thích.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/4/avatar1796372069439-17963720754531131194819.webp",
-"source": "CafeF",
-"cat": "tc",
-"published": "2026-12-04T15:25:00+07:00",
-"found": "2026-12-04T19:29:52+07:00"
-},
-{
-"id": "47c338fe13d7",
-"title": "Muốn có cơ chế đặc thù, công ty của tỷ phú Nguyễn Thị Phương Thảo báo cáo về tuyến metro 204 ngàn tỷ đồng, chạy xuyên 21 xã, phường",
-"link": "https://cafef.vn/muon-co-co-che-dac-thu-cong-ty-cua-ty-phu-nguyen-thi-phuong-thao-bao-cao-ve-tuyen-metro-204-ngan-ty-dong-chay-xuyen-21-xa-phuong-188261204142411737.chn",
-"summary": "Metro số 4 có vốn hơn 204.000 tỷ đồng, dài 45km và đi qua 21 phường, xã vừa được nhà đầu tư hoàn tất báo cáo nghiên cứu khả thi, thiết kế FEED, trình TP.HCM xem xét.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/4/avatar1796369018755-1796369020513172972420.jpg",
-"source": "CafeF",
-"cat": "tc",
-"published": "2026-12-04T15:25:00+07:00",
-"found": "2026-12-04T19:29:52+07:00"
-},
-{
-"id": "080794ab2d4c",
-"title": "Nhật Bản mất gần 10 năm, Mỹ và Trung Quốc cần khoảng 5 năm, Việt Nam dự kiến xây xong ‘siêu cầu’ 20.000 tỷ đồng bắc qua sông Hồng trong chưa đầy 30 tháng",
-"link": "https://kenh14.vn/nhat-ban-mat-gan-10-nam-my-va-trung-quoc-can-khoang-5-nam-viet-nam-du-kien-xay-xong-sieu-cau-20000-ty-dong-bac-qua-song-hong-trong-chua-day-30-thang-215261204153112907.chn",
-"summary": "Cầu Tứ Liên dài 5,15 km, tổng vốn hơn 20.000 tỷ đồng, dự kiến khai thác tháng 10/2027. Nếu đạt kế hoạch, thời gian thi công sẽ ngắn hơn nhiều cây cầu trên thế giới.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/4/avatar1796373019290-1796373019602716194459.jpeg",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-04T15:24:00+07:00",
-"found": "2026-12-04T19:29:52+07:00"
-},
-{
-"id": "651b54e4d3cb",
-"title": "Ngắm linh vật dê khổng lồ đang gây bão ở TP.HCM",
-"link": "https://kenh14.vn/ngam-linh-vat-de-khong-lo-dang-gay-bao-o-tphcm-215261204151810969.chn",
-"summary": "Mô hình linh vật dê đón Tết Đinh Mùi 2027 tại TP.HCM gây chú ý trên mạng xã hội với kích thước ấn tượng, cặp sừng xoắn ốc cùng họa tiết trang trí rực rỡ.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/4/avatar1796372239445-17963722397041109540120.jpg",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-04T15:21:00+07:00",
-"found": "2026-12-04T19:29:52+07:00"
-},
-{
-"id": "f836a5981431",
-"title": "Địa ốc Hoàng Quân miễn nhiệm Giám đốc Tài chính",
-"link": "https://cafef.vn/dia-oc-hoang-quan-mien-nhiem-giam-doc-tai-chinh-188261204151824593.chn",
-"summary": "Địa ốc Hoàng Quân miễn nhiệm chức vụ Giám đốc Tài chính đối với bà Nguyễn Thị Diểm kể từ ngày 3/12/2026 vì lý do cá nhân.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/4/avatar1796372291605-17963722934761569073537.jpg",
-"source": "CafeF",
-"cat": "tc",
-"published": "2026-12-04T15:20:00+07:00",
-"found": "2026-12-04T19:29:52+07:00"
-},
-{
-"id": "6fbd38d32344",
-"title": "Tiếng còi gây phẫn nộ tại Premier League",
-"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE00OGhpTC1nMHZ4Y2hUT3lmM3hCWlJBRHpTaDlhOXlCN2t5eWdWaWs0X3RYY2tmOFFxOVFBT0RFeUhJekkydHhBZTYzRklSY3B0X045ajZobWZDRTB4eU44cWtUVkRtTDd2TzNabGcxeXNZOUFIblY1YWhWZWY3Mjg?oc=5",
-"summary": "Nguồn: Nghệ An 24h",
-"image": "",
-"source": "Google News",
-"cat": "xh",
-"published": "2026-12-04T15:20:00+07:00",
-"found": "2026-12-05T19:29:47+07:00"
-},
-{
-"id": "0500336e06e2",
-"title": "Tập đoàn Bảo Việt chưa dùng hết 1.950 tỷ đồng vốn huy động từ chào bán cổ phiếu năm 2019",
-"link": "https://cafef.vn/tap-doan-bao-viet-chua-dung-het-1950-ty-dong-von-huy-dong-tu-chao-ban-co-phieu-nam-2019-188261204151751343.chn",
-"summary": "Tập đoàn Bảo Việt đã sử dụng hơn 2.061,7 tỷ đồng trong tổng số hơn 4.011,7 tỷ đồng huy động từ đợt phát hành cổ phiếu năm 2019, còn 1.950 tỷ đồng chưa giải ngân.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/4/avatar1796372259852-1796372260265468955782.jpg",
-"source": "CafeF",
-"cat": "tc",
-"published": "2026-12-04T15:19:00+07:00",
-"found": "2026-12-04T19:29:52+07:00"
-},
-{
-"id": "93fece352020",
-"title": "Tiềm lực doanh nghiệp tư nhân đầu tiên của Việt Nam được cấp phép đầu tư cáp quang biển",
-"link": "https://cafef.vn/tiem-luc-doanh-nghiep-tu-nhan-dau-tien-cua-viet-nam-duoc-cap-phep-dau-tu-cap-quang-bien-188261204151714854.chn",
-"summary": "Stavian Hightech trở thành doanh nghiệp tư nhân đầu tiên của Việt Nam được cấp phép lắp đặt cáp quang biển quốc tế.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/4/avatar1796372223168-1796372224261736535317.png",
-"source": "CafeF",
-"cat": "tc",
-"published": "2026-12-04T15:18:00+07:00",
-"found": "2026-12-04T19:29:52+07:00"
-},
-{
-"id": "07eaabe8b320",
-"title": "Giá vàng tăng mạnh, SJC lên 137,5 triệu đồng/lượng",
-"link": "https://cafef.vn/gia-vang-tang-manh-sjc-len-1375-trieu-dong-luong-188261204151349102.chn",
-"summary": "Sáng 4/12, giá vàng trong nước đồng loạt tăng mạnh. Vàng miếng SJC tăng 1,5 triệu đồng/lượng ở cả hai chiều mua vào - bán ra, lên mức 137,5 triệu đồng/lượng chiều bán ra.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/4/avatar1796372008998-1796372009392129515993.webp",
-"source": "CafeF",
-"cat": "tc",
-"published": "2026-12-04T15:17:00+07:00",
-"found": "2026-12-04T19:29:52+07:00"
-},
-{
-"id": "9f3574056995",
-"title": "Đề nghị khảo sát, đánh giá tổng thể ô nhiễm môi trường tại kênh Chín Tế",
-"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMmROOVNpZHIxS1J2N3JQdUFoRlVxTUgtWEpIUVJtVDlxMWFGSkVzMzVEa2NIcXE4dk5iUHptcndibk9JQ0hkOHpfT0VLSDN3VjZ6Ymc2VW0wZE5BUjdHQ2V1bUdfUjhuUUhxX21OUjdvTS1VcnZUTTkwSmtKMFZlYVgzcVNNaWZPTWhIQXFhX0JOaUptRHpKNg?oc=5",
-"summary": "Nguồn: Vietnam.vn",
-"image": "",
-"source": "Google News",
-"cat": "xh",
-"published": "2026-12-04T15:16:45+07:00",
-"found": "2026-12-06T13:29:44+07:00"
-},
-{
-"id": "01a7b0d682b6",
-"title": "Kỳ dị mảnh đất tam giác 1,7m² còn lại sau giải phóng mặt bằng đường Vành đai 2,5",
-"link": "https://cafef.vn/ky-di-manh-dat-tam-giac-17m-con-lai-sau-giai-phong-mat-bang-duong-vanh-dai-25-18826120415165512.chn",
-"summary": "Sau giải phóng mặt bằng đường Vành đai 2,5, mảnh đất hình tam giác rộng 1,7m² ở Hà Nội gây xôn xao với thông tin được rao bán hàng trăm triệu đồng.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/4/avatar1796372201057-17963722015051089373928.jpg",
-"source": "CafeF",
-"cat": "bds",
-"published": "2026-12-04T15:16:00+07:00",
-"found": "2026-12-04T19:29:52+07:00"
-},
-{
-"id": "066b0d7c7a2a",
-"title": "CEO Nvidia thay đổi phong cách áo da quen thuộc: Tín hiệu ngầm gửi tới giới đầu tư?",
-"link": "https://dantri.com.vn/kinh-doanh/ceo-nvidia-thay-doi-phong-cach-ao-da-quen-thuoc-tin-hieu-ngam-gui-toi-gioi-dau-tu-20261204145042311.htm",
-"summary": "(Dân trí) - Xuất hiện trở lại sau chuỗi ngày sóng gió, CEO Jensen Huang bất ngờ từ bỏ chiếc áo khoác da biểu tượng, chọn phong cách kín đáo hơn.",
-"image": "https://cdnphoto.dantri.com.vn/eftBbL-ZAcj77IfTx_11Hz63OK4=/2026/12/02/huang-1796174293983.jpg",
-"source": "Dân Trí",
-"cat": "tc",
-"published": "2026-12-04T15:13:03+07:00",
-"found": "2026-12-04T19:29:52+07:00"
-},
-{
-"id": "0850bac9fe1f",
-"title": "Hà Nội: Cận cảnh kho lạnh rộng 2.000m2 bị biến dạng sau vụ cháy",
-"link": "https://vietnamnet.vn/ha-noi-can-canh-kho-lanh-rong-2-000m2-bi-bien-dang-sau-vu-chay-2581870.html",
-"summary": "Khu vực xảy ra cháy là kho lạnh rộng khoảng 2.000m2, bên trong chứa chủ yếu là thực phẩm đông lạnh. Lực lượng Cảnh sát PCCC&amp;CNCH Hà Nội đã nỗ lực dập tắt lửa, ngăn cháy lan sau 3 giờ.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/4/ha-noi-can-canh-kho-lanh-rong-2-1673.jpg?width=0&s=usW166MTHLseMQEKiDrQ_Q",
-"source": "VietnamNet",
-"cat": "xh",
-"published": "2026-12-04T15:11:25+07:00",
-"found": "2026-12-04T15:13:19+07:00"
-},
-{
-"id": "4fdc14f12fbf",
-"title": "Thành phố giàu nhất cả nước sắp có cầu đi bộ gần 1.000 tỷ đồng, lớp mặt cầu chỉ dày 3 cm ứng dụng công nghệ Nhật Bản lần đầu tiên xuất hiện tại Việt Nam",
-"link": "https://cafef.vn/thanh-pho-giau-nhat-ca-nuoc-sap-co-cau-di-bo-gan-1000-ty-dong-lop-mat-cau-chi-day-3-cm-ung-dung-cong-nghe-nhat-ban-lan-dau-tien-xuat-hien-tai-viet-nam-188261204142725891.chn",
-"summary": "Cầu đi bộ qua sông Sài Gòn sử dụng công nghệ thi công mặt cầu nhiều lớp của Nhật Bản, sử dụng vật liệu chuyên dụng nhằm tăng khả năng chịu nhiệt, chống thấm và hạn chế trơn trượt.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/4/avatar1796369223999-17963692250781416838071.jpg",
-"source": "CafeF",
-"cat": "bds",
-"published": "2026-12-04T15:11:00+07:00",
-"found": "2026-12-04T19:29:52+07:00"
-},
-{
-"id": "24da2d4d4047",
-"title": "Cả phiên điều trần cười ồ lên: Jensen Huang bị chế giễu là \"giả vờ ngây thơ\" vì liên tục nói \"không biết, không nhớ\"",
-"link": "https://cafef.vn/ca-phien-dieu-tran-cuoi-o-len-jensen-huang-bi-che-gieu-la-gia-vo-ngay-tho-vi-lien-tuc-noi-khong-biet-khong-nho-188261204151055729.chn",
-"summary": "Người ta còn phát hiện Huang viết ra giấy những cụm từ cảm thán mạnh như \"sai lầm sâu sắc\", \"những bài học đau đớn và thấm thía\" rồi nói liên tục trong điều trần.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/4/avatar1796371822938-1796371826386605081970.webp",
-"source": "CafeF",
-"cat": "tc",
-"published": "2026-12-04T15:11:00+07:00",
-"found": "2026-12-04T19:29:52+07:00"
-},
-{
-"id": "dc0150ab30bf",
-"title": "Nâng cao năng lực định giá để gia tăng giá trị hàng hóa xuất khẩu",
-"link": "https://vneconomy.vn/nang-cao-nang-luc-dinh-gia-de-gia-tang-gia-tri-hang-hoa-xuat-khau.htm",
-"summary": "Lãnh đạo Cục Quản lý và Phát triển thị trường trong nước (Bộ Công Thương) và đại diện doanh nghiệp đánh giá, mặc dù giữ vị thế hàng đầu thế giới về sản xuất và xuất khẩu nhiều mặt hàng nông sản, Việt Nam vẫn ở thế yếu trong định giá. Hoàn thiện thể chế, phát triển thị trường…",
-"image": "https://premedia.vneconomy.vn/files/uploads/2026/12/04/b59d4923b3c746189119977e8b967a55-141131.jpg?w=1200&h=630&mode=crop",
-"source": "VnEconomy",
-"cat": "tc",
-"published": "2026-12-04T15:10:00+07:00",
-"found": "2026-12-04T15:13:19+07:00"
-},
-{
-"id": "527ef937f99d",
-"title": "Chủ tịch Intimex Group: 'Từng lo phải vào trại giam vì kinh doanh cà phê, nay nông dân có thể mua ô tô, xây biệt thự'",
-"link": "https://cafef.vn/chu-tich-intimex-group-tung-lo-phai-vao-trai-giam-vi-kinh-doanh-ca-phe-nay-nong-dan-co-the-mua-o-to-xay-biet-thu-188261204150946573.chn",
-"summary": "Hơn 30 năm gắn bó với ngành cà phê, ông Đỗ Hà Nam, Chủ tịch HĐQT kiêm Tổng giám đốc Tập đoàn Intimex, từng chứng kiến những giai đoạn doanh nghiệp thua lỗ nặng nề, giá cà phê lao dốc đến mức người nông dân muốn chặt bỏ cây trồng. Nhưng theo ông, cục diện đã thay đổi khi người…",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/4/avatar1796371774015-17963717751401753668592.jpg",
-"source": "CafeF",
-"cat": "bds",
-"published": "2026-12-04T15:10:00+07:00",
-"found": "2026-12-04T19:29:52+07:00"
-},
-{
-"id": "6f1e63cf2456",
-"title": "Chủ tịch Intimex Group: Cà phê từng rớt giá còn 3.000 đồng/kg, nay giúp nông dân mua ô tô, xây biệt thự",
-"link": "https://cafef.vn/chu-tich-intimex-group-ca-phe-tung-rot-gia-con-3000-dong-kg-nay-giup-nong-dan-mua-o-to-xay-biet-thu-188261204150946573.chn",
-"summary": "Hơn 30 năm gắn bó với ngành cà phê, ông Đỗ Hà Nam, Chủ tịch HĐQT kiêm Tổng giám đốc Tập đoàn Intimex, từng chứng kiến những giai đoạn doanh nghiệp thua lỗ nặng nề, giá cà phê lao dốc đến mức người nông dân muốn chặt bỏ cây trồng. Nhưng theo ông, cục diện đã thay đổi khi người…",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/4/avatar1796392936947-1796392937452344405106.jpg",
-"source": "CafeF",
-"cat": "bds",
-"published": "2026-12-04T15:10:00+07:00",
-"found": "2026-12-04T23:14:43+07:00"
-},
-{
-"id": "022f99d27e14",
-"title": "Cháy lớn tại công ty ở Hà Nội, nhà xưởng đổ sập",
-"link": "https://vietnamnet.vn/chay-lon-tai-cong-ty-o-ha-noi-nha-xuong-do-sap-2573487.html",
-"summary": "Trưa 4/12, một vụ cháy xảy ra tại kho lạnh Công ty Cổ phần kho vận chuyên nghiệp ETC, Khu công nghiệp Quang Minh, xã Quang Minh (Hà Nội).",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/4/chay-lon-tai-cong-ty-o-ha-noi-200m-nha-xuong-do-sap-1322.gif?width=0&s=Jl3k10SZxxjibu0rMI4q7w",
-"source": "VietnamNet",
-"cat": "xh",
-"published": "2026-12-04T15:09:58+07:00",
-"found": "2026-12-04T15:13:19+07:00"
-},
-{
-"id": "e1ea074c0b66",
-"title": "SpaceX tính đưa Việt Nam thành trung tâm sản xuất Starlink",
-"link": "https://dantri.com.vn/kinh-doanh/spacex-tinh-dua-viet-nam-thanh-trung-tam-san-xuat-starlink-20261204145557301.htm",
-"summary": "(Dân trí) - SpaceX muốn đưa Việt Nam trở thành trung tâm sản xuất thiết bị Starlink trong khu vực và trên thế giới, đồng thời cam kết đầu tư lâu dài, tham gia sâu hơn vào chuỗi cung ứng toàn cầu.",
-"image": "https://cdnphoto.dantri.com.vn/KTaTV33WbLbWEHz9jLCW0LKcWGg=/2026/12/04/base64-179636173293753897085-cropped-1796370904626.jpg",
-"source": "Dân Trí",
-"cat": "tc",
-"published": "2026-12-04T15:08:30+07:00",
-"found": "2026-12-04T19:29:52+07:00"
-},
-{
-"id": "8fd4a317b159",
-"title": "Cựu nhân viên Nvidia: Tôi đã làm việc cùng Jensen Huang suốt 21 năm, ông ấy xứng đáng có cơ hội thứ hai",
-"link": "https://cafef.vn/cuu-nhan-vien-nvidia-toi-da-lam-viec-cung-jensen-huang-suot-21-nam-ong-ay-xung-dang-co-co-hoi-thu-hai-188261204150819443.chn",
-"summary": "Sau 21 năm làm việc tại Nvidia, cựu Phó chủ tịch Sheryl Huynh tin rằng bất kỳ ai cũng xứng đáng có cơ hội thứ hai, kể cả Jensen Huang.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/4/avatar1796371680059-17963716805461025715436.png",
-"source": "CafeF",
-"cat": "tc",
-"published": "2026-12-04T15:08:00+07:00",
-"found": "2026-12-04T15:13:19+07:00"
-},
-{
-"id": "6a439044233c",
-"title": "Thưởng Tết ở Đà Nẵng cao nhất gần 1,6 tỉ đồng",
-"link": "https://tuoitre.vn/thuong-tet-o-da-nang-cao-nhat-gan-16-ti-dong-100261204132341535.htm",
-"summary": "Mức thưởng Tết Nguyên đán Đinh Mùi 2027 cao nhất tại Đà Nẵng lên đến gần 1,6 tỉ đồng/người, thuộc một doanh nghiệp FDI, trong khi đó mức thấp nhất chỉ 100.000 đồng.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/4/16dcfed6-127e-4aee-a6cd-80cd1fc04a9a-17963648835711729046224-0-47-941-1553-crop-17963650076411230381793.png",
-"source": "Tuổi Trẻ",
-"cat": "tc",
-"published": "2026-12-04T15:07:00+07:00",
-"found": "2026-12-04T19:29:52+07:00"
-},
-{
-"id": "507d99764ace",
-"title": "Giá mua vàng miếng SJC tăng hơn 3 triệu đồng mỗi lượng trong 2 phiên",
-"link": "https://vneconomy.vn/gia-mua-vang-mieng-sjc-tang-hon-3-trieu-dong-moi-luong-trong-2-phien.htm",
-"summary": "Sau hai phiên tăng liên tiếp, giá mua vàng miếng SJC tại nhiều doanh nghiệp tăng 3,1 triệu đồng/lượng; giá bán tăng 2,6 triệu đồng/lượng. Tại Bảo Tín Minh Châu, khoảng cách giá mua, bán lên tới 6,6 triệu đồng/lượng, cao nhất thị trường…",
-"image": "https://premedia.vneconomy.vn/files/uploads/2026/07/29/8490a0241dae49e1abda4ac0d0b43046-108405.jpg?w=1200&h=630&mode=crop",
-"source": "VnEconomy",
-"cat": "tc",
-"published": "2026-12-04T15:04:01+07:00",
-"found": "2026-12-04T15:13:19+07:00"
-},
-{
-"id": "5187004bc0ed",
-"title": "Giếng khoan phun khí CO₂ ở Gia Lai: Người dân lo thiếu nước tưới mùa khô",
-"link": "https://thanhnien.vn/gieng-khoan-phun-khi-co-o-gia-lai-nguoi-dan-lo-thieu-nuoc-tuoi-mua-kho-185261204140550093.htm",
-"summary": "Giếng khoan phun khí CO₂ ở xã Chư Prông (Gia Lai) vẫn chưa có hướng dẫn tận thu, trong khi người dân lo thiếu nước tưới cà phê, hồ tiêu và cây ăn trái khi mùa khô đến, mực nước ngầm cạn dần.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/4/tnw-1wupukxuwog46wjpijulyqo5a8gewstjxpjtyouok07ve9oodhsqyeoayafsz4du6nt-1796279048152889478545-318-0-1918-2560-crop-17963679046531720392973.jpg",
-"source": "Thanh Niên",
-"cat": "xh",
-"published": "2026-12-04T15:04:00+07:00",
-"found": "2026-12-04T15:13:19+07:00"
-},
-{
-"id": "88814c20d074",
-"title": "Tìm thấy thi thể người đàn ông nhảy cầu Trần Phú ở Nha Trang",
-"link": "https://kenh14.vn/tim-thay-thi-the-nguoi-dan-ong-nhay-cau-tran-phu-o-nha-trang-215261204144656179.chn",
-"summary": "Sau gần 2 ngày tổ chức tìm kiếm, lực lượng chức năng đã tìm thấy thi thể anh P.Q.H. (SN 1994, quê Quảng Trị), người mất tích tại khu vực cầu Trần Phú, phường Nha Trang.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/4/avatar1796370357472-17963703585461964923060.webp",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-04T15:03:00+07:00",
-"found": "2026-12-04T15:13:19+07:00"
 }
 ]
 }
