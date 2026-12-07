@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-07T19:29:49+07:00",
-"new": 150,
+"updated": "2026-12-07T19:44:58+07:00",
+"new": 12,
 "sources": [
 {
 "name": "VnExpress",
@@ -161,7 +161,7 @@
 "cat": "xh",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=(%22b%E1%BB%A9c+x%C3%BAc%22+OR+%22nh%E1%BB%A9c+nh%E1%BB%91i%22+OR+%22ph%E1%BA%ABn+n%E1%BB%99%22+OR+%22g%C3%A2y+x%C3%B4n+xao%22)+when:2d",
 "ok": true,
-"count": 38
+"count": 37
 },
 {
 "name": "Kenh14",
@@ -213,6 +213,116 @@
 "fix_kenh14_tz": true,
 "items": [
 {
+"id": "16940e0e6be8",
+"title": "Điện Biên động thổ khu công nghiệp đầu tiên, vốn đầu tư 841 tỷ",
+"link": "https://vietnamnet.vn/dien-bien-dong-tho-kcn-dau-tien-2582894.html",
+"summary": "Khu công nghiệp Thanh An có diện tích hơn 104ha, tổng vốn đầu tư hơn 841 tỷ đồng vừa được động thổ. Đây là khu công nghiệp đầu tiên được triển khai xây dựng tại tỉnh Điện Biên.",
+"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/7/dien-bien-dong-tho-kcn-dau-tien-von-dau-tu-841-ty-2891.jpg?width=0&s=_eTXOXbi5VvjVhoxpXQU5g",
+"source": "VietnamNet",
+"cat": "tc",
+"published": "2026-12-07T19:43:24+07:00",
+"found": "2026-12-07T19:44:58+07:00"
+},
+{
+"id": "d061db5118c3",
+"title": "'Da điện tử' tự lành, giúp robot có xúc giác như con người",
+"link": "https://thanhnien.vn/da-dien-tu-tu-lanh-giup-robot-co-xuc-giac-nhu-con-nguoi-185261207185410966.htm",
+"summary": "Lấy cảm hứng từ bộ phim Chiến tranh giữa các vì sao, GS Benjamin C. K. Tee đã phát triển công nghệ 'da điện tử' có khả năng tự lành, giúp robot cảm nhận sự đụng chạm và thực hiện những thao tác tinh tế như con người.",
+"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/7/robot-gap-dau-phu-khong-nat-gs-benjamin-c-k-tee-17966441497761976781508-0-144-1440-2448-crop-17966442269682121910099.jpg",
+"source": "Thanh Niên",
+"cat": "xh",
+"published": "2026-12-07T19:39:00+07:00",
+"found": "2026-12-07T19:44:58+07:00"
+},
+{
+"id": "72ff64733d96",
+"title": "Bán tháo trên thị trường tiền số có thể đe dọa thị trường trái phiếu kho bạc Mỹ?",
+"link": "https://vneconomy.vn/ban-thao-tren-thi-truong-tien-so-co-the-de-doa-thi-truong-trai-phieu-kho-bac-my.htm",
+"summary": "Stablecoin là loại tiền số được thiết kế để duy trì giá trị cố định, thường là 1 USD cho mỗi đơn vị stablecoin, và được sử dụng rộng rãi như một phương tiện trung gian giống như tiền mặt trong giao dịch tiền điện tử...",
+"image": "https://premedia.vneconomy.vn/files/uploads/2026/12/07/5045ee484f0948b2b6ea286e996651f1-141734.png?w=1200&h=630&mode=crop",
+"source": "VnEconomy",
+"cat": "tc",
+"published": "2026-12-07T19:36:30+07:00",
+"found": "2026-12-07T19:44:58+07:00"
+},
+{
+"id": "03b4f63844c3",
+"title": "Bộ Chính trị đồng ý lập khu kinh tế đặc biệt Long Thành",
+"link": "https://vnexpress.net/bo-chinh-tri-dong-y-lap-khu-kinh-te-dac-biet-long-thanh-5153446.html",
+"summary": "Khu kinh tế đặc biệt Long Thành được định hướng trở thành trung tâm khoa học công nghệ, đổi mới sáng tạo, công nghiệp hàng không vũ trụ và bán dẫn, trí tuệ nhân tạo, tài chính hàng không.",
+"image": "https://i1-vnexpress.vnecdn.net/2026/12/07/dji-d-1796645874-5938-1796646118.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=4ifjo6VkBjXwZshYLCpWCg",
+"source": "VnExpress",
+"cat": "xh",
+"published": "2026-12-07T19:33:28+07:00",
+"found": "2026-12-07T19:44:58+07:00"
+},
+{
+"id": "4ea4e61bbb98",
+"title": "Bệnh viện Quân đội 108 sẽ cử bác sĩ hỗ trợ bệnh viện vùng biên Cao Bằng",
+"link": "https://thanhnien.vn/benh-vien-quan-doi-108-se-cu-bac-si-ho-tro-benh-vien-vung-bien-cao-bang-18526120718584714.htm",
+"summary": "Bệnh viện Bảo Lạc (Cao Bằng) được khánh thành sau chưa đầy 12 tháng thi công, mở ra cơ hội khám, chữa bệnh ngay tại địa phương cho người dân vùng cao, thay vì phải vượt hàng trăm cây số đường đèo dốc đến bệnh viện tuyến tỉnh.",
+"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/7/khanh-thanh-benh-vien-bao-lac-07122026-3-17966444241791990827552-0-0-1569-2511-crop-17966446752691756253744.jpg",
+"source": "Thanh Niên",
+"cat": "xh",
+"published": "2026-12-07T19:33:00+07:00",
+"found": "2026-12-07T19:44:58+07:00"
+},
+{
+"id": "8fa48d89141d",
+"title": "Ở tận Lào nhưng có thể đọc 'vanh vách' họ tên, số CCCD, SĐT của hơn 1.000 người Việt: Công an lập tức điều tra 41 đối tượng và phát cảnh báo 'nóng'",
+"link": "https://kenh14.vn/o-tan-lao-nhung-co-the-doc-vanh-vach-ho-ten-so-cccd-sdt-cua-hon-1000-nguoi-viet-cong-an-lap-tuc-dieu-tra-41-doi-tuong-va-phat-canh-bao-nong-215261207192936297.chn",
+"summary": "Lợi dụng nhu cầu tích hợp thẻ bảo hiểm y tế (BHYT) cho trẻ em trên ứng dụng VNeID, các đối tượng lừa đảo đã giả danh cán bộ BHXH, khai thác trái phép dữ liệu cá nhân để chiếm đoạt tài sản của hơn 1.000 người dân. Vụ việc tiếp tục cảnh báo nguy cơ tội phạm công nghệ cao lợi dụng…",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/7/avatar1796646516276-17966465167291675942599.png",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-07T19:32:00+07:00",
+"found": "2026-12-07T19:44:58+07:00"
+},
+{
+"id": "259591f5ac91",
+"title": "Hà Nội: Dự án triển khai đồng loạt khiến tình trạng đổ trộm phế thải xây dựng thêm nhức nhối",
+"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOM1JPUjZCcDJSTDYwRTFodUEzdThSemZIUGhPYXlEWUVybmFYTE8wdXk2S1ZEMjBMRjBaYjh3N081dkpiMmhTV3Y2MDhKc3N3UUQweEwxaFg0ekszVWtQY1BtWUlkeWZoN1VVNEZPb0FBMDRVR2tRRFdob3dIbldFUXdITlVVWHVGdE1yZUtzYlFnakZObkJxMm1BNjVrV2VRaDkyeDZ2LUstdnBDTVBrcmFTbFU0TmVNTlQxYnduVEVJU1lIcC1j?oc=5",
+"summary": "Nguồn: Báo Tiền Phong",
+"image": "",
+"source": "Google News",
+"cat": "xh",
+"published": "2026-12-07T19:31:27+07:00",
+"found": "2026-12-07T19:44:58+07:00"
+},
+{
+"id": "0b7e0adaa3dd",
+"title": "Tổng giám đốc Khoáng sản TKV bị bắt trong vụ hóa chất Đức Giang",
+"link": "https://vietnamnet.vn/tong-giam-doc-khoang-san-tkv-bi-bat-trong-vu-hoa-chat-duc-giang-2582708.html",
+"summary": "Ông Trịnh Văn Tuệ, Tổng giám đốc Tổng công ty Khoáng sản TKV, bị cáo buộc nhận hối lộ trong vụ án xảy ra tại Tập đoàn Hóa chất Đức Giang.",
+"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/7/tong-giam-doc-khoang-san-tkv-bi-bat-trong-vu-hoa-chat-duc-giang-2792.png?width=0&s=vaWbI3svtOr5W1rj_nW-SQ",
+"source": "VietnamNet",
+"cat": "xh",
+"published": "2026-12-07T19:30:17+07:00",
+"found": "2026-12-07T19:29:49+07:00"
+},
+{
+"id": "af10c6d00b1b",
+"title": "Phẫn nộ kẻ đập vỡ kính nhiều ô tô, tấn công người đi đường trên phố Hà Nội",
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOUVKcmlXazNzOVp0ZWxSZW5jWmt3U092b25DZzVPMlFhZkRrNUhDNG5rUkxvUjk0RzBTSkxwektHNDVmV3Z1T1BocXJqbmUyRW5QRTF1NmhoQ1lZTFJ3X0ZqSjI2ZjFDclltaW1iYTgzZzBxOWxKZWJQV2s0V1ZqTXhFc0dYR05waURONlI5UUpNQ3A1cktGc0VpdDExVjNzWWg4MjNqamR1UjcyX09KcmpDVQ?oc=5",
+"summary": "Nguồn: Kenh14.vn",
+"image": "",
+"source": "Google News",
+"cat": "xh",
+"published": "2026-12-07T19:28:00+07:00",
+"found": "2026-12-07T19:44:58+07:00"
+},
+{
+"id": "823057cf7b74",
+"title": "\"Ở Việt Nam, ra ngõ gặp anh hùng\" - Đoạn phim ngắn AI \"đúng nghĩa\" này có thể chạm tới trái tim bạn!",
+"link": "https://kenh14.vn/o-viet-nam-ra-ngo-gap-anh-hung-doan-phim-ngan-ai-dung-nghia-nay-co-the-cham-toi-trai-tim-ban-215261207193457711.chn",
+"summary": "AI không tự sinh ra lòng trắc ẩn, nhưng khi được con người dẫn dắt bằng sự tử tế và tôn trọng nguyên bản, nó có thể trở thành phương tiện khuếch đại những điều tử tế ấy đi xa hơn, chạm tới nhiều người hơn.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/7/avatar1796646818376-17966468192162098067095.gif",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-07T19:27:00+07:00",
+"found": "2026-12-07T19:44:58+07:00"
+},
+{
 "id": "12be434122c9",
 "title": "Vụ gian lận thi ở Tuyên Quang: Bộ Công an làm rõ trách nhiệm của UBND tỉnh",
 "link": "https://thanhnien.vn/vu-gian-lan-thi-o-tuyen-quang-bo-cong-an-lam-ro-trach-nhiem-cua-ubnd-tinh-185261207090331679.htm",
@@ -235,15 +345,27 @@
 "found": "2026-12-07T19:29:49+07:00"
 },
 {
-"id": "0b7e0adaa3dd",
-"title": "Tổng giám đốc Khoáng sản TKV bị bắt trong vụ hóa chất Đức Giang",
-"link": "https://vietnamnet.vn/tong-giam-doc-khoang-san-tkv-bi-bat-trong-vu-hoa-chat-duc-giang-2582708.html",
-"summary": "Ông Trịnh Văn Tuệ, Tổng giám đốc Tổng công ty Khoáng sản TKV, bị cáo buộc nhận hối lộ trong vụ án xảy ra tại Tập đoàn Hóa chất Đức Giang.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/7/tong-giam-doc-khoang-san-tkv-bi-bat-trong-vu-hoa-chat-duc-giang-2792.png?width=0&s=vaWbI3svtOr5W1rj_nW-SQ",
-"source": "VietnamNet",
+"id": "42b81acf2556",
+"title": "Phẫn nộ kẻ đập vỡ kính nhiều ô tô, tấn công người đi đường trên phố Hà Nội",
+"link": "https://kenh14.vn/phan-no-ke-dap-vo-kinh-nhieu-o-to-tan-cong-nguoi-di-duong-tren-pho-ha-noi-21526120718122323.chn",
+"summary": "Một người đàn ông có biểu hiện bất thường dùng vật cứng đập phá, hư hỏng nhiều ô tô trên đường Nguyễn Trãi, thậm chí còn xô đẩy, tấn công người đi đường.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/7/avatar1796641891132-17966418915981824843268.jpg",
+"source": "Kenh14",
 "cat": "xh",
-"published": "2026-12-07T19:16:15+07:00",
-"found": "2026-12-07T19:29:49+07:00"
+"published": "2026-12-07T19:21:00+07:00",
+"found": "2026-12-07T19:44:58+07:00"
+},
+{
+"id": "3bf934113aab",
+"title": "u-17 nhật đấu với u-17 pháp",
+"link": "https://www.24h.com.vn/bong-da/truc-tiep-bong-da-u17-nhat-ban-u17-phap-samurai-xanh-gap-thu-thach-lon-u17-world-cup-c48a1817090.html",
+"summary": "Trực tiếp bóng đá U17 Nhật Bản - U17 Pháp: Samurai xanh gặp thử thách lớn (U17 World Cup) (Tin tức 24h)",
+"image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSbDnR4PkyXdqrlgXH7g0Ph_vO38p14ILMBrdeAnGFgh0uvqdx8vjFb_Kc8IpE",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-07T19:20:00+07:00",
+"traffic": "1000+",
+"found": "2026-12-07T19:44:58+07:00"
 },
 {
 "id": "51b99c57e918",
@@ -343,6 +465,17 @@
 "cat": "xh",
 "published": "2026-12-07T19:05:00+07:00",
 "found": "2026-12-07T19:29:49+07:00"
+},
+{
+"id": "daac7910afda",
+"title": "TPHCM phát triển đô thị quanh 18 tuyến metro, giữ quỹ nhà ở giá rẻ",
+"link": "https://dantri.com.vn/bat-dong-san/tphcm-phat-trien-do-thi-quanh-18-tuyen-metro-giu-quy-nha-o-gia-re-20261207183506416.htm",
+"summary": "(Dân trí) - Với mạng lưới 18 tuyến metro dài 960km đến năm 2050, TPHCM quy hoạch các khu đô thị nén quanh nhà ga nhưng vẫn giữ chỉ tiêu nhà ở xã hội và bố trí nhà giá rẻ vùng lân cận.",
+"image": "https://cdnphoto.dantri.com.vn/TdGY7s4PgOFHr9_CEXOp9BulRRQ=/2026/12/07/metro-tphcm-huy-bach-cropped-1796643074106.jpg",
+"source": "Dân Trí",
+"cat": "bds",
+"published": "2026-12-07T19:04:11+07:00",
+"found": "2026-12-07T19:44:58+07:00"
 },
 {
 "id": "9d33c369c44f",
@@ -899,7 +1032,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-07T18:10:00+07:00",
-"traffic": "200+",
+"traffic": "500+",
 "found": "2026-12-07T19:29:49+07:00"
 },
 {
@@ -965,17 +1098,6 @@
 "image": "",
 "source": "Báo Mới",
 "cat": "bds",
-"published": "2026-12-07T18:06:00+07:00",
-"found": "2026-12-07T19:29:49+07:00"
-},
-{
-"id": "f0a351b30846",
-"title": "Phẫn nộ kẻ đập vỡ kính nhiều ô tô, tấn công người đi đường trên phố Hà Nội",
-"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNclhxbGRCV293My1JTTVRa0Rxc2w0ZktkdHBQYTBFV1JHZG5iNmFxakdVUVROZHJNN2JEVHcxaWM2X0kxdW5DM2tYN013QjVmbUVEZ0hzVXA2UlhldzA3aW9feEpQdTVKYnZuUU1KUDd4d1RUTEtKMk9XRkRGOUcyckZuTWR6dDNscm84YW5jYlhtalV3ckRPam9DeGszc3E2VmVfbjI3TndrZDZYX01mX21zNHQ4UQ?oc=5",
-"summary": "Nguồn: aFamily",
-"image": "",
-"source": "Google News",
-"cat": "xh",
 "published": "2026-12-07T18:06:00+07:00",
 "found": "2026-12-07T19:29:49+07:00"
 },
@@ -27854,127 +27976,6 @@
 "cat": "tc",
 "published": "2026-12-04T12:48:00+07:00",
 "found": "2026-12-04T14:27:45+07:00"
-},
-{
-"id": "81297b096725",
-"title": "Ghế CEO Nvidia của Jensen Huang có nguy cơ lại lung lay",
-"link": "https://vnexpress.net/ghe-ceo-nvidia-cua-jensen-huang-co-nguy-co-lai-lung-lay-5152280.html",
-"summary": "Các nghị sĩ Mỹ kêu gọi Jensen Huang từ chức và chỉ trích việc Nvidia không có người kế nhiệm, khiến ghế CEO của ông một lần nữa lung lay.",
-"image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/04/Screenshot20261110083913-17963-7534-3588-1796361390.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=EY_hgVylXQQBHbNhI5EsYw",
-"source": "VnExpress",
-"cat": "tc",
-"published": "2026-12-04T12:47:31+07:00",
-"found": "2026-12-04T13:44:54+07:00"
-},
-{
-"id": "5417a602d8f5",
-"title": "FPT sắp làm tổ hợp giáo dục tại một tỉnh đặc biệt, đón hơn 3.800 học sinh, sinh viên mỗi năm",
-"link": "https://cafef.vn/fpt-sap-lam-to-hop-giao-duc-tai-mot-tinh-dac-biet-don-hon-3800-hoc-sinh-sinh-vien-moi-nam-188261204110255365.chn",
-"summary": "Dự án Tổ hợp giáo dục tại phường Đồng Hới có tổng vốn đầu tư 338 tỷ đồng, diện tích sử dụng đất dự kiến 5,1 ha, quy mô tiếp nhận khoảng 3.840 học sinh, sinh viên mỗi năm.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/4/dsc08152-179635692956146615433-0-0-1102-1763-crop-1796356937024307292174.jpg",
-"source": "CafeF",
-"cat": "bds",
-"published": "2026-12-04T12:47:00+07:00",
-"found": "2026-12-04T13:29:42+07:00"
-},
-{
-"id": "a90977f88442",
-"title": "Nóng: Ngân hàng Nhà nước hoán đổi thành công 2 tỷ USD, bơm gần 50.000 tỷ đồng ra thị trường trong ngày 4/12",
-"link": "https://cafef.vn/nong-ngan-hang-nha-nuoc-hoan-doi-thanh-cong-2-ty-usd-bom-gan-50000-ty-dong-ra-thi-truong-trong-ngay-4-12-188261204124857997.chn",
-"summary": "Nhu cầu hoán đổi ngoại tệ của các ngân hàng trong phiên giao dịch ngày 3/12 được ước tính lên tới hơn 5,3 tỷ USD, gấp hơn 2,6 lần khối lượng chào giao dịch của Ngân hàng Nhà nước.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/4/nhnn-179636327625459118533-0-53-769-1283-crop-17963632832371708980141.png",
-"source": "CafeF",
-"cat": "tc",
-"published": "2026-12-04T12:47:00+07:00",
-"found": "2026-12-04T13:29:42+07:00"
-},
-{
-"id": "0ff70b8545a1",
-"title": "Hà Nội tiếp tục đề xuất thu hồi hơn 746ha đất để thực hiện 139 dự án",
-"link": "https://tuoitre.vn/ha-noi-tiep-tuc-de-xuat-thu-hoi-hon-746ha-dat-de-thuc-hien-139-du-an-100261204112223454.htm",
-"summary": "UBND TP Hà Nội đề xuất bổ sung 139 dự án vào danh mục các công trình, dự án thu hồi đất để phát triển kinh tế - xã hội vì lợi ích quốc gia, công cộng, với tổng diện tích đất thu hồi 746,79ha.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/4/pha-do-17963634603031823595218-126-0-1376-2000-crop-1796363500804497508880.jpg",
-"source": "Tuổi Trẻ",
-"cat": "xh",
-"published": "2026-12-04T12:47:00+07:00",
-"found": "2026-12-04T14:27:45+07:00"
-},
-{
-"id": "f506a0f47883",
-"title": "CSGT xử lý taxi 7 chỗ biến tướng xe giường nằm chở bệnh nhân ở TPHCM",
-"link": "https://vietnamnet.vn/csgt-xu-ly-taxi-7-cho-bien-tuong-xe-giuong-nam-cho-benh-nhan-2581776.html",
-"summary": "Phát hiện nhiều taxi 7 chỗ tự ý hạ ghế, lắp băng nằm để chở bệnh nhân từ bệnh viện ở TPHCM về các địa phương, CSGT đã lập biên bản xử lý các tài xế vi phạm.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/4/csgt-xu-ly-taxi-7-cho-bien-tuong-xe-giuong-nam-cho-benh-nhan-o-tphcm-1133.jpg?width=0&s=BUwYQIh2-l__VpXi8GpsKw",
-"source": "VietnamNet",
-"cat": "xh",
-"published": "2026-12-04T12:46:51+07:00",
-"found": "2026-12-04T13:29:42+07:00"
-},
-{
-"id": "7e7519ba10e5",
-"title": "Cháu bé 13 tuổi bị thương nặng sau tiếng nổ lớn ở căn nhà trên rẫy",
-"link": "https://tuoitre.vn/chau-be-13-tuoi-bi-thuong-nang-sau-tieng-no-lon-o-can-nha-tren-ray-100261204112602247.htm",
-"summary": "Sau tiếng nổ lớn ở căn nhà trên rẫy, một cháu bé 13 tuổi ở Đắk Lắk bị thương ở nhiều vị trí trên cơ thể như mặt, ngực, bụng và 2 tay.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/4/cau-be-13-tuoi-bi-thuong-nang-sau-vu-no-o-nha-ray-le-trung-2026-11-04-2-1796358105609948638583-251-0-1001-1200-crop-17963581332661503447841.jpg",
-"source": "Tuổi Trẻ",
-"cat": "xh",
-"published": "2026-12-04T12:44:00+07:00",
-"found": "2026-12-04T14:27:45+07:00"
-},
-{
-"id": "612cc2bc1fbf",
-"title": "Khối mái thép nặng gấp 1,2 lần tháp Eiffel đã được đưa lên độ cao 40m, Việt Nam sắp sở hữu công trình có thiết kế kết cấu vượt nhịp 81m không cột lớn nhất thế giới với tốc độ thi công thần tốc",
-"link": "https://cafef.vn/khoi-mai-thep-nang-gap-12-lan-thap-eiffel-da-duoc-dua-len-do-cao-40m-viet-nam-sap-so-huu-cong-trinh-co-thiet-ke-ket-cau-vuot-nhip-81m-khong-cot-lon-nhat-the-gioi-voi-toc-do-thi-cong-than-toc-188261204102227932.chn",
-"summary": "Trung tâm Hội nghị và Triển lãm APEC tại Phú Quốc đã đạt gần 80% tiến độ thi công. Nhiều hạng mục chính đang bước vào giai đoạn hoàn thiện, dự kiến đưa toàn tổ hợp về đích sớm 6 tháng.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/4/image5-23-1024x683-1796354394865740138821-0-0-640-1024-crop-17963544008382070532366.jpg",
-"source": "CafeF",
-"cat": "bds",
-"published": "2026-12-04T12:42:00+07:00",
-"found": "2026-12-04T13:29:42+07:00"
-},
-{
-"id": "fcae3437036c",
-"title": "Ngành cá tra hướng đến phát triển bền vững, đón cơ hội thị trường năm 2027",
-"link": "https://tuoitre.vn/nganh-ca-tra-huong-den-phat-trien-ben-vung-don-co-hoi-thi-truong-nam-2027-10026120412025283.htm",
-"summary": "Ngày 4-12, Bộ Nông nghiệp và Môi trường phối hợp UBND tỉnh Đồng Tháp tổ chức hội nghị tổng kết ngành hàng cá tra năm 2026.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/4/che-bien-2-1796359957553908381405-0-0-1600-2560-crop-17963602700061700931451.jpg",
-"source": "Tuổi Trẻ",
-"cat": "tc",
-"published": "2026-12-04T12:41:00+07:00",
-"found": "2026-12-04T13:44:54+07:00"
-},
-{
-"id": "17a573d897c3",
-"title": "Lớn lên ở khu tập thể cũ, cha mẹ chọn căn hộ theo tiêu chuẩn nào?",
-"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQzJDcTZ2YnY4TXA4RWxHNENzcjNYVWhfM3pfUGM3VHNZUkNHV1Rac1laUGZ6Q0h5MkpUd0IyR3NUOENmd283Uk80a1UxcWI4dzh5d0hsU2JQX1ZYUjNPY1ZrRjh4NGpLS3IyaFEwNEM2cmhrN0NKNnJ1NzZoLUMzQWEyc2dwbnBQT2lHOTEwaXR1Q3JJWWd1bjZtUm4?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "bds",
-"published": "2026-12-04T12:40:00+07:00",
-"found": "2026-12-04T13:29:42+07:00"
-},
-{
-"id": "9871b64d6c11",
-"title": "Công an TP.HCM tìm người vay tiền lãi nặng từ Ngô Sỹ Nhật",
-"link": "https://tuoitre.vn/cong-an-tphcm-tim-nguoi-vay-tien-lai-nang-tu-ngo-sy-nhat-100261204114832662.htm",
-"summary": "Công an TP.HCM xác định từ tháng 8-2026, bị can Ngô Sỹ Nhật đã cho nhiều người vay tiền với với lãi suất từ 1%/ngày tương đương 30%/tháng hoặc 360%/năm trở lên, qua đó thu lợi bất chính số tiền trên 100 triệu đồng.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/4/chan-dung-nam-thanh-nien-ao-hoa-tiet-son-muc-17963592439811442020116-20-295-706-1392-crop-17963630232631296777819.png",
-"source": "Tuổi Trẻ",
-"cat": "xh",
-"published": "2026-12-04T12:40:00+07:00",
-"found": "2026-12-04T13:29:42+07:00"
-},
-{
-"id": "c7c2ad0989d8",
-"title": "Rủ nhau đi Khe Sanh, Quảng Trị trước khi mùa lá đỏ kết thúc",
-"link": "https://thanhnien.vn/ru-nhau-di-khe-sanh-quang-tri-truoc-khi-mua-la-do-ket-thuc-185261204112643454.htm",
-"summary": "Những hình ảnh rừng phong hương chuyển sắc vàng, đỏ ở Khe Sanh (Quảng Trị) lan truyền trên mạng xã hội, thôi thúc nhiều du khách lên đường khám phá. Từ ngày 4.12, địa phương bắt đầu thí điểm khai thác du lịch tại khu vực này.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/4/2d1a4103-1796358101638122829757-47-0-750-1125-crop-1796358126213296018386.jpg",
-"source": "Thanh Niên",
-"cat": "mxh",
-"published": "2026-12-04T12:39:00+07:00",
-"found": "2026-12-04T13:29:42+07:00"
 }
 ]
 }
