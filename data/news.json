@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-08T08:00:06+07:00",
-"new": 10,
+"updated": "2026-12-08T08:15:16+07:00",
+"new": 17,
 "sources": [
 {
 "name": "VnExpress",
@@ -161,7 +161,7 @@
 "cat": "xh",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=(%22b%E1%BB%A9c+x%C3%BAc%22+OR+%22nh%E1%BB%A9c+nh%E1%BB%91i%22+OR+%22ph%E1%BA%ABn+n%E1%BB%99%22+OR+%22g%C3%A2y+x%C3%B4n+xao%22)+when:2d",
 "ok": true,
-"count": 38
+"count": 37
 },
 {
 "name": "Kenh14",
@@ -213,6 +213,182 @@
 "fix_kenh14_tz": true,
 "items": [
 {
+"id": "b8b357b84688",
+"title": "Nhà đầu tư Hà Nội tìm bài toán dòng tiền bất động sản tại Đà Nẵng",
+"link": "https://vietnamnet.vn/nha-dau-tu-ha-noi-tim-bai-toan-dong-tien-bat-dong-san-tai-da-nang-2581135.html",
+"summary": "Không chỉ dừng ở mục tiêu nghỉ dưỡng, nhiều nhà đầu tư Hà Nội đang mở rộng danh mục sang bất động sản trung tâm Đà Nẵng nhằm tìm kiếm dư địa tích sản và khai thác dòng tiền cho thuê dài hạn.",
+"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/2/nha-dau-tu-ha-noi-tim-bai-toan-dong-tien-bat-dong-san-tai-da-nang-2296.jpg?width=0&s=PRFurpVK0OA0q6jTWnT3ZQ",
+"source": "VietnamNet",
+"cat": "bds",
+"published": "2026-12-08T08:12:36+07:00",
+"found": "2026-12-08T08:15:16+07:00"
+},
+{
+"id": "70177278417f",
+"title": "6 trường hợp được bồi thường về đất khi Nhà nước thu hồi đất từ 2027",
+"link": "https://vietnamnet.vn/6-truong-hop-duoc-boi-thuong-ve-dat-khi-nha-nuoc-thu-hoi-dat-tu-2027-2582803.html",
+"summary": "Luật Đất đai (sửa đổi) có hiệu lực từ 1/7/2027 quy định 6 trường hợp được bồi thường về đất khi Nhà nước thu hồi đất.",
+"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/7/6-truong-hop-duoc-boi-thuong-ve-dat-khi-nha-nuoc-thu-hoi-dat-tu-2027-1934.jpg?width=0&s=MJGH6I9m6BDHQWoM566S3Q",
+"source": "VietnamNet",
+"cat": "bds",
+"published": "2026-12-08T08:07:31+07:00",
+"found": "2026-12-08T05:49:21+07:00"
+},
+{
+"id": "9fbd8c4a97da",
+"title": "Việt Nam có nơi khách phải dậy từ 4h, đi cáp treo lúc 5h để ăn sáng giữa biển mây ở độ cao hơn 3.000 m",
+"link": "https://cafef.vn/viet-nam-co-noi-khach-phai-day-tu-4h-di-cap-treo-luc-5h-de-an-sang-giua-bien-may-o-do-cao-hon-3000-m-188261206192716995.chn",
+"summary": "Để ăn sáng giữa biển mây ở độ cao hơn 3.000 m, du khách phải bắt đầu hành trình khi phần lớn thành phố phía dưới vẫn còn chìm trong bóng tối.",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/6/avatar1796559859553-179655985985183592915.png",
+"source": "CafeF",
+"cat": "bds",
+"published": "2026-12-08T08:05:00+07:00",
+"found": "2026-12-08T08:15:16+07:00"
+},
+{
+"id": "08ac630920a4",
+"title": "Áp lực bủa vây Nvidia, ghế CEO của ông Jensen Huang tiếp tục lung lay?",
+"link": "https://dantri.com.vn/kinh-doanh/ap-luc-bua-vay-nvidia-ghe-ceo-cua-ong-jensen-huang-tiep-tuc-lung-lay-20261208070822150.htm",
+"summary": "(Dân trí) - Việc hoãn nộp báo cáo tài chính cùng hàng loạt cuộc điều tra đẩy tỷ lệ dự đoán CEO Jensen Huang rời Nvidia lên gần 50%.",
+"image": "https://cdnphoto.dantri.com.vn/6_BXn1OC_aUREDFww4Hu1R4hP70=/2026/12/08/huang-1796688336937.webp",
+"source": "Dân Trí",
+"cat": "tc",
+"published": "2026-12-08T08:03:52+07:00",
+"found": "2026-12-08T08:15:16+07:00"
+},
+{
+"id": "930b93f625fc",
+"title": "Chứng khoán Việt Nam: Định giá thấp nhất 10 năm, nhưng chưa phù hợp lướt sóng",
+"link": "https://cafef.vn/chung-khoan-viet-nam-dinh-gia-thap-nhat-10-nam-nhung-chua-phu-hop-luot-song-188261208080015067.chn",
+"summary": "VN-Index giảm 7,3% từ đầu năm 2026, nhưng nếu loại nhóm cổ phiếu Vingroup, mức giảm lên tới 17,1%. Trong bối cảnh lạm phát và lãi suất gia tăng, định giá chứng khoán đã lùi về vùng thấp nhất 10 năm. Tuy nhiên, theo Chứng khoán Rồng Việt, đây có thể là thời điểm thích hợp để tích…",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/8/avatar1796691563808-17966915645422020481731.png",
+"source": "CafeF",
+"cat": "tc",
+"published": "2026-12-08T08:01:00+07:00",
+"found": "2026-12-08T08:15:16+07:00"
+},
+{
+"id": "09a2c8417568",
+"title": "Một công ty chứng khoán dự báo kịch bản VN-Index lùi về vùng 1.580 điểm",
+"link": "https://cafef.vn/mot-cong-ty-chung-khoan-du-bao-kich-ban-vn-index-lui-ve-vung-1580-diem-188261207163206906.chn",
+"summary": "VN-Index hiện vẫn nằm dưới cả bốn đường trung bình động SMA20, SMA50, SMA100 và SMA200.",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/7/chung-khoan-la-gi-1756939542-1796635878439303608449-0-0-750-1200-crop-17966358941141627984213.jpg",
+"source": "CafeF",
+"cat": "tc",
+"published": "2026-12-08T08:01:00+07:00",
+"found": "2026-12-08T08:15:16+07:00"
+},
+{
+"id": "8ebbccf9ac2b",
+"title": "Nâng cấp hạ tầng Làng Đại học Quốc Gia TP.HCM tạo động lực phát triển",
+"link": "https://cafef.vn/nang-cap-ha-tang-lang-dai-hoc-quoc-gia-tphcm-tao-dong-luc-phat-trien-188261207193801307.chn",
+"summary": "Nâng cấp hạ tầng giao thông Làng Đại học Quốc Gia TP.HCM không chỉ tăng khả năng kết nối, mà còn là điều kiện phát huy vai trò của khu vực này và mở ra tiềm năng phát triển, cũng như nâng cao chất lượng đời sống người dân.",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/7/photo1796635304978-17966353055141278464107-17966470837541881520839.jpg",
+"source": "CafeF",
+"cat": "bds",
+"published": "2026-12-08T08:00:00+07:00",
+"found": "2026-12-08T08:15:16+07:00"
+},
+{
+"id": "89d13dd93d74",
+"title": "Xu hướng dịch chuyển không gian sống: Cơ hội cho các khu đô thị cửa ngõ Thanh Hóa",
+"link": "https://cafef.vn/xu-huong-dich-chuyen-khong-gian-song-co-hoi-cho-cac-khu-do-thi-cua-ngo-thanh-hoa-188261207173921839.chn",
+"summary": "Không nhất thiết phải sống giữa trung tâm mới có thể tận hưởng những tiện ích của đô thị. Sự phát triển của hạ tầng giao thông và không gian đô thị Thanh Hóa đang mở ra thêm lựa chọn an cư tại các khu vực cửa ngõ, nơi có khả năng cân bằng giữa chất lượng sống, kết nối và chi phí…",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/7/photo1796631284988-179663128526224652371-1796639967920467393549.jpg",
+"source": "CafeF",
+"cat": "bds",
+"published": "2026-12-08T08:00:00+07:00",
+"found": "2026-12-08T08:15:16+07:00"
+},
+{
+"id": "c814cbf9ca35",
+"title": "AgriS được vinh danh với hai danh hiệu ACGS20 và VNCG50: Nâng chuẩn quản trị, gia tăng sức hấp dẫn trên thị trường vốn",
+"link": "https://cafef.vn/agris-duoc-vinh-danh-voi-hai-danh-hieu-acgs20-va-vncg50-nang-chuan-quan-tri-gia-tang-suc-hap-dan-tren-thi-truong-von-188261207170854646.chn",
+"summary": "Công ty Cổ phần Thành Thành Công – Biên Hòa (AgriS, HOSE: SBT) được vinh danh tại cả hai hạng mục ACGS20 và VNCG50 năm 2026 trong khuôn khổ Diễn đàn Thường niên lần thứ 9 do Viện Thành viên Hội đồng Quản trị Việt Nam (VIOD) tổ chức. Đây là năm thứ ba liên tiếp AgriS được VIOD…",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/7/photo1796627508754-1796627508897395485218-1796638136766250893160.jpg",
+"source": "CafeF",
+"cat": "tc",
+"published": "2026-12-08T08:00:00+07:00",
+"found": "2026-12-08T08:15:16+07:00"
+},
+{
+"id": "8f3f6b82bd84",
+"title": "VCBNeo nâng cao năng lực quản trị, tạo nền tảng tăng trưởng bền vững",
+"link": "https://cafef.vn/vcbneo-nang-cao-nang-luc-quan-tri-tao-nen-tang-tang-truong-ben-vung-188261207171552701.chn",
+"summary": "Kiện toàn hệ thống quản trị rủi ro, chuẩn hóa quy trình tín dụng và đẩy mạnh ứng dụng công nghệ, VCBNeo đang từng bước nâng cao năng lực tự chủ trong quản trị, điều hành. Những cải tiến trong quy trình phê duyệt tín dụng đã giúp ngân hàng rút ngắn thời gian luân chuyển hồ sơ,…",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/7/photo1796632352572-17966323531232042059529-1796638554966782941410.jpg",
+"source": "CafeF",
+"cat": "tc",
+"published": "2026-12-08T08:00:00+07:00",
+"found": "2026-12-08T08:15:16+07:00"
+},
+{
+"id": "0fd722db11f6",
+"title": "Bảo hiểm VietinBank 5 năm liên tiếp thăng hạng trong “Top 500 doanh nghiệp lớn nhất Việt Nam”",
+"link": "https://dantri.com.vn/kinh-doanh/bao-hiem-vietinbank-5-nam-lien-tiep-thang-hang-trong-top-500-doanh-nghiep-lon-nhat-viet-nam-20261207154434076.htm",
+"summary": "(Dân trí) - Theo bảng xếp hạng “Top 500 doanh nghiệp lớn nhất Việt Nam” (VNR500) năm 2026 do Vietnam Report công bố, Bảo hiểm VietinBank (VBI) tăng 32 bậc so với năm 2025, vươn lên vị trí 312, đánh dấu hành trình 5 năm liên tiếp thăng hạng trong bảng xếp hạng.",
+"image": "https://cdnphoto.dantri.com.vn/pOv0VeSSaLXZc2itv2taiQxYaUo=/2026/12/07/anh-1-3-cropped-1796632890449.jpg",
+"source": "Dân Trí",
+"cat": "tc",
+"published": "2026-12-08T08:00:00+07:00",
+"found": "2026-12-08T08:15:16+07:00"
+},
+{
+"id": "bf0d064bb874",
+"title": "Đất ở bị thu hồi nhưng chưa xây nhà: Có được bố trí tái định cư?",
+"link": "https://vietnamnet.vn/dat-o-bi-thu-hoi-nhung-chua-xay-nha-co-duoc-bo-tri-tai-dinh-cu-2582854.html",
+"summary": "Vợ chồng mua một thửa đất ở bằng tiền vay ngân hàng để tạo lập chỗ ở riêng, nhưng chưa xây nhà thì đất bị thu hồi toàn bộ để thực hiện dự án khu đô thị mới. Trường hợp này có được bố trí đất tái định cư, hỗ trợ tiền để đủ suất tối thiểu?",
+"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/7/dat-o-bi-thu-hoi-nhung-chua-xay-nha-co-duoc-bo-tri-tai-dinh-cu-3227.jpg?width=0&s=-n1nDVM8e49eM6iTa6E4MA",
+"source": "VietnamNet",
+"cat": "bds",
+"published": "2026-12-08T08:00:00+07:00",
+"found": "2026-12-08T08:15:16+07:00"
+},
+{
+"id": "21ea802ff0aa",
+"title": "Lotte Mart tung loạt ưu đãi mới đến 59% dịp sinh nhật tuổi 18",
+"link": "https://vietnamnet.vn/lotte-mart-tung-loat-uu-dai-moi-den-59-dip-sinh-nhat-tuoi-18-2582685.html",
+"summary": "Mừng sinh nhật 18 năm, Lotte Mart triển khai loạt ưu đãi đến hết ngày 15/12/2026. Khách hàng được giảm giá đến 59% và có cơ hội nhận ô tô điện VinFast VF5 Plus cùng nhiều phần quà.",
+"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/7/lotte-mart-tung-loat-uu-dai-moi-den-59-dip-sinh-nhat-tuoi-18-864.jpeg?width=0&s=U-KGLlEGzGDvd7VSqaBJhQ",
+"source": "VietnamNet",
+"cat": "tc",
+"published": "2026-12-08T08:00:00+07:00",
+"found": "2026-12-08T08:15:16+07:00"
+},
+{
+"id": "a40c2c471ca9",
+"title": "Coastal Quảng Ngãi khởi động chương trình ‘Mùa yêu thương của cộng đồng’",
+"link": "https://thanhnien.vn/coastal-quang-ngai-khoi-dong-chuong-trinh-mua-yeu-thuong-cua-cong-dong-185261207171505661.htm",
+"summary": "Từ tháng 12.2026 đến tháng 1.2027, chủ đầu tư Coastal Quảng Ngãi - A Community by HAUS triển khai chương trình 'Mùa yêu thương của cộng đồng' với hai hoạt động chính là 'Ngày hội Gia đình cùng Coastal' và 'Cùng Coastal Quảng Ngãi đón xuân', hướng đến gia đình và doanh nghiệp…",
+"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/7/img9490-1796638009744782740831-0-283-1417-2550-crop-17966381651811394654380.jpg",
+"source": "Thanh Niên",
+"cat": "tc",
+"published": "2026-12-08T08:00:00+07:00",
+"found": "2026-12-08T08:15:16+07:00"
+},
+{
+"id": "8b3236dfbe54",
+"title": "Học sinh biến vỏ tôm thành bột màu vẽ tranh",
+"link": "https://thanhnien.vn/hoc-sinh-bien-vo-tom-thanh-bot-mau-ve-tranh-18526120718534913.htm",
+"summary": "Vỏ tôm sau chế biến vốn ít ai để mắt tới đã được 2 học sinh Trường THPT Tắc Vân (Cà Mau) nghiên cứu làm thành bột màu vẽ tranh.",
+"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/7/2-179664404430496506611-41-0-1116-1720-crop-17966609723792027176331.jpg",
+"source": "Thanh Niên",
+"cat": "mxh",
+"published": "2026-12-08T08:00:00+07:00",
+"found": "2026-12-08T08:15:16+07:00"
+},
+{
+"id": "7a35e5142994",
+"title": "Elon Musk mất 36 tỷ USD vì thương vụ Tesla - SpaceX đổ bể",
+"link": "https://vnexpress.net/elon-musk-mat-36-ty-usd-vi-thuong-vu-tesla-spacex-do-be-5153515.html",
+"summary": "Tài sản của Musk bị kéo tụt khi cổ phiếu Tesla, SpaceX cùng mất giá phiên đầu tuần vì đàm phán sáp nhập thất bại.",
+"image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/08/2026t162337z-rc26znau7izn-rtrm-5713-6329-1796690485.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=SbGVE8xhGO8p9vUHs8m2sA",
+"source": "VnExpress",
+"cat": "tc",
+"published": "2026-12-08T07:54:40+07:00",
+"found": "2026-12-08T08:15:16+07:00"
+},
+{
 "id": "18ce89867975",
 "title": "Nên lợp ngói gì cho nhà mái Nhật?",
 "link": "https://cafef.vn/nen-lop-ngoi-gi-cho-nha-mai-nhat-18826120806534962.chn",
@@ -233,6 +409,17 @@
 "cat": "tc",
 "published": "2026-12-08T07:52:51+07:00",
 "found": "2026-12-08T08:00:06+07:00"
+},
+{
+"id": "02896d99fbf8",
+"title": "Giá vàng thế giới giảm trước cuộc họp Fed, SJC lùi về 137 triệu đồng/lượng",
+"link": "https://dantri.com.vn/kinh-doanh/gia-vang-the-gioi-giam-truoc-cuoc-hop-fed-sjc-lui-ve-137-trieu-dongluong-20261208063927631.htm",
+"summary": "(Dân trí) - Đầu giờ sáng 8/12 (giờ Việt Nam), giá vàng thế giới giao ngay quanh 3.770–3.780 USD/ounce, giảm khoảng 17 USD/ounce so với sáng hôm trước.",
+"image": "https://cdnphoto.dantri.com.vn/2BBJs52dH4vZvl1f4FUpVIV7h1Y=/2026/12/08/vangmq13-1796686586265.jpg?watermark=v1,v2",
+"source": "Dân Trí",
+"cat": "tc",
+"published": "2026-12-08T07:52:43+07:00",
+"found": "2026-12-08T08:15:16+07:00"
 },
 {
 "id": "20aee5f3018c",
@@ -442,7 +629,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-08T07:10:00+07:00",
-"traffic": "200+",
+"traffic": "500+",
 "found": "2026-12-08T07:44:55+07:00"
 },
 {
@@ -599,8 +786,20 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-08T06:50:00+07:00",
-"traffic": "100+",
+"traffic": "200+",
 "found": "2026-12-08T07:29:45+07:00"
+},
+{
+"id": "69f0a17a0121",
+"title": "fa cup",
+"link": "https://www.bbc.com/sport/football/articles/cm792j5y2vdvo",
+"summary": "Man Utd drawn away to Chelsea in FA Cup third round (BBC)",
+"image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSabJ9fmRKP7slEkDOJiyWovJGWG1m7KrL0ud1bM9Xs-Lr1vaM_jz1jy9BXtJA",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-08T06:50:00+07:00",
+"traffic": "100+",
+"found": "2026-12-08T08:15:16+07:00"
 },
 {
 "id": "c73a805a8e44",
@@ -939,17 +1138,6 @@
 "source": "Thanh Niên",
 "cat": "tc",
 "published": "2026-12-08T05:49:00+07:00",
-"found": "2026-12-08T05:49:21+07:00"
-},
-{
-"id": "70177278417f",
-"title": "6 trường hợp được bồi thường về đất khi Nhà nước thu hồi đất từ 2027",
-"link": "https://vietnamnet.vn/6-truong-hop-duoc-boi-thuong-ve-dat-khi-nha-nuoc-thu-hoi-dat-tu-2027-2582803.html",
-"summary": "Luật Đất đai (sửa đổi) có hiệu lực từ 1/7/2027 quy định 6 trường hợp được bồi thường về đất khi Nhà nước thu hồi đất.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/7/6-truong-hop-duoc-boi-thuong-ve-dat-khi-nha-nuoc-thu-hoi-dat-tu-2027-1934.jpg?width=0&s=MJGH6I9m6BDHQWoM566S3Q",
-"source": "VietnamNet",
-"cat": "bds",
-"published": "2026-12-08T05:45:00+07:00",
 "found": "2026-12-08T05:49:21+07:00"
 },
 {
@@ -27811,195 +27999,6 @@
 "source": "Dân Trí",
 "cat": "tc",
 "published": "2026-12-04T16:41:29+07:00",
-"found": "2026-12-04T19:29:52+07:00"
-},
-{
-"id": "9f24304851fe",
-"title": "Trả lương 30 triệu đồng/tháng vẫn khó tuyển thợ xây dựng",
-"link": "https://cafef.vn/tra-luong-30-trieu-dong-thang-van-kho-tuyen-tho-xay-dung-188261204164139742.chn",
-"summary": "Việc nhiều dự án xây dựng đồng loạt triển khai khiến nhu cầu nhân lực tăng mạnh, trong khi nguồn cung lao động không đáp ứng kịp, đẩy chi phí nhân công cao đột biến.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/4/avatar1796377248907-17963772495491646128803.png",
-"source": "CafeF",
-"cat": "bds",
-"published": "2026-12-04T16:41:00+07:00",
-"found": "2026-12-04T19:29:52+07:00"
-},
-{
-"id": "875076a582f5",
-"title": "Cục Thuế: Sẽ ưu tiên hỗ trợ kiều bào xử lý vướng mắc về thuế",
-"link": "https://vnexpress.net/cuc-thue-se-uu-tien-ho-tro-kieu-bao-xu-ly-vuong-mac-ve-thue-5152357.html",
-"summary": "Cục Thuế cho biết sẽ ưu tiên bố trí nhân lực hỗ trợ người Việt Nam định cư ở nước ngoài nộp thuế, xử lý vướng mắc về mã số thuế để tránh gián đoạn chuyến bay.",
-"image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/04/wm1-wm1-dsc2420-1796364628-9432-1796375197.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=c5sUYx5AyII3bS2jv3pelA",
-"source": "VnExpress",
-"cat": "tc",
-"published": "2026-12-04T16:40:55+07:00",
-"found": "2026-12-04T19:29:52+07:00"
-},
-{
-"id": "750b7ce3ee57",
-"title": "2 năm cùng MBV hòa nhịp: Thấu hiểu để đổi mới, kết nối để đồng hành",
-"link": "https://vneconomy.vn/2-nam-cung-mbv-hoa-nhip-thau-hieu-de-doi-moi-ket-noi-de-dong-hanh.htm",
-"summary": "Từ điều chỉnh thời gian giao dịch, tăng cường kết nối với cộng đồng đến các giải pháp tích lũy và chuyển tiền quốc tế, Ngân hàng Việt Nam Hiện Đại (MBV) từng bước cụ thể hóa định hướng “Sống hiện đại, Sống kết nối” bằng những trải nghiệm gắn với nhu cầu thực tế của khách hàng.",
-"image": "https://premedia.vneconomy.vn/files/uploads/2026/12/04/48a87edf0db14a5ca1fb59c87442b2e8-141133.png?w=1200&h=630&mode=crop",
-"source": "VnEconomy",
-"cat": "tc",
-"published": "2026-12-04T16:40:48+07:00",
-"found": "2026-12-04T19:29:52+07:00"
-},
-{
-"id": "e8e9bbba5b2b",
-"title": "Blog chứng khoán: Phái sinh hút tiền ngắn hạn",
-"link": "https://vneconomy.vn/blog-chung-khoan-phai-sinh-hut-tien-ngan-han.htm",
-"summary": "Diễn biến phục hồi khá tốt chiều nay cho thấy phiên giảm mạnh hôm qua rất có thể chỉ là biến động mang tính thời điểm. Thậm chí một cú rung mạnh từ trụ cũng góp phần xả bớt cổ phiếu lỏng lẻo.",
-"image": "https://premedia.vneconomy.vn/files/uploads/2026/12/04/d33f88f780294febb7295d8bccca3f27-141173.png?w=1200&h=630&mode=crop",
-"source": "VnEconomy",
-"cat": "tc",
-"published": "2026-12-04T16:40:37+07:00",
-"found": "2026-12-04T19:29:52+07:00"
-},
-{
-"id": "bb378ec0e426",
-"title": "Đà Nẵng tăng cường hợp tác với các địa phương Trung Quốc",
-"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMGtabTNrXzlfWEpwQld1RGE1ZWZJNTNyRFZuVDdpT0dXMmhYZVBFQ2pJMmhHZExyeDhra1pPN3A4MDRuLW5yby1FZjVTUlNwcUF1UmtSaGlvczVfNHRUaUNCZ3hRN2ZQM3FsR09aRFJzWURRRHhrSE40RXRyMXF3SUp0a3ZucEZnTGhtLVRvSDNUOU0?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-12-04T16:40:22+07:00",
-"found": "2026-12-04T20:15:27+07:00"
-},
-{
-"id": "05d42da96d2f",
-"title": "tuổi trẻ",
-"link": "https://trends.google.com/trending/rss?geo=VN",
-"summary": "",
-"image": "",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-12-04T16:40:00+07:00",
-"traffic": "1000+",
-"found": "2026-12-04T19:29:52+07:00"
-},
-{
-"id": "536da0f60301",
-"title": "xổ số miền nam ngày 4 tháng 12",
-"link": "https://laodong.vn/ldt/tin-tuc/ket-qua-xo-so-mien-nam-hom-nay-412-1811336.ldo",
-"summary": "Kết quả xổ số miền Nam hôm nay 4.12 (Laodong.vn)",
-"image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5GX_9lUXIULR5Rx2QvPR0PjFKqNaLwgRlQmFq5wKJ_dMmi7YDhzljn-PqfNg",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-12-04T16:40:00+07:00",
-"traffic": "200000+",
-"found": "2026-12-04T19:45:05+07:00"
-},
-{
-"id": "e25140d1ca19",
-"title": "Phát hiện nhiều hóa thạch sinh vật biển ở cao nguyên đá Đồng Văn",
-"link": "https://vnexpress.net/phat-hien-nhieu-hoa-thach-sinh-vat-bien-o-cao-nguyen-da-dong-van-5152448.html",
-"summary": "Nhiều mẫu hóa thạch nghi thuộc nhóm huệ biển, động vật không xương sống sống dưới đáy biển từ hàng trăm triệu năm trước, vừa được phát hiện tại xã Lũng Phìn.",
-"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/04/mau-hoa-thach-tren-nen-bao-mo-8489-5716-1796374589.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=mzXEdyhl-94J3c97R7eIKA",
-"source": "VnExpress",
-"cat": "xh",
-"published": "2026-12-04T16:39:52+07:00",
-"found": "2026-12-04T19:29:52+07:00"
-},
-{
-"id": "2491c8eabe89",
-"title": "Bắt 8 người đưa vàng trái phép về Việt Nam",
-"link": "https://tuoitre.vn/bat-8-nguoi-dua-vang-trai-phep-ve-viet-nam-100261204155512586.htm",
-"summary": "Ngày 4-12, Ban Chỉ huy Bộ đội biên phòng tỉnh Thanh Hóa cho biết vừa phối hợp với lực lượng hải quan triệt phá đường dây vận chuyển trái phép vàng từ Lào về Việt Nam, tạm giữ 8 nghi phạm, thu giữ gần 2,4kg vàng nguyên liệu.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/4/cac-nghi-pham-van-chuyen-vang-trai-phep-edit-17963790615721642912274-0-55-1505-2463-crop-1796379122750886340677.jpg",
-"source": "Tuổi Trẻ",
-"cat": "xh",
-"published": "2026-12-04T16:38:00+07:00",
-"found": "2026-12-04T19:29:52+07:00"
-},
-{
-"id": "b274c5a2ae47",
-"title": "Xử lý vi phạm 12 dự án Mường Thanh: Tòa không đảm bảo phòng cháy nhất quyết phải di dời",
-"link": "https://vietnamnet.vn/xu-ly-12-du-an-muong-thanh-nhat-quyet-di-doi-toa-khong-dam-bao-pccc-2581876.html",
-"summary": "Chính quyền cơ sở sẽ phối hợp với chủ đầu tư rà soát từng hộ dân tại 12 dự án Mường Thanh để lập phương án cụ thể về bồi thường, di dời, hỗ trợ, tạm cư.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/4/xu-ly-vi-pham-12-du-an-muong-thanh-toa-khong-dam-bao-phong-chay-nhat-quyet-phai-di-doi-2086.jpg?width=0&s=F3MOZT5Y6ePv99Uc2kTnaw",
-"source": "VietnamNet",
-"cat": "xh",
-"published": "2026-12-04T16:37:52+07:00",
-"found": "2026-12-04T19:29:52+07:00"
-},
-{
-"id": "fff16da7f4d1",
-"title": "Kami mengusulkan survei dan penilaian komprehensif terhadap pencemaran lingkungan di kanal Chín Tế.",
-"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeHAxWWFOYXVIZHk5a2Z2TDhzbndUQVE2dlFRTnZkOEhTX0xjYm01SHRWbmJiZktGWnc5cHpmQmI4QkwzSlpKYzY0eHQ5bWJYRnQxbDlsNVZFSko1WFMtZlFwaHBaVW1jWl9kR2xSRFZqNm9EblVicUYtd1lfTklxTV9JMXVkc3Fxc2d3YXdfVmNzSm9Nck13RVcwYjM?oc=5",
-"summary": "Nguồn: Vietnam.vn",
-"image": "",
-"source": "Google News",
-"cat": "xh",
-"published": "2026-12-04T16:37:15+07:00",
-"found": "2026-12-06T13:29:44+07:00"
-},
-{
-"id": "4cf4a6b0bd77",
-"title": "Bộ trưởng Bộ Tài chính giao Vietlott đạt doanh thu tỷ USD năm 2030",
-"link": "https://dantri.com.vn/kinh-doanh/bo-truong-bo-tai-chinh-giao-vietlott-dat-doanh-thu-ty-usd-nam-2030-20261204162900913.htm",
-"summary": "(Dân trí) - Vietlott ước đạt doanh thu hơn 11.500 tỷ đồng năm 2026, tương đương bình quân trên 31 tỷ đồng mỗi ngày. Bộ Tài chính giao Vietlott hướng tới mục tiêu doanh thu tỷ USD vào năm 2030.",
-"image": "https://cdnphoto.dantri.com.vn/6QvxYFsgm-ml9HC_b_-h7fKzSww=/2026/12/04/1796357283100805643767702853819805643767702853819e6b9a4d7877-edited-cropped-1796376793822.jpg",
-"source": "Dân Trí",
-"cat": "tc",
-"published": "2026-12-04T16:34:10+07:00",
-"found": "2026-12-04T19:29:52+07:00"
-},
-{
-"id": "80d506819fd3",
-"title": "Trương Ngọc Ánh báo giá mua nhà cho đối tác tăng 5.000 lượng vàng so với thực tế",
-"link": "https://vietnamnet.vn/truong-ngoc-anh-bao-gia-mua-nha-cho-doi-tac-tang-5-000-luong-vang-2581882.html",
-"summary": "Theo cáo trạng của Viện KSND TPHCM, Trương Ngọc Ánh và Ngô Mạnh H. mua nhà với giá 7.917,3 lượng vàng. Tuy nhiên, bà Ánh thông báo với đối tác nước ngoài giá mua là 12.917,7 lượng vàng (tức tăng thêm 5.000 lượng).",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/4/truong-ngoc-anh-bao-gia-mua-nha-cho-doi-tac-tang-5-2108.png?width=0&s=AG3gUXzv0SF44HCLNBgvnQ",
-"source": "VietnamNet",
-"cat": "xh",
-"published": "2026-12-04T16:33:48+07:00",
-"found": "2026-12-04T19:29:52+07:00"
-},
-{
-"id": "e9db13154695",
-"title": "Festival OCOP Việt Nam 2026 kéo dài giờ mua sắm đến 23h30 ngày 6-12",
-"link": "https://tuoitre.vn/festival-ocop-viet-nam-2026-keo-dai-gio-mua-sam-den-23h30-ngay-6-12-10026120416071855.htm",
-"summary": "Trước sức hút từ những ngày đầu diễn ra Festival OCOP Việt Nam 2026 tại phố đi bộ Nguyễn Huệ (TP.HCM), ban tổ chức quyết định kéo dài thời gian hoạt động của các gian hàng thêm 6 tiếng trong ngày cuối.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/4/img4774-17963740490721409786135-83-0-1333-2000-crop-17963750253481304257155.jpeg",
-"source": "Tuổi Trẻ",
-"cat": "tc",
-"published": "2026-12-04T16:33:00+07:00",
-"found": "2026-12-04T19:29:52+07:00"
-},
-{
-"id": "8636ba9a3e7e",
-"title": "‏Đòn bẩy hạ tầng và du lịch “kích hoạt” khẩu vị căn hộ mặt biển của người Đà Nẵng‏",
-"link": "https://cafef.vn/don-bay-ha-tang-va-du-lich-kich-hoat-khau-vi-can-ho-mat-bien-cua-nguoi-da-nang-188261204161350613.chn",
-"summary": "‏Bên cạnh dòng vốn từ các nhà đầu tư Hà Nội, TP.HCM, thị trường bất động sản Đà Nẵng chứng kiến chuyển động đáng chú ý khi tầng lớp trung lưu bản địa bắt đầu tái cơ cấu danh mục tài sản, hướng dòng tiền về phân khúc căn hộ mặt biển ở phía Nam trung tâm thành phố.‏",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/4/photo1796368796585-17963687967641644033341-1796375703063254781371.jpg",
-"source": "CafeF",
-"cat": "bds",
-"published": "2026-12-04T16:30:00+07:00",
-"found": "2026-12-04T19:29:52+07:00"
-},
-{
-"id": "420e157e79d7",
-"title": "VietABank điều chỉnh kế hoạch kinh doanh, ưu tiên giảm lãi suất và đồng hành cùng khách hàng",
-"link": "https://cafef.vn/vietabank-dieu-chinh-ke-hoach-kinh-doanh-uu-tien-giam-lai-suat-va-dong-hanh-cung-khach-hang-18826120415554604.chn",
-"summary": "Bám sát định hướng điều hành của Chính phủ và Ngân hàng Nhà nước Việt Nam (NHNN), Ngân hàng TMCP Việt Á (VietABank) chủ động triển khai các giải pháp giảm lãi suất, hỗ trợ khách hàng và điều chỉnh kế hoạch kinh doanh năm 2026. Đây là bước đi nhằm cân đối nguồn lực, chia sẻ khó…",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/4/photo1796354712972-1796354713205274921318-17963746941541310290071.jpg",
-"source": "CafeF",
-"cat": "tc",
-"published": "2026-12-04T16:30:00+07:00",
-"found": "2026-12-04T19:29:52+07:00"
-},
-{
-"id": "3077d4474f47",
-"title": "Phải có phương án chi tiết nếu phá dỡ các chung cư sai phạm của Mường Thanh",
-"link": "https://tuoitre.vn/phai-co-phuong-an-chi-tiet-neu-pha-do-cac-chung-cu-sai-pham-cua-muong-thanh-100261204153506992.htm",
-"summary": "Theo Trưởng Ban Đô thị HĐND TP Hà Nội, việc xử lý theo hệ thống tư pháp và xử lý vi phạm tại từng tòa nhà là hai vấn đề khác nhau, đòi hỏi phải có đánh giá chi tiết.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/4/img9135-1-17963729604812087514886-539-840-1008-1590-crop-1796373254824350195983-88-142-406-650-crop-1796376668180305821748.jpg",
-"source": "Tuổi Trẻ",
-"cat": "xh",
-"published": "2026-12-04T16:29:00+07:00",
 "found": "2026-12-04T19:29:52+07:00"
 }
 ]
