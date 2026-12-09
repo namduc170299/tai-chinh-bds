@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-09T20:00:12+07:00",
-"new": 10,
+"updated": "2026-12-09T20:15:24+07:00",
+"new": 9,
 "sources": [
 {
 "name": "VnExpress",
@@ -161,7 +161,7 @@
 "cat": "xh",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=(%22b%E1%BB%A9c+x%C3%BAc%22+OR+%22nh%E1%BB%A9c+nh%E1%BB%91i%22+OR+%22ph%E1%BA%ABn+n%E1%BB%99%22+OR+%22g%C3%A2y+x%C3%B4n+xao%22)+when:2d",
 "ok": true,
-"count": 40
+"count": 39
 },
 {
 "name": "Kenh14",
@@ -213,6 +213,51 @@
 "fix_kenh14_tz": true,
 "items": [
 {
+"id": "90d4614cf18b",
+"title": "Xe cá nhân chưa bắt buộc phải chuyển đổi xe điện",
+"link": "https://thanhnien.vn/xe-ca-nhan-chua-bat-buoc-phai-chuyen-doi-xe-dien-1852612091817291.htm",
+"summary": "Hà Nội và TP.HCM hướng tới mục tiêu đến năm 2030 chuyển đổi 100% xe buýt, taxi và một số nhóm phương tiện kinh doanh vận tải hành khách sang 'xe xanh'. Song xe cá nhân chưa quy định tỷ lệ hay lộ trình phải chuyển đổi.",
+"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/9/xe-dien-179681548967932532313-137-0-1417-2048-crop-1796815500679940951448.jpeg",
+"source": "Thanh Niên",
+"cat": "tc",
+"published": "2026-12-09T20:12:00+07:00",
+"found": "2026-12-09T20:15:24+07:00"
+},
+{
+"id": "cf06c2f005e5",
+"title": "Gần 500.000 ô tô điện ở Việt Nam, taxi điện chiếm hơn 63%",
+"link": "https://vietnamnet.vn/gan-500-000-o-to-dien-o-viet-nam-taxi-dien-chiem-hon-63-2583604.html",
+"summary": "Việt Nam hiện có gần 493.000 ô tô điện đang lưu hành, trở thành một trong những nước đứng đầu khu vực về tốc độ điện hóa phương tiện giao thông đường bộ. Trong đó taxi và ô tô con kinh doanh vận tải chạy điện chiếm tới 63,4%.",
+"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/9/gan-500-3369.jpg?width=0&s=gZJM4HFOks81YlktYmGO6Q",
+"source": "VietnamNet",
+"cat": "tc",
+"published": "2026-12-09T20:03:37+07:00",
+"found": "2026-12-09T20:15:24+07:00"
+},
+{
+"id": "512dd25b1a39",
+"title": "đà nẵng",
+"link": "https://tuoitre.vn/nhieu-khu-do-thi-khu-dan-cu-dan-da-vao-song-nhung-nha-dau-tu-chua-hoan-thien-ha-tang-100261209121340707.htm",
+"summary": "Nhiều khu đô thị, khu dân cư dân đã vào sống nhưng nhà đầu tư chưa hoàn thiện hạ tầng (Báo Tuổi Trẻ)",
+"image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRli3LK54Rdtmum4tV7hzXLwc94gZ0Z_k8DtMrecq_9RlBxWwdB6poNym8j7dI",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-09T20:00:00+07:00",
+"traffic": "200+",
+"found": "2026-12-09T20:15:24+07:00"
+},
+{
+"id": "70b7fb7a57f8",
+"title": "Làn sóng cải cách thuế thu nhập 2026: Tác động thế nào đến hộ kinh doanh, Freelancer, KOL?",
+"link": "https://kenh14.vn/lan-song-cai-cach-thue-thu-nhap-2026-tac-dong-the-nao-den-ho-kinh-doanh-freelancer-kol-215261209180036514.chn",
+"summary": "Với các quy định mới về thuế thu nhập cá nhân, nhìn chung, khoản chi phí tuân thủ ban đầu, chi phí đầu tư công nghệ sẽ thấp hơn nhiều so với số tiền thuế mà người nộp thuế có thể được giảm.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/9/avatar1796813999745-17968140008571881835265.png",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-09T19:53:00+07:00",
+"found": "2026-12-09T20:15:24+07:00"
+},
+{
 "id": "258f0fa537d9",
 "title": "Người lao động đang đóng BHXH trên cả nước chú ý quy định mới có hiệu lực từ 1/3/2027",
 "link": "https://kenh14.vn/nguoi-lao-dong-dang-dong-bhxh-tren-ca-nuoc-chu-y-quy-dinh-moi-co-hieu-luc-tu-1-3-2027-215261209194240251.chn",
@@ -255,7 +300,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-09T19:40:00+07:00",
-"traffic": "500+",
+"traffic": "2000+",
 "found": "2026-12-09T20:00:12+07:00"
 },
 {
@@ -292,6 +337,17 @@
 "found": "2026-12-09T19:44:59+07:00"
 },
 {
+"id": "f51edf7bc1d9",
+"title": "Gián đoạn xuất khẩu, doanh nghiệp Mỹ kiến nghị tháo gỡ vướng mắc cấp C/O",
+"link": "https://tuoitre.vn/gian-doan-xuat-khau-doanh-nghiep-my-kien-nghi-thao-go-vuong-mac-cap-c-o-100261209184110646.htm",
+"summary": "Việc tạm dừng cấp giấy chứng nhận xuất xứ hàng hóa (C/O) đối với một số trường hợp khiến lượng hàng hóa trị giá ước tính 14,4 triệu USD bị đình trệ mỗi tháng, phát sinh hàng triệu USD chi phí cho doanh nghiệp, theo Hiệp hội Thương mại Mỹ tại Việt Nam.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/9/anh-man-hinh-2026-12-09-luc-183726-1796816297661111186883-1796819825913988706626.png",
+"source": "Tuổi Trẻ",
+"cat": "tc",
+"published": "2026-12-09T19:31:00+07:00",
+"found": "2026-12-09T20:15:24+07:00"
+},
+{
 "id": "187e9fe328a0",
 "title": "Kiến Á chính thức bàn giao căn hộ Citigrand tại khu đô thị Cát Lái, TP.HCM",
 "link": "https://cafef.vn/kien-a-chinh-thuc-ban-giao-can-ho-citigrand-tai-khu-do-thi-cat-lai-tphcm-188261209181938381.chn",
@@ -315,6 +371,28 @@
 "found": "2026-12-09T20:00:12+07:00"
 },
 {
+"id": "0a44ec24ebd8",
+"title": "Dâu tây giảm năng suất, rau củ kém mã trong mùa đông ấm bất thường",
+"link": "https://tuoitre.vn/dau-tay-giam-nang-suat-rau-cu-kem-ma-trong-mua-dong-am-bat-thuong-100261209181509642.htm",
+"summary": "Nắng nóng xuất hiện nhiều khiến nhiều diện tích dâu tây ở Sơn La bị chết, năng suất giảm, còn người trồng rau vụ đông tại Hà Nội cũng chật vật khi sâu bệnh gia tăng, rau củ kém mã.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/9/ca-chua-35-17968130713311529464934-133-0-2278-3432-crop-1796813084395505700351.jpg",
+"source": "Tuổi Trẻ",
+"cat": "tc",
+"published": "2026-12-09T19:27:00+07:00",
+"found": "2026-12-09T20:15:24+07:00"
+},
+{
+"id": "e33a312a2a49",
+"title": "Bị mạo danh lập công ty, sang nhượng quán lâu năm vẫn nợ thuế: Gỡ thế nào?",
+"link": "https://dantri.com.vn/kinh-doanh/bi-mao-danh-lap-cong-ty-sang-nhuong-quan-lau-nam-van-no-thue-go-the-nao-20261209191837818.htm",
+"summary": "(Dân trí) - Người bị mạo danh thành lập doanh nghiệp có thể trình báo công an để được tách nghĩa vụ thuế, gỡ vướng tạm hoãn xuất cảnh mà không phải chờ kết luận xác minh.",
+"image": "https://cdnphoto.dantri.com.vn/1K5jL29fSN2ubFnAC6_TF-ZX9Ow=/2026/12/09/huy-cropped-1796818560916.jpg",
+"source": "Dân Trí",
+"cat": "tc",
+"published": "2026-12-09T19:25:27+07:00",
+"found": "2026-12-09T20:15:24+07:00"
+},
+{
 "id": "bebc30ebd171",
 "title": "Sắp xử phúc thẩm đại án ma tuý từng có 11 án tử hình",
 "link": "https://kenh14.vn/sap-xu-phuc-tham-dai-an-ma-tuy-tung-co-11-an-tu-hinh-215261209192119623.chn",
@@ -335,6 +413,17 @@
 "cat": "bds",
 "published": "2026-12-09T19:21:42+07:00",
 "found": "2026-12-09T19:29:46+07:00"
+},
+{
+"id": "2654c5d5ec8a",
+"title": "Chủ tịch UBND TP Hà Nội: Điều hành tăng trưởng phải gắn với kiểm soát giá cả, bảo vệ thu nhập thực tế của dân",
+"link": "https://tuoitre.vn/chu-tich-ubnd-tp-ha-noi-dieu-hanh-tang-truong-phai-gan-voi-kiem-soat-gia-ca-bao-ve-thu-nhap-thuc-te-cua-dan-100261209181019892.htm",
+"summary": "Chủ tịch UBND TP Hà Nội Vũ Đại Thắng cho biết năm 2027, TP sẽ tập trung giải quyết 5 điểm nghẽn đô thị, xử lý dứt điểm các dự án tồn đọng ngoài ngân sách, phấn đấu thông xe kỹ thuật 7 cầu qua sông Hồng.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/9/gvth-1796814158465250187039-562-1037-1283-2191-crop-17968146443311142527386-42-152-554-972-crop-1796820228904293092431.jpg",
+"source": "Tuổi Trẻ",
+"cat": "tc",
+"published": "2026-12-09T19:21:00+07:00",
+"found": "2026-12-09T20:15:24+07:00"
 },
 {
 "id": "9520c33767b1",
@@ -682,6 +771,17 @@
 "found": "2026-12-09T19:29:46+07:00"
 },
 {
+"id": "289a2080e673",
+"title": "Tổng thống Trump tiếp tục gây sức ép để Fed hạ lãi suất",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbjZ0REE2ZG9QMV93dW52MExmV3VkbjVkdHhIcU9FQ2paaEZQY3VlZEExSXllbGZ0a3NwNlJFOHJNZWNWcUl0NjBqU3NZaDUyc2RFV2xpOHNjczFMWV8tRWNCdHNaSmJaQ3hQaTFZa05YWDR2MkY4OEI1WlBwSGhQUkJfM2trU2c2Rm5FY0ZsMml2QQ?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-12-09T18:32:12+07:00",
+"found": "2026-12-09T20:15:24+07:00"
+},
+{
 "id": "2be10e0a6c07",
 "title": "Muốn làm nhanh hồ sơ đất đai phải qua 'cò': Khởi tố 31 bị can",
 "link": "https://tuoitre.vn/muon-lam-nhanh-ho-so-dat-dai-phai-qua-co-khoi-to-31-bi-can-100261209180520271.htm",
@@ -746,7 +846,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-09T18:30:00+07:00",
-"traffic": "500+",
+"traffic": "1000+",
 "found": "2026-12-09T19:29:46+07:00"
 },
 {
@@ -27801,108 +27901,6 @@
 "cat": "xh",
 "published": "2026-12-07T06:46:00+07:00",
 "found": "2026-12-07T07:30:03+07:00"
-},
-{
-"id": "70b6bbff182e",
-"title": "HLV Fulham nổi giận vì pha vào bóng khiến Josh King chấn thương",
-"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaHRIQ2dwczJRSERwV20teFJhRVo3NTZfZUdtVnJ2U0NxVHlBeWlnVDcxN3BIdkxGeXR4N3JYMWZTN1NWd2ZjckZmMUlfU1hoVld5MzBCcmlRaDN2TjVianlSMW83bjhqd0h2UTkzeHc3Q1RUalJsbmIxWDVJVU0xOEo2RVRKeVhjb2ZFcnQwQWlNX0Qwdm5uV0hOdkdoQVVpb25tY3NOQ2t2M0pYWTVoX3liSkNzUdIBuwFBVV95cUxNU0NPOHhtNEFGRHJ2MDRMTXpqOGNSNDRiaDZNQWFyZ3FnYmZkcVpUUnlqRzZxUmJzblZ2cUdpTWh1T29XWWp4bWU0NUg5WmVwekl5dnRHWkQ4N2FNZ1pLVVV2SUM4VFhwb0VlQTR2c3hscTZnYVl1R2tMSXY4LTVWQi1xbHJnUThYY0RUVlhGN2RsRlZmTVp5bVNoRkdrWUlucEhEbVZQX1Y1NkZ4Y1NFUkktVXZ5SGRkNTQ0?oc=5",
-"summary": "Nguồn: Bongda24h",
-"image": "",
-"source": "Google News",
-"cat": "xh",
-"published": "2026-12-07T06:42:16+07:00",
-"found": "2026-12-07T08:46:28+07:00"
-},
-{
-"id": "2cdfda3c6f5c",
-"title": "âm lịch",
-"link": "https://eva.vn/eva-tam/4-thang-sinh-am-lich-cua-nguoi-trong-chu-tin-gap-kho-co-quy-nhan-dan-duong-c66a691231.html",
-"summary": "4 tháng sinh âm lịch của người trọng chữ tín, gặp khó có quý nhân dẫn đường (Eva.vn)",
-"image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXoQw0KOeLrMgU1sw0tkvYKq6WC0-bmi4AGK13J4OP_2ZX8kflyd7Zbs-DxoA",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-12-07T06:40:00+07:00",
-"traffic": "500+",
-"found": "2026-12-07T07:30:03+07:00"
-},
-{
-"id": "8461691a3972",
-"title": "Việt Nam sắp trình làng máy bay đặc biệt chạy bằng xăng A95, bay cao 7.000 m liên tục 7 giờ",
-"link": "https://kenh14.vn/viet-nam-sap-trinh-lang-may-bay-dac-biet-chay-bang-xang-a95-bay-cao-7000-m-lien-tuc-7-gio-215261206232950642.chn",
-"summary": "Từ những phôi hợp kim nhôm và thép hàng không, công ty Việt Nam đã làm chủ công nghệ chế tạo toàn bộ kết cấu và lắp ráp hoàn chỉnh máy bay.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/6/avatar1796574438648-179657443879633273412.jpg",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-07T06:38:00+07:00",
-"found": "2026-12-07T07:30:03+07:00"
-},
-{
-"id": "2e1b3e0e3662",
-"title": "Lời khai của Shark Bình về việc xóa dữ liệu liên quan đến dự án Antex",
-"link": "https://dantri.com.vn/phap-luat/loi-khai-cua-shark-binh-ve-viec-xoa-du-lieu-lien-quan-den-du-an-antex-20261207004718499.htm",
-"summary": "(Dân trí) - Quá trình điều tra vụ án tiền số Antex, công an phát hiện dữ liệu ví Ngân Lượng liên quan đến dự án trong 4 tháng đã bị xóa. Shark Bình thừa nhận là người chỉ đạo việc này.",
-"image": "https://cdnphoto.dantri.com.vn/EbaxeeRY5QrSgEb3czcnBV8bl6s=/2025/10/07/shark-binh-edited-1759828700199.jpg",
-"source": "Dân Trí",
-"cat": "xh",
-"published": "2026-12-07T06:34:00+07:00",
-"found": "2026-12-07T07:30:03+07:00"
-},
-{
-"id": "4c7f44bd05b1",
-"title": "quảng ngãi",
-"link": "https://nhandan.vn/quang-ngai-xay-dung-phuong-an-sap-xep-don-vi-hanh-chinh-cap-xa-post1007925.html",
-"summary": "Quảng Ngãi xây dựng phương án sắp xếp đơn vị hành chính cấp xã (Báo Nhân Dân điện tử)",
-"image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSvXrrmSS6fGyetZbBPPQyxtvSLbUcSQ5ZO2SnfY6TezgtbwT57XcBSSBAE_KM",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-12-07T06:30:00+07:00",
-"traffic": "200+",
-"found": "2026-12-07T07:30:03+07:00"
-},
-{
-"id": "1a3eb19767d3",
-"title": "mls",
-"link": "https://baonghean.vn/en/st-louis-city-gieo-buon-cho-fc-dallas-ngay-tai-frisco-10357397.html",
-"summary": "St. Louis City inflicted a painful defeat on FC Dallas at Frisco. (Báo Nghệ An)",
-"image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTKFXqa5X6KuqrxVidIIa6cEBqFJsrToW0E1MjvXphhIM8zWwIDY-hNV_SPu-o",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-12-07T06:30:00+07:00",
-"traffic": "100+",
-"found": "2026-12-07T07:30:03+07:00"
-},
-{
-"id": "972871d70d05",
-"title": "Điều gì làm nên mốc lịch sử 21,6 triệu khách quốc tế đến Việt Nam?",
-"link": "https://vnexpress.net/dieu-gi-lam-nen-moc-lich-su-21-6-trieu-khach-quoc-te-den-viet-nam-5152196.html",
-"summary": "Trong 11 tháng, lượt khách quốc tế đến Việt Nam đã vượt cả năm trước, xác lập kỷ lục của ngành trong bối cảnh nhiều nước trong khu vực suy giảm mạnh.",
-"image": "https://i1-dulich.vnecdn.net/2026/12/04/233a0304-1796373416-3752-1796373474.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=wQMtLHs7YIfMU9qIWoPXQA",
-"source": "VnExpress",
-"cat": "mxh",
-"published": "2026-12-07T06:30:00+07:00",
-"found": "2026-12-07T19:29:49+07:00"
-},
-{
-"id": "ee29dda936fe",
-"title": "Một người Việt vừa rời danh sách tỷ phú USD",
-"link": "https://kenh14.vn/mot-nguoi-viet-vua-roi-danh-sach-ty-phu-usd-215261206233135138.chn",
-"summary": "Việt Nam hiện còn 7 tỷ phú USD được Forbes ghi nhận, với tổng khối tài sản ước tính 52,9 tỷ USD.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/6/avatar1796574637978-17965746383181206774715.jpeg",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-07T06:28:00+07:00",
-"found": "2026-12-07T07:30:03+07:00"
-},
-{
-"id": "bd8eb2d35e65",
-"title": "Hơn 50 lần ứng tuyển, nam sinh Cần Thơ chạm đến giấc mơ tiến sĩ, đỗ học bổng Liên minh Châu Âu",
-"link": "https://tuoitre.vn/hon-50-lan-ung-tuyen-nam-sinh-can-tho-cham-den-giac-mo-tien-si-do-hoc-bong-lien-minh-chau-au-100261206194131332.htm",
-"summary": "Đỗ Minh Khôi (25 tuổi) trở thành nghiên cứu sinh tiến sĩ tại Đại học Turin (Ý), thông qua học bổng của Liên minh châu Âu, Marie Skłodowska-Curie Actions.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/6/17965592806742155000047228196216805041984088642472b82fad9d83139122df71cb34e9c2aa4e-17965593384381619389000-249-0-1449-1920-crop-17965991794671424344349.jpg",
-"source": "Tuổi Trẻ",
-"cat": "mxh",
-"published": "2026-12-07T06:27:00+07:00",
-"found": "2026-12-07T08:00:25+07:00"
 }
 ]
 }
