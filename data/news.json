@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-09T19:44:59+07:00",
-"new": 11,
+"updated": "2026-12-09T20:00:12+07:00",
+"new": 10,
 "sources": [
 {
 "name": "VnExpress",
@@ -161,7 +161,7 @@
 "cat": "xh",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=(%22b%E1%BB%A9c+x%C3%BAc%22+OR+%22nh%E1%BB%A9c+nh%E1%BB%91i%22+OR+%22ph%E1%BA%ABn+n%E1%BB%99%22+OR+%22g%C3%A2y+x%C3%B4n+xao%22)+when:2d",
 "ok": true,
-"count": 39
+"count": 40
 },
 {
 "name": "Kenh14",
@@ -213,6 +213,63 @@
 "fix_kenh14_tz": true,
 "items": [
 {
+"id": "258f0fa537d9",
+"title": "Người lao động đang đóng BHXH trên cả nước chú ý quy định mới có hiệu lực từ 1/3/2027",
+"link": "https://kenh14.vn/nguoi-lao-dong-dang-dong-bhxh-tren-ca-nuoc-chu-y-quy-dinh-moi-co-hieu-luc-tu-1-3-2027-215261209194240251.chn",
+"summary": "Luật Bảo hiểm xã hội sửa đổi có hiệu lực từ ngày 1/3/2027 bổ sung cách tính thời gian đóng BHXH có tháng lẻ đối với người lao động tham gia bảo hiểm trước và sau khi đủ tuổi nghỉ hưu.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/9/avatar1796820109750-1796820110599728908577.jpg",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-09T19:52:00+07:00",
+"found": "2026-12-09T20:00:12+07:00"
+},
+{
+"id": "bc6fdd243485",
+"title": "Pháp và Đức thúc đẩy chủ quyền tài chính số của châu Âu",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMVZZM294ZWhzZlN6RFR5VUZ0V3lhUEZVU2tHZDFsYnFXaGU2LUM2Q2VvdDA1bEpuQWdzNENwdTRUb1pIVzBiS09pM3llbkZuWC1IcWFNOEhZNzJFdEJMOVhtaTZwdC1FdnFkRld6N3ZNcUFaUVBCRjllU05UOUZkUFBmYnJOTWMtcTNNajVlYUhGUQ?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-12-09T19:47:00+07:00",
+"found": "2026-12-09T20:00:12+07:00"
+},
+{
+"id": "02f2040b0174",
+"title": "nguyễn tri thức",
+"link": "https://vnexpress.net/nguyen-thu-truong-y-te-nguyen-tri-thuc-bi-de-nghi-ky-luat-5154364.html",
+"summary": "Nguyên Thứ trưởng Y tế Nguyễn Tri Thức bị đề nghị kỷ luật (VnExpress)",
+"image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTNNs_zkZGJE6SLNTXVzb-FYeBrqltlEIbFTR9rIMdeEaIZE3XtyEXKXQYWN0c",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-09T19:40:00+07:00",
+"traffic": "200+",
+"found": "2026-12-09T20:00:12+07:00"
+},
+{
+"id": "c0098302810a",
+"title": "shopee cup",
+"link": "https://bongdaplus.vn/bong-da-chau-a/hlv-cua-pkr-svay-rieng-cahn-co-hai-con-quai-vat-5313312612.html",
+"summary": "HLV của PKR Svay Rieng: ‘CAHN có hai con quái vật’ (Tạp chí Bóng đá)",
+"image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRlxTAQf5cAbd2QpKkIPOYi94dBuCq_mnHpEfjqi1OsMSYKLwsZc4fNiC0wfrE",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-09T19:40:00+07:00",
+"traffic": "500+",
+"found": "2026-12-09T20:00:12+07:00"
+},
+{
+"id": "4d560e5b60a2",
+"title": "Đang đào công sự, dân quân ở Yên Bái phát hiện vật thể lạ, 31 năm sau chuyên gia giải mã kỹ thuật chế tác",
+"link": "https://kenh14.vn/dang-dao-cong-su-dan-quan-o-yen-bai-phat-hien-vat-the-la-31-nam-sau-chuyen-gia-giai-ma-ky-thuat-che-tac-215261209194642988.chn",
+"summary": "Sau 31 năm kể từ ngày phát hiện vật thể lạ, các chuyên gia vừa công bố kết quả nghiên cứu đáng chú ý.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/9/avatar1796820365193-1796820365919102982007.jpeg",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-09T19:39:00+07:00",
+"found": "2026-12-09T20:00:12+07:00"
+},
+{
 "id": "3b924bf09fcd",
 "title": "Lùi ô tô từ nhà ra đường, tông xe đậu bên đường lật nghiêng ở Nha Trang",
 "link": "https://thanhnien.vn/lui-o-to-tu-nha-ra-duong-tong-xe-dau-ben-duong-lat-nghieng-o-nha-trang-185261209185430045.htm",
@@ -246,6 +303,18 @@
 "found": "2026-12-09T19:44:59+07:00"
 },
 {
+"id": "82c852d5b199",
+"title": "ngân hàng",
+"link": "https://dantri.com.vn/kinh-doanh/nhieu-ngan-hang-bat-ngo-giam-ca-ngan-ty-dong-chi-tieu-loi-nhuan-nam-20261208145213923.htm",
+"summary": "Nhiều ngân hàng bất ngờ giảm cả ngàn tỷ đồng chỉ tiêu lợi nhuận năm (Báo Dân trí)",
+"image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6MXgwnuPh4GVXClqDyIjsV7pziiQDptSG_BLLh1Bsa7a0uhxwcGAFSABFh4c",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-09T19:30:00+07:00",
+"traffic": "5000+",
+"found": "2026-12-09T20:00:12+07:00"
+},
+{
 "id": "bebc30ebd171",
 "title": "Sắp xử phúc thẩm đại án ma tuý từng có 11 án tử hình",
 "link": "https://kenh14.vn/sap-xu-phuc-tham-dai-an-ma-tuy-tung-co-11-an-tu-hinh-215261209192119623.chn",
@@ -277,6 +346,28 @@
 "cat": "xh",
 "published": "2026-12-09T19:19:53+07:00",
 "found": "2026-12-09T19:44:59+07:00"
+},
+{
+"id": "a9945e7c2753",
+"title": "Chàng trai 9X TP.HCM biến sợi len thành búp bê văn hóa Việt",
+"link": "https://tuoitre.vn/chang-trai-9x-tphcm-bien-soi-len-thanh-bup-be-van-hoa-viet-100261209165737638.htm",
+"summary": "Từng loay hoay sau biến cố nghỉ việc và băn khoăn trước định kiến nghề len sợi chỉ dành cho nữ, Nguyễn Nhân Nghĩa (sinh năm 1998, ngụ xã Hưng Long, TP.HCM) đã kiên trì tự học rồi rẽ sang làm búp bê len mang đậm dấu ấn văn hóa Việt.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/9/34-1796810090343761951190-0-0-1600-2560-crop-1796810118512409279794.jpg",
+"source": "Tuổi Trẻ",
+"cat": "mxh",
+"published": "2026-12-09T19:18:00+07:00",
+"found": "2026-12-09T20:00:12+07:00"
+},
+{
+"id": "1d4b64290abd",
+"title": "Báo Dân trí đạt Giải C Giải thưởng báo chí về tiết kiệm năng lượng",
+"link": "https://dantri.com.vn/kinh-doanh/bao-dan-tri-dat-giai-c-giai-thuong-bao-chi-ve-tiet-kiem-nang-luong-20261209185948226.htm",
+"summary": "(Dân trí) - Giải thưởng báo chí về sử dụng năng lượng tiết kiệm, hiệu quả năm 2026 vinh danh 32 tác phẩm xuất sắc. Nhóm tác giả báo Dân trí đạt Giải C với loạt 4 bài viết.",
+"image": "https://cdnphoto.dantri.com.vn/0pK6AX5v6Js0X6FbmJGABOPqINs=/2026/12/09/1796817180618148938534959489784316706467941958518310b18c7b726c4e95a2bfae36b42c7bdd5-1796817380245.jpg?watermark=v1",
+"source": "Dân Trí",
+"cat": "tc",
+"published": "2026-12-09T19:12:32+07:00",
+"found": "2026-12-09T20:00:12+07:00"
 },
 {
 "id": "6fb23c07e9d3",
@@ -521,7 +612,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-09T18:40:00+07:00",
-"traffic": "100+",
+"traffic": "200+",
 "found": "2026-12-09T19:29:46+07:00"
 },
 {
@@ -1321,6 +1412,17 @@
 "cat": "tc",
 "published": "2026-12-09T17:05:00+07:00",
 "found": "2026-12-09T19:29:46+07:00"
+},
+{
+"id": "1371bf451236",
+"title": "Phụ huynh đăng tin nhắn tố thầy giáo, nhưng lạ lắm: phụ huynh bảo đem con về nhà tự dạy, giáo viên thở phào: may quá mình không gặp phụ huynh như này",
+"link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNT2FkTi1XTmQ2WlJ6dGZnRFN6eWd6czRmR2UydUYtSVQ5UDFuOXdhYkYwTGQ3dFR5ekdJSEFtemRvc25FUjVJbXlVc0VITmkxcVI0TzdPaVlIZkVsZm1MRDJXZG9IU0dJMFR1SDVtdll3MXhkeHl3ejBzWVJQMWNXd1NwMGdlT2hHaXFycVdDZ0tnM0wwb21XN3ZqUmYwbUxiTzFaSUFBVnBUYXpveV95RmVTbzFwRlZlbGpEMjJyQjJIUEZJWWZ3SW1DWU5WcHFrUnZwbTlkdFlpRDZjU0pjVzV5Snh2OENYM3lGZ1c2cVI2NkVnSC1ZWlBsOS1yZ2RpVldEUVhSNA?oc=5",
+"summary": "Nguồn: Home.vn",
+"image": "",
+"source": "Google News",
+"cat": "xh",
+"published": "2026-12-09T17:03:49+07:00",
+"found": "2026-12-09T20:00:12+07:00"
 },
 {
 "id": "52a8084ec705",
@@ -7438,6 +7540,17 @@
 "cat": "tc",
 "published": "2026-12-09T07:14:00+07:00",
 "found": "2026-12-09T11:32:01+07:00"
+},
+{
+"id": "e2b072966de6",
+"title": "Thông tin mới nhất về vụ bà nội bạo hành cháu 3 tuổi ở Đồng Nai",
+"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSldDekVKd2NmQUpWd3V5UndkMEdJenlSVGM3LWdxV25Ya1pIbEJLa1F4RFhkM1lCak5KZWI5bGJPUk1yNkNwNXZmS1VGeGZKQ2VPZlZ6QXFUZEtnaDhNbkZiRUJRaWF2NVdEWGVwRGFSbDR0bk90c2VQUEtXVEpTYjZQb21XV1dxMXBCOFdiUkdrMjBmNG9GSkJFY05Pd0RDeF9qMmhhQlljbnZLSTIxNHZDSEs?oc=5",
+"summary": "Nguồn: Tin tức 24h",
+"image": "",
+"source": "Google News",
+"cat": "xh",
+"published": "2026-12-09T07:13:00+07:00",
+"found": "2026-12-09T20:00:12+07:00"
 },
 {
 "id": "8abb30596a8c",
@@ -27790,120 +27903,6 @@
 "cat": "mxh",
 "published": "2026-12-07T06:27:00+07:00",
 "found": "2026-12-07T08:00:25+07:00"
-},
-{
-"id": "3bbfbd79812c",
-"title": "athletic bilbao vs real madrid standings",
-"link": "https://baonghean.vn/en/real-madrid-bi-niu-chan-athletic-club-dung-thu-10-10357367.html",
-"summary": "Real Madrid held to a draw, Athletic Club in 10th place. (Báo Nghệ An)",
-"image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRarrRcYnB2qxY_PPZajKl6-YcvI5Q9kP7B1HwahVNzaBNPigQKpEKNM0fM1b0",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-12-07T06:20:00+07:00",
-"traffic": "100+",
-"found": "2026-12-07T07:45:15+07:00"
-},
-{
-"id": "c3b07da908bf",
-"title": "\"Đó là một sai lầm\": Ông Zelensky phẫn nộ trước hành động của Mỹ vì ông Putin",
-"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWmtzSXNGZ1Q4T1VyS3ctbEcxUU5VdGJFRW5qaDltaTdsMFczZVVmOVJKQ3EtUTUzOU1CYU1EQjY4Vi1CYW9nZjBxU3drSkYxemZJaGVsdUdUcmwxdTBjaEI2c3lRVy12RUtFTWdDU09YZnJVX0FaM0Z5QTBsc2FacGE1cFZnVDJHZDRmR3BCd1E4MF9STDhlZXAwNmJlN2hOck1HTzJSVVRPTzA?oc=5",
-"summary": "Nguồn: Báo Dân Việt",
-"image": "",
-"source": "Google News",
-"cat": "xh",
-"published": "2026-12-07T06:10:06+07:00",
-"found": "2026-12-07T07:30:03+07:00"
-},
-{
-"id": "0b9884c3bc65",
-"title": "cảnh sát",
-"link": "https://vnexpress.net/hat-csgt-len-nap-capo-tai-xe-bo-chay-300-met-5153038.html",
-"summary": "Hất CSGT lên nắp capo, tài xế bỏ chạy 300 mét (VnExpress)",
-"image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYUs3i7Ny7i98z5w_DIVftdjHeVpO5iIf1s1LVw8zY6sMktCvnI9LGhJLaL5M",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-12-07T06:10:00+07:00",
-"traffic": "5000+",
-"found": "2026-12-07T07:30:03+07:00"
-},
-{
-"id": "a0eae973dfda",
-"title": "lịch âm",
-"link": "https://thanhnien.vn/lich-am-hom-nay-612-ngay-giap-dan-nguoi-viet-luu-y-gi-185261205100857348.htm",
-"summary": "Lịch âm hôm nay 6.12: Ngày Giáp Dần, người Việt lưu ý gì? (Báo Thanh Niên)",
-"image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTf2ydjSRMd89XLV76BNFquhxYcAWcXKwheufG1G83uVG_SbmI910wYVe2K5_c",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-12-07T06:10:00+07:00",
-"traffic": "5000+",
-"found": "2026-12-07T07:30:03+07:00"
-},
-{
-"id": "1b17e3245924",
-"title": "thứ hạng của marseille gặp ogc nice",
-"link": "https://www.bbc.com/sport/football/live/ckg5rmzz2j62t",
-"summary": "Marseille vs Nice: French Ligue 1 stats & head-to-head (BBC)",
-"image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-12-07T06:10:00+07:00",
-"traffic": "200+",
-"found": "2026-12-07T07:30:03+07:00"
-},
-{
-"id": "d698d43e2820",
-"title": "Việt Nam thả hơn 16.000 khối bê tông nặng tới 21 tấn xuống biển, công trình đặc biệt cao 30 m đã thành hình",
-"link": "https://kenh14.vn/viet-nam-tha-hon-16000-khoi-be-tong-nang-toi-21-tan-xuong-bien-cong-trinh-dac-biet-cao-30-m-da-thanh-hinh-215261207001823427.chn",
-"summary": "Công trình dài gần 1,3 km, sử dụng tới 1,8 triệu m³ đá, vừa hoàn thành xây dựng, bảo vệ cảng chuyên dùng được thiết kế để đón tàu trọng tải 100.000 tấn.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/6/avatar1796577453882-17965774541171004757875.jpg",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-07T06:08:00+07:00",
-"found": "2026-12-07T07:30:03+07:00"
-},
-{
-"id": "f36e864997ec",
-"title": "Phố Wall bước vào kỷ nguyên giao dịch xuyên đêm",
-"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOX3B1c2NiVzN2MS1pdFh1a2FxX2JLNVZsSFg1RDZ5V2xnd0UzRURwWW1nbkNKbzdIbU9YMXFiLTJ1elVSYUl5Q05JU3JPSS1FVXhpUFdZbk9NZjFpaWMwVlBINVFBVndfLUpQT1ZPTFpqb0tqRncwWEFBaVRRelJjbjlBNGtvWkk?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-12-07T06:02:56+07:00",
-"found": "2026-12-07T07:30:03+07:00"
-},
-{
-"id": "58011f5e327a",
-"title": "Giao dịch 23 giờ mỗi ngày ở Phố Wall có ý nghĩa gì với nhà đầu tư châu Á?",
-"link": "https://dantri.com.vn/kinh-doanh/giao-dich-23-gio-moi-ngay-o-pho-wall-co-y-nghia-gi-voi-nha-dau-tu-chau-a-20261206232614089.htm",
-"summary": "(Dân trí) - Các sàn chứng khoán lớn của Mỹ mở rộng giao dịch lên 23 giờ mỗi ngày, tạo cơ hội để nhà đầu tư châu Á mua bán cổ phiếu Mỹ ngay trong giờ làm việc, thay vì phải thức khuya như trước.",
-"image": "https://cdnphoto.dantri.com.vn/3WogiUcZsLI1DmBFMJHo0KNKyr4=/2026/12/06/giao-dich-23-gio-moi-ngay-o-pho-wall-co-y-nghia-gi-voi-nha-dau-tu-chau-a-cropped-1796575165520.jpg",
-"source": "Dân Trí",
-"cat": "tc",
-"published": "2026-12-07T06:00:00+07:00",
-"found": "2026-12-07T07:30:03+07:00"
-},
-{
-"id": "e76c3538ec02",
-"title": "Nvidia và CEO Jensen Huang gây chú ý, phố Wall chờ quyết định từ Fed",
-"link": "https://dantri.com.vn/kinh-doanh/nvidia-va-ceo-jensen-huang-gay-chu-y-pho-wall-cho-quyet-dinh-tu-fed-20261206230845413.htm",
-"summary": "(Dân trí) - Sau phiên điều trần gây nhiều chú ý của CEO Jensen Huang, cổ phiếu ngành chip bước vào tuần thử thách với loạt báo cáo lợi nhuận, trong khi phố Wall chờ quyết định lãi suất của Fed.",
-"image": "https://cdnphoto.dantri.com.vn/7Qgg46JTYhHQCm58ud-7pzXBzRo=/2026/12/06/huang-cropped-1796572904877.jpg",
-"source": "Dân Trí",
-"cat": "tc",
-"published": "2026-12-07T06:00:00+07:00",
-"found": "2026-12-07T07:30:03+07:00"
-},
-{
-"id": "22a9640efba7",
-"title": "Việt kiều về quê ăn Tết vướng nợ thuế: Bảo lãnh nhanh gọn, xóa tâm lý e ngại",
-"link": "https://vietnamnet.vn/viet-kieu-ve-que-an-tet-vuong-no-thue-cho-bao-lanh-de-xoa-e-ngai-2582070.html",
-"summary": "Nếu có biện pháp bảo đảm thay thế đủ an toàn, nên tạo điều kiện cho Việt kiều được bảo lãnh, để xuất cảnh thay vì buộc phải tiếp tục lưu trú tại Việt Nam chỉ để chờ hoàn tất nghĩa vụ thuế.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/6/viet-kieu-ve-que-an-tet-vuong-no-thue-bao-lanh-nhanh-gon-xoa-tam-ly-e-ngai-2883.jpg?width=0&s=yhyWmbH7PtYrG47Yyruekw",
-"source": "VietnamNet",
-"cat": "tc",
-"published": "2026-12-07T06:00:00+07:00",
-"found": "2026-12-07T07:30:03+07:00"
 }
 ]
 }
