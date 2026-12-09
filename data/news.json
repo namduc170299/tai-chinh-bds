@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-10T01:24:23+07:00",
-"new": 90,
+"updated": "2026-12-10T01:39:34+07:00",
+"new": 5,
 "sources": [
 {
 "name": "VnExpress",
@@ -161,7 +161,7 @@
 "cat": "xh",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=(%22b%E1%BB%A9c+x%C3%BAc%22+OR+%22nh%E1%BB%A9c+nh%E1%BB%91i%22+OR+%22ph%E1%BA%ABn+n%E1%BB%99%22+OR+%22g%C3%A2y+x%C3%B4n+xao%22)+when:2d",
 "ok": true,
-"count": 41
+"count": 40
 },
 {
 "name": "Kenh14",
@@ -213,6 +213,42 @@
 "fix_kenh14_tz": true,
 "items": [
 {
+"id": "9f36ac10edde",
+"title": "xem phim",
+"link": "https://laodong.vn/phap-luat/cong-an-phu-tho-canh-bao-thu-doan-lua-dao-qua-phim-ngan-ai-1813478.ldo",
+"summary": "Công an Phú Thọ cảnh báo thủ đoạn lừa đảo qua phim ngắn AI (Laodong.vn)",
+"image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR_qqTu85Krf1WIrXwtnVtVYSsv81GAtafANetjiV0HHr6WFi4N1etpo6CV0eo",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-10T01:20:00+07:00",
+"traffic": "100+",
+"found": "2026-12-10T01:39:34+07:00"
+},
+{
+"id": "280c075f6ccf",
+"title": "fed tăng lãi suất",
+"link": "https://laodong.vn/the-gioi/fed-du-kien-tang-lai-suat-nham-chong-tinh-trang-lam-phat-dai-dang-1814334.ldo",
+"summary": "Fed dự kiến tăng lãi suất nhằm chống tình trạng lạm phát dai dẳng (Laodong.vn)",
+"image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT1MGc-AexdKlt76GynrnfpnAIOh2XRkTxyUkcHoEj3Pty4Sgbcjjr7I80DUyc",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-10T01:20:00+07:00",
+"traffic": "100+",
+"found": "2026-12-10T01:39:34+07:00"
+},
+{
+"id": "c070a3f27d4c",
+"title": "como",
+"link": "https://wedjfm.com/betis-y-como-dos-intrusos-en-la-elite-que-pelean-por-el-top-8/",
+"summary": "Betis y Como, dos ‘intrusos’ en la élite que pelean por el top 8 (Radio Latina 107.1)",
+"image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSq8VCkABDk2_uuKXkjgy4uUvCdm23JVQSss6OTwfTTXs-7h4zVV7zdXumKTk",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-10T01:00:00+07:00",
+"traffic": "200+",
+"found": "2026-12-10T01:39:34+07:00"
+},
+{
 "id": "45a6d772faaa",
 "title": "Thời tiết hôm nay 10-12: Miền Nam nóng oi bức dù đang tháng 12",
 "link": "https://tuoitre.vn/thoi-tiet-hom-nay-10-12-mien-nam-nong-oi-buc-du-dang-thang-12-100261209170337798.htm",
@@ -258,6 +294,17 @@
 "found": "2026-12-10T01:24:23+07:00"
 },
 {
+"id": "f03ea394f42f",
+"title": "Không xử lý hình sự 510 nhân viên giúp Shark Thủy huy động hàng ngàn tỉ, Viện kiểm sát nói gì?",
+"link": "https://tuoitre.vn/khong-xu-ly-hinh-su-510-nhan-vien-giup-shark-thuy-huy-dong-hang-ngan-ti-vien-kiem-sat-noi-gi-100261209185412499.htm",
+"summary": "Nhiều bị hại và luật sư cho rằng có dấu hiệu bỏ lọt tội phạm khi hàng trăm nhân viên trực tiếp thuyết phục nhà đầu tư giao tiền cho Shark Thủy không bị xử lý hình sự. Đại diện Viện kiểm sát đã đối đáp về vấn đề này.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/9/shark-thuy-moi-6a-1796816707750546570329-301-611-1185-2026-crop-1796816933869830534765.jpg",
+"source": "Tuổi Trẻ",
+"cat": "xh",
+"published": "2026-12-10T00:30:00+07:00",
+"found": "2026-12-10T01:39:34+07:00"
+},
+{
 "id": "a665db5cfbb2",
 "title": "Huy động vốn trái phiếu Chính phủ: Bài toán cân bằng giữa khối lượng và chi phí",
 "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVGJzeE5OVHpwc3NhVUZxX2NVQUdidlNZMnhIbHRaS3BMTGlWS2dMc2JDdHlOZ3lFaVcyT3NXZHVxMG4xeWtsY2h5RjlJRXVFLWRETTh3X0RQZk93bFdDTEpabG9MSHVaUmw1QWlwS3B0T25jNHJwTzR0NWlZMFoxVnVOcmNCemtwQzBfSDJsZFM5d3UzRjdvaFYwaS1zY0pXT0ZzbGFIUGxNZVZHc3Nwcw?oc=5",
@@ -278,6 +325,17 @@
 "cat": "tc",
 "published": "2026-12-10T00:20:00+07:00",
 "found": "2026-12-10T01:24:23+07:00"
+},
+{
+"id": "df590c29d797",
+"title": "Dự kiến ngày 11-12 xử phúc thẩm vụ tranh chấp thừa kế gia đình cố nghệ sĩ Vũ Linh",
+"link": "https://tuoitre.vn/du-kien-ngay-11-12-xu-phuc-tham-vu-tranh-chap-thua-ke-gia-dinh-co-nghe-si-vu-linh-100261209195430297.htm",
+"summary": "Theo dự kiến, ngày 11-12, Tòa phúc thẩm TAND tối cao tại TP.HCM sẽ mở lại phiên tòa xét xử phúc thẩm vụ tranh chấp thừa kế giữa nguyên đơn là bà Võ Thị Hồng Nhung (63 tuổi, em gái cố nghệ sĩ Vũ Linh) và bị đơn là bà Võ Thị Hồng Loan (39 tuổi, con gái cố nghệ sĩ).",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/9/hong-loan-tai-toa-sang-7-1-1736213167532448340893-35-0-1285-2000-crop-17968207602531824369201.jpg",
+"source": "Tuổi Trẻ",
+"cat": "xh",
+"published": "2026-12-10T00:18:00+07:00",
+"found": "2026-12-10T01:39:34+07:00"
 },
 {
 "id": "1138afe026a4",
@@ -4842,7 +4900,7 @@
 "image": "",
 "source": "Google News",
 "cat": "xh",
-"published": "2026-12-09T13:47:37+07:00",
+"published": "2026-12-09T13:47:38+07:00",
 "found": "2026-12-09T19:29:46+07:00"
 },
 {
@@ -27845,61 +27903,6 @@
 "cat": "xh",
 "published": "2026-12-07T09:00:00+07:00",
 "found": "2026-12-07T13:29:44+07:00"
-},
-{
-"id": "696bdab5764d",
-"title": "Kiểm soát 'bom nổ chậm' ở đô thị - Kỳ 2: Quản lý bình gas bằng dữ liệu điện tử",
-"link": "https://tuoitre.vn/kiem-soat-bom-no-cham-o-do-thi-ky-2-quan-ly-binh-gas-bang-du-lieu-dien-tu-100261205164126462.htm",
-"summary": "Trong bối cảnh bình gas được luân chuyển qua nhiều đại lý, cửa hàng và hộ gia đình, ứng dụng công nghệ truy xuất nguồn gốc, theo dõi hành trình từng bình được xem là giải pháp quan trọng để kiểm soát thị trường, ngăn chặn tình trạng chiếm dụng vỏ bình và sang chiết gas trái phép.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/5/ro-ri-khi-gas-17964633259491733821922-217-0-1817-2560-crop-17964633454421255572985.jpg",
-"source": "Tuổi Trẻ",
-"cat": "xh",
-"published": "2026-12-07T09:00:00+07:00",
-"found": "2026-12-07T13:29:44+07:00"
-},
-{
-"id": "379c9092a611",
-"title": "Việt Nam đặt mục tiêu khởi công cây cầu 2 tầng, tổng vốn trên 26.000 tỷ đồng, kết cấu 5 nhịp vòm thép uốn lượn trong vài tháng tháng tới",
-"link": "https://kenh14.vn/viet-nam-dat-muc-tieu-khoi-cong-cay-cau-2-tang-tong-von-tren-26000-ty-dong-ket-cau-5-nhip-vom-thep-uon-luon-trong-vai-thang-thang-toi-215261207082206701.chn",
-"summary": "Đây là cây cầu có nhiều điểm đặc biệt.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/7/avatar1796606464133-179660646480047427200.jpeg",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-07T08:59:00+07:00",
-"found": "2026-12-07T13:29:44+07:00"
-},
-{
-"id": "e45e8c5c5aca",
-"title": "Xăng giảm nhưng giá bát hủ tiếu, cà phê vẫn đứng im: Tiểu thương nói gì về chuyện “tăng thì dễ, giảm thì khó”?",
-"link": "https://kenh14.vn/xang-giam-nhung-gia-bat-hu-tieu-ca-phe-van-dung-im-tieu-thuong-noi-gi-ve-chuyen-tang-thi-de-giam-thi-kho-215261207083752336.chn",
-"summary": "Giá xăng dầu liên tục đi xuống, kéo theo kỳ vọng chi phí sinh hoạt sẽ được giảm nhẹ. Thế nhưng, tại nhiều hàng quán ở TP.HCM, từ món ăn, ly nước đến những vật dụng bán hàng, giá vẫn chưa có dấu hiệu hạ nhiệt.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/7/avatar1796607313948-17966073148251904541443.png",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-07T08:58:00+07:00",
-"found": "2026-12-07T13:29:44+07:00"
-},
-{
-"id": "e5e7517521d5",
-"title": "Cháy xưởng dép cao su 1.000 m2 sát khu dân cư Hà Nội",
-"link": "https://vnexpress.net/chay-xuong-dep-cao-su-1-000-m2-sat-khu-dan-cu-ha-noi-5153111.html",
-"summary": "Sáng 7/12, lửa bao trùm nhiều khu vực xưởng sản xuất dép cao su ở xã Nội Bài, tạo cột khói đen có thể nhìn thấy từ xa vài km",
-"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/2aOboRHjqhGxZ0UE4CeHRw5mgcyTwG-4367-8960-1796608039.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Ne9MSahYhYXGrq61HdjUuQ",
-"source": "VnExpress",
-"cat": "xh",
-"published": "2026-12-07T08:56:18+07:00",
-"found": "2026-12-07T13:29:44+07:00"
-},
-{
-"id": "73dad1b41cc7",
-"title": "Giá vàng thế giới nối dài đà phục hồi, vượt 3.800 USD/oz",
-"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSjVsZHd3ZEdjVkI4c2VHS0F3czBNQjhFblpLQ2pubGdad0RqcnVfaVRPOFowWjlEODlsYTdickZiVW8yNHNweUZWMlphZlRaZWZTdU9qc0VOTHo0UFNzWkpRc05LenBfVlBmVGYwU0FXTUhQX2JBX1R3bnF2emVOV2tkSnZkdDR1THVTWlN5UGsxdw?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-12-07T08:56:16+07:00",
-"found": "2026-12-07T09:01:43+07:00"
 }
 ]
 }
