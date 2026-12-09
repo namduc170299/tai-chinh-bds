@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-09T19:29:46+07:00",
-"new": 304,
+"updated": "2026-12-09T19:44:59+07:00",
+"new": 11,
 "sources": [
 {
 "name": "VnExpress",
@@ -161,7 +161,7 @@
 "cat": "xh",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=(%22b%E1%BB%A9c+x%C3%BAc%22+OR+%22nh%E1%BB%A9c+nh%E1%BB%91i%22+OR+%22ph%E1%BA%ABn+n%E1%BB%99%22+OR+%22g%C3%A2y+x%C3%B4n+xao%22)+when:2d",
 "ok": true,
-"count": 38
+"count": 39
 },
 {
 "name": "Kenh14",
@@ -213,6 +213,50 @@
 "fix_kenh14_tz": true,
 "items": [
 {
+"id": "3b924bf09fcd",
+"title": "Lùi ô tô từ nhà ra đường, tông xe đậu bên đường lật nghiêng ở Nha Trang",
+"link": "https://thanhnien.vn/lui-o-to-tu-nha-ra-duong-tong-xe-dau-ben-duong-lat-nghieng-o-nha-trang-185261209185430045.htm",
+"summary": "Một ô tô 4 chỗ ở phường Nha Trang (Khánh Hòa) khi lùi từ nhà ra đường đã tông ô tô 5 chỗ khiến xe này lật nghiêng trên vỉa hè gây ùn ứ giao thông.",
+"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/9/lat-xe-1-1796816743884740189743-4-91-1226-2046-crop-1796817057360339641921.jpg",
+"source": "Thanh Niên",
+"cat": "xh",
+"published": "2026-12-09T19:38:00+07:00",
+"found": "2026-12-09T19:44:59+07:00"
+},
+{
+"id": "b28c3c522912",
+"title": "Hà Nội thông tin về việc cấp \"sổ đỏ\" cho khu đô thị Thanh Hà và 107 dự án tồn đọng",
+"link": "https://kenh14.vn/ha-noi-thong-tin-ve-viec-cap-so-do-cho-khu-do-thi-thanh-ha-va-107-du-an-ton-dong-215261209192014992.chn",
+"summary": "Tại phiên tái chất vấn kỳ họp thứ tám HĐND TP Hà Nội, các đại biểu chất vấn về tiến độ khắc phục vi phạm tại Khu đô thị Thanh Hà và các dự án chậm triển khai kéo dài nhiều năm.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/9/avatar1796818770679-17968187709981334359136.webp",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-09T19:31:00+07:00",
+"found": "2026-12-09T19:44:59+07:00"
+},
+{
+"id": "187e9fe328a0",
+"title": "Kiến Á chính thức bàn giao căn hộ Citigrand tại khu đô thị Cát Lái, TP.HCM",
+"link": "https://cafef.vn/kien-a-chinh-thuc-ban-giao-can-ho-citigrand-tai-khu-do-thi-cat-lai-tphcm-188261209181938381.chn",
+"summary": "Dự án căn hộ cao cấp Citigrand vừa được Tập đoàn Kiến Á chính thức bàn giao đến khách hàng, hiện thực hóa cam kết về tiến độ và chất lượng xây dựng tại khu Đông TP.HCM.",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/9/photo1796787132430-17967871331861912259463-17968149469341564233275.jpg",
+"source": "CafeF",
+"cat": "bds",
+"published": "2026-12-09T19:30:00+07:00",
+"found": "2026-12-09T19:44:59+07:00"
+},
+{
+"id": "bebc30ebd171",
+"title": "Sắp xử phúc thẩm đại án ma tuý từng có 11 án tử hình",
+"link": "https://kenh14.vn/sap-xu-phuc-tham-dai-an-ma-tuy-tung-co-11-an-tu-hinh-215261209192119623.chn",
+"summary": "Tòa Phúc thẩm TAND tối cao tại TPHCM đã quyết định đưa vụ án ma túy VN10 ra xét xử phúc thẩm từ ngày 28/12. Phiên toà sẽ diễn ra trong bối cảnh không còn mức án tử hình đối với tội danh mà 11 bị cáo đã bị tuyên trong án sơ thẩm.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/9/avatar1796818851718-1796818852177432706569.webp",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-09T19:24:00+07:00",
+"found": "2026-12-09T19:44:59+07:00"
+},
+{
 "id": "542b8f1863df",
 "title": "Đà Nẵng rà soát 118 dự án, chủ đầu tư vi phạm sẽ bị thu hồi đất",
 "link": "https://vietnamnet.vn/da-nang-ra-soat-118-du-an-chu-dau-tu-vi-pham-se-bi-thu-hoi-dat-2583437.html",
@@ -222,6 +266,17 @@
 "cat": "bds",
 "published": "2026-12-09T19:21:42+07:00",
 "found": "2026-12-09T19:29:46+07:00"
+},
+{
+"id": "9520c33767b1",
+"title": "Hải Phòng: Phát hiện nam thanh niên tàng trữ 71,5kg pháo hoa nổ",
+"link": "https://dantri.com.vn/phap-luat/hai-phong-phat-hien-nam-thanh-nien-tang-tru-715kg-phao-hoa-no-20261209191330286.htm",
+"summary": "(Dân trí) - Công an Hải Phòng bắt quả tang nam thanh niên 22 tuổi tàng trữ 41 hộp pháo hoa nổ, tổng trọng lượng khoảng 71,5kg.",
+"image": "https://cdnphoto.dantri.com.vn/Wcen0W51FdeJHxmq5H7RGFCMcXE=/2026/12/09/van-chuyen-phao-cropped-1796818349324.jpg",
+"source": "Dân Trí",
+"cat": "xh",
+"published": "2026-12-09T19:19:53+07:00",
+"found": "2026-12-09T19:44:59+07:00"
 },
 {
 "id": "6fb23c07e9d3",
@@ -255,6 +310,17 @@
 "cat": "xh",
 "published": "2026-12-09T19:04:00+07:00",
 "found": "2026-12-09T19:29:46+07:00"
+},
+{
+"id": "f431c627d4c4",
+"title": "Nguyên Thứ trưởng Y tế Nguyễn Tri Thức bị đề nghị kỷ luật",
+"link": "https://vnexpress.net/nguyen-thu-truong-y-te-nguyen-tri-thuc-bi-de-nghi-ky-luat-5154364.html",
+"summary": "Ông Nguyễn Tri Thức, nguyên Thứ trưởng Y tế, bị Uỷ ban Kiểm tra Trung ương đề nghị Ban Bí thư kỷ luật vì gây hậu quả rất nghiêm trọng.",
+"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/09/tri-thuc-1796817245-9156-1796817250.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=XlTuLOAdJ3AIlENa_lYShQ",
+"source": "VnExpress",
+"cat": "xh",
+"published": "2026-12-09T19:02:31+07:00",
+"found": "2026-12-09T19:44:59+07:00"
 },
 {
 "id": "bdfc0eafba00",
@@ -658,7 +724,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-09T18:20:00+07:00",
-"traffic": "200+",
+"traffic": "500+",
 "found": "2026-12-09T19:29:46+07:00"
 },
 {
@@ -3920,6 +3986,17 @@
 "found": "2026-12-09T13:45:06+07:00"
 },
 {
+"id": "ba32161f9579",
+"title": "VN-Index lình xình, hơn trăm cổ phiếu vẫn lao dốc nặng, tín hiệu lạc quan từ cổ phiếu chứng khoán",
+"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZ3JsUzFsdHBPRGRWSU9CSkxPMmxTZ3JQODRpenR5TGVtZHltaW9TWWNwbE80OV94b2ZxdWdmYWZOdlBxMWthTFkwVjlfbEVOc0dZd0o4aE5LT21OVjctTXpjUHo4MGk1RW01TEdfV1R1V1dZV0ZUNHNNZElEa0ttRkJiMnZhWFV1MEg1dnl0WFcyTW9EYWtJUzlUbnZocmFmYi1LS3F3TG8xdG8tNXd2SS0tMEVDMlZkSl9VLU1WSUp6Y0FCaEd3?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-12-09T13:06:42+07:00",
+"found": "2026-12-09T19:44:59+07:00"
+},
+{
 "id": "1b6bd50e369b",
 "title": "Chủ tịch Hội đồng Cố vấn ROX Group lần đầu tiết lộ bất ngờ: “Đừng tin những gì Google nói gì về Tajikistan, hãy sang trực tiếp, nhìn bằng mắt của mình!”",
 "link": "https://cafef.vn/chu-tich-hoi-dong-co-van-rox-group-lan-dau-tiet-lo-bat-ngo-dung-tin-nhung-gi-google-noi-gi-ve-tajikistan-188261209130706867.chn",
@@ -6281,6 +6358,17 @@
 "found": "2026-12-09T11:32:01+07:00"
 },
 {
+"id": "15a7d23572a6",
+"title": "Sẽ giám định thương tích cháu bé 3 tuổi ở Đồng Nai bị bà nội đánh bầm tím cơ thể",
+"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNM0VWek56YjBQQWNVZ25UWE9RdERScFJlbkxTWDJ4aENFWlQxcFVMaDE0dDdGN21SbGxTbnlrM2QyeE1kbWlxd2ZUQUFGZG5xclQ4aG9TU0x1bWF4WncteWdHa3JfdkZfSTBUN2xsWF9GUDcydkV1M3FZMHVybjc0OF9VT2dPcDhEbUY1MS1qVEVORnhzdkE4UUlMM3poNnZVVk5lT2N1WHR1SEdjdTFhQ0k4V0VWYTNtX01PLWRB?oc=5",
+"summary": "Nguồn: Laodong.vn",
+"image": "",
+"source": "Google News",
+"cat": "xh",
+"published": "2026-12-09T09:06:41+07:00",
+"found": "2026-12-09T19:44:59+07:00"
+},
+{
 "id": "99a455a44a0b",
 "title": "Tổng Giám đốc Chứng khoán APG đăng ký mua hơn 600.000 cổ phiếu",
 "link": "https://cafef.vn/tong-giam-doc-chung-khoan-apg-dang-ky-mua-hon-600000-co-phieu-188261209090545833.chn",
@@ -6973,6 +7061,17 @@
 "cat": "xh",
 "published": "2026-12-09T07:53:00+07:00",
 "found": "2026-12-09T08:15:50+07:00"
+},
+{
+"id": "9cf3cf572d86",
+"title": "Xác minh vụ bà nội bạo hành cháu ở Đồng Nai",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWGZ4N2IyMDR1SEY3aHVqLXpjYlRIQ3ZWaVdfNVhVQXIzSUtvS0RzRTNkb0ZGckNjd192bkZ5dWFJbUdHQ2pIMVVtdFdrREEwX1lqQkFpdld2ZE5xV3BPTGhRa0pxSHI4YVMyWU83RkVtcmJvVXNGWldZRGxrMEY4U3J0cVMzZGRQNUlBb3Z2YnZvaDMyNGfSAZYBQVVfeXFMUFhmeDdiMjA0dUhGN2h1ai16Y2JUSEN2VmlXXzVYVUFyM0lLb0tEc0UzZG9GRnJDY3dfdm5GeXVhSW1HR0NqSDFVbXRXa0RBMF9ZakJBaXZXdmROcVdwT0xoUWtKcUhyOGFTMllPN0ZFbXJib1VzRlpXWURsazBGOFNydHFTM2RkUDVJQW92dmJ2b2gzMjRn?oc=5",
+"summary": "Nguồn: Báo Đời sống và Pháp luật",
+"image": "",
+"source": "Google News",
+"cat": "xh",
+"published": "2026-12-09T07:52:00+07:00",
+"found": "2026-12-09T19:44:59+07:00"
 },
 {
 "id": "a5ace283ced5",
@@ -12386,6 +12485,17 @@
 "found": "2026-12-08T14:57:02+07:00"
 },
 {
+"id": "73f86d24e3c8",
+"title": "Rage-bait Marketing: Công chúng nghi ngờ cả những thất bại của thương hiệu là chiêu trò | Ý Nhi",
+"link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbnNTR2Z6Ym81YmFjMzVkR3UwQTlBX1QwRGpRNHVvSG9DSk1zc0xISm5lMUxqclotR3FzRHVfeFcxelhzZnlCdFdJV0x1NjE3MHdTaVZpTmZaZmhnZ1hzeG91ak5iZXVqQWt3Sno4YnJ1aUJlcjRxdGNCYzdCdFg3NURXNV9TUmVuVFFPeVRfQkxhYWxVRHh3d2JCOVR4UjFpQjhtakkzOE5CaFBQOGhlV1lCUkV6czN1MGhvaHMxSFJybWs?oc=5",
+"summary": "Nguồn: Advertising Vietnam",
+"image": "",
+"source": "Google News",
+"cat": "xh",
+"published": "2026-12-08T14:30:38+07:00",
+"found": "2026-12-09T19:44:59+07:00"
+},
+{
 "id": "0eaa8798cb1b",
 "title": "VRES 2026: “Mở lối” tìm cơ hội giữa thị trường bất động sản phân hóa",
 "link": "https://dantri.com.vn/bat-dong-san/vres-2026-mo-loi-tim-co-hoi-giua-thi-truong-bat-dong-san-phan-hoa-20261208141419485.htm",
@@ -14837,6 +14947,17 @@
 "cat": "bds",
 "published": "2026-12-08T09:57:31+07:00",
 "found": "2026-12-08T13:29:46+07:00"
+},
+{
+"id": "34a28c6fb189",
+"title": "HĐND TP Đà Nẵng chất vấn không báo trước câu hỏi, đề cao trách nhiệm giải trình",
+"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPXzdtZjZtdHpGOFQzSG1WWUpjaDRyUXhaVVdXSUh2WEVRZWZOV3h2LXdkM0txdm5XUkhSMWs0RDlCeGh6Z21Wc1lOQnh5TWlDa3ozR1NDY3FDbl9ucGRPLXhtRUNCUkZ4ay15ak11emdIRnJPTGNaUzVxWEdPV3prbFhTLTRrZ1l4ZV80aG8ySzlnMG9WWHFVR0lCN1hacDhpaDVLd0lrQzAxWHNMdUMySndQNzdGRlQ5?oc=5",
+"summary": "Nguồn: Laodong.vn",
+"image": "",
+"source": "Google News",
+"cat": "xh",
+"published": "2026-12-08T09:57:05+07:00",
+"found": "2026-12-09T19:44:59+07:00"
 },
 {
 "id": "719dab3b0931",
@@ -27783,128 +27904,6 @@
 "cat": "tc",
 "published": "2026-12-07T06:00:00+07:00",
 "found": "2026-12-07T07:30:03+07:00"
-},
-{
-"id": "f2730450b69e",
-"title": "Cây mọc đầy đồi ở Phú Thọ vào vụ, quả đắt giá, cuống lá bán thu tiền triệu",
-"link": "https://vietnamnet.vn/phu-tho-cay-moc-day-doi-qua-dat-gia-la-ban-thu-tien-trieu-2581405.html",
-"summary": "Từng là thức quà dân dã của người dân Phú Thọ, quả cọ nay trở thành đặc sản được nhiều người tìm mua. Những quả cọ nếp ngon đầu mùa có giá lên tới 150.000-180.000 đồng/kg, trong khi lá và cuống lá cọ cũng mang lại nguồn thu tiền triệu.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/6/cay-moc-day-doi-o-phu-tho-vao-vu-qua-dat-gia-cuong-la-ban-thu-tien-trieu-336.jpg?width=0&s=gnCY9e8xBJ50KCdHuryEQg",
-"source": "VietnamNet",
-"cat": "tc",
-"published": "2026-12-07T06:00:00+07:00",
-"found": "2026-12-07T07:30:03+07:00"
-},
-{
-"id": "1db382f06f5c",
-"title": "Nắng nóng giữa mùa đông, mưa bão bất thường vì sao?",
-"link": "https://thanhnien.vn/nang-nong-giua-mua-dong-mua-bao-bat-thuong-vi-sao-185261206202223053.htm",
-"summary": "Theo nhận định của Tổng thư ký LHQ Antonio Guterres, siêu El Nino đang biến trái đất thành một \"nồi áp suất\" khổng lồ. Thời điểm này, người dân miền Bắc cảm nhận rõ hơn bao giờ hết lời ví von đó khi đã bước vào tháng 12 nhưng nắng nóng vẫn bao trùm.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/6/tnw-a1-1796563131393613883962-34-0-674-1024-crop-1796563140698970143815.jpg",
-"source": "Thanh Niên",
-"cat": "tc",
-"published": "2026-12-07T06:00:00+07:00",
-"found": "2026-12-07T07:30:03+07:00"
-},
-{
-"id": "bd32297de7f8",
-"title": "Để 'luồng xanh' cho kiều bào không bị tắc",
-"link": "https://thanhnien.vn/de-luong-xanh-cho-kieu-bao-khong-bi-tac-185261206192501392.htm",
-"summary": "Sau nhiều phản ánh, Cục Thuế (Bộ Tài chính) thông báo mở \"luồng xanh\" riêng, ưu tiên hỗ trợ tra cứu thông tin, xử lý nhanh các vướng mắc về thuế cho kiều bào. Tuy nhiên, vẫn cần có cơ chế xử lý khẩn cấp ngay tại cửa khẩu cũng như cải cách thủ tục để thật sự tháo gỡ vướng mắc cho…",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/6/tnw-kieu-bao-2-17965598922821302482489-39-0-679-1024-crop-17965654083491095674548.jpg",
-"source": "Thanh Niên",
-"cat": "tc",
-"published": "2026-12-07T06:00:00+07:00",
-"found": "2026-12-07T07:30:03+07:00"
-},
-{
-"id": "df393050edf5",
-"title": "Dữ liệu chưa đồng bộ, phập phồng sổ hồng điện tử",
-"link": "https://thanhnien.vn/du-lieu-chua-dong-bo-phap-phong-so-hong-dien-tu-18526120619095556.htm",
-"summary": "Theo luật Đất đai sửa đổi, từ 1.7.2027, giấy chứng nhận quyền sử dụng đất được thực hiện theo 2 hình thức dạng giấy hoặc điện tử và có giá trị pháp lý như nhau. Tuy nhiên, dữ liệu đến nay vẫn chưa đồng bộ, nên nếu không cẩn thận có thể gây ra nhiều tranh chấp về sau.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/6/tnw-a1-online-1796558776893327210357-174-0-814-1024-crop-179655881262724635951.jpg",
-"source": "Thanh Niên",
-"cat": "tc",
-"published": "2026-12-07T06:00:00+07:00",
-"found": "2026-12-07T07:30:03+07:00"
-},
-{
-"id": "779ba8c658cd",
-"title": "Vé tàu tết đắt ngang ngửa hàng không",
-"link": "https://thanhnien.vn/ve-tau-tet-dat-ngang-ngua-hang-khong-18526120619035067.htm",
-"summary": "Cao tốc Bắc - Nam nối dài, đường sắt nâng cấp đội tàu và bầu trời thêm nhiều đường bay mới. Thế nhưng, người lao động xa quê vẫn chật vật trong mùa vé tết 2027.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/6/tnw-a1-online-1796558153442989957511-18-0-658-1024-crop-1796558198110851628912.jpg",
-"source": "Thanh Niên",
-"cat": "tc",
-"published": "2026-12-07T06:00:00+07:00",
-"found": "2026-12-07T07:30:03+07:00"
-},
-{
-"id": "33fd8ba70570",
-"title": "Nhân công 'đắt đỏ khó tìm'",
-"link": "https://vnexpress.net/nhan-cong-dat-do-kho-tim-5152114.html",
-"summary": "Doanh nghiệp trả lương 18 triệu đồng mỗi tháng cho vị trí giám sát công trình, song ứng viên đề xuất 70 triệu, gấp gần 4 lần và cao hơn lương giám đốc.",
-"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/wm1-wm1-anh-jpg-1796597441-8818-1796597622.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=pIqbCYTQC__uMehyF1lhnA",
-"source": "VnExpress",
-"cat": "xh",
-"published": "2026-12-07T06:00:00+07:00",
-"found": "2026-12-07T07:30:03+07:00"
-},
-{
-"id": "f935377d1d9b",
-"title": "Luật sư truy đến cùng về 17.245 tỷ đồng mà Shark Thủy thu của nhà đầu tư",
-"link": "https://dantri.com.vn/phap-luat/luat-su-truy-den-cung-ve-17245-ty-dong-ma-shark-thuy-thu-cua-nha-dau-tu-20261206222825856.htm",
-"summary": "(Dân trí) - Hơn 17.245 tỷ đồng thu từ các nhà đầu tư đã đi đâu, được chi tiêu như thế nào và còn bao nhiêu tiền có thể thu hồi? là những câu hỏi mà các luật sư nhiều lần hỏi Shark Thủy tại phiên tòa.",
-"image": "https://cdnphoto.dantri.com.vn/vGJRoWkw4kiX59wDaYG4jGQTDQ0=/2026/12/01/thuyyyy1-1796107009275.jpg",
-"source": "Dân Trí",
-"cat": "xh",
-"published": "2026-12-07T06:00:00+07:00",
-"found": "2026-12-07T07:30:03+07:00"
-},
-{
-"id": "f06addf2e2c1",
-"title": "Tin tức sáng 7-12: TP.HCM đề xuất thưởng 50 triệu đồng cho hộ dân bàn giao mặt bằng sớm",
-"link": "https://tuoitre.vn/tin-tuc-sang-7-12-tphcm-de-xuat-thuong-50-trieu-dong-cho-ho-dan-ban-giao-mat-bang-som-10026120621082509.htm",
-"summary": "Tin tức đáng chú ý: TP.HCM đề xuất thưởng 50 triệu đồng cho hộ dân bàn giao mặt bằng sớm; Sáng nay diễn ra Diễn đàn xây dựng pháp luật lần thứ 2; Việt Nam đối mặt với gánh nặng kép bệnh tiêu hóa, gan mật...",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/6/mat-bang-1796565683030104792899-152-0-1752-2560-crop-17965659040591738164458.jpg",
-"source": "Tuổi Trẻ",
-"cat": "xh",
-"published": "2026-12-07T06:00:00+07:00",
-"found": "2026-12-07T07:30:03+07:00"
-},
-{
-"id": "33023aa8c869",
-"title": "lisa",
-"link": "https://www.starnewskorea.com/en/star/2026/12/07/2026120707171141235",
-"summary": "BLACKPINK's Lisa attends BTS Bangkok concert.. Special meeting with Jungkook and J-Hope (스타뉴스)",
-"image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjkSDkQ7lC71-4nyRxebtyZ6YtjqTdolDm9EhcLUFdm12dtu3-Q0ZMtoDUbAY",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-12-07T06:00:00+07:00",
-"traffic": "200+",
-"found": "2026-12-07T07:30:03+07:00"
-},
-{
-"id": "0ead251a769f",
-"title": "Bitcoin bật tăng hơn 8% sau khi Anthropic và OpenAI trấn an về rủi ro mật mã",
-"link": "https://dantri.com.vn/kinh-doanh/bitcoin-bat-tang-hon-8-sau-khi-anthropic-va-openai-tran-an-ve-rui-ro-mat-ma-20261206231119846.htm",
-"summary": "(Dân trí) - Đà lao dốc gần 30% của Bitcoin sau 4 ngày liên tiếp đã được chặn lại, sau khi đồng tiền này rơi xuống mức thấp nhất gần 3 năm, giữa lo ngại tri tuệ nhân tạo (AI) và điện toán lượng tử đe dọa an ninh tài sản số.",
-"image": "https://cdnphoto.dantri.com.vn/ggkGqNl7qyODHwnSgZK1YOq8pvM=/2026/12/06/bitcoin-phuc-hoi-cropped-1796573356194.jpg",
-"source": "Dân Trí",
-"cat": "tc",
-"published": "2026-12-07T05:58:00+07:00",
-"found": "2026-12-07T07:30:03+07:00"
-},
-{
-"id": "d6214cb32b46",
-"title": "Giảm định mức giáo viên ở trường THCS, THPT",
-"link": "https://vnexpress.net/giam-dinh-muc-giao-vien-o-truong-thcs-thpt-5151825.html",
-"summary": "Định mức giáo viên/lớp ở THCS và THPT giảm lần lượt từ 1,9 và 2,25 còn 1,8 và 2,15, đồng nghĩa tổng số biên chế được giao cho mỗi trường ở các bậc học này giảm.",
-"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/03/a7-1796271397-3981-1796271676.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=npVjsnBvGmgw8uSHKJHW0A",
-"source": "VnExpress",
-"cat": "mxh",
-"published": "2026-12-07T05:58:00+07:00",
-"found": "2026-12-07T16:42:13+07:00"
 }
 ]
 }
