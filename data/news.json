@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-11T08:17:07+07:00",
-"new": 7,
+"updated": "2026-12-11T08:33:33+07:00",
+"new": 13,
 "sources": [
 {
 "name": "VnExpress",
@@ -38,7 +38,7 @@
 "url": "https://cafef.vn/tai-chinh-ngan-hang.rss",
 "ok": false,
 "count": 0,
-"error": "HTTPError: HTTP Error 502: Bad Gateway"
+"error": "TimeoutError: The read operation timed out"
 },
 {
 "name": "Dân Trí",
@@ -74,7 +74,7 @@
 "url": "https://thanhnien.vn/rss/kinh-te.rss",
 "ok": false,
 "count": 0,
-"error": "TimeoutError: The read operation timed out"
+"error": "HTTPError: HTTP Error 502: Bad Gateway"
 },
 {
 "name": "Tuổi Trẻ",
@@ -138,7 +138,7 @@
 "url": "https://thanhnien.vn/rss/thoi-su.rss",
 "ok": false,
 "count": 0,
-"error": "TimeoutError: The read operation timed out"
+"error": "HTTPError: HTTP Error 502: Bad Gateway"
 },
 {
 "name": "VietnamNet",
@@ -204,6 +204,17 @@
 "fix_kenh14_tz": true,
 "items": [
 {
+"id": "3e8230692374",
+"title": "Dòng vốn toàn cầu trước bước ngoặt lãi suất",
+"link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMjliRWk4RWUwak1OaWVNMDF5alZ6MzRqOVctOEp4VHlBYUw0MVcxdm4zZmhic2NPckFiMXNqaF9ZU09scUh1N2Vzc3pST1d4aGtPem9FXzJwUjd2cmYtU1ZnUUJSUlRrOWRKcGZCUG5XXzVDV0t2czhQNlEyeTVwZXV3?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-12-11T08:23:00+07:00",
+"found": "2026-12-11T08:33:33+07:00"
+},
+{
 "id": "ec2b3b3fbc7b",
 "title": "Nâng chuẩn nội tại để mở khóa nguồn vốn dài hạn",
 "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeTFfWU9ycjBlX2s0Y3BKMXp0WXBKV0ZILVM5aHFWQ3JLZzBhQUEyMEdqTjJGQlBrc2VXX0pNZkJyTTVqam5OZnFZQXhhU094blNWQVJKRm0wLV9VRVd4MV96RDhUYmNlWE1LOWFTSnJybXU0T3doTFI2UU01MlJicTJnemlsX2s?oc=5",
@@ -213,6 +224,18 @@
 "cat": "tc",
 "published": "2026-12-11T08:10:05+07:00",
 "found": "2026-12-11T08:15:34+07:00"
+},
+{
+"id": "79d28f5234f3",
+"title": "nba",
+"link": "https://www.washingtonsun.com/sports/wizards/anthony-davis-trade-wizards-scenarios",
+"summary": "If the Wizards Are Shopping Anthony Davis, Who’s Buying? (NOTUS)",
+"image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTHaJXNs6kRerMyDwFVheL66lQKE9f05YnAn1EYRAjnMG8oDAfDKUaDpiQPOWg",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-11T08:10:00+07:00",
+"traffic": "500+",
+"found": "2026-12-11T08:33:33+07:00"
 },
 {
 "id": "4138c496ae92",
@@ -311,7 +334,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-11T08:00:00+07:00",
-"traffic": "200+",
+"traffic": "500+",
 "found": "2026-12-11T08:15:34+07:00"
 },
 {
@@ -325,6 +348,17 @@
 "published": "2026-12-11T08:00:00+07:00",
 "traffic": "100+",
 "found": "2026-12-11T08:15:34+07:00"
+},
+{
+"id": "3acf69e32878",
+"title": "WinMart giảm giá thực phẩm tươi sống, thêm lựa chọn tiết kiệm dịp cuối năm",
+"link": "https://tuoitre.vn/winmart-giam-gia-thuc-pham-tuoi-song-them-lua-chon-tiet-kiem-dip-cuoi-nam-100261210175332368.htm",
+"summary": "Trong mùa cao điểm mua sắm cuối năm, hệ thống WinMart, WinMart+ triển khai các chương trình giảm giá đối với thực phẩm tươi sống và hàng thiết yếu. Các ưu đãi được áp dụng định kỳ, kết hợp chính sách hội viên giúp người tiêu dùng chủ động chi tiêu.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/10/photo-1796899618386-1796899618485319211715-0-0-894-1431-crop-1796899731593549647640.jpeg",
+"source": "Tuổi Trẻ",
+"cat": "tc",
+"published": "2026-12-11T08:00:00+07:00",
+"found": "2026-12-11T08:33:33+07:00"
 },
 {
 "id": "e720443290d0",
@@ -2269,6 +2303,17 @@
 "found": "2026-12-11T01:29:53+07:00"
 },
 {
+"id": "ff39f30f1362",
+"title": "ECB được dự báo tăng lãi suất tuần này và tiếp tục thắt chặt vào đầu năm tới",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeEh2RDJDWDhtZFJTOERCenczUnZ0OEhzZFJ4SDBXMU1BNERCZnlGSVZTYmhNMjRtSG5LWWlqa1c4ekZPQndKZGFWbDBJeW92cTl0ajh6QzFoVmJPSVcwSzJaSUIxdnUxNzFrTEN0MnlPcWpDR1ZYeGs1cFljUEdhdVpYNzNHanVCMUNGVnBzQVlrYmxIWTAxM2lXMkxXaEJYTkI5WUxHVFZqTHRjaUE?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-12-10T20:20:30+07:00",
+"found": "2026-12-11T08:33:33+07:00"
+},
+{
 "id": "94a5f1151cfc",
 "title": "Gần 2 tháng, tìm thấy thêm hơn 500 hài cốt liệt sĩ tại công viên Lê Thị Riêng",
 "link": "https://thanhnien.vn/gan-2-thang-tim-thay-them-hon-500-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-185261210192803146.htm",
@@ -3900,6 +3945,28 @@
 "found": "2026-12-10T19:29:42+07:00"
 },
 {
+"id": "aa0fae702c8d",
+"title": "NHNN đề xuất sửa đổi quy định về sử dụng ngoại tệ trong hoạt động casino",
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY0g0WWV1MjRNaGZYcHZEemhsUXBUakhZRlhKZTJha1dFYnR5N0hGTGlld3NTNmVCTVloUlpVRW5WeDhLZXNaWlZxWTBybE1OX3hlbnRxVDAyZGRFc0t5TnRvaVZSSGZaU1dfMXBRRmxzVGI0NzFONUpVVHh4Rkd2NUE2eGNKSG9zV0NyTTZkUWgwLURWT2NKRWVSanZxbXlZNi1EbWREbHg?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-12-10T17:02:53+07:00",
+"found": "2026-12-11T08:33:33+07:00"
+},
+{
+"id": "2e28676d2899",
+"title": "Lãi suất Mỹ năm 2027: Tăng tiếp hay dừng?",
+"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBscVBMallJbEdxSnRmdWd1LUltTXlVUWZFRXlQRGtvS2NjbDNGMlJyNG5QZW9zMlFhM1VTbG5QbGpwdUstUUluOWppNEF2cVBCamlWenBzR3RrQzRid1FkamxjNlUyUHJLMkJKX0hsbWFWZmZvVGV5dGNqQ1M?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-12-10T17:02:00+07:00",
+"found": "2026-12-11T08:33:33+07:00"
+},
+{
 "id": "47602c983285",
 "title": "Hai thiếu niên nằm trên yên xe máy, đánh võng để \"kiếm đối thủ\"",
 "link": "https://dantri.com.vn/phap-luat/hai-thieu-nien-nam-tren-yen-xe-may-danh-vong-de-kiem-doi-thu-20261210163238183.htm",
@@ -3942,6 +4009,17 @@
 "cat": "tc",
 "published": "2026-12-10T17:00:00+07:00",
 "found": "2026-12-10T19:29:42+07:00"
+},
+{
+"id": "f8bed353e508",
+"title": "Ba lực đỡ cho tỷ giá và lãi suất Việt Nam sau cú tăng của Fed",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQnhGQ0Q3UWU5MXpqOERZcUp0aUVmZm9POEZqN0dEUFlBUGdjMVVCei1BMXphc3FQMzVnNHRzSEw4YnhsMFVoeXpGZDktMngtcUpYTUZrNGllRV8tRFJoWW1OeE9hb2xkekE4TGpoUFduYU0waVJFSWE1MFN6c09MZlZOUHYycFRnd3BqZHU1aFZaOFlsZFo0QUZB?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-12-10T16:58:00+07:00",
+"found": "2026-12-11T08:33:33+07:00"
 },
 {
 "id": "7c78ef8828c0",
@@ -4141,6 +4219,17 @@
 "cat": "tc",
 "published": "2026-12-10T16:37:02+07:00",
 "found": "2026-12-10T19:29:42+07:00"
+},
+{
+"id": "27cd5df8c357",
+"title": "Cẩn trọng khi chạy theo giá vàng",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB0bzI0Yi1MM3QtcmpueTN3ekZEc1M3a3dEX2FDWkhMSkZkempzNFNreTVrWmlqeHdlY1ZxcTNaQmEybG94UVZySU4xMGxHcV9IUHpQLWdCaGdXd3NoR2NwTVBwNi0yV2RqR2lPTm54ZWR1Z2M?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-12-10T16:35:17+07:00",
+"found": "2026-12-11T08:33:33+07:00"
 },
 {
 "id": "72bf9f1cec0b",
@@ -5091,6 +5180,17 @@
 "found": "2026-12-10T15:15:52+07:00"
 },
 {
+"id": "085734fd70e1",
+"title": "Viconship rời danh sách cổ đông sở hữu từ 1% vốn Eximbank sau chưa đầy hai tháng",
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOUdmU0MxVWplU09ZTkNCZEQwNmxNQkV0Vjh1al9vN0JOZDBaUllhODVZWDZnd2dPcTFNb1NXQWpWQnJOLWF1eVM4TmJSLXFRaWNZYkpmYUlRaS1tTDZ0ZmdfRE1LTnBHOF9JcHhlVUlkMGgyd21JaXVtV3Nxa0RMekliNkdXR0RIUXpPMUQyTDNKM1E5cEFzNmlFWEpIcWJUSXdzVWJDX294YWZRcVA1WmV3?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-12-10T15:07:00+07:00",
+"found": "2026-12-11T08:33:33+07:00"
+},
+{
 "id": "994d5e9d8cf3",
 "title": "Vì sao nhiều người có thu nhập tốt nhưng vẫn khó tích lũy tài sản?",
 "link": "https://cafef.vn/vi-sao-nhieu-nguoi-co-thu-nhap-tot-nhung-van-kho-tich-luy-tai-san-188261210140450762.chn",
@@ -5111,6 +5211,17 @@
 "cat": "tc",
 "published": "2026-12-10T15:06:00+07:00",
 "found": "2026-12-10T15:15:52+07:00"
+},
+{
+"id": "99c56b045ac1",
+"title": "Fed tăng lãi suất lần thứ hai trong năm, phát tín hiệu tiếp tục thắt chặt năm 2027",
+"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMkNsTzhTX0lTcGdXTGlYbV9OLWNud3ZPeWJHZm1PODU4TGNkLWltWHBjSjdteDNwaXRqRnFDTnB3VVVITlFGTmd3bE4xQjExVTNEN0dPTFE0aWZmUjYzUTA2MEtqdUNfQ2ZDSUxGRy1uMlljOUtMZjZsNngzYlRJS0RnRUFWdEpMMWhUcmg2UngyZDdXaTVjN1lSeHc3MkNzOUFZYWJkcTNTTGxScTJGOElubVg?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-12-10T15:06:00+07:00",
+"found": "2026-12-11T08:33:33+07:00"
 },
 {
 "id": "becddaf42b7f",
@@ -5233,6 +5344,17 @@
 "cat": "xh",
 "published": "2026-12-10T14:58:00+07:00",
 "found": "2026-12-10T19:29:42+07:00"
+},
+{
+"id": "69dc4580660d",
+"title": "[Trực tiếp] Tọa đàm: 'Tiền về, lãi ở đâu?'",
+"link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YbWVxbXVQckJxWUU1eVVDWnpPNDRTcVpjTnkzaW5jbjZwWDVOWTF0TFdtS3A4S1JqckREQjFQUG1NdTVPN0g3b2UtdVBWaW1XdThQYlZoRUlXbEFfM3ZCN2FaYkktTTNKMS1VX1ZrYzRXaVUzV2s0?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-12-10T14:56:04+07:00",
+"found": "2026-12-11T08:33:33+07:00"
 },
 {
 "id": "33ec34254eec",
@@ -5762,6 +5884,17 @@
 "cat": "tc",
 "published": "2026-12-10T14:13:00+07:00",
 "found": "2026-12-10T14:45:31+07:00"
+},
+{
+"id": "8db686813199",
+"title": "ECB dự kiến hạn mức 3.000 euro/người đối với đồng euro kỹ thuật số",
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQakE5VkE2TEF6QTl5a05fS1cwZDh4OEkyVjdnU2ROay0xTDNBaVlDeFhGbmlKWGNXUTBnekdMMWUtcWlDWmZrbDJFU3FNa0dOWVhScDlSaTlHWEIzUTB5LWRaOG5RdS1Hdm5SeHVqX19ZOXEzdmVRd0IycEdZT3JHalZnS08zV0hIcU9Ud1JreGtrc0Nwc1Zxc19xRHB0dE40?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-12-10T14:11:00+07:00",
+"found": "2026-12-11T08:33:33+07:00"
 },
 {
 "id": "c55632bde333",
@@ -7333,6 +7466,17 @@
 "cat": "bds",
 "published": "2026-12-10T11:35:00+07:00",
 "found": "2026-12-10T13:29:45+07:00"
+},
+{
+"id": "cbe883eb51ca",
+"title": "Giữ thế chủ động, linh hoạt trong điều hành chính sách tiền tệ trước sức ép từ Fed",
+"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSUxqZGUzQlhaaEZVSmxNcm0wOEFVR1FqM1BZeUViSkdxWi13bGtIZktBNWJCbXhmN0RfT0JiUXBxS1lqZXVKN1FXWmtJS0c5NTI5b0xjQ19jLVJ1bGU4ekJDVnJ1OXFEM09KTFlmNG1BRGdFRUllTWtxRlNzZzVGbEVaVU5ibXJFNVpETFJkaTNWdXNwQ0FtQmJVaGExUm1RT2pNOVZ2YXV5aFRyQUxLSGNJSFk?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-12-10T11:32:52+07:00",
+"found": "2026-12-11T08:33:33+07:00"
 },
 {
 "id": "a0cfbd79da42",
@@ -27744,150 +27888,6 @@
 "source": "Báo Mới",
 "cat": "tc",
 "published": "2026-12-08T09:05:31+07:00",
-"found": "2026-12-08T13:29:46+07:00"
-},
-{
-"id": "26fc5b3348eb",
-"title": "Giá vàng hôm nay 8.12.2026: Tăng nhưng người mua vẫn lỗ",
-"link": "https://thanhnien.vn/gia-vang-hom-nay-8122026-tang-nhung-nguoi-mua-van-lo-185261208084550027.htm",
-"summary": "Thị trường vàng trong nước tăng chậm trước biến động không ngừng của kim loại quý thế giới. Chênh lệch giá vàng miếng được rút ngắn còn 1,5 - 5 triệu đồng/lượng.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/8/edit-2612-17949659934141624066424-197-0-1797-2560-crop-17966942694631385118792.jpeg",
-"source": "Thanh Niên",
-"cat": "tc",
-"published": "2026-12-08T09:04:00+07:00",
-"found": "2026-12-08T13:29:46+07:00"
-},
-{
-"id": "d09ff804b9cb",
-"title": "Bamboo Airways, FLC cùng loạt đại gia dự án ngàn tỷ nợ thuế tại Gia Lai",
-"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOE5nTm9QcEdQbHZ4N0w0SE1SSzlSMktqMDFtY0cxM3JsN2ZyMGNmUEVxQWdDZjNlbHJqZWdDakw1NEpNam1DXzBLU3FKYW1MNEJNTzBROHdUVWc2YjI4bzhxLTF5YUhxT3RUejZibkdCRUJpblVSaWxOV3JmYnVPMVNGcWJHTDN2eXBjb1ZLYjByOUh6MGF5VzBuc2VWWUM1NVlITjln?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "bds",
-"published": "2026-12-08T09:04:00+07:00",
-"found": "2026-12-08T13:29:46+07:00"
-},
-{
-"id": "2f572aae14a3",
-"title": "Lãi suất huy động các ngân hàng mới nhất hôm nay (8/12/2026)",
-"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPLUVoMGNVRWZYZXl3cUVLcTU5bV9EZ1E2U3dycVdlaWJsWUI1eFBCTkpFMU44STIxRHJ6QU5lajZTRkgxWnpzcUdTTy1zajA0ak0tRXBXcjhDR2xneDAyVGxBT19pdVIzUEluMDdtSlUyVHNvVkkzeDZUWlI2Z0tpUEcwMklNdkVZOE82cXVLc0U4NGtSZnc?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-12-08T09:04:00+07:00",
-"found": "2026-12-08T13:29:46+07:00"
-},
-{
-"id": "f7e6e6f5c66e",
-"title": "Vĩ mô tích cực, chứng khoán vẫn thiếu dòng tiền: Cơ hội phục hồi cuối năm đến từ đâu?",
-"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOFhpSkYyQkFoMmdjY21DbTIyMk5tdWY4eDBCeE00RmxpV0FDSFNpeFFvaGV2bVNmVHktQ25PWG5xN25DWlFRWFh3bzBmTXU5aWhmZENuRnpxMnRfWGZLV2J4ZHRFNjFqazRHOGJ5NVVCZVNDVEUwR2pYdkZSaXRhblZERzJzZmo1Uk56TmJyNWFCaXhUU25ONE4wVFNDTzQ2dnVBWXpKYkxUSFMwRDhnLVBoQzN2Zw?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-12-08T09:03:00+07:00",
-"found": "2026-12-08T13:29:46+07:00"
-},
-{
-"id": "f26190468728",
-"title": "Chứng khoán Mỹ giảm sâu, giá dầu hạ mạnh",
-"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1IeVgxRDFjbzViOVZOTXM3cl9FYlRTSlBFN2pSQzRxYkdNcUdWNTMzNTFDUWQ1ZVlmb3dBMXZ5cUNmWW1pNG5ELW1qLURaQ0x3SEZyVW1VWmpIbnNycmdwdFlHdzRtX3dZQUdGb0N6blpKUG92RGlJNmw2ZmQ?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-12-08T09:02:00+07:00",
-"found": "2026-12-08T13:29:46+07:00"
-},
-{
-"id": "1917db4bd6e6",
-"title": "Ông Đặng Lê Nguyên Vũ: Mỗi ngày chỉ dành không quá 5 phút để xử lý việc của công ty, điều hành toàn bộ Trung Nguyên từ nhà trong hang cách 400 km",
-"link": "https://kenh14.vn/ong-dang-le-nguyen-vu-moi-ngay-chi-danh-khong-qua-5-phut-de-xu-ly-viec-cua-cong-ty-dieu-hanh-toan-bo-trung-nguyen-tu-nha-trong-hang-cach-400-km-21526120809092262.chn",
-"summary": "Từ nhà hang ở Tây Nguyên, ông Đặng Lê Nguyên Vũ vẫn giúp Trung Nguyên Legend mở rộng hoạt động ra nhiều thị trường, trong đó có Trung Quốc và Mỹ.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/8/avatar1796695676380-1796695679559826238644.png",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-08T09:02:00+07:00",
-"found": "2026-12-08T13:29:46+07:00"
-},
-{
-"id": "5b2a2c16e353",
-"title": "carlo ancelotti",
-"link": "https://znews.vn/cuoc-thanh-loc-lon-o-tuyen-brazil-post1701605.html",
-"summary": "Cuộc thanh lọc lớn ở tuyển Brazil (Znews)",
-"image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTyBrfN-zSaHiz2HxCgO81PhrkxlVG4bMlRRheSIsqKP3IHe1yDi4noYfKsnaU",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-12-08T09:00:00+07:00",
-"traffic": "1000+",
-"found": "2026-12-08T13:29:46+07:00"
-},
-{
-"id": "aa455f895a90",
-"title": "Buôn lậu, hàng giả vẫn là vấn đề nhức nhối",
-"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ2lzekhjZFdHazl6M0ZueTFSV0FmdEVGdTkwcmR6SDhLaUZDbFgzS2p1TUhDRXFlRzVGWEZDWmpQZm5QN0djVVU0VGpHSmg5VllPZ21KNVdUUEVrZEFuQmQwTl9fN0o2aXBCMHdRMDJXLVpSVmw5T0JqcVVBVjFnX3hJandnXzZnZnM5T1ZDWmhpa0NfUUdjb0ViYlhKdw?oc=5",
-"summary": "Nguồn: Tạp chí Kinh tế - Tài chính Online",
-"image": "",
-"source": "Google News",
-"cat": "xh",
-"published": "2026-12-08T08:59:08+07:00",
-"found": "2026-12-08T13:29:46+07:00"
-},
-{
-"id": "b10a3d5ce4f3",
-"title": "Cấp dưới được Shark Thủy xin bồi thường thay đã nộp hơn 5 tỷ đồng",
-"link": "https://dantri.com.vn/phap-luat/cap-duoi-duoc-shark-thuy-xin-boi-thuong-thay-da-nop-hon-5-ty-dong-20261208084948942.htm",
-"summary": "(Dân trí) - Được Shark Thủy xin nhận thay nghĩa vụ bồi thường hơn 1.240 tỷ đồng, bị cáo Nguyễn Mạnh Phú đã nộp hơn 5,1 tỷ đồng khắc phục hậu quả, cao gấp 2,5 lần số tiền cựu Chủ tịch Egroup đã nộp.",
-"image": "https://cdnphoto.dantri.com.vn/2iGrAr7HTn95qKpeB-V4nFZNAjY=/2026/12/07/xetxu-sharkthuy28-1796661533490.jpg",
-"source": "Dân Trí",
-"cat": "xh",
-"published": "2026-12-08T08:56:36+07:00",
-"found": "2026-12-08T13:29:46+07:00"
-},
-{
-"id": "80d7db3c126b",
-"title": "Lý do không xử phạt xe khách bị phản ánh &apos;đi ngược chiều trên cao tốc&apos;",
-"link": "https://vietnamnet.vn/xe-khach-bi-to-di-nguoc-chieu-tren-cao-toc-khong-bi-phat-2571302.html",
-"summary": "Sau khi xác minh xe khách bị phản ánh đi ngược chiều trên cao tốc, CSGT Đồng Nai xác định xe khách quay đầu tại đường Vành đai 3 đang thi công nên không xử phạt.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/11/4/khong-xu-phat-xe-khach-bi-phan-anh-di-nguoc-chieu-tren-cao-toc-925.jpg?width=0&s=YpQ0mZ2LZW5o8FGo6IZezQ",
-"source": "VietnamNet",
-"cat": "xh",
-"published": "2026-12-08T08:56:18+07:00",
-"found": "2026-12-08T13:29:46+07:00"
-},
-{
-"id": "4eb0ab84ac56",
-"title": "Hà Nội: Phát hiện người đàn ông đi bộ trên cao tốc Pháp Vân - Cầu Giẽ",
-"link": "https://vietnamnet.vn/csgt-dua-nguoi-dan-ong-di-bo-tren-cao-toc-phap-van-cau-gie-ve-gia-dinh-2571267.html",
-"summary": "Lực lượng CSGT vừa phối hợp đơn vị liên quan đưa người đàn ông đi bộ trên cao tốc Pháp Vân - Cầu Giẽ (đoạn qua xã Hồng Vân, Hà Nội) về bàn giao cho gia đình.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/11/4/xuat-hien-nguoi-dan-ong-di-bo-tren-cao-toc-phap-van-cau-gie-csgt-dua-ve-gia-dinh-827.png?width=0&s=xvGWuJgIS1JtGbgtOFmp8w",
-"source": "VietnamNet",
-"cat": "xh",
-"published": "2026-12-08T08:56:02+07:00",
-"found": "2026-12-08T13:29:46+07:00"
-},
-{
-"id": "8f9ea286d9fa",
-"title": "Giá vàng hôm nay 7/12: Thế giới bật tăng mạnh, vàng SJC lên cao",
-"link": "https://vietnamnet.vn/gia-vang-hom-nay-7-12-the-gioi-du-bao-tang-vang-sjc-o-muc-cao-2582443.html",
-"summary": "Giá vàng thế giới tiếp tục phục hồi trong tuần mới. Giới đầu tư dồn sự chú ý tới quyết định lãi suất của Fed vào ngày 9/12. Giá vàng miếng SJC dự kiến tăng cao.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/7/12-the-gioi-bat-tang-manh-vang-sjc-len-cao-287.jpg?width=0&s=6O-PnQ6OqijCfCFvPiMBHg",
-"source": "VietnamNet",
-"cat": "tc",
-"published": "2026-12-08T08:55:44+07:00",
-"found": "2026-12-07T07:30:03+07:00"
-},
-{
-"id": "90984312674a",
-"title": "Nghi sát hại người tình, đu dây cáp từ tầng 4 khách sạn để bỏ trốn",
-"link": "https://vietnamnet.vn/nghi-sat-hai-nguoi-tinh-du-day-cap-tu-tang-4-khach-san-de-bo-tron-2571172.html",
-"summary": "Người đàn ông 49 tuổi bị nghi dùng kéo đâm tử vong người tình tại khách sạn ở Khánh Hòa, sau đó đu dây cáp từ tầng 4 để bỏ trốn nhưng rơi xuống đất, bị thương.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/11/3/nghi-sat-hai-nguoi-tinh-du-day-cap-tu-tang-4-khach-san-de-bo-tron-2961.jpg?width=0&s=dzTE9_MofKXNicSNWofLlw",
-"source": "VietnamNet",
-"cat": "xh",
-"published": "2026-12-08T08:55:18+07:00",
 "found": "2026-12-08T13:29:46+07:00"
 }
 ]
