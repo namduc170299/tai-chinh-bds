@@ -40,8 +40,9 @@ FEEDS = [
     ("Dân Trí", "tc", "https://dantri.com.vn/rss/kinh-doanh.rss"),
     ("VietnamNet", "bds", "https://vietnamnet.vn/rss/bat-dong-san.rss"),
     ("VietnamNet", "tc", "https://vietnamnet.vn/rss/kinh-doanh.rss"),
-    ("VnEconomy", "tc", "https://vneconomy.vn/tai-chinh.rss"),
-    ("VnEconomy", "tc", "https://vneconomy.vn/chung-khoan.rss"),
+    # Tạm tắt 11/12/2026: VnEconomy trả HTTP 503 từ 01:29 — bật lại khi trang hoạt động
+    # ("VnEconomy", "tc", "https://vneconomy.vn/tai-chinh.rss"),
+    # ("VnEconomy", "tc", "https://vneconomy.vn/chung-khoan.rss"),
     ("Thanh Niên", "tc", "https://thanhnien.vn/rss/kinh-te.rss"),
     ("Tuổi Trẻ", "tc", "https://tuoitre.vn/rss/kinh-doanh.rss"),
     # Báo Mới (baomoi.com) không còn RSS riêng -> lấy bài của Báo Mới qua Google News
