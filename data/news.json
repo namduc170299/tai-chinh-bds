@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-11T08:15:34+07:00",
-"new": 15,
+"updated": "2026-12-11T08:17:07+07:00",
+"new": 7,
 "sources": [
 {
 "name": "VnExpress",
@@ -189,7 +189,7 @@
 "url": "https://thanhnien.vn/rss/gioi-tre.rss",
 "ok": false,
 "count": 0,
-"error": "TimeoutError: The read operation timed out"
+"error": "HTTPError: HTTP Error 502: Bad Gateway"
 },
 {
 "name": "Tuổi Trẻ",
@@ -327,6 +327,17 @@
 "found": "2026-12-11T08:15:34+07:00"
 },
 {
+"id": "e720443290d0",
+"title": "Tác giả \"Cha giàu, cha nghèo\" bán sạch tiền số vì lo AI, vài giờ sau nói sẽ mua lại",
+"link": "https://dantri.com.vn/kinh-doanh/tac-gia-cha-giau-cha-ngheo-ban-sach-tien-so-vi-lo-ai-vai-gio-sau-noi-se-mua-lai-20261211072613796.htm",
+"summary": "(Dân trí) - Robert Kiyosaki tuyên bố rút toàn bộ khỏi tiền mã hóa giữa đợt lao dốc của bitcoin. Vài giờ sau, ông nói sẽ mua lại. Ngày 10/12, ông tiếp tục xếp \"một số loại tiền số\" vào nhóm tài sản ông tích trữ, nhưng không cho biết đã thực sự mua lại hay chưa.",
+"image": "https://cdnphoto.dantri.com.vn/4zFMoLZY7CJ8mM-yqnc4F4Rjnl0=/2026/12/11/bitcoin-dad-cropped-1796948574088.jpg",
+"source": "Dân Trí",
+"cat": "tc",
+"published": "2026-12-11T07:57:04+07:00",
+"found": "2026-12-11T08:17:07+07:00"
+},
+{
 "id": "1994e450a491",
 "title": "3 hệ thống pháo chống tên lửa, UAV, bảo vệ biển đảo lần đầu xuất hiện",
 "link": "https://thanhnien.vn/3-he-thong-phao-chong-ten-lua-uav-bao-ve-bien-dao-lan-dau-xuat-hien-18526121107011013.htm",
@@ -392,6 +403,17 @@
 "cat": "tc",
 "published": "2026-12-11T07:45:00+07:00",
 "found": "2026-12-11T08:00:23+07:00"
+},
+{
+"id": "5d811aae68d1",
+"title": "Chứng khoán 11-12: VN-Index hụt hơi thanh khoản, thị trường cần sự dẫn dắt của nhóm mạnh ngân hàng",
+"link": "https://tuoitre.vn/chung-khoan-11-12-vn-index-hut-hoi-thanh-khoan-thi-truong-can-su-dan-dat-cua-nhom-manh-ngan-hang-100261211073709635.htm",
+"summary": "VN-Index đã có 2 phiên tăng liên tiếp nhưng giá trị giao dịch trên HoSE xuống dưới 10.000 tỉ đồng. Một số công ty chứng khoán cảnh báo nhịp hồi có thể đảo chiều nếu thanh khoản không cải thiện.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/11/qdi9286-17854170865641989738355-1796948346654971699952.jpg",
+"source": "Tuổi Trẻ",
+"cat": "tc",
+"published": "2026-12-11T07:45:00+07:00",
+"found": "2026-12-11T08:17:07+07:00"
 },
 {
 "id": "dc751ee7712f",
@@ -585,6 +607,17 @@
 "published": "2026-12-11T07:10:00+07:00",
 "traffic": "500+",
 "found": "2026-12-11T07:29:55+07:00"
+},
+{
+"id": "446f1cc870df",
+"title": "Vụ sổ đỏ 18 năm nhưng 'không có trên thực địa': Thanh tra toàn diện dự án",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeUM2S2w0S1FUXzQxT0VEcU9VTzlFZjhsWHJMWF9vY0NMaEMzR085QkpDTG9WTFV1RDlVNnVVdkFMcnF0UUhKMzFDcG9VRUp5RU5ieG9vNEZvbW80UHVsYjVZTXpzaWJ0cnhxNGtyU1lfcWkzUC12Qzg1aVFpblpkZVN3QXpST2RRVkExMFRjM0RXdDNHZmRwbEJ6cTlQSWgyYW53bkRn?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "bds",
+"published": "2026-12-11T07:08:00+07:00",
+"found": "2026-12-11T08:17:07+07:00"
 },
 {
 "id": "796528a54704",
@@ -1672,6 +1705,17 @@
 "found": "2026-12-11T01:29:53+07:00"
 },
 {
+"id": "2808836de81c",
+"title": "Hải Phòng cho Đầu tư Newland thuê thêm 43.398 m2 đất triển khai Cụm công nghiệp An Phụ",
+"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTEhRdG1xNG0zNDhEaU05TzJRQ25WS2VxU1czaUZQQzBVT1RQcVMyZmJKTndZUGlvTkJGN3V4aGI1M1J2bXJ6OHNKV050Y1lXTHdkNEllVk9mU0JTQU1jTGxwVHB5dHNsVjBzR3BwYzh4R1hrWC1XcF91Yml2N3VsRkJjb3cyay1xR0dxT2JjUjF6WEtLXzBJU01iNnplel9UQVRTYzJtTENuZGo5TGJiMVNuQVF1WTFpRjFv?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "bds",
+"published": "2026-12-10T22:35:00+07:00",
+"found": "2026-12-11T08:17:07+07:00"
+},
+{
 "id": "374a270e39a7",
 "title": "Rực rỡ pháo hoa chào mừng Triển lãm Quốc phòng quốc tế Việt Nam 2026",
 "link": "https://vietnamnet.vn/ruc-ro-phao-hoa-chao-mung-trien-lam-quoc-phong-quoc-te-2026-2584028.html",
@@ -2049,6 +2093,17 @@
 "found": "2026-12-11T01:29:53+07:00"
 },
 {
+"id": "d3ffbb5f8075",
+"title": "Nhà ở xã hội: Minh bạch thủ tục - Mở rộng cơ hội an cư",
+"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNGhkclM5OVg2ODIyNXViVjdOTnlESl9xU3M5MWZBWHpvdlFpME1LWFRZTWx1bTFpYXpEYzdENktXd3NDU0NiSnlmSDNWbl9fdWFmZzZ0OHBOdFJtTGVRSnpVcms1alFqRGJIUGw1X29peUQ4S0RiUl9vM3FMYWhJZTB5RGFIY0dSdWxGaQ?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "bds",
+"published": "2026-12-10T20:46:00+07:00",
+"found": "2026-12-11T08:17:07+07:00"
+},
+{
 "id": "7940545fb454",
 "title": "Nhà đầu tư Thái Lan đã nhận gần 44.000 tỷ đồng cổ tức từ doanh nghiệp Việt",
 "link": "https://vnexpress.net/nha-dau-tu-thai-lan-da-nhan-gan-44-000-ty-dong-co-tuc-tu-doanh-nghiep-viet-5154730.html",
@@ -2413,6 +2468,17 @@
 "found": "2026-12-10T19:59:59+07:00"
 },
 {
+"id": "6c40d6185406",
+"title": "Đề xuất cho người mua nhà thương mại được vay ưu đãi",
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeG5kUnNPd3d4RTlMeUlMb3ZLb0xwbFBiNkFla0NYaFFRQnBhRjRxbU8zbFJ2ZDVJVEJENzVrUzB0czdaaEdyTWpMMzAwQWVvUlh1Rm02bUxNRmxUdU1sZjh0cDVibDFYWGZseVRpMkJuQkc2M193bE1ySjliUnAxc0JkaFJ0Tk5MclM0Qjd3?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "bds",
+"published": "2026-12-10T19:43:00+07:00",
+"found": "2026-12-11T08:17:07+07:00"
+},
+{
 "id": "688359f35118",
 "title": "Vụ khai tử 8 người thân để hưởng thừa kế: Ba anh em nhận án 30 năm tù đến chung thân",
 "link": "https://tuoitre.vn/vu-khai-tu-8-nguoi-than-de-huong-thua-ke-ba-anh-em-nhan-an-30-nam-tu-den-chung-than-100261210192442942.htm",
@@ -2679,6 +2745,17 @@
 "cat": "xh",
 "published": "2026-12-10T19:22:00+07:00",
 "found": "2026-12-10T19:44:51+07:00"
+},
+{
+"id": "b37758b011c9",
+"title": "Thành phố Hồ Chí Minh thu phí khai thác TOD",
+"link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUFNrTnA5R29WQzE2c1Y5SmM3SmlXMUoxLV9DeU80VjFwUC14YUI5ZGdBWWZTMVo3ZDh4T2tOX2tpclo2M2I2dDB3YXU2UFpadTdPd1NpbGtOcmk3RHZZVEFDQ1R6dlNDbTUyNXNrQWpZeTFpa3VQdVVXMU9ReHBiMVNR?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "bds",
+"published": "2026-12-10T19:22:00+07:00",
+"found": "2026-12-11T08:17:07+07:00"
 },
 {
 "id": "175eb2723a11",
@@ -27811,83 +27888,6 @@
 "source": "VietnamNet",
 "cat": "xh",
 "published": "2026-12-08T08:55:18+07:00",
-"found": "2026-12-08T13:29:46+07:00"
-},
-{
-"id": "e69d5de30919",
-"title": "Tiền chảy mạnh vào bất động sản cuối năm?",
-"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBkOHViNWtuU3FfZHNlWGhaeElaWjRoTHhrZU5mQ3d1cDdWb0lIekhGZWo2RDFZRDN5ZWU1clFVMXdoT3lVU09Ob2pNWVBPUTJLNDZ2M0lBMWxGWjQ3cnZUZTBKbXFiOXNVc01QOUR3bDF5TV9teFVPRVdxZXB0UQ?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "bds",
-"published": "2026-12-08T08:55:00+07:00",
-"found": "2026-12-09T02:00:07+07:00"
-},
-{
-"id": "02e2571b9631",
-"title": "Điều tra vụ nam sinh lớp 10 bị nhóm người đưa ra chỗ khuất camera đánh hội đồng",
-"link": "https://vietnamnet.vn/dieu-tra-viec-nam-sinh-lop-10-bi-nhom-ban-dua-ra-cho-khuat-camera-danh-hoi-dong-2571026.html",
-"summary": "Đang ở nhà, cháu H. thấy một bạn chơi cùng gọi ra ngoài rồi lôi tới khu vực không có hệ thống camera, tiếp đó bị 10 người hành hung phải nhập viện.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/11/3/dieu-tra-vu-nam-sinh-lop-10-bi-nhom-nguoi-dua-ra-cho-khuat-camera-danh-hoi-dong-2063.jpg?width=0&s=768w3OJzIv7JzYsya5Hp9g",
-"source": "VietnamNet",
-"cat": "xh",
-"published": "2026-12-08T08:54:52+07:00",
-"found": "2026-12-08T13:29:46+07:00"
-},
-{
-"id": "62175a572bb9",
-"title": "Dự báo thời tiết hôm nay: Ngày cuối của đợt nắng trái mùa giữa đông",
-"link": "https://thanhnien.vn/du-bao-thoi-tiet-hom-nay-ngay-cuoi-cua-dot-nang-trai-mua-giua-dong-185261208064538167.htm",
-"summary": "Dự báo thời tiết hôm nay 8.12 sẽ là ngày nắng mạnh cuối cùng trong đợt nắng như mùa hè giữa mùa đông miền Bắc. Dự báo ngày mai 9.12, nắng giảm cường độ, nhiệt độ giảm nhanh trước khi đón không khí lạnh.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/7/tnw-photo-1796686619769-1796686620503868162781-17966866777491529877010-119-0-919-1280-crop-17966870843251843709295.jpeg",
-"source": "Thanh Niên",
-"cat": "xh",
-"published": "2026-12-08T08:54:00+07:00",
-"found": "2026-12-08T13:29:46+07:00"
-},
-{
-"id": "88090d584d88",
-"title": "Tháng 11/2026, giá cổ phiếu và thanh khoản trên UPCoM đều giảm",
-"link": "https://vneconomy.vn/thang-112026-gia-co-phieu-va-thanh-khoan-tren-upcom-deu-giam.htm",
-"summary": "Sở Giao dịch Chứng khoán Hà Nội (HNX) cho biết tháng 11/2026, diễn biến giá cổ phiếu trên thị trường UPCoM có xu hướng giảm điểm mạnh, chỉ số UPCoM Index đóng cửa phiên giao dịch cuối tháng ở mức 123,73 điểm, giảm 3,96% so với tháng trước.",
-"image": "https://premedia.vneconomy.vn/files/uploads/2026/12/07/d7039826521a49d2893dff5fbd291608-141749.png?w=1200&h=630&mode=crop",
-"source": "VnEconomy",
-"cat": "tc",
-"published": "2026-12-08T08:53:43+07:00",
-"found": "2026-12-08T13:29:46+07:00"
-},
-{
-"id": "7180d0072087",
-"title": "Triển lãm Quốc phòng 2026: Người dân cần chuẩn bị gì trước khi tham quan?",
-"link": "https://kenh14.vn/trien-lam-quoc-phong-2026-nguoi-dan-can-chuan-bi-gi-truoc-khi-tham-quan-215261208072959896.chn",
-"summary": "Người dân muốn tham quan Triển lãm Quốc phòng quốc tế Việt Nam 2026 cần đăng ký trước, chuẩn bị mã QR, giấy tờ tùy thân và tuân thủ các quy định khi vào triển lãm.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/8/avatar1796689734819-1796689735097259227236.jpg",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-08T08:53:00+07:00",
-"found": "2026-12-08T13:29:46+07:00"
-},
-{
-"id": "55561589f162",
-"title": "Dự báo tăng trưởng lợi nhuận trước thuế 2027 của nhóm ngân hàng đạt 20,5%",
-"link": "https://vneconomy.vn/du-bao-tang-truong-loi-nhuan-truoc-thue-2027-cua-nhom-ngan-hang-dat-205.htm",
-"summary": "Bước sang nửa đầu năm 2027, MBS dự báo lãi suất cho vay có thể sẽ cao hơn so với quý 4/2026 nhưng vẫn sẽ giảm so với cùng kỳ do mức lãi suất cho vay tăng mạnh trong nửa đầu năm 2026.",
-"image": "https://premedia.vneconomy.vn/files/uploads/2026/12/07/1e42878e30dc4004b99cac3fcc77078e-141679.png?w=1200&h=630&mode=crop",
-"source": "VnEconomy",
-"cat": "tc",
-"published": "2026-12-08T08:52:50+07:00",
-"found": "2026-12-08T13:29:46+07:00"
-},
-{
-"id": "9ebbd4b6b5ce",
-"title": "Shark Bình bị đề nghị tuyên phạt 9-10 năm tù",
-"link": "https://vietnamnet.vn/shark-binh-bi-de-nghi-tuyen-phat-9-10-nam-tu-2571228.html",
-"summary": "Bị cáo buộc đồng phạm với &quot;siêu lừa&quot; Phó Đức Nam ở tội Rửa tiền, bị cáo Nguyễn Hòa Bình (Shark Bình) vừa bị đại diện VKS đề nghị HĐXX tuyên phạt 9-10 năm tù.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/11/4/shark-binh-bi-de-nghi-tuyen-phat-9-10-nam-tu-655.png?width=0&s=oj4OHPk2DbjRLuR6e95eBQ",
-"source": "VietnamNet",
-"cat": "xh",
-"published": "2026-12-08T08:51:58+07:00",
 "found": "2026-12-08T13:29:46+07:00"
 }
 ]
