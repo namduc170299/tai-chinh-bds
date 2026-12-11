@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-11T08:33:33+07:00",
-"new": 13,
+"updated": "2026-12-11T08:49:56+07:00",
+"new": 9,
 "sources": [
 {
 "name": "VnExpress",
@@ -22,7 +22,7 @@
 "url": "https://cafef.vn/bat-dong-san.rss",
 "ok": false,
 "count": 0,
-"error": "HTTPError: HTTP Error 502: Bad Gateway"
+"error": "TimeoutError: The read operation timed out"
 },
 {
 "name": "CafeF",
@@ -30,7 +30,7 @@
 "url": "https://cafef.vn/thi-truong-chung-khoan.rss",
 "ok": false,
 "count": 0,
-"error": "HTTPError: HTTP Error 502: Bad Gateway"
+"error": "TimeoutError: The read operation timed out"
 },
 {
 "name": "CafeF",
@@ -38,7 +38,7 @@
 "url": "https://cafef.vn/tai-chinh-ngan-hang.rss",
 "ok": false,
 "count": 0,
-"error": "TimeoutError: The read operation timed out"
+"error": "HTTPError: HTTP Error 502: Bad Gateway"
 },
 {
 "name": "Dân Trí",
@@ -74,7 +74,7 @@
 "url": "https://thanhnien.vn/rss/kinh-te.rss",
 "ok": false,
 "count": 0,
-"error": "HTTPError: HTTP Error 502: Bad Gateway"
+"error": "TimeoutError: The read operation timed out"
 },
 {
 "name": "Tuổi Trẻ",
@@ -160,7 +160,7 @@
 "url": "https://kenh14.vn/xa-hoi.rss",
 "ok": false,
 "count": 0,
-"error": "HTTPError: HTTP Error 502: Bad Gateway"
+"error": "TimeoutError: The read operation timed out"
 },
 {
 "name": "Google Trends",
@@ -204,6 +204,74 @@
 "fix_kenh14_tz": true,
 "items": [
 {
+"id": "f965e680ffc6",
+"title": "Giá vàng hôm nay 11/12: Lao dốc hơn 108 USD/ounce, mất mốc 3.800 USD",
+"link": "https://vietnamnet.vn/gia-vang-hom-nay-11-12-lao-doc-hon-108-usd-ounce-2584025.html",
+"summary": "Giá vàng thế giới giảm mạnh sau khi Fed nâng lãi suất và phát tín hiệu tiếp tục thắt chặt chính sách tiền tệ trong năm 2027. Trong nước, vàng miếng SJC và vàng nhẫn hầu như không biến động.",
+"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/11/ounce-mat-moc-3-67.jpg?width=0&s=gIcR4tNRSiipK-SUnXz2cQ",
+"source": "VietnamNet",
+"cat": "tc",
+"published": "2026-12-11T08:44:48+07:00",
+"found": "2026-12-11T07:29:55+07:00"
+},
+{
+"id": "fe160f6c2d1c",
+"title": "Chứng khoán Mỹ lao dốc sau số liệu lạm phát",
+"link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQ1B6QVhBeWdBNFNEUTd2c3NfbFFFOFllQ212RVlnczg5c19CYUVDX1RscmZkU21FdXNYQmdiRjBWNTJqb3lrQ0NJSzM3R0FQUnJwMDlDUTdZQnQydTl5bDV6a1dtbW1UZzJhWUpma1VmX0JUWnkwalpqSWp4SmhPVVRn?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-12-11T08:43:00+07:00",
+"found": "2026-12-11T08:49:56+07:00"
+},
+{
+"id": "54925c86b51d",
+"title": "Tìm giải pháp tái cấu trúc tài chính doanh nghiệp trong bối cảnh mới",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVE9sOWNTaW5CX0J4My1EU0gwVzUzVWdaVkcxZk96Nk43WmlhdkpGZUxjUG5LblVad21FcFQ5U0JsWjllN3N0a00xVDBqRno4TlF2SUFFbFVJYWV1dG16eUt3SWVrcGlRS2lIUTl3c1FPZ0JnbkFmb1VMelpXaXFldFhnTkR6UkFXZUUyaEs3MGRmSmRLYUpkSE9zSUxSRWZ4cm5F?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-12-11T08:38:40+07:00",
+"found": "2026-12-11T08:49:56+07:00"
+},
+{
+"id": "da686abd1113",
+"title": "Thị trường bất động sản năm 2027 đứng trước hai thách thức",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMzZpUDFaMUJadHhsTERjZDRfemRhU3BIV3pKelYyZXBQOS1jbUhuRXRQc056UG5DSnBCaWJhYTJQTExJVEhCbEJ0LS1jLXVHVzNfSE1kZ1I1OTR3QllwQmwwWEExdWJrLVVkNkRnUGJmRWV0WWM1a1JfcjF1bF9DOE1NNFlHTkNkQXhjNFNuMjV5Y0ZUOVE?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "bds",
+"published": "2026-12-11T08:37:00+07:00",
+"found": "2026-12-11T08:49:56+07:00"
+},
+{
+"id": "2a907e93b715",
+"title": "cruz azul đấu với chivas",
+"link": "https://thethao247.vn/395-nhan-dinh-cruz-azul-vs-guadalajara-duyen-no-trong-cuoc-dua-vo-dich-09h00-ngay-11-12-2026-c288-d450130.html",
+"summary": "Nhận định Cruz Azul vs Guadalajara: Duyên nợ trong cuộc đua vô địch, 09h00 ngày 11/12/2026 (Thể Thao 247)",
+"image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCByINIjTOzp1TigmcGX_Ykewu0g99ADggPwGsbCOMzu67iHoBHzVyq-plQwk",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-11T08:30:00+07:00",
+"traffic": "200+",
+"found": "2026-12-11T08:49:56+07:00"
+},
+{
+"id": "d7f3544b9c6e",
+"title": "benjamin netanyahu",
+"link": "https://www.cnn.com/2026/12/10/middleeast/gadi-eisenkot-israel-prime-minister-policies-gaza-world-intl",
+"summary": "Gadi Eisenkot is Israel’s prime minister. Here’s what it means for the US and the world (CNN)",
+"image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjROuaXYjcHHAvZt8Jww_g0he7pzEEw-yIi5LkSVCFgwtXPn12TpDVMCQRWRg",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-11T08:30:00+07:00",
+"traffic": "200+",
+"found": "2026-12-11T08:49:56+07:00"
+},
+{
 "id": "3e8230692374",
 "title": "Dòng vốn toàn cầu trước bước ngoặt lãi suất",
 "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMjliRWk4RWUwak1OaWVNMDF5alZ6MzRqOVctOEp4VHlBYUw0MVcxdm4zZmhic2NPckFiMXNqaF9ZU09scUh1N2Vzc3pST1d4aGtPem9FXzJwUjd2cmYtU1ZnUUJSUlRrOWRKcGZCUG5XXzVDV0t2czhQNlEyeTVwZXV3?oc=5",
@@ -213,6 +281,29 @@
 "cat": "tc",
 "published": "2026-12-11T08:23:00+07:00",
 "found": "2026-12-11T08:33:33+07:00"
+},
+{
+"id": "57c68c654305",
+"title": "Chân dung tân Phó tổng giám đốc MB Đinh Quang Huy",
+"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaWltaGVGZWUxekhteVIwWkNzaDV3Vm5BT2gxZENUb1BVbW9RWUJQU1ZWcEtMcGJCOU84YXNEdklOQ0V5YmhkZFRiTnNnVGVkM2VINE9BNGRiUzJvbEo5TnU1QW5lVXNQVDRBUy1WaGxVREJkb3RpQXBZZU9QeExYZnF3SWpGZTdOYmc?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-12-11T08:20:58+07:00",
+"found": "2026-12-11T08:49:56+07:00"
+},
+{
+"id": "4fd033017360",
+"title": "gadi eisenkot",
+"link": "https://vnexpress.net/israel-co-thu-tuong-moi-5154847.html",
+"summary": "Israel có Thủ tướng mới (VnExpress)",
+"image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR2Ak6r_C0vGuKrlqY1sb1ipD7bpTmUY6x67Z0S7UqF6A3quFSWYIrBlWB8nI4",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-11T08:20:00+07:00",
+"traffic": "500+",
+"found": "2026-12-11T08:49:56+07:00"
 },
 {
 "id": "ec2b3b3fbc7b",
@@ -236,6 +327,17 @@
 "published": "2026-12-11T08:10:00+07:00",
 "traffic": "500+",
 "found": "2026-12-11T08:33:33+07:00"
+},
+{
+"id": "68309e521480",
+"title": "Quá khứ của ông chủ Phở Thìn Lò Đúc",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdHM5N0R5cVNqM0JmZkt0UXlQRXhsWHJNcWNabk9Fd2kwZWQ5bzdXQU5nWEdlSHFpN0VhT0ZMNnNtUWNrV3ZHbDFoLTQ0b0F6SGdFNVRfemFobm1yUnE4UEhZZ0ExMnktOG00S0RzVjg3cUI4LV8wMmJwM1VJOXAtRA?oc=5",
+"summary": "Nguồn: CafeF",
+"image": "",
+"source": "Google News",
+"cat": "xh",
+"published": "2026-12-11T08:10:00+07:00",
+"found": "2026-12-11T08:49:56+07:00"
 },
 {
 "id": "4138c496ae92",
@@ -515,7 +617,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-11T07:30:00+07:00",
-"traffic": "100+",
+"traffic": "200+",
 "found": "2026-12-11T08:00:23+07:00"
 },
 {
@@ -1266,17 +1368,6 @@
 "source": "Tuổi Trẻ",
 "cat": "tc",
 "published": "2026-12-11T05:02:00+07:00",
-"found": "2026-12-11T07:29:55+07:00"
-},
-{
-"id": "f965e680ffc6",
-"title": "Giá vàng hôm nay 11/12: Lao dốc hơn 108 USD/ounce, mất mốc 3.800 USD",
-"link": "https://vietnamnet.vn/gia-vang-hom-nay-11-12-lao-doc-hon-108-usd-ounce-2584025.html",
-"summary": "Giá vàng thế giới giảm mạnh sau khi Fed nâng lãi suất và phát tín hiệu tiếp tục thắt chặt chính sách tiền tệ trong năm 2027. Trong nước, vàng miếng SJC và vàng nhẫn hầu như không biến động.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/11/ounce-mat-moc-3-67.jpg?width=0&s=gIcR4tNRSiipK-SUnXz2cQ",
-"source": "VietnamNet",
-"cat": "tc",
-"published": "2026-12-11T05:00:00+07:00",
 "found": "2026-12-11T07:29:55+07:00"
 },
 {
@@ -5067,6 +5158,17 @@
 "cat": "xh",
 "published": "2026-12-10T15:15:00+07:00",
 "found": "2026-12-10T19:29:42+07:00"
+},
+{
+"id": "6a3fef45d479",
+"title": "Hà Nội: Danh tính đôi nam nữ dùng khẩu trang che biển số, bốc đầu xe máy ven hồ Hoàn Kiếm",
+"link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPeXRjcXBjU0ktb1EtZzRtMlJ5a0ZEMGhhMWlLc1RsMTFOOU94dnR6NWY0czZBeDV6TGQ4Yk0wdVFDSi1CdEk4dE5YZi1VTHMzbjVheEtoLUFVNzVoc1JaUWNTNWlmVHlmQjdpcDVJc0g4VkVlX0tRR0JZMVhKUEtVbTZBWGV3R2lKMHNEdHZhMkUxcmdGWXB4QVpUcEZvMWJuUFVWbGFWMDRaS3hxdFhtVHlMejZERnBwaUY0ZnVLaHF3N0V0TUg0dF9hOWhhX1I0QzJvWlUzVkZxUU8t?oc=5",
+"summary": "Nguồn: Gia đình & Xã hội",
+"image": "",
+"source": "Google News",
+"cat": "xh",
+"published": "2026-12-10T15:14:00+07:00",
+"found": "2026-12-11T08:49:56+07:00"
 },
 {
 "id": "f6ff14981295",
@@ -27790,105 +27892,6 @@
 "cat": "mxh",
 "published": "2026-12-08T09:08:38+07:00",
 "found": "2026-12-08T13:45:02+07:00"
-},
-{
-"id": "125c92cd3e6a",
-"title": "Lãi suất huy động ngân hàng VPBank tháng 12/2026: Cao nhất 7,1%/năm",
-"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWURmTnYydFd3S1NGV1c0a09rNHdENUlkTkxlb1huOUFUb1FubjdfSUVyU09oYzlQRUFuVUFVSG1zdUdwamdVa2o0dFE0ZnBMX3dSSlJ4cnFUTGFDMTdocDRMQmJrcVNNdHR2cHh6eHhQTmJJdzJWTVhsZ2lBTnNwdi1pT1UyQzdpb2NodVZ3RDlPd29TRFI0Nng0R3ptaVE?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-12-08T09:08:00+07:00",
-"found": "2026-12-08T13:29:46+07:00"
-},
-{
-"id": "17bb657e6c53",
-"title": "Biểu lãi suất tiết kiệm ngân hàng ACB tháng 12/2026 có gì đáng chú ý?",
-"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMHQ2dEFUVjZaQkhXNExyaFZkS2xtSEYwSEtzQ081X3U0cDZxTk1Ddl80YkpWdjFNMU9XWmYzRUJScmkzb2ZBb3d6QXhVdVBEZTZ6Ymdfem1GdGxOZmdaazZwUEJhemVJd1FjRmRqNkdlMGtPN0JzNzREem5ka0djMGdOZFRfMnFiYXYxaU56UDRsSVk0Wmpfc19DV0JENERlLUp3?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-12-08T09:08:00+07:00",
-"found": "2026-12-08T13:29:46+07:00"
-},
-{
-"id": "7d3dae168295",
-"title": "HDBank giữ nguyên lãi suất huy động, sản phẩm đặc thù lên tới 7,2%/năm",
-"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbDB6WWUxREpfVlk5SkNUVUkyTHBBa3BxcmJCVWM0bkhZNTUzTGhwcFduaUI5cUhpYmFLR09Jbms5UFdWUU44NjY5OGZqeFdMUmVCNkk1TUFrazE3NlVNd3czOEw2dENCbHB0dlNQZjMtYWlEQlNpMGZTYmdUZFBENmlxMDJoRWoxeE9MdGttT0dhX3VLcFdEc19HbFlNZE9sV1ZR?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-12-08T09:08:00+07:00",
-"found": "2026-12-08T13:29:46+07:00"
-},
-{
-"id": "9fa9d233a575",
-"title": "VIB không điều chỉnh lãi suất huy động, gửi online sinh lời tới 7%/năm",
-"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTXl6S0l1YXJrU0p0RkJIYzBmUjBSMmJaXzJWOEMyY1YtOHhsUnllUWNOcGtRajNFeTBZRHNPLUVlZjlIVEZqbHJPRnY0ekF5THRBX2R1NGwzNmF1Y1VKc0RKT0NfNWx1OUVrVkdjMjZIYng1NjRMRm84cC03MnBsbnRlQXZjZTRvQURKa2xFbElDbkN4Q0FQN1pMY1pmbzlnLXVB?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-12-08T09:08:00+07:00",
-"found": "2026-12-08T13:29:46+07:00"
-},
-{
-"id": "f645ae0ed2a9",
-"title": "Vụ nổ khí gas: Hà Nội yêu cầu làm rõ trách nhiệm quản lý qua từng thời kỳ",
-"link": "https://thanhnien.vn/vu-no-khi-gas-ha-noi-yeu-cau-lam-ro-trach-nhiem-quan-ly-qua-tung-thoi-ky-185261208083732154.htm",
-"summary": "Sau vụ nổ khí gas tại khu tập thể Vĩnh Hồ khiến 7 người chết, 9 người bị thương, UBND TP.Hà Nội yêu cầu làm rõ trách nhiệm của các tổ chức, cá nhân liên quan, đồng thời rà soát toàn diện các công trình, cơ sở kinh doanh có nguy cơ cháy, nổ cao trên địa bàn.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/8/11164821527716024028437064944655859378764612146442dc81ad007be888af72e91fad96-1795491679856752351746-1796693692524749150433-144-0-944-1280-crop-17966937608512128077126.jpg",
-"source": "Thanh Niên",
-"cat": "xh",
-"published": "2026-12-08T09:08:00+07:00",
-"found": "2026-12-08T13:29:46+07:00"
-},
-{
-"id": "e8f118366d52",
-"title": "Gửi tiết kiệm SHB tháng cuối năm, kỳ hạn nào hưởng lãi cao nhất?",
-"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVzItbENRQ2M0ZFNCUnk2T00yUExPR29qZmtBR0VpN2ZNcVJoX2RjNm9IVF95NmJIVnpBZUpNay1ESFhUU1habEgwNUQ1VnFYUXllcW9fb1UwVFh6WlFJeXNsS2Y5SXFRRzZtbllFZU1rS0N3UnRaVjFPSUozaFdHLXRSWm5lazFYcFhnMm51dnR4QW5lY1dZYkdGSQ?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-12-08T09:07:00+07:00",
-"found": "2026-12-08T13:29:46+07:00"
-},
-{
-"id": "0e9ae775de61",
-"title": "Giá USD hôm nay 8.12.2026: Quay đầu giảm",
-"link": "https://thanhnien.vn/gia-usd-hom-nay-8122026-quay-dau-giam-185261208083110352.htm",
-"summary": "Giá USD trong nước quay đầu giảm khi thị trường thế giới cũng hạ nhiệt trước khi Fed công bố lãi suất.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/8/tnw-do-la-nt-16758190897371626897200-17966939223311912789675-83-0-1333-2000-crop-1796693928134645331970.jpg",
-"source": "Thanh Niên",
-"cat": "tc",
-"published": "2026-12-08T09:06:00+07:00",
-"found": "2026-12-08T13:29:46+07:00"
-},
-{
-"id": "f0ef810323cc",
-"title": "Hà Nội chuyển 31 tuyến xe khách đi 8 tỉnh, thành phía Bắc từ bến Giáp Bát, Nước Ngầm về bến Yên Sở",
-"link": "https://tuoitre.vn/ha-noi-chuyen-31-tuyen-xe-khach-di-8-tinh-thanh-phia-bac-tu-ben-giap-bat-nuoc-ngam-ve-ben-yen-so-100261208083552323.htm",
-"summary": "Trước ngày 31-12, Hà Nội sẽ hoàn thành điều chuyển 31 tuyến xe khách liên tỉnh từ bến xe Giáp Bát, Nước Ngầm về bến xe Yên Sở nhằm giảm áp lực giao thông trên trục đường Giải Phóng - Ngọc Hồi.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/8/94580943911702949856515781030821831982599122n-17966941973191705571291-250-528-900-1567-crop-1796694209911609145343.png",
-"source": "Tuổi Trẻ",
-"cat": "xh",
-"published": "2026-12-08T09:06:00+07:00",
-"found": "2026-12-08T13:29:46+07:00"
-},
-{
-"id": "0ef620c85bdf",
-"title": "Tìm vốn quốc tế cho hạ tầng đầu mối nông sản",
-"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNU1VRGVfTm5FSUt2cXFBSWJCbTdCeVR6OHhZbHVmWWotSmpnSHZtR1R4R3ZhSHM1c0Z2M1pMNS1MMUhzWDZtclZlZS1uR2IzdTVucVBETDVrV2tqMkhITXZfQ0VNUnRLMFc4dGc2N25sWFNTd2g1WS1OcDlJUGlqUE5INA?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-12-08T09:05:31+07:00",
-"found": "2026-12-08T13:29:46+07:00"
 }
 ]
 }
