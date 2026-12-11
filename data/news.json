@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-11T08:00:23+07:00",
-"new": 12,
+"updated": "2026-12-11T08:15:34+07:00",
+"new": 15,
 "sources": [
 {
 "name": "VnExpress",
@@ -20,22 +20,25 @@
 "name": "CafeF",
 "cat": "bds",
 "url": "https://cafef.vn/bat-dong-san.rss",
-"ok": true,
-"count": 50
+"ok": false,
+"count": 0,
+"error": "HTTPError: HTTP Error 502: Bad Gateway"
 },
 {
 "name": "CafeF",
 "cat": "tc",
 "url": "https://cafef.vn/thi-truong-chung-khoan.rss",
-"ok": true,
-"count": 50
+"ok": false,
+"count": 0,
+"error": "HTTPError: HTTP Error 502: Bad Gateway"
 },
 {
 "name": "CafeF",
 "cat": "tc",
 "url": "https://cafef.vn/tai-chinh-ngan-hang.rss",
-"ok": true,
-"count": 50
+"ok": false,
+"count": 0,
+"error": "HTTPError: HTTP Error 502: Bad Gateway"
 },
 {
 "name": "Dân Trí",
@@ -69,8 +72,9 @@
 "name": "Thanh Niên",
 "cat": "tc",
 "url": "https://thanhnien.vn/rss/kinh-te.rss",
-"ok": true,
-"count": 50
+"ok": false,
+"count": 0,
+"error": "TimeoutError: The read operation timed out"
 },
 {
 "name": "Tuổi Trẻ",
@@ -132,8 +136,9 @@
 "name": "Thanh Niên",
 "cat": "xh",
 "url": "https://thanhnien.vn/rss/thoi-su.rss",
-"ok": true,
-"count": 50
+"ok": false,
+"count": 0,
+"error": "TimeoutError: The read operation timed out"
 },
 {
 "name": "VietnamNet",
@@ -147,14 +152,15 @@
 "cat": "xh",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=(%22b%E1%BB%A9c+x%C3%BAc%22+OR+%22nh%E1%BB%A9c+nh%E1%BB%91i%22+OR+%22ph%E1%BA%ABn+n%E1%BB%99%22+OR+%22g%C3%A2y+x%C3%B4n+xao%22)+when:2d",
 "ok": true,
-"count": 46
+"count": 48
 },
 {
 "name": "Kenh14",
 "cat": "xh",
 "url": "https://kenh14.vn/xa-hoi.rss",
-"ok": true,
-"count": 50
+"ok": false,
+"count": 0,
+"error": "HTTPError: HTTP Error 502: Bad Gateway"
 },
 {
 "name": "Google Trends",
@@ -181,8 +187,9 @@
 "name": "Thanh Niên",
 "cat": "mxh",
 "url": "https://thanhnien.vn/rss/gioi-tre.rss",
-"ok": true,
-"count": 50
+"ok": false,
+"count": 0,
+"error": "TimeoutError: The read operation timed out"
 },
 {
 "name": "Tuổi Trẻ",
@@ -193,11 +200,42 @@
 }
 ],
 "bad_dates": {},
-"tz_fixed": {
-"Kenh14": "-7h"
-},
+"tz_fixed": {},
 "fix_kenh14_tz": true,
 "items": [
+{
+"id": "ec2b3b3fbc7b",
+"title": "Nâng chuẩn nội tại để mở khóa nguồn vốn dài hạn",
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeTFfWU9ycjBlX2s0Y3BKMXp0WXBKV0ZILVM5aHFWQ3JLZzBhQUEyMEdqTjJGQlBrc2VXX0pNZkJyTTVqam5OZnFZQXhhU094blNWQVJKRm0wLV9VRVd4MV96RDhUYmNlWE1LOWFTSnJybXU0T3doTFI2UU01MlJicTJnemlsX2s?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-12-11T08:10:05+07:00",
+"found": "2026-12-11T08:15:34+07:00"
+},
+{
+"id": "4138c496ae92",
+"title": "BIDV (BID) chào bán 8.000 tỷ đồng trái phiếu ra công chúng đợt 1 trong kế hoạch huy động 20.000 tỷ đồng",
+"link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbHViSm4zbVA4S2p0X0xSc054ZjZrV0I2aDlfVmRTTllVYmZRMGtvZGZpSzVIc3V0aU9qUDVWZE9TOGdfLTA1OWotZ3R3WnBKVTU1MlYwTFVaUVhoajhMQ0RGQk4zY09aVGZZQXVyQ3VzTF9FME8tMTE5aExEMVZ3Tk0zZXc0dVJVOFFvWnZMbTBrRWJxWGlMTEV5ajBibkRIQTVVWlRpNmFadVRiZVIyc1J5WDJtTlBVMGtlNkxxbUx0bzVnS2ozUmVHWlNMQUk?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-12-11T08:09:00+07:00",
+"found": "2026-12-11T08:15:34+07:00"
+},
+{
+"id": "6f738fab1559",
+"title": "Giá xăng dầu hôm nay 11/12: Thế giới trái chiều, dầu diesel dưới 24.000 đồng/lít",
+"link": "https://vietnamnet.vn/gia-xang-dau-hom-nay-11-12-dau-diesel-duoi-24-000-dong-lit-2584066.html",
+"summary": "Giá xăng dầu hôm nay (11/12) trên thị trường quốc tế biến động trái chiều. Trong nước, giá xăng dầu được điều chỉnh từ chiều qua. Giá dầu diesel giảm 982 đồng/lít, xuống dưới 24.000 đồng/lít.",
+"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/11/lit-144.jpg?width=0&s=G6A43Sns0FmHlXjgaFGU0g",
+"source": "VietnamNet",
+"cat": "tc",
+"published": "2026-12-11T08:05:38+07:00",
+"found": "2026-12-11T08:15:34+07:00"
+},
 {
 "id": "01fb160f46be",
 "title": "Nữ sinh từng đi bộ 10 km đường núi đến trường, nay đưa sách về bản",
@@ -210,6 +248,85 @@
 "found": "2026-12-11T08:00:23+07:00"
 },
 {
+"id": "a32bae2484a3",
+"title": "Chuyển dịch dòng người tạo dư địa cho Meyhomes Capiatal Phú Quốc",
+"link": "https://vnexpress.net/chuyen-dich-dong-nguoi-tao-du-dia-cho-meyhomes-capiatal-phu-quoc-5154784.html",
+"summary": "Dòng chuyên gia, doanh nhân, người lao động dự báo đến Phú Quốc sinh sống, làm việc từ sức bật APEC mở ra nhu cầu nhà ở lâu dài, tạo dư địa cho Meyhomes Capital Phú Quốc.",
+"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/10/jbvqma-1796903933-4655-1796904022.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=bRPl2N4R99IyYU-hygV55A",
+"source": "VnExpress",
+"cat": "bds",
+"published": "2026-12-11T08:00:00+07:00",
+"found": "2026-12-11T08:15:34+07:00"
+},
+{
+"id": "695700ce3538",
+"title": "Đông Tăng Long: Phát triển tiện ích giáo dục, vun đắp môi trường sống cho nhiều thế hệ",
+"link": "https://dantri.com.vn/bat-dong-san/dong-tang-long-phat-trien-tien-ich-giao-duc-vun-dap-moi-truong-song-cho-nhieu-the-he-20261210180542374.htm",
+"summary": "(Dân trí) - Tại Khu đô thị mới Đông Tăng Long, việc Tổng công ty Đầu tư phát triển nhà và đô thị (HUD) chuyển nhượng 6 quỹ đất giáo dục với tổng diện tích 44.945m², tạo cơ hội thu hút đơn vị phát triển trường học, đáp ứng nhu cầu học tập của cư dân.",
+"image": "https://cdnphoto.dantri.com.vn/uveC0aMGVcXSNLjpEcTPKB1SS9I=/2026/12/10/anh-bia-chi-lam-bia-cropped-1796900502809.jpg",
+"source": "Dân Trí",
+"cat": "bds",
+"published": "2026-12-11T08:00:00+07:00",
+"found": "2026-12-11T08:15:34+07:00"
+},
+{
+"id": "32d415614f3c",
+"title": "Hue Legacy Residence đón xu hướng bất động sản đa công năng tại Huế",
+"link": "https://vietnamnet.vn/hue-legacy-residence-don-xu-huong-bat-dong-san-da-cong-nang-tai-hue-2583861.html",
+"summary": "Tọa lạc tại trung tâm Thành phố Huế, Hue Legacy Residence mang đến dòng shophouse được thiết kế cho nhu cầu an cư, làm việc và kinh doanh, đồng thời mở rộng dư địa gia tăng giá trị tài sản trong dài hạn.",
+"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/10/hue-legacy-residence-don-xu-huong-bat-dong-san-da-cong-nang-tai-hue-1470.jpeg?width=0&s=juiI_oEVC7y4pu9yP8ekhA",
+"source": "VietnamNet",
+"cat": "bds",
+"published": "2026-12-11T08:00:00+07:00",
+"found": "2026-12-11T08:15:34+07:00"
+},
+{
+"id": "9603c602adeb",
+"title": "SLP khởi công dự án nhà xưởng hai tầng hơn 127.000 m² tại Bắc Ninh",
+"link": "https://vietnamnet.vn/slp-khoi-cong-du-an-nha-xuong-hai-tang-hon-127-000-m-tai-bac-ninh-2583948.html",
+"summary": "Tháng 12/2026, SLP chính thức khởi công SLP Park Yên Phong 2C - dự án nhà xưởng xây sẵn (RBF) hai tầng tại Khu công nghiệp Yên Phong II-C, Bắc Ninh, đánh dấu bước phát triển tiếp theo trong chiến lược mở rộng của SLP tại miền Bắc.",
+"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/10/slp-khoi-cong-du-an-nha-xuong-hai-tang-hon-127-2128.jpg?width=0&s=5hF_o6BZWxqLLwFQpjrjLw",
+"source": "VietnamNet",
+"cat": "bds",
+"published": "2026-12-11T08:00:00+07:00",
+"found": "2026-12-11T08:15:34+07:00"
+},
+{
+"id": "5098cd1319d4",
+"title": "Chỉ 4 nhóm ngành giữ hiệu suất dương sau 20 phiên mỗi khi Fed tăng lãi suất",
+"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMlBFU0RUZEdRVG5aYXd0b2pVTmx3NHZ5bWt2RmFXdjQtZGxtZC1kWE5HS3pKbVlqQzZQMm1mbTg0SHFMZFFHZXNNMFl0SHd5SkJWajNRcUtJZ0t1U0VUZUl6NUdlWS1xWGphc09iZXVhNHZzTmZaQkh5bHZUSXdxRC1nZ1UzUk9UM3ZmTDA5TVZXaHlzQXVUN3dPWGFqZTU2TFhEYUUxNU1WUWU4?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-12-11T08:00:00+07:00",
+"found": "2026-12-11T08:15:34+07:00"
+},
+{
+"id": "67d165f235a0",
+"title": "giàu",
+"link": "https://dantri.com.vn/kinh-doanh/tac-gia-cha-giau-cha-ngheo-ban-sach-tien-so-vi-lo-ai-vai-gio-sau-noi-se-mua-lai-20261211072613796.htm",
+"summary": "Tác giả \"Cha giàu, cha nghèo\" bán sạch tiền số vì lo AI, vài giờ sau nói sẽ mua lại (Báo Dân trí)",
+"image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcThyMfk6jBTV49mZsoBl-rB8b7HaSXAfBPF_HhgVLm_E5b7ZDcL15rSJQ7Ig30",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-11T08:00:00+07:00",
+"traffic": "200+",
+"found": "2026-12-11T08:15:34+07:00"
+},
+{
+"id": "71f7af469451",
+"title": "the game awards 2026",
+"link": "https://www.disneyplus.com/explore/articles/game-awards-2026",
+"summary": "Watch The Game Awards 2026 Live On Disney+ (Disney Plus)",
+"image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0fw0slifMkSWRA_dKYRXWfQI4QqfrFdmcKkI5bMa-JE3t4zMYf_6RUaF0AXc",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-11T08:00:00+07:00",
+"traffic": "100+",
+"found": "2026-12-11T08:15:34+07:00"
+},
+{
 "id": "1994e450a491",
 "title": "3 hệ thống pháo chống tên lửa, UAV, bảo vệ biển đảo lần đầu xuất hiện",
 "link": "https://thanhnien.vn/3-he-thong-phao-chong-ten-lua-uav-bao-ve-bien-dao-lan-dau-xuat-hien-18526121107011013.htm",
@@ -219,6 +336,18 @@
 "cat": "xh",
 "published": "2026-12-11T07:55:00+07:00",
 "found": "2026-12-11T08:00:23+07:00"
+},
+{
+"id": "e7db1cee8011",
+"title": "bảo hiểm y tế",
+"link": "https://tuoitre.vn/tin-tuc-sang-11-12-tphcm-gan-muc-tieu-100-dan-co-bao-hiem-y-te-thuong-tet-cao-nhat-o-da-nang-16-ti-dong-100261210212140444.htm",
+"summary": "Tin tức sáng 11-12: TP.HCM gần mục tiêu 100% dân có bảo hiểm y tế; Thưởng Tết cao nhất ở Đà Nẵng 1,6 tỉ đồng (Báo Tuổi Trẻ)",
+"image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTfRdgXTDL8qPnk71Ejw0t5flDHNt2hjhGhYW6cPBDHxPLr7gOioozfzRfcgNg",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-11T07:50:00+07:00",
+"traffic": "100+",
+"found": "2026-12-11T08:15:34+07:00"
 },
 {
 "id": "32ec32e7dac4",
@@ -284,8 +413,20 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-11T07:40:00+07:00",
-"traffic": "500+",
+"traffic": "1000+",
 "found": "2026-12-11T08:00:23+07:00"
+},
+{
+"id": "905079cd9b9b",
+"title": "pickleball",
+"link": "https://tienphong.vn/nguoi-phu-nu-gay-chan-khi-choi-pickleball-o-hai-phong-post1901699.tpo",
+"summary": "Người phụ nữ gãy chân khi chơi pickleball ở Hải Phòng (Báo Tiền Phong)",
+"image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSM4slSRSqCWj5PAcnPetVqUf2887glp_v-LVChJrk8YzdY_95W6o3WjjBjiaU",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-11T07:40:00+07:00",
+"traffic": "100+",
+"found": "2026-12-11T08:15:34+07:00"
 },
 {
 "id": "3bbfa11cb137",
@@ -442,7 +583,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-11T07:10:00+07:00",
-"traffic": "200+",
+"traffic": "500+",
 "found": "2026-12-11T07:29:55+07:00"
 },
 {
@@ -1319,6 +1460,17 @@
 "found": "2026-12-11T01:29:53+07:00"
 },
 {
+"id": "1fb001551a50",
+"title": "Vỉa hè Hà Nội lại bị đào xới ngổn ngang",
+"link": "https://vnexpress.net/via-he-ha-noi-lai-bi-dao-xoi-ngon-ngang-5154747.html",
+"summary": "Cuối năm, nhiều tuyến phố tại Hà Nội được chỉnh trang, hạ ngầm kỹ thuật, đất đá bị đào xới, vật liệu xây dựng tràn ra đường gây mất mỹ quan, ảnh hưởng tới việc đi lại của người dân.",
+"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/10/wm1-viahe-11-1796893787-1796895196.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=HfxId2_upQf9g_p0Uxr69A",
+"source": "VnExpress",
+"cat": "xh",
+"published": "2026-12-11T00:00:00+07:00",
+"found": "2026-12-11T08:15:34+07:00"
+},
+{
 "id": "e9e30d61803c",
 "title": "TP.HCM muốn biến cam kết thành hành động trong Mạng lưới thành phố học tập",
 "link": "https://tuoitre.vn/tphcm-muon-bien-cam-ket-thanh-hanh-dong-trong-mang-luoi-thanh-pho-hoc-tap-100261210230928006.htm",
@@ -1950,6 +2102,17 @@
 "cat": "xh",
 "published": "2026-12-10T20:35:07+07:00",
 "found": "2026-12-10T20:15:08+07:00"
+},
+{
+"id": "dd2aa459f803",
+"title": "Ngọc nữ showbiz sa sút còn 38 kg, nay đi bán bánh ở chợ đêm với quy định \"cấm đàn ông chụp ảnh selfie\"",
+"link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNa201NEtDeVZNUkN6VWxWaUQxd2RmYTZ1X2dFWjNmeHdOWTA5a2M5bWxocThnZVNHWGVhdDAzSWh3ZkctdWxZLTItcTcydkNPSWFJUGZla2ZQTExoNGc0WWFiLW1MTWJwVDUwSXRQS1E5cnZHSlV2NXFpUFRmQmRLNG81N3pRWTFCUmdkUWJ2ZWdVbG9ybW9SaTNhdmxFRENqQW1ZS0YyeG1kdlNWemQ4cnM4NU1zWV8ySnFqTmFOck14UFJKdzEycGZnM3EyYzdJa0VpZ3N3?oc=5",
+"summary": "Nguồn: CafeF",
+"image": "",
+"source": "Google News",
+"cat": "xh",
+"published": "2026-12-10T20:35:00+07:00",
+"found": "2026-12-11T08:15:34+07:00"
 },
 {
 "id": "7c0b2b3dc84a",
@@ -4496,6 +4659,17 @@
 "cat": "xh",
 "published": "2026-12-10T15:42:41+07:00",
 "found": "2026-12-10T19:29:42+07:00"
+},
+{
+"id": "1ce7e534bebc",
+"title": "Fed làm 'đảo lộn' kinh tế toàn cầu",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1kMl90VmQ4a1pSSnB1bkZ2TGpsNHBoQkFLZDNFSnk0X0dPQ3o4eUZJY2RYOXo5d2NTQVB4OHlrRFZnUXZmcERxd2NZMEY1bTRld1otV19tSGQtaFRIWnY0WXZRVENLbVl2Nklod0RIRi1CM3M?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-12-10T15:42:15+07:00",
+"found": "2026-12-11T08:15:34+07:00"
 },
 {
 "id": "a83f319ffe32",
@@ -10053,18 +10227,6 @@
 "source": "CafeF",
 "cat": "bds",
 "published": "2026-12-10T06:40:00+07:00",
-"found": "2026-12-10T07:29:39+07:00"
-},
-{
-"id": "9137d8bb64fc",
-"title": "giàu",
-"link": "https://tuoitre.vn/bo-cong-an-ra-soat-cac-ca-nhan-cong-ty-lien-quan-khoa-hoc-day-lam-giau-100261208112631803.htm",
-"summary": "Bộ Công an rà soát các cá nhân, công ty liên quan khóa dạy làm giàu (Báo Tuổi Trẻ)",
-"image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQalSx5Efe_np20QctWijRxtXDw9LOCCCD10WkR_hxIwzRqfiq-ICkYegjfTOQ",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-12-10T06:40:00+07:00",
-"traffic": "200+",
 "found": "2026-12-10T07:29:39+07:00"
 },
 {
@@ -27726,160 +27888,6 @@
 "source": "VietnamNet",
 "cat": "xh",
 "published": "2026-12-08T08:51:58+07:00",
-"found": "2026-12-08T13:29:46+07:00"
-},
-{
-"id": "e1c3b6fca4c0",
-"title": "Công an làm việc với người liên quan clip &apos;bắt tại trận&apos; trên ô tô",
-"link": "https://vietnamnet.vn/cong-an-lam-viec-voi-nhung-nguoi-lien-quan-clip-bat-tai-tran-tren-o-to-2571098.html",
-"summary": "Các đoạn clip ghi lại cảnh một cặp nam nữ có hành động nhạy cảm trên ô tô, sau đó xảy ra tranh cãi, xô xát tại nhà riêng, đang được chia sẻ rộng rãi trên mạng xã hội. Công an TPHCM đã vào cuộc xác minh.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/11/3/cong-an-lam-viec-voi-nhung-nguoi-lien-quan-clip-bat-tai-tran-tren-o-to-2785.jpg?width=0&s=layztlJG1FFl3I-I32h4eg",
-"source": "VietnamNet",
-"cat": "xh",
-"published": "2026-12-08T08:51:14+07:00",
-"found": "2026-12-08T13:29:46+07:00"
-},
-{
-"id": "59d468a9d848",
-"title": "Chu Đăng Khoa không bị xem xét trách nhiệm trong vụ tham ô 79 tỷ đồng",
-"link": "https://vietnamnet.vn/chu-dang-khoa-khong-bi-xem-xet-trach-nhiem-trong-vu-tham-o-79-ty-dong-2571120.html",
-"summary": "Đại diện VKS xác định việc chiếm đoạt hơn 79 tỷ đồng Quỹ Bình ổn giá xăng dầu do bà Chu Thị Thành thực hiện, không có căn cứ xem xét trách nhiệm của con trai bà là Chu Đăng Khoa.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/11/3/chu-dang-khoa-khong-bi-xem-xet-trach-nhiem-trong-vu-tham-o-79-ty-dong-2490.png?width=0&s=g4T_TeO3T2FWcJ1jN-8kCQ",
-"source": "VietnamNet",
-"cat": "xh",
-"published": "2026-12-08T08:51:00+07:00",
-"found": "2026-12-08T13:29:46+07:00"
-},
-{
-"id": "35930a234bb9",
-"title": "Ninh Bình lập khu bảo tồn loài Voọc mông trắng chỉ có ở Việt Nam",
-"link": "https://vietnamnet.vn/ninh-binh-lap-khu-bao-ton-loai-vooc-mong-trang-chi-co-o-viet-nam-2570981.html",
-"summary": "Tỉnh Ninh Bình vừa thành lập Khu bảo tồn loài - sinh cảnh Voọc mông trắng Kim Bảng rộng 3.182ha. Đây là nơi sinh sống của quần thể Voọc mông trắng lớn thứ hai thế giới.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/11/3/ninh-binh-lap-khu-bao-ton-loai-vooc-mong-trang-chi-co-o-viet-nam-1795.jpg?width=0&s=xwf50RMPZzVQH62vmfMOvA",
-"source": "VietnamNet",
-"cat": "xh",
-"published": "2026-12-08T08:50:43+07:00",
-"found": "2026-12-08T13:29:46+07:00"
-},
-{
-"id": "26755516f40b",
-"title": "Quân khu 9 quy tập 1.132 hài cốt liệt sĩ, hoàn thành lấy mẫu tại 107 nghĩa trang",
-"link": "https://vietnamnet.vn/quan-khu-9-quy-tap-1-132-hai-cot-liet-si-hoan-thanh-lay-mau-tai-107-nghia-trang-2570928.html",
-"summary": "Trong giai đoạn 1 Chiến dịch 500 ngày đêm, Quân khu 9 tìm kiếm, quy tập 1.132 hài cốt liệt sĩ và phối hợp với các địa phương hoàn thành lấy mẫu sinh phẩm phục vụ giám định ADN tại 107/107 nghĩa trang liệt sĩ.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/11/3/quan-khu-9-quy-tap-1-1134.jpg?width=0&s=XjF_ggqnwu-wn_HXRwnVrw",
-"source": "VietnamNet",
-"cat": "xh",
-"published": "2026-12-08T08:50:17+07:00",
-"found": "2026-12-08T13:29:46+07:00"
-},
-{
-"id": "2ae31833923b",
-"title": "Hàng trăm cảnh sát khép vòng vây, truy bắt phạm nhân cuối cùng trốn khỏi Trại giam A2",
-"link": "https://vietnamnet.vn/canh-sat-khep-vong-vay-truy-bat-pham-nhan-cuoi-cung-tron-khoi-trai-giam-a2-2570944.html",
-"summary": "Hàng trăm cảnh sát khép vòng vây, tiến sâu vào rừng núi Cây Cày ở xã Bắc Khánh Vĩnh (tỉnh Khánh Hòa) truy bắt Hồ Văn Tình – phạm nhân cuối cùng trong nhóm 4 đối tượng trốn khỏi Trại giam A2.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/11/3/hang-tram-canh-sat-khep-vong-vay-truy-bat-pham-nhan-cuoi-cung-tron-khoi-trai-giam-a2-1007.jpg?width=0&s=LjsjCk0ACjarHAYiFz_qqA",
-"source": "VietnamNet",
-"cat": "xh",
-"published": "2026-12-08T08:49:59+07:00",
-"found": "2026-12-08T13:29:46+07:00"
-},
-{
-"id": "92de7b9d311a",
-"title": "Phát hiện người phụ nữ tử vong với nhiều vết thương trong khách sạn",
-"link": "https://vietnamnet.vn/phat-hien-nguoi-phu-nu-tu-vong-voi-nhieu-vet-thuong-trong-khach-san-2570907.html",
-"summary": "Tại một khách sạn ở phường Nam Nha Trang (tỉnh Khánh Hòa), lực lượng chức năng phát hiện người phụ nữ tử vong với nhiều vết thương. Trong khi đó, bên ngoài khách sạn, một người đàn ông bị thương nặng sau khi rơi từ trên cao xuống đất.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/11/3/phat-hien-nguoi-phu-nu-tu-vong-voi-nhieu-vet-thuong-trong-khach-san-794.jpg?width=0&s=O-MvOC3mnQzwWa2HUsyP8g",
-"source": "VietnamNet",
-"cat": "xh",
-"published": "2026-12-08T08:49:27+07:00",
-"found": "2026-12-08T13:29:46+07:00"
-},
-{
-"id": "dd816aaccac3",
-"title": "Tiêu chuẩn của một 'ngôi nhà tốt' ngày nay đã thay đổi ra sao?",
-"link": "https://cafef.vn/tieu-chuan-cua-mot-ngoi-nha-tot-ngay-nay-da-thay-doi-ra-sao-18826120808494738.chn",
-"summary": "Không chỉ diện tích, vị trí hay công năng sử dụng, chất lượng môi trường sống, không gian phát triển của trẻ em và mức độ hoàn thiện của hạ tầng, tiện ích đô thị cũng là những yếu tố được người mua cân nhắc khi lựa chọn nơi ở.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/8/photo-1796694438661-17966944394871338935645-0-144-804-1430-crop-179669454258744412442.jpeg",
-"source": "CafeF",
-"cat": "bds",
-"published": "2026-12-08T08:49:00+07:00",
-"found": "2026-12-08T13:29:46+07:00"
-},
-{
-"id": "e04190979e2a",
-"title": "Hiến kế phát triển TP.HCM: Kinh tế bạc - cực tăng trưởng mới từ cơ chế đặc thù",
-"link": "https://tuoitre.vn/hien-ke-phat-trien-tphcm-kinh-te-bac-cuc-tang-truong-moi-tu-co-che-dac-thu-100261207183852379.htm",
-"summary": "Dưới góc nhìn kinh tế học hiện đại, nhóm dân số từ 60 tuổi trở lên tại một siêu đô thị như TP.HCM đang nắm giữ tỉ trọng lớn tài sản tích lũy, lương hưu, nhu cầu tiêu dùng chất lượng cao cùng kho tàng tri thức, kinh nghiệm quản trị dồi dào.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/7/139b32a0800700595916-1796638298841802752527-67-0-1667-2560-crop-17966433265641072903698.jpg",
-"source": "Tuổi Trẻ",
-"cat": "tc",
-"published": "2026-12-08T08:49:00+07:00",
-"found": "2026-12-08T13:29:46+07:00"
-},
-{
-"id": "900e9368e443",
-"title": "Làm gì để chấn chỉnh và phát triển toàn hệ thống pháp y tâm thần?",
-"link": "https://tuoitre.vn/lam-gi-de-chan-chinh-va-phat-trien-toan-he-thong-phap-y-tam-than-100261207200519072.htm",
-"summary": "Những sai phạm xảy ra trong lĩnh vực pháp y tâm thần thời gian qua đặt ra yêu cầu phải đổi mới toàn diện công tác quản lý, từ hoàn thiện thể chế, chuẩn hóa chuyên môn đến kiểm soát quyền hạn và trách nhiệm thực thi công vụ.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/8/dao-xuan-co-edit-17967011331342062176098-54-49-1186-1860-crop-17967012622671334272180.png",
-"source": "Tuổi Trẻ",
-"cat": "xh",
-"published": "2026-12-08T08:49:00+07:00",
-"found": "2026-12-08T13:29:46+07:00"
-},
-{
-"id": "8055a00a395b",
-"title": "Phản ánh phát hiện ruồi trong cốc trà sữa, cách cửa hàng xử lý sự việc còn khiến khách hàng thêm bức xúc",
-"link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTTY5bnlpNGJoOGlZODJINWRMU2I1UGQ5SFUyYU1KblNVeTlQWjZYSUJTMzkxemdiMVR6bFVrcHpkWnkzVjJMNVZJc29VOFBiazVQUVNiVkpFR1BWOGlFTUplaE5PMEs4UGUtSTRYWjlOTEwtXzlHd3FIcmdXRjRZWF8xamoweUREQ19BS3dOd0VITHpLZ3JlbWluNW8zMjBiV0VzUkJXX0FfMngzU242MTV3SDdvLU9pMkEwTEVWYXlVLTYwMURCcHlwUVBMdw?oc=5",
-"summary": "Nguồn: Blogtamsu.vn",
-"image": "",
-"source": "Google News",
-"cat": "xh",
-"published": "2026-12-08T08:49:00+07:00",
-"found": "2026-12-09T07:29:50+07:00"
-},
-{
-"id": "a6c4e51d20e6",
-"title": "Bắt tạm giam 2 hiệu trưởng trường tiểu học ở Huế",
-"link": "https://vietnamnet.vn/bat-tam-giam-2-hieu-truong-truong-tieu-hoc-o-hue-2574213.html",
-"summary": "Ông Dương Quang Nam (Hiệu trưởng Trường Tiểu học Trần Quốc Toản) và ông Ngô Hoàng Quốc Dũng (Hiệu trưởng Trường Tiểu học Quảng Thành) đã bị cơ quan công an bắt tạm giam để điều tra.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/11/13/bat-tam-giam-2-hieu-truong-truong-tieu-hoc-o-hue-296.jpg?width=0&s=VXa0pTK_BgrCNxbIw3eG8Q",
-"source": "VietnamNet",
-"cat": "xh",
-"published": "2026-12-08T08:48:38+07:00",
-"found": "2026-12-08T13:29:46+07:00"
-},
-{
-"id": "fc4d943d15a6",
-"title": "Hiện trường nơi cô gái 24 tuổi bị sát hại, chôn thi thể phi tang ở TPHCM",
-"link": "https://vietnamnet.vn/hien-truong-noi-co-gai-24-tuoi-bi-sat-hai-chon-thi-the-o-tphcm-2574212.html",
-"summary": "Chúc Kim Hương sát hại cô gái trẻ tại nơi ở cũng là xưởng làm việc của mình rồi đưa sang bãi đất trống đối diện, phía bên kia đường để đào hố chôn, phi tang.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/11/12/hien-truong-noi-co-gai-24-tuoi-bi-sat-hai-chon-thi-the-phi-tang-o-tphcm-1715.png?width=0&s=PmOFuCzDhqlDHDSPNVCe5g",
-"source": "VietnamNet",
-"cat": "xh",
-"published": "2026-12-08T08:48:27+07:00",
-"found": "2026-12-08T13:29:46+07:00"
-},
-{
-"id": "e9156366c3fc",
-"title": "Thị trường chứng khoán phái sinh tháng 11 sôi động, thị trường carbon không ghi nhận giao dịch",
-"link": "https://vneconomy.vn/thi-truong-chung-khoan-phai-sinh-thang-11-soi-dong-thi-truong-carbon-khong-ghi-nhan-giao-dich.htm",
-"summary": "Sở Giao dịch Chứng khoán Hà Nội (HNX) cho biết thị trường giao dịch chứng khoán phái sinh tháng 11/2026 giao dịch sôi động trở lại.",
-"image": "https://premedia.vneconomy.vn/files/uploads/2026/12/08/46b7bc62bc7644b3b659e75c53702c53-141888.png?w=1200&h=630&mode=crop",
-"source": "VnEconomy",
-"cat": "tc",
-"published": "2026-12-08T08:48:15+07:00",
-"found": "2026-12-08T13:29:46+07:00"
-},
-{
-"id": "f13ab7fcf065",
-"title": "Lực lượng tác chiến điện tử thiết lập thế trận liên hoàn, đa tầng bảo vệ triển lãm quốc phòng",
-"link": "https://tuoitre.vn/luc-luong-tac-chien-dien-tu-thiet-lap-the-tran-lien-hoan-da-tang-bao-ve-trien-lam-quoc-phong-100261206170753124.htm",
-"summary": "Trung tướng Trần Hoài Sơn, Cục trưởng Cục Tác chiến điện tử, cho biết lực lượng tác chiến điện tử đã bố trí 4 lực lượng sẵn sàng bảo vệ Triển lãm Quốc phòng quốc tế Việt Nam 2026 trước các nguy cơ trên không gian điện từ.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/8/bqd5105-1796552476911493439003-162-0-814-1044-crop-17966992772941792417782.jpg",
-"source": "Tuổi Trẻ",
-"cat": "xh",
-"published": "2026-12-08T08:48:00+07:00",
 "found": "2026-12-08T13:29:46+07:00"
 }
 ]
