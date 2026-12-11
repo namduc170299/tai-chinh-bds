@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T08:49:56+07:00",
+"updated": "2026-12-11T09:06:23+07:00",
 "new": 9,
 "sources": [
 {
@@ -22,7 +22,7 @@
 "url": "https://cafef.vn/bat-dong-san.rss",
 "ok": false,
 "count": 0,
-"error": "TimeoutError: The read operation timed out"
+"error": "HTTPError: HTTP Error 502: Bad Gateway"
 },
 {
 "name": "CafeF",
@@ -30,7 +30,7 @@
 "url": "https://cafef.vn/thi-truong-chung-khoan.rss",
 "ok": false,
 "count": 0,
-"error": "TimeoutError: The read operation timed out"
+"error": "HTTPError: HTTP Error 502: Bad Gateway"
 },
 {
 "name": "CafeF",
@@ -74,7 +74,7 @@
 "url": "https://thanhnien.vn/rss/kinh-te.rss",
 "ok": false,
 "count": 0,
-"error": "TimeoutError: The read operation timed out"
+"error": "HTTPError: HTTP Error 502: Bad Gateway"
 },
 {
 "name": "Tuổi Trẻ",
@@ -138,7 +138,7 @@
 "url": "https://thanhnien.vn/rss/thoi-su.rss",
 "ok": false,
 "count": 0,
-"error": "HTTPError: HTTP Error 502: Bad Gateway"
+"error": "TimeoutError: The read operation timed out"
 },
 {
 "name": "VietnamNet",
@@ -160,7 +160,7 @@
 "url": "https://kenh14.vn/xa-hoi.rss",
 "ok": false,
 "count": 0,
-"error": "TimeoutError: The read operation timed out"
+"error": "HTTPError: HTTP Error 502: Bad Gateway"
 },
 {
 "name": "Google Trends",
@@ -204,6 +204,40 @@
 "fix_kenh14_tz": true,
 "items": [
 {
+"id": "203915682a82",
+"title": "Sapuwa làm mới thương hiệu với bao bì xanh và bán hàng đa kênh",
+"link": "https://vietnamnet.vn/sapuwa-lam-moi-thuong-hieu-voi-bao-bi-xanh-va-ban-hang-da-kenh-2583840.html",
+"summary": "Trong ngành nước uống tinh khiết, Công ty TNHH Nước uống tinh khiết Sài Gòn (Sapuwa) đang đi theo hướng có trách nhiệm với môi trường khi kết hợp bao bì nhựa tái chế rPET với việc mở rộng kênh bán hàng trực tuyến.",
+"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/10/sapuwa-lam-moi-thuong-hieu-voi-bao-bi-xanh-va-ban-hang-da-kenh-1348.png?width=0&s=GPL4Ge5LAAWxadF5fUq3DA",
+"source": "VietnamNet",
+"cat": "tc",
+"published": "2026-12-11T09:00:00+07:00",
+"found": "2026-12-11T09:06:23+07:00"
+},
+{
+"id": "a38c293d2a9a",
+"title": "Gần 15 năm tranh chấp vì 503.000 USD, tòa buộc giao nhà, trả hơn 2,4 tỷ đồng",
+"link": "https://vietnamnet.vn/nho-chuyen-503-000-usd-phai-giao-nha-sau-15-nam-tranh-chap-2584033.html",
+"summary": "Từ việc nhận lời chuyển hộ 503.000 USD theo lời trình bày của phía bị đơn, ông P. vướng tranh chấp về giấy nhận nợ. Cấp phúc thẩm buộc gia đình giao căn nhà đã sang tên và ông P. trả hơn 2,42 tỷ đồng.",
+"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/11/gan-15-nam-tranh-chap-vi-503-216.jpg?width=0&s=8mkaTNunXvS9zuZWbYhVnw",
+"source": "VietnamNet",
+"cat": "tc",
+"published": "2026-12-11T08:56:54+07:00",
+"found": "2026-12-11T09:06:23+07:00"
+},
+{
+"id": "bfff6862087e",
+"title": "ctcp tập đoàn hóa chất đức giang",
+"link": "https://cafef.vn/them-10-ca-nhan-bi-khoi-to-trong-vu-an-tai-hoa-chat-duc-giang-188261210223310338.chn",
+"summary": "Thêm 10 cá nhân bị khởi tố trong vụ án tại Hóa chất Đức Giang (CafeF)",
+"image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDYfGHu2j7A0uH7G5R4LhcnLn8O6XLl2kfPbOf1Jj8t9uszZLM-9JanQeHz_Q",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-11T08:50:00+07:00",
+"traffic": "100+",
+"found": "2026-12-11T09:06:23+07:00"
+},
+{
 "id": "f965e680ffc6",
 "title": "Giá vàng hôm nay 11/12: Lao dốc hơn 108 USD/ounce, mất mốc 3.800 USD",
 "link": "https://vietnamnet.vn/gia-vang-hom-nay-11-12-lao-doc-hon-108-usd-ounce-2584025.html",
@@ -215,6 +249,17 @@
 "found": "2026-12-11T07:29:55+07:00"
 },
 {
+"id": "fcd239cdc497",
+"title": "Cơ hội nhận quà từ Manulife khi tham gia thử thách hiểu biết về sức khỏe",
+"link": "https://dantri.com.vn/kinh-doanh/co-hoi-nhan-qua-tu-manulife-khi-tham-gia-thu-thach-hieu-biet-ve-suc-khoe-20261211082830031.htm",
+"summary": "(Dân trí) - Thử thách “Hiểu thật sành, nhận quà xanh” được tổ chức trên fanpage Manulife Việt Nam, từ nay đến hết 31/12.",
+"image": "https://cdnphoto.dantri.com.vn/9nZ-AU9OMUxEh8gcySEqiTQP9tI=/2026/12/11/hinh-1-5-1796952091001.png",
+"source": "Dân Trí",
+"cat": "tc",
+"published": "2026-12-11T08:43:43+07:00",
+"found": "2026-12-11T09:06:23+07:00"
+},
+{
 "id": "fe160f6c2d1c",
 "title": "Chứng khoán Mỹ lao dốc sau số liệu lạm phát",
 "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQ1B6QVhBeWdBNFNEUTd2c3NfbFFFOFllQ212RVlnczg5c19CYUVDX1RscmZkU21FdXNYQmdiRjBWNTJqb3lrQ0NJSzM3R0FQUnJwMDlDUTdZQnQydTl5bDV6a1dtbW1UZzJhWUpma1VmX0JUWnkwalpqSWp4SmhPVVRn?oc=5",
@@ -224,6 +269,18 @@
 "cat": "tc",
 "published": "2026-12-11T08:43:00+07:00",
 "found": "2026-12-11T08:49:56+07:00"
+},
+{
+"id": "0ac8e116bd78",
+"title": "goty 2026",
+"link": "https://www.disneyplus.com/explore/articles/game-awards-2026",
+"summary": "Watch The Game Awards 2026 Live On Disney+ (Disney Plus)",
+"image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0fw0slifMkSWRA_dKYRXWfQI4QqfrFdmcKkI5bMa-JE3t4zMYf_6RUaF0AXc",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-11T08:40:00+07:00",
+"traffic": "500+",
+"found": "2026-12-11T09:06:23+07:00"
 },
 {
 "id": "54925c86b51d",
@@ -272,6 +329,17 @@
 "found": "2026-12-11T08:49:56+07:00"
 },
 {
+"id": "8711eabc3ede",
+"title": "Diễn biến mới khi CEO Nvidia điều trần tại Ủy ban Tình báo Hạ viện Mỹ",
+"link": "https://dantri.com.vn/kinh-doanh/dien-bien-moi-khi-ceo-nvidia-dieu-tran-tai-uy-ban-tinh-bao-ha-vien-my-20261211070943214.htm",
+"summary": "(Dân trí) - Trong lần thứ ba điều trần trước Quốc hội Mỹ, giám đốc điều hành (CEO) Jensen Huang công bố bước ngoặt lớn: giữ quyền sở hữu máy chủ trí tuệ nhân tạo (AI) trọn đời để chặn đứng tình trạng tuồn chip trái phép.",
+"image": "https://cdnphoto.dantri.com.vn/AYMjYEt3Zl2nENNybJqQdUp-YnY=/2026/12/11/huang-1796947546276.webp",
+"source": "Dân Trí",
+"cat": "tc",
+"published": "2026-12-11T08:25:53+07:00",
+"found": "2026-12-11T09:06:23+07:00"
+},
+{
 "id": "3e8230692374",
 "title": "Dòng vốn toàn cầu trước bước ngoặt lãi suất",
 "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMjliRWk4RWUwak1OaWVNMDF5alZ6MzRqOVctOEp4VHlBYUw0MVcxdm4zZmhic2NPckFiMXNqaF9ZU09scUh1N2Vzc3pST1d4aGtPem9FXzJwUjd2cmYtU1ZnUUJSUlRrOWRKcGZCUG5XXzVDV0t2czhQNlEyeTVwZXV3?oc=5",
@@ -304,6 +372,30 @@
 "published": "2026-12-11T08:20:00+07:00",
 "traffic": "500+",
 "found": "2026-12-11T08:49:56+07:00"
+},
+{
+"id": "785ae8227464",
+"title": "đỗ thanh hải",
+"link": "https://kenh14.vn/vai-tro-moi-cua-dao-dien-do-thanh-hai-tai-sun-group-he-lo-ke-hoach-lon-voi-canh-dieu-vang-215261211084059248.chn",
+"summary": "Vai trò mới của Đạo diễn Đỗ Thanh Hải tại Sun Group, hé lộ kế hoạch lớn với Cánh Diều Vàng (Kenh14.vn)",
+"image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBHwqowC-IoTdCtaM2Jh6p-oABqHMLJ8FIWP7_p1FHP76PzbKI4as-tYjSl8U",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-11T08:20:00+07:00",
+"traffic": "200+",
+"found": "2026-12-11T09:06:23+07:00"
+},
+{
+"id": "c621fa8aefec",
+"title": "lady gaga",
+"link": "https://insider-gaming.com/the-witcher-4-teased-for-the-game-awards-2026/",
+"summary": "The Witcher 4 Teased for The Game Awards 2026 (Insider Gaming)",
+"image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2bUchYk1l1f60FPM7-BrbWo9V0bli0aE71Y6qc63M7Ab57T3PANkt194H8E4",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-11T08:20:00+07:00",
+"traffic": "200+",
+"found": "2026-12-11T09:06:23+07:00"
 },
 {
 "id": "ec2b3b3fbc7b",
@@ -17579,6 +17671,17 @@
 "found": "2026-12-09T11:32:01+07:00"
 },
 {
+"id": "6e1c287a2a0d",
+"title": "Loạt sao quốc tế quyên góp hàng trăm nghìn USD cho gia đình đầu bếp gốc Hoa bị sát hại ở New York",
+"link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUlNOV1A2S2tuaEhjY3luSHh6Q3cyaHRleXJ6U1BaZVNVaEI5UERjdjVzMm1jaHM3T0VmMXEtYUV6azdlbmNCc09jaXRlSkxzdmRBc3JVdHBWcEptZEhOX2FoRnN2ZG9PNVN2X1hWQXNzdzZ3eTZIdlVOb1FUN3pCcmctTkpveU1vem55NlI3LXY2NlJIVTd3NklvRVhaWE1rVF9MaVpkMHN2bVRGRGRyU09mWUpzM3FLS2F5NXV4bnlMamxncVRRVXRHVUppUlIzZ3c?oc=5",
+"summary": "Nguồn: VOH",
+"image": "",
+"source": "Google News",
+"cat": "xh",
+"published": "2026-12-09T11:00:53+07:00",
+"found": "2026-12-11T09:06:23+07:00"
+},
+{
 "id": "15dc47d038c5",
 "title": "Triển lãm Quốc phòng 2026 có gì đặc biệt?",
 "link": "https://vnexpress.net/trien-lam-quoc-phong-2026-co-gi-dac-biet-5153872.html",
@@ -27793,105 +27896,6 @@
 "cat": "xh",
 "published": "2026-12-08T09:22:32+07:00",
 "found": "2026-12-08T13:29:46+07:00"
-},
-{
-"id": "7ca4311270f8",
-"title": "Hưng Yên có Khu Công nghệ cao rộng gần 500 ha",
-"link": "https://vietnamnet.vn/hung-yen-co-khu-cong-nghe-cao-rong-hon-gan-500-ha-2542844.html",
-"summary": "Phó Thủ tướng Hồ Quốc Dũng vừa ký quyết định thành lập Khu Công nghệ cao tỉnh Hưng Yên quy mô 496,1 ha, tạo động lực thu hút đầu tư, phát triển công nghệ cao và đổi mới sáng tạo.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/8/6/hung-yen-co-khu-cong-nghe-cao-rong-hon-gan-500-ha-2790.jpg?width=0&s=WpGvO4uJxrBZbK-4TcaZfw",
-"source": "VietnamNet",
-"cat": "bds",
-"published": "2026-12-08T09:20:11+07:00",
-"found": "2026-12-08T13:29:46+07:00"
-},
-{
-"id": "76f2a83a0a12",
-"title": "Điểm tin xây dựng - bất động sản ngày 8/12: Hà Nội công bố dự án Trump Tower 86 tầng",
-"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQTdtdy16WnNhcTZWLVBTSUJhVEpDT19hNXFQQk5tOUF5YkRmRzZxQXFhSkR0RDRhQnRBYjJ6STFqZkVHSTBXOEJmeHBFUU9QZGtvVi0wM2l2enNvVGJRdkg5cDYtQmkxUzZsbWVUTlItRDJzQ0c0ZFE5M2pxd3JlQVNieVJlZzI5M3kyVHNfSDEycGEyOFJ3WUduU3RxN0F2OGFpS25wZ3hQZnBNUUhYdi04dWw?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "bds",
-"published": "2026-12-08T09:20:00+07:00",
-"found": "2026-12-08T13:29:46+07:00"
-},
-{
-"id": "21920e269beb",
-"title": "Dồn lực giải ngân vốn khắc phục hậu quả thiên tai",
-"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOc0V4Ull1TmhER0VjVzh1MlcyM1lGbU1WbVc4R0Y2S1JObTFESnF4ZHhURkw1cWdHV0ZSaXpoS3AtczZmRHhucjJ1OWQxZ0FZZkt1NEZZaHo1S2Frb2ZJaVFOc3BoVnZlcjBUODRKakNYMHBiYVNUeE5vVlp5aVl0M1labDlBbzdZTFE?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "bds",
-"published": "2026-12-08T09:19:00+07:00",
-"found": "2026-12-08T13:29:46+07:00"
-},
-{
-"id": "e8a88f8120ac",
-"title": "Chứng khoán Mỹ giảm mạnh vì cổ phiếu công nghệ tiếp tục bị bán tháo, giá dầu trượt gần 2%",
-"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQWF4NGcyZ3N4UUFDQy1YaDVzZm1CdlQ5c19aRWYzNmtMUGdsUmZCeWJ5Ml81Y2k5RE1qWXZhc1NjZElBOHNMS29EbmVaS0hGZHZDWkRQazh1MGNjc19Tb0lfdmdGOE9uYkpxVGVfbnJBSE1uT3BrSEltRUU3STBaYXRxbkdwSHQ0ZUtQQVVvcTJhSTFlZDllNURYa0dqM0NkdU9ZaE9vOEZYcGxhbWxBNUkxY2M3dENjeWo3Vg?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-12-08T09:15:38+07:00",
-"found": "2026-12-08T13:29:46+07:00"
-},
-{
-"id": "b8a4f0a20075",
-"title": "Địa ốc 24H: Tháp Trump Tower cao 86 tầng ở Tây Hồ Tây; lộ phân khúc bất động sản hút người mua",
-"link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOb1Z5MnNuU05ua0k1WWdMYmV0dDFPZC1ZdWgtX1k5OEJRSFdlVjZyQXl1bWUyZ1hyaTNINmZDUVRJOGkzX2FQRm9vc1VpU1RodXlES1RvaFFkZk1Rd1ZER1RMQmlITkR6Sy1xc0I2RmdiYUZBblhvcE05cjVYdFUyOXlZSlV4UWlXZ1ZMQ1ZJa013TjEzNjhlME9YeHBLUWYzVm1fVjI3RV9yUzJkNDZlVGN0U1FEOEczTVB2bkhIbFEyVk0?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "bds",
-"published": "2026-12-08T09:15:00+07:00",
-"found": "2026-12-08T13:29:46+07:00"
-},
-{
-"id": "1cecb3c82a04",
-"title": "Lạng Sơn còn gần 3.870 tỉ đồng vốn đầu tư công chưa giải ngân",
-"link": "https://thanhnien.vn/lang-son-con-gan-3870-ti-dong-von-dau-tu-cong-chua-giai-ngan-185261207210459085.htm",
-"summary": "Đến hết tháng 11, Lạng Sơn mới giải ngân 53,9% tổng kế hoạch vốn đầu tư công năm 2026. Lãnh đạo tỉnh yêu cầu đẩy nhanh tiến độ các dự án, xem xét trách nhiệm của người đứng đầu nếu không hoàn thành nhiệm vụ giải ngân.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/7/tnw-dji0107-17966523832762127013540-0-193-1440-2497-crop-1796653052852536842550.jpg",
-"source": "Thanh Niên",
-"cat": "xh",
-"published": "2026-12-08T09:14:00+07:00",
-"found": "2026-12-08T13:29:46+07:00"
-},
-{
-"id": "028d1a4f109b",
-"title": "TP.HCM tăng tốc chỉnh trang, hồi sinh các dòng kênh",
-"link": "https://tuoitre.vn/tphcm-tang-toc-chinh-trang-hoi-sinh-cac-dong-kenh-100261206101308489.htm",
-"summary": "Thành phố dành nguồn lực lớn, vận dụng nhiều cơ chế, chính sách để hiện thực hóa mục tiêu di dời 40.000 căn nhà ven kênh rạch, mở ra không gian phát triển mới cho đô thị.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/8/kenh-nhieu-loc-1796699494376367682564.jpg",
-"source": "Tuổi Trẻ",
-"cat": "xh",
-"published": "2026-12-08T09:13:00+07:00",
-"found": "2026-12-08T13:29:46+07:00"
-},
-{
-"id": "568229389310",
-"title": "Nguồn cung nhà ở xã hội tăng, thêm cơ hội an cư khi TP.HCM hoàn thiện TOD",
-"link": "https://tuoitre.vn/nguon-cung-nha-o-xa-hoi-tang-gia-nha-se-giam-khi-tphcm-hoan-thien-tod-100261208083656973.htm",
-"summary": "Phát triển đô thị gắn với giao thông công cộng (TOD) được kỳ vọng mở rộng không gian đô thị, khai thác quỹ đất quanh nhà ga để phát triển thêm nhà ở xã hội và nhà ở giá phù hợp.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/8/nha-o-xa-hoi-1-179093605319032526197-194-0-1794-2560-crop-17966997656812047821481.jpg",
-"source": "Tuổi Trẻ",
-"cat": "bds",
-"published": "2026-12-08T09:11:00+07:00",
-"found": "2026-12-08T13:29:46+07:00"
-},
-{
-"id": "c80f8bf8eff5",
-"title": "Vietnam Mobility Show 2026 - điểm hẹn mới của ngành xe",
-"link": "https://vnexpress.net/vietnam-mobility-show-2026-diem-hen-moi-cua-nganh-xe-5153323.html",
-"summary": "Vượt khỏi hình thức truyền thống của một triển lãm về xe, VnMS 2026 tổ chức đem đến cho khách Việt nhiều trải nghiệm chưa từng có.",
-"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/08/trienlamvnms2026vnexpress20431-2330-1628-1796695695.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=TRqOiO26JDlxgAGEWAsEig",
-"source": "VnExpress",
-"cat": "mxh",
-"published": "2026-12-08T09:08:38+07:00",
-"found": "2026-12-08T13:45:02+07:00"
 }
 ]
 }
