@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-13T06:38:17+07:00",
-"new": 31,
+"updated": "2026-12-13T06:54:29+07:00",
+"new": 5,
 "sources": [
 {
 "name": "VnExpress",
@@ -171,16 +171,16 @@
 "name": "VnExpress",
 "cat": "mxh",
 "url": "https://vnexpress.net/rss/tin-xem-nhieu.rss",
-"ok": false,
-"count": 0,
-"error": "HTTPError: HTTP Error 504: Gateway Timeout"
+"ok": true,
+"count": 60
 },
 {
 "name": "VnExpress",
 "cat": "mxh",
 "url": "https://vnexpress.net/rss/tin-noi-bat.rss",
-"ok": true,
-"count": 26
+"ok": false,
+"count": 0,
+"error": "HTTPError: HTTP Error 429: Too Many Requests"
 },
 {
 "name": "Thanh Niên",
@@ -224,6 +224,30 @@
 "found": "2026-12-13T06:38:17+07:00"
 },
 {
+"id": "71b70d78b394",
+"title": "13 tháng 12",
+"link": "https://www.24h.com.vn/ban-tre-cuoc-song/tu-vi-12-con-giap-hom-nay-13-12-suu-suon-se-mao-tien-bac-du-da-c64a1818656.html",
+"summary": "Tử vi 12 con giáp hôm nay 13/12: Sửu suôn sẻ, Mão tiền bạc dư dả (Tin tức 24h)",
+"image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPMlFmkhLzQvIqdsSI5Wc-MwI-Cy4HSiyUgsl9KsyUegr07DDXNantGtEs9Oc",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-13T06:30:00+07:00",
+"traffic": "200+",
+"found": "2026-12-13T06:54:29+07:00"
+},
+{
+"id": "ba0619173e8c",
+"title": "the thao",
+"link": "https://tuoitre.vn/dau-an-dai-hoi-the-thao-toan-quoc-2026-ky-1-bung-no-ve-khan-gia-va-luot-xem-100261206194408684.htm",
+"summary": "Dấu ấn Đại hội Thể thao toàn quốc 2026 - Kỳ 1: Bùng nổ về khán giả và lượt xem (Báo Tuổi Trẻ)",
+"image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYnxnj36Y5lLtMcEvxFc7YRrH8e9f6K2qpZA85dnPxFnvDROkwJVNdAT_IpqU",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-13T06:30:00+07:00",
+"traffic": "100+",
+"found": "2026-12-13T06:54:29+07:00"
+},
+{
 "id": "dbaad83bcd33",
 "title": "Thành phố trực thuộc Trung ương trẻ nhất Việt Nam đang triển khai dự án đường vành đai dài 22km, dự kiến khởi công vào tháng 9 năm sau",
 "link": "https://kenh14.vn/thanh-pho-truc-thuoc-trung-uong-tre-nhat-viet-nam-dang-trien-khai-du-an-duong-vanh-dai-dai-22km-du-kien-khoi-cong-vao-thang-9-nam-sau-21526121220283236.chn",
@@ -233,6 +257,18 @@
 "cat": "xh",
 "published": "2026-12-13T06:20:00+07:00",
 "found": "2026-12-13T01:29:51+07:00"
+},
+{
+"id": "cd04ed110f83",
+"title": "lịch cúp điện cần thơ",
+"link": "https://bnews.vn/lich-cat-dien-can-tho-ngay-mai-13-12-cap-nhat-moi-nhat/466756.html",
+"summary": "Lịch cắt điện Cần Thơ ngày mai 13/12 cập nhật mới nhất (Bnews.vn)",
+"image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTS9o2ymBwxRD7YUesOmbmQ06f9HnwwcEptfwrytHxU-XSAVFddkaGheckU5YY",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-13T06:20:00+07:00",
+"traffic": "100+",
+"found": "2026-12-13T06:54:29+07:00"
 },
 {
 "id": "1d6072938060",
@@ -370,6 +406,18 @@
 "found": "2026-12-13T06:38:17+07:00"
 },
 {
+"id": "b8f41861a2ec",
+"title": "tin tức 24h",
+"link": "https://vnexpress.net/nguoi-nuoc-ngoai-an-tuong-voi-trien-lam-quoc-phong-viet-nam-5155418.html",
+"summary": "Người nước ngoài ấn tượng với Triển lãm Quốc phòng Việt Nam (VnExpress)",
+"image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTPkqaVgnEQXsceleP0IK58a0R-4NnNpRE_h5v3KpKwQKWOaOfEfPzXoGbmNGQ",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-13T05:20:00+07:00",
+"traffic": "1000+",
+"found": "2026-12-13T06:54:29+07:00"
+},
+{
 "id": "b9fb1bb8432f",
 "title": "Dự báo thời tiết 13/12/2026: Miền Bắc nắng ấm trước khi đón tiếp không khí lạnh",
 "link": "https://vietnamnet.vn/du-bao-thoi-tiet-13-12-2026-khong-khi-lanh-yeu-mien-bac-nang-am-2582495.html",
@@ -401,6 +449,18 @@
 "cat": "xh",
 "published": "2026-12-13T05:15:00+07:00",
 "found": "2026-12-13T06:38:17+07:00"
+},
+{
+"id": "c4e1fda214ed",
+"title": "v",
+"link": "https://www.espn.com/boxing/story/_/id/50756246/tyson-fury-anthony-joshua-cardiff-fight-boxing",
+"summary": "Anthony Joshua defeats Tyson Fury, but fans left unimpressed (ESPN)",
+"image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7fx3mfmOY1jH5yHYxVhA64DMskrrs8mh_fxErZd9OThMJ6QHC7vlVHKH3SEo",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-13T05:10:00+07:00",
+"traffic": "1000+",
+"found": "2026-12-13T06:54:29+07:00"
 },
 {
 "id": "0444e543faf6",
@@ -27859,61 +27919,6 @@
 "cat": "bds",
 "published": "2026-12-09T16:46:05+07:00",
 "found": "2026-12-11T07:29:55+07:00"
-},
-{
-"id": "30c1722b4d22",
-"title": "Đại biểu HĐND thành phố Đà Nẵng chất vấn vụ bác sĩ bó bột nhầm tay, chân",
-"link": "https://thanhnien.vn/dai-bieu-hdnd-thanh-pho-da-nang-chat-van-vu-bac-si-bo-bot-nham-tay-chan-185261209152702494.htm",
-"summary": "Sau khi đại biểu HĐND thành phố Đà Nẵng phản ánh bức xúc của cử tri trước tình trạng bệnh nhân bị chẩn đoán sai, bó bột nhầm tay, nhầm chân tại một bệnh viện, Giám đốc Sở Y tế cho biết nếu cử tri phản ánh đúng thì đây là sai sót chuyên môn rất nghiêm trọng.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/9/tnw-179680445958962902087592428224506290208759242822450d66c025811287c11a3a522b4a6f59e78-1796804712636184957214-20-0-662-1027-crop-17968047937791623455356.jpg",
-"source": "Thanh Niên",
-"cat": "xh",
-"published": "2026-12-09T16:43:00+07:00",
-"found": "2026-12-09T19:29:46+07:00"
-},
-{
-"id": "531e99e4367a",
-"title": "Giám đốc Sở Tài chính TPHCM: Sáp nhập 3 địa phương, nhân sự lại ít hơn trước",
-"link": "https://vietnamnet.vn/giam-doc-so-tai-chinh-tphcm-sap-nhap-3-dia-phuong-nhan-su-lai-it-hon-truoc-2583432.html",
-"summary": "Giám đốc Sở Tài chính TPHCM Hoàng Vũ Thảnh cho biết đội ngũ cán bộ chuyên môn phụ trách quản lý tài sản công còn mỏng, trong khi khối lượng tài sản cần rà soát, sắp xếp sau sáp nhập rất lớn.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/9/giam-doc-so-tai-chinh-tphcm-sap-nhap-3-dia-phuong-nhan-su-lai-it-hon-truoc-2670.jpg?width=0&s=TKrwvvEIoRvtDoIwJd_pBw",
-"source": "VietnamNet",
-"cat": "tc",
-"published": "2026-12-09T16:42:46+07:00",
-"found": "2026-12-09T19:29:46+07:00"
-},
-{
-"id": "4f6c3fc67fd0",
-"title": "Giá căn hộ TP.HCM giảm gần 40%, thị trường đang đảo chiều?",
-"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYnNTRkpZLVhPM21pMk0wSzNYRXlJVzFobnFJZjNDQUFWU0QwbVVBN1RBSlZjS1JISmxjaUJxcF96NXppNWJrTUE5amc5Y25WNFp4OFM2YUxsZ2gwSU9kSHIzWV9Tb0VkWkJZS3MxTFo0WWNreVNjdlktd29ZT1dEQkE1cW1ILTktRXp3R09WQkNPdw?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "bds",
-"published": "2026-12-09T16:41:00+07:00",
-"found": "2026-12-10T07:44:54+07:00"
-},
-{
-"id": "19b3685ff7c2",
-"title": "TP.HCM chuyển đổi hơn 40 ha rừng phòng hộ làm cảng container Cái Mép Hạ",
-"link": "https://thanhnien.vn/tphcm-chuyen-doi-hon-40-ha-rung-phong-ho-lam-cang-container-cai-mep-ha-185261209153344302.htm",
-"summary": "HĐND TP.HCM đã thông qua nghị quyết về chủ trương chuyển mục đích sử dụng 40,53 ha rừng phòng hộ ở phường Tân Phước để thực hiện dự án thành phần phân khu số 3, bến cảng container Cái Mép Hạ.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/9/tnw-anh-2-c-1796804716692127345674-45-0-1645-2560-crop-1796805135480444654939.jpg",
-"source": "Thanh Niên",
-"cat": "xh",
-"published": "2026-12-09T16:37:00+07:00",
-"found": "2026-12-09T19:29:46+07:00"
-},
-{
-"id": "09376a626eb2",
-"title": "Hơn 186.000 tỉ đồng cho APEC Phú Quốc: Một đồng vốn công, hơn bảy đồng vốn tư",
-"link": "https://thanhnien.vn/hon-186000-ti-dong-cho-apec-phu-quoc-mot-dong-von-cong-hon-bay-dong-von-tu-185261209155348382.htm",
-"summary": "Trong hơn 186.000 tỉ đồng đầu tư cho 21 công trình phục vụ APEC 2027 tại Phú Quốc, ngân sách Nhà nước chiếm khoảng 11%, phần lớn còn lại là vốn doanh nghiệp, trong đó riêng bốn dự án do Tập đoàn Sun Group làm nhà đầu tư chiếm khoảng 80%.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/9/1-toan-canh-nha-ga-t2-1796805711086179524632-86-0-991-1448-crop-1796806375980345708204.png",
-"source": "Thanh Niên",
-"cat": "tc",
-"published": "2026-12-09T16:35:00+07:00",
-"found": "2026-12-09T19:29:46+07:00"
 }
 ]
 }
