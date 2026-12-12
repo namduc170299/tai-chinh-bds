@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-12T20:00:15+07:00",
-"new": 5,
+"updated": "2026-12-12T20:15:24+07:00",
+"new": 4,
 "sources": [
 {
 "name": "VnExpress",
@@ -147,7 +147,7 @@
 "cat": "xh",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=(%22b%E1%BB%A9c+x%C3%BAc%22+OR+%22nh%E1%BB%A9c+nh%E1%BB%91i%22+OR+%22ph%E1%BA%ABn+n%E1%BB%99%22+OR+%22g%C3%A2y+x%C3%B4n+xao%22)+when:2d",
 "ok": true,
-"count": 44
+"count": 45
 },
 {
 "name": "Kenh14",
@@ -198,6 +198,29 @@
 },
 "fix_kenh14_tz": true,
 "items": [
+{
+"id": "5cfddaa504cd",
+"title": "lịch thi đấu ngoại hạng",
+"link": "https://www.qdnd.vn/the-thao/quoc-te/lich-thi-dau-vong-15-giai-ngoai-hang-anh-2026-2027-tam-diem-tren-san-etihad-1068520",
+"summary": "Lịch thi đấu vòng 15 giải Ngoại hạng Anh 2026-2027: Tâm điểm trên sân Etihad (Báo Quân đội nhân dân)",
+"image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTs09-Old42X3u5OuaXV5tPFojoRX6EOEOagQKcL5qrF4nKGlEkeb3y5agIWzk",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-12T20:00:00+07:00",
+"traffic": "100+",
+"found": "2026-12-12T20:15:24+07:00"
+},
+{
+"id": "3c277b989017",
+"title": "Phát hiện hài cốt liệt sĩ cùng bình tông khắc chữ 'Ngọc Tình' ở đồi 500",
+"link": "https://kenh14.vn/phat-hien-hai-cot-liet-si-cung-binh-tong-khac-chu-ngoc-tinh-o-doi-500-215261212200345605.chn",
+"summary": "Đội quy tập hài cốt liệt sĩ Đoàn Kinh tế - Quốc phòng 337 phát hiện hài cốt liệt sĩ cùng chiếc bình tông có khắc chữ \"Ngọc Tịnh\" hoặc \"Ngọc Tình\" ở đồi 500.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797080593691-17970805940631637489726.jpg",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-12T19:56:00+07:00",
+"found": "2026-12-12T20:15:24+07:00"
+},
 {
 "id": "40d941f60522",
 "title": "Phở Đệ Nhất Bò Tái Lăn và Lõi Bò Gầu Giòn ‘hút’ khách, gian hàng lúc nào cũng tấp nập",
@@ -288,6 +311,18 @@
 "found": "2026-12-12T20:00:15+07:00"
 },
 {
+"id": "d0d256a55c25",
+"title": "bích phương",
+"link": "https://vietnamnet.vn/ca-si-tang-duy-tan-cau-hon-bich-phuong-2584580.html",
+"summary": "Ca sĩ Tăng Duy Tân cầu hôn Bích Phương (Báo VietNamNet)",
+"image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJ4erRotzxamCnKSHDtBmbspZCaI3CbORbIlJWged4dK4eHJC5qUgCyOhTOyc",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-12T19:20:00+07:00",
+"traffic": "2000+",
+"found": "2026-12-12T20:15:24+07:00"
+},
+{
 "id": "586be7a8baef",
 "title": "Sau 11 năm bị buộc tội oan, người đàn ông ở Quảng Ngãi được xin lỗi công khai",
 "link": "https://kenh14.vn/sau-11-nam-bi-buoc-toi-oan-nguoi-dan-ong-o-quang-ngai-duoc-xin-loi-cong-khai-2152612121858476.chn",
@@ -332,6 +367,18 @@
 "published": "2026-12-12T19:10:00+07:00",
 "traffic": "100+",
 "found": "2026-12-12T19:29:54+07:00"
+},
+{
+"id": "f2321c19705e",
+"title": "levante đấu với alavés",
+"link": "https://trends.google.com/trending/rss?geo=VN",
+"summary": "",
+"image": "",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-12T19:10:00+07:00",
+"traffic": "2000+",
+"found": "2026-12-12T20:15:24+07:00"
 },
 {
 "id": "8bbafa8c15d6",
@@ -27842,50 +27889,6 @@
 "source": "Báo Mới",
 "cat": "tc",
 "published": "2026-12-09T15:02:46+07:00",
-"found": "2026-12-09T19:29:46+07:00"
-},
-{
-"id": "362db86485d0",
-"title": "HDBank chuyển trụ sở về một trong những tòa nhà cao nhất Việt Nam, nơi tỷ phú Nguyễn Thị Phương Thảo kỳ vọng hội tụ giới tài chính toàn cầu",
-"link": "https://cafef.vn/hdbank-chuyen-tru-so-ve-mot-trong-nhung-toa-nha-cao-nhat-viet-nam-noi-ty-phu-nguyen-thi-phuong-thao-ky-vong-hoi-tu-gioi-tai-chinh-toan-cau-188261209150330083.chn",
-"summary": "HDBank chính thức chuyển trụ sở chính từ đường Nguyễn Thị Minh Khai về Tòa tháp Trung tâm Tài chính Quốc tế Sài Gòn Marina, một trong những tòa nhà cao nhất Việt Nam.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/9/aa-17627464531671952411018-1762746680017-17627466805491561243485-1796803340541323345717-0-0-895-1431-crop-1796803350105654056273.jpg",
-"source": "CafeF",
-"cat": "tc",
-"published": "2026-12-09T15:02:00+07:00",
-"found": "2026-12-09T19:29:46+07:00"
-},
-{
-"id": "47255a220898",
-"title": "TPHCM tiếp tục miễn vé xe buýt cho người dân trong năm 2027",
-"link": "https://vietnamnet.vn/tphcm-tiep-tuc-mien-ve-xe-buyt-cho-nguoi-dan-trong-nam-2027-2583329.html",
-"summary": "HĐND TPHCM chính thức thông qua nghị quyết tiếp tục hỗ trợ 100% giá vé xe buýt cho toàn bộ hành khách trên các tuyến nội tỉnh trong năm 2027.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/9/tphcm-tiep-tuc-mien-ve-xe-buyt-cho-nguoi-dan-trong-nam-2027-2091.jpg?width=0&s=Eq9b2n46yfehiRRa-kvtSg",
-"source": "VietnamNet",
-"cat": "xh",
-"published": "2026-12-09T15:01:33+07:00",
-"found": "2026-12-09T19:29:46+07:00"
-},
-{
-"id": "59474f82d54d",
-"title": "LPBank ghi dấu ấn phát triển bền vững với cú đúp giải thưởng ESG",
-"link": "https://vietnamnet.vn/lpbank-ghi-dau-an-phat-trien-ben-vung-voi-cu-dup-giai-thuong-esg-2583460.html",
-"summary": "LPBank hai năm liên tiếp được vinh danh tại hạng mục Green Leadership của Giải thưởng Doanh nghiệp Trách nhiệm Châu Á (AREA), đồng thời góp mặt trong Top 10 Ngân hàng ESG Việt Nam Xanh 2026.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/9/lpbank-ghi-dau-an-phat-trien-ben-vung-voi-cu-dup-giai-thuong-esg-2086.jpg?width=0&s=jrDXjcR6CpMIg3sg2lzmYw",
-"source": "VietnamNet",
-"cat": "tc",
-"published": "2026-12-09T15:01:26+07:00",
-"found": "2026-12-09T19:29:46+07:00"
-},
-{
-"id": "5d7c6628252e",
-"title": "TP.HCM hỗ trợ 50% lãi suất vay đầu tư hạ tầng cảng biển, vận tải thủy",
-"link": "https://thanhnien.vn/tphcm-ho-tro-50-lai-suat-vay-dau-tu-ha-tang-cang-bien-van-tai-thuy-185261209135225866.htm",
-"summary": "Ngày 9.12, HĐND TP.HCM thông qua nghị quyết quy định chính sách, biện pháp phát triển hạ tầng cảng biển, đường thủy nội địa, vận tải đường thủy, kèm gói hỗ trợ 50% lãi suất vay đầu tư cho từng nhóm đối tượng.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/9/base64-1796798486703667187574-21-0-1271-2000-crop-1796798509214127491168.jpeg",
-"source": "Thanh Niên",
-"cat": "xh",
-"published": "2026-12-09T15:01:00+07:00",
 "found": "2026-12-09T19:29:46+07:00"
 }
 ]
