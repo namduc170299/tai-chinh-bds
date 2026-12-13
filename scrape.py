@@ -144,8 +144,17 @@ def fetch(url: str, tries: int = 3) -> bytes:
     raise RuntimeError("unreachable")
 
 
+VNE_BING = {"bat-dong-san": "bất động sản", "kinh-doanh": "kinh doanh", "thoi-su": "thời sự", "phap-luat": "pháp luật"}
+
+
 def bing_fallback(url: str) -> str | None:
-    """Google News hay chặn IP của GitHub Actions (HTTP 503) -> đổi sang Bing News RSS cùng từ khoá."""
+    """Google News hay chặn IP của GitHub Actions (HTTP 503) -> đổi sang Bing News RSS cùng từ khoá.
+    RSS chuyên mục VnExpress đôi khi trả 504 -> lấy tin VnExpress cùng chuyên mục qua Bing News."""
+    m = re.match(r"https://vnexpress\.net/rss/([\w-]+)\.rss$", url)
+    if m and m.group(1) in VNE_BING:
+        return "https://www.bing.com/news/search?" + urllib.parse.urlencode(
+            {"q": f"site:vnexpress.net {VNE_BING[m.group(1)]}", "format": "rss", "setlang": "vi", "cc": "VN",
+             "qft": "sortbydate=\"1\""})
     if "news.google.com/rss/search" not in url:
         return None
     q = urllib.parse.parse_qs(urllib.parse.urlsplit(url).query).get("q", [""])[0]
@@ -178,6 +187,8 @@ def parse_feed(raw: bytes, source: str, cat: str, now: datetime) -> list[dict]:
         title = clean_text(it.findtext("title"), 300)
         link = unwrap_link((it.findtext("link") or "").strip())
         if not title or not link.startswith("http"):
+            continue
+        if source == "VnExpress" and "vnexpress.net" not in link:  # tin VnExpress lấy qua Bing
             continue
         desc_raw = it.findtext("description") or ""
         raw_date = it.findtext("pubDate") or it.findtext("{http://purl.org/dc/elements/1.1/}date")
