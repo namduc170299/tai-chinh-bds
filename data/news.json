@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-13T19:48:04+07:00",
-"new": 7,
+"updated": "2026-12-13T20:06:26+07:00",
+"new": 8,
 "sources": [
 {
 "name": "VnExpress",
@@ -109,7 +109,7 @@
 "url": "https://vnexpress.net/rss/phap-luat.rss",
 "ok": false,
 "count": 0,
-"error": "TimeoutError: The read operation timed out"
+"error": "HTTPError: HTTP Error 504: Gateway Timeout"
 },
 {
 "name": "Dân Trí",
@@ -202,6 +202,96 @@
 },
 "fix_kenh14_tz": true,
 "items": [
+{
+"id": "368e7b2733be",
+"title": "Giá vàng tại Hàn Quốc hướng tới mức giảm mạnh nhất trong 12 năm",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZjVuVVE3RDdmbTdjd2JjU0tNeWprU2FsRkI0QW9tc3VGR3Y4WFd1SWZ0U3lYTy1qTURxTWRTbFFieHhZQm81alZUMHItQ284M2RTSkhCR2ZXNVdoNEkteWkxejFQVHZyREViM2FfbnV2MWJ5ZG1odGR0NzlGRGRmX2xsWTVndnc0c2ZOcFhvY0tObklYdzlPN21zZUg?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-12-13T19:59:00+07:00",
+"found": "2026-12-13T20:06:26+07:00"
+},
+{
+"id": "83d4d726173e",
+"title": "Bản tin Kinh tế tài chính | 13/12/2026",
+"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1qb3lkWThNaTlpVU0yNVVqZnZEQUFXdVpxTDNUZ3Zsdi1JQnBZaFJXeUJqSlNwaGV3ZkFfWmlzUkEtaGtqcFJMQjFaTzRTNTktLXFsOE5sYTgxbDFKS2M5Tjg4SlhnQWx2NUVfRDltd0JGT0F4dTBFcQ?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-12-13T19:52:00+07:00",
+"found": "2026-12-13T20:06:26+07:00"
+},
+{
+"id": "4db1bf692031",
+"title": "Đạo diễn Lê Minh được chuyển khung truy tố từ 12-20 năm xuống còn 1-5 năm tù",
+"link": "https://kenh14.vn/dao-dien-le-minh-duoc-chuyen-khung-truy-to-tu-12-20-nam-xuong-con-1-5-nam-tu-215261213194858073.chn",
+"summary": "Từng bị truy tố theo khoản 4 Điều 170 Bộ luật Hình sự với khung hình phạt 12-20 năm tù, đạo diễn Lê Minh và tài xế Trần Quốc Thắng nay được Viện KSND TPHCM truy tố theo khoản 1, có mức phạt từ 1-5 năm tù.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/13/avatar1797166095636-179716609650946444521.webp",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-13T19:50:00+07:00",
+"found": "2026-12-13T20:06:26+07:00"
+},
+{
+"id": "d2e5aa33adbc",
+"title": "Danh tính shipper cầm dao đe doạ nữ nhân viên siêu thị để cướp tiền, bị bắt sau 1 tiếng truy xét",
+"link": "https://kenh14.vn/danh-tinh-shipper-cam-dao-de-doa-nu-nhan-vien-sieu-thi-de-cuop-tien-bi-bat-sau-1-tieng-truy-xet-215261213195212938.chn",
+"summary": "6 giờ sáng 13/12, đối tượng vào một siêu thị tiện lợi vờ mua hàng rồi bất ngờ khống chế nữ nhân viên để cướp tiền.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/13/avatar1797166260854-1797166261307447790944.jpg",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-13T19:49:00+07:00",
+"found": "2026-12-13T20:06:26+07:00"
+},
+{
+"id": "26922983738c",
+"title": "Cuối tuần, một người trúng Vietlott hơn 52 tỷ đồng",
+"link": "https://dantri.com.vn/kinh-doanh/cuoi-tuan-mot-nguoi-trung-vietlott-hon-52-ty-dong-20261213191718319.htm",
+"summary": "(Dân trí) - Một cá nhân trúng Vietlott trị giá hơn 52 tỷ đồng tối 13/12. Sau khi trừ thuế thu nhập cá nhân, chủ nhân tấm vé độc đắc thực lãnh khoảng 46,9 tỷ đồng.",
+"image": "https://cdnphoto.dantri.com.vn/GQizX2kh0E0JJVYx9Y25Z3_bwbM=/2023/10/31/vietlott-crop-1698755410695.jpeg",
+"source": "Dân Trí",
+"cat": "tc",
+"published": "2026-12-13T19:48:48+07:00",
+"found": "2026-12-13T20:06:26+07:00"
+},
+{
+"id": "702582a6e5c3",
+"title": "Làn sóng IPO 47,5 tỷ USD: Thị trường chờ nguồn hàng mới",
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNT0RMY191NG54MGxsMWIyRHFIeXMyTm40cERHTlp3aG9yWF9tLU5CNGN6djctc2h6M3VuM1VuZ2RiRGx2bnhtWFBvY3pGWGI0S0ZjVE9HVi1SYkZfalo5eGc2YnhhU3ppbk1oQXdMZnhhX3ZwN1JCbDNWU3gxRGtEZ2RRVXlaa0xscUIxZGg5TzE?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-12-13T19:47:00+07:00",
+"found": "2026-12-13T20:06:26+07:00"
+},
+{
+"id": "14fd44815362",
+"title": "vneid",
+"link": "https://baokiemtoan.vn/bai-viet/hon-38-trieu-nguoi-co-thong-tin-kham-chua-benh-tren-so-suc-khoe-dien-tu-vneid",
+"summary": "Hơn 38 triệu người có thông tin khám, chữa bệnh trên Sổ sức khỏe điện tử VNeID (Báo Kiểm toán)",
+"image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTr-yKgBOm_WwrJ5hRDioMIOWVxmZRKHZG6XZ6SVMxvhdWQsgkkzp_lhcKZl40",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-13T19:40:00+07:00",
+"traffic": "1000+",
+"found": "2026-12-13T20:06:26+07:00"
+},
+{
+"id": "afbddf003196",
+"title": "campuchia",
+"link": "https://vnexpress.net/campuchia-siet-an-ninh-doanh-trai-cam-lam-dam-cuoi-trong-can-cu-5154435.html",
+"summary": "Campuchia siết an ninh doanh trại, cấm làm đám cưới trong căn cứ (VnExpress)",
+"image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcThdm_n32AMJOC92YFhTx0dP9QiDX_4zjD6TovXQS9ZKjhaOfR4Ap12Ybz_jCc",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-13T19:40:00+07:00",
+"traffic": "200+",
+"found": "2026-12-13T20:06:26+07:00"
+},
 {
 "id": "a30056ba4d8a",
 "title": "Lãi suất 2027 khó giảm, nguy cơ tăng cục bộ tại các ngân hàng",
@@ -300,7 +390,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-13T19:10:00+07:00",
-"traffic": "2000+",
+"traffic": "5000+",
 "found": "2026-12-13T19:29:46+07:00"
 },
 {
@@ -312,7 +402,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-13T19:10:00+07:00",
-"traffic": "200+",
+"traffic": "500+",
 "found": "2026-12-13T19:29:46+07:00"
 },
 {
@@ -413,7 +503,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-13T18:50:00+07:00",
-"traffic": "5000+",
+"traffic": "10000+",
 "found": "2026-12-13T19:29:46+07:00"
 },
 {
@@ -437,7 +527,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-13T18:50:00+07:00",
-"traffic": "100+",
+"traffic": "200+",
 "found": "2026-12-13T19:29:46+07:00"
 },
 {
@@ -449,7 +539,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-13T18:50:00+07:00",
-"traffic": "100+",
+"traffic": "200+",
 "found": "2026-12-13T19:29:46+07:00"
 },
 {
@@ -27836,94 +27926,6 @@
 "source": "CafeF",
 "cat": "bds",
 "published": "2026-12-10T10:20:00+07:00",
-"found": "2026-12-10T13:29:45+07:00"
-},
-{
-"id": "5cba86a1c302",
-"title": "Phú Quốc trước APEC 2027: 11.000 phòng khách sạn sắp đổ bộ và phép thử hậu sự kiện",
-"link": "https://cafef.vn/phu-quoc-truoc-apec-2027-11000-phong-khach-san-sap-do-bo-va-phep-thu-hau-su-kien-188261210101837682.chn",
-"summary": "Hạ tầng tăng tốc, nguồn cung khách sạn cao cấp dự kiến tăng gần gấp đôi đang mở ra chu kỳ mới cho bất động sản nghỉ dưỡng Phú Quốc. Nhưng sau APEC 2027, khả năng khai thác thực tế sẽ là phép thử quan trọng của thị trường.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/10/avatar1796872699284-17968726997241338191453.jpg",
-"source": "CafeF",
-"cat": "bds",
-"published": "2026-12-10T10:18:00+07:00",
-"found": "2026-12-10T13:29:45+07:00"
-},
-{
-"id": "f6049f34d360",
-"title": "Người dân để 1,17 triệu tỉ trong tài khoản thanh toán, gửi tiết kiệm 11,6 triệu tỉ",
-"link": "https://thanhnien.vn/nguoi-dan-de-117-trieu-ti-trong-tai-khoan-thanh-toan-gui-tiet-kiem-116-trieu-ti-185261210091614677.htm",
-"summary": "Đến cuối quý 3/2026, người dân để hơn 1,17 triệu tỉ đồng trong tài khoản thanh toán, ít hơn quý trước hơn 44.000 tỉ đồng, dù tiền gửi của dân cư tại ngân hàng tăng 12,35% so với cuối năm 2025.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/10/ngan-hang-vang-tien-7-17935209974611778738415-211-0-1811-2560-crop-17968688408482029902349.jpg",
-"source": "Thanh Niên",
-"cat": "tc",
-"published": "2026-12-10T10:14:00+07:00",
-"found": "2026-12-10T13:29:45+07:00"
-},
-{
-"id": "6adb72233778",
-"title": "Giá cả đầu ngày: Thịt heo xay 'đu trend' Giáng sinh giá không đổi, khóm Tắc Cậu chờ mùa Tết",
-"link": "https://tuoitre.vn/gia-ca-dau-ngay-thit-heo-xay-du-trend-giang-sinh-gia-khong-doi-khom-tac-cau-cho-mua-tet-100261210100611218.htm",
-"summary": "Thịt heo xay tạo hình cây thông, người tuyết được bán tại siêu thị với giá 129.000 đồng/kg. Trong khi đó, khóm Tắc Cậu tại An Giang giữ giá 10.000 - 15.000 đồng/trái.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/10/2aoboriqzsryh9sffe3cmqmiu7wujhgevzas822y-1796869744712481076070-226-96-1419-2006-crop-1796869765927105125005.jpg",
-"source": "Tuổi Trẻ",
-"cat": "tc",
-"published": "2026-12-10T10:14:00+07:00",
-"found": "2026-12-10T13:29:45+07:00"
-},
-{
-"id": "6a4a18705965",
-"title": "Chính phủ quy định mới về chế độ, chính sách với dân quân tự vệ",
-"link": "https://tuoitre.vn/chinh-phu-quy-dinh-moi-ve-che-do-chinh-sach-voi-dan-quan-tu-ve-10026121009524625.htm",
-"summary": "Nghị định mới của Chính phủ ban hành đã sửa đổi, bổ sung quy định liên quan chế độ, chính sách đối với dân quân tự vệ.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/10/nu-dan-quan-tu-ve-1796873321376326898781-328-355-1706-2560-crop-17968733505392127692286.jpg",
-"source": "Tuổi Trẻ",
-"cat": "xh",
-"published": "2026-12-10T10:13:00+07:00",
-"found": "2026-12-10T13:29:45+07:00"
-},
-{
-"id": "551faa290447",
-"title": "7.000 doanh nghiệp ăn uống, lưu trú tại Việt Nam ngừng hoạt động chỉ trong 11 tháng: Chuyện gì đang xảy ra?",
-"link": "https://kenh14.vn/7000-doanh-nghiep-an-uong-luu-tru-tai-viet-nam-ngung-hoat-dong-chi-trong-11-thang-chuyen-gi-dang-xay-ra-215261210101924297.chn",
-"summary": "Ngành ăn uống, lưu trú đang đối mặt với áp lực sàng lọc lớn khi gần 7.000 doanh nghiệp phải tạm dừng hoạt động hoặc hoàn tất thủ tục giải thể trong 11 tháng năm 2026. Dù số cơ sở kinh doanh mới vẫn tăng, doanh thu bình quân trên mỗi cửa hàng chưa có nhiều cải thiện.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/10/avatar1796872724801-17968727259821601613662.jpg",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-10T10:12:00+07:00",
-"found": "2026-12-10T13:29:45+07:00"
-},
-{
-"id": "6d72907ba46d",
-"title": "Nhận định chứng khoán 10/12: VN-Index thử thách vùng kháng cự 1.680 đến 1.700 điểm",
-"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWXoyQzVGT0xWZ2k1cERraHpNMlZaMUNYOGR5ZFVLNHdVQWRETEJ2QTZWYV9hay04RGw1VzluU005R3huY2dwRnljNWRCOGV2SUFXb3BUc0xSb29DY2MteTBaelNtb2dDYmpzdnBRamc0UGlHTHJqSVhtYVh4TUdvcEhKNWJxTEZxVU1GVmVfN21lc2kyTVIwTUdXZUFrZFRtMUpaWlBqQVJYODhqa01MbDZ3eHc?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-12-10T10:11:00+07:00",
-"found": "2026-12-10T19:29:42+07:00"
-},
-{
-"id": "69a5e4b2456e",
-"title": "Viện kiểm sát bác lời bào chữa, khẳng định bà Tống Thị Kim Liên nhận hối lộ của Shark Thủy",
-"link": "https://cafef.vn/vien-kiem-sat-bac-loi-bao-chua-khang-dinh-ba-tong-thi-kim-lien-nhan-hoi-lo-cua-shark-thuy-188261210100145709.chn",
-"summary": "Theo Viện kiểm sát, bị cáo Tống Thị Kim Liên là người có chức vụ, quyền hạn trong doanh nghiệp tư nhân nhưng đã nhận hơn 31 tỷ đồng để tạo dòng tiền \"khống\" cho Egroup theo yêu cầu của Shark Thủy. Hành vi này đủ yếu tố cấu thành tội “Nhận hối lộ”.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/10/avatar1796871649018-17968716515371353829651.webp",
-"source": "CafeF",
-"cat": "tc",
-"published": "2026-12-10T10:10:00+07:00",
-"found": "2026-12-10T13:29:45+07:00"
-},
-{
-"id": "31c209844430",
-"title": "Hỗ trợ 150 triệu đồng cho cán bộ ở Quảng Ngãi học tiến sĩ ở nước ngoài",
-"link": "https://thanhnien.vn/ho-tro-150-trieu-dong-cho-can-bo-o-quang-ngai-hoc-tien-si-o-nuoc-ngoai-185261210092627297.htm",
-"summary": "Kỳ họp HĐND tỉnh Quảng Ngãi thống nhất tăng hỗ trợ hằng tháng cho người hoạt động không chuyên trách ở thôn, tổ dân phố; đồng thời hỗ trợ từ 50 - 150 triệu đồng cho cán bộ được cử đi đào tạo sau đại học.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/10/tnw-d62a7060-1796869302532626332656-31-0-1631-2560-crop-179687264597982892213.jpg",
-"source": "Thanh Niên",
-"cat": "xh",
-"published": "2026-12-10T10:10:00+07:00",
 "found": "2026-12-10T13:29:45+07:00"
 }
 ]
