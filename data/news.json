@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-13T07:10:42+07:00",
-"new": 11,
+"updated": "2026-12-13T07:26:54+07:00",
+"new": 4,
 "sources": [
 {
 "name": "VnExpress",
@@ -16,7 +16,7 @@
 "url": "https://vnexpress.net/rss/kinh-doanh.rss",
 "ok": false,
 "count": 0,
-"error": "HTTPError: HTTP Error 504: Gateway Timeout"
+"error": "TimeoutError: The read operation timed out"
 },
 {
 "name": "CafeF",
@@ -151,7 +151,7 @@
 "cat": "xh",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=(%22b%E1%BB%A9c+x%C3%BAc%22+OR+%22nh%E1%BB%A9c+nh%E1%BB%91i%22+OR+%22ph%E1%BA%ABn+n%E1%BB%99%22+OR+%22g%C3%A2y+x%C3%B4n+xao%22)+when:2d",
 "ok": true,
-"count": 43
+"count": 42
 },
 {
 "name": "Kenh14",
@@ -178,8 +178,9 @@
 "name": "VnExpress",
 "cat": "mxh",
 "url": "https://vnexpress.net/rss/tin-noi-bat.rss",
-"ok": true,
-"count": 26
+"ok": false,
+"count": 0,
+"error": "HTTPError: HTTP Error 504: Gateway Timeout"
 },
 {
 "name": "Thanh Niên",
@@ -202,6 +203,39 @@
 },
 "fix_kenh14_tz": true,
 "items": [
+{
+"id": "0917706fc1c0",
+"title": "Bắt tài xế taxi chống người thi hành công vụ tại sân bay Tân Sơn Nhất",
+"link": "https://thanhnien.vn/bat-tai-xe-taxi-chong-nguoi-thi-hanh-cong-vu-tai-san-bay-tan-son-nhat-185261212185052042.htm",
+"summary": "Cơ quan Cảnh sát điều tra Công an TP.HCM vừa khởi tố, bắt tạm giam tài xế taxi dù có hành vi chống người thi hành công vụ, tát thẳng vào mặt cán bộ công an tại khu vực nhà ga T3, sân bay Tân Sơn Nhất.",
+"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/12/base64-1797075951399714257875-36-0-781-1192-crop-1797076185557756599238.jpeg",
+"source": "Thanh Niên",
+"cat": "xh",
+"published": "2026-12-13T07:21:00+07:00",
+"found": "2026-12-13T07:26:54+07:00"
+},
+{
+"id": "ed57fb8e1d9e",
+"title": "Trao trả đồng hồ Rolex cho khách bỏ quên ở sân bay Tân Sơn Nhất",
+"link": "https://thanhnien.vn/trao-tra-dong-ho-rolex-cho-khach-bo-quen-o-san-bay-tan-son-nhat-18526121219172119.htm",
+"summary": "Phát hiện chiếc đồng hồ Rolex trị giá khoảng 430 triệu đồng do hành khách bỏ quên tại khu vực soi chiếu hành lý nhà ga T3, lực lượng an ninh hàng không đã khẩn trương truy tìm và trao trả nguyên vẹn tài sản cho chủ nhân.",
+"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/12/base64-17970774451702132977410-31-0-570-863-crop-17970775072341734225063.jpeg",
+"source": "Thanh Niên",
+"cat": "xh",
+"published": "2026-12-13T07:15:00+07:00",
+"found": "2026-12-13T07:26:54+07:00"
+},
+{
+"id": "b63180d273b2",
+"title": "Xây cơ sở du lịch sai phép tại công viên địa chất toàn cầu Đồng Văn",
+"link": "https://cafef.vn/xay-co-so-du-lich-sai-phep-tai-cong-vien-dia-chat-toan-cau-dong-van-188261213071108285.chn",
+"summary": "Mới đây, lực lượng chức năng của xã Du Già, tỉnh Tuyên Quang đã phát hiện, xử lý nhiều trường hợp tự ý đào, san gạt đất nông nghiệp, tạo mặt bằng để xây dựng công trình phục vụ hoạt động du lịch, lưu trú.",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/13/avatar1797120648320-17971206487851456608890.webp",
+"source": "CafeF",
+"cat": "bds",
+"published": "2026-12-13T07:10:00+07:00",
+"found": "2026-12-13T07:26:54+07:00"
+},
 {
 "id": "5fb253ba2719",
 "title": "Tỷ giá USD hôm nay (13-12): Đồng USD giữ chuỗi tăng giá tuần thứ bảy liên tiếp",
@@ -381,6 +415,18 @@
 "published": "2026-12-13T06:20:00+07:00",
 "traffic": "100+",
 "found": "2026-12-13T07:10:42+07:00"
+},
+{
+"id": "161c362a4667",
+"title": "ufc 335",
+"link": "https://www.techradar.com/entertainment/sport/how-to-watch-ufc-335-on-paramount-stream-oliveira-vs-lopes-without-a-ppv",
+"summary": "How to watch UFC 335 on Paramount+ — stream Oliveira vs Lopes without a PPV (TechRadar)",
+"image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTurWANknvM1AzyxtAOnAMFxBF2NzgU6mGV1_Axd4XyqVkyObpXq3j3VMB48Hk",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-13T06:20:00+07:00",
+"traffic": "100+",
+"found": "2026-12-13T07:26:54+07:00"
 },
 {
 "id": "1d6072938060",
@@ -27876,50 +27922,6 @@
 "source": "Dân Trí",
 "cat": "tc",
 "published": "2026-12-09T17:00:27+07:00",
-"found": "2026-12-09T19:29:46+07:00"
-},
-{
-"id": "d5858084b52c",
-"title": "Vietnam Airlines muốn sản xuất nhiên liệu bay xanh từ phụ phẩm nông nghiệp",
-"link": "https://vnexpress.net/vietnam-airlines-muon-san-xuat-nhien-lieu-bay-xanh-tu-phu-pham-nong-nghiep-5154323.html",
-"summary": "Vietnam Airlines có kế hoạch tận dụng phụ phẩm lúa gạo tại Đồng bằng sông Cửu Long để sản xuất nhiên liệu hàng không bền vững (SAF), mở cơ hội đầu tư cho ngành nông nghiệp và năng lượng.",
-"image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/09/3-toa-dam-viet-nam-vuon-ra-the-4370-3659-1796808351.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=w4n1YucOC62wJIgxXAHH9Q",
-"source": "VnExpress",
-"cat": "tc",
-"published": "2026-12-09T17:00:00+07:00",
-"found": "2026-12-09T19:29:46+07:00"
-},
-{
-"id": "e6a1bf886129",
-"title": "NAPAS và VietinBank thúc đẩy thanh toán QR xuyên biên giới tại Việt Nam",
-"link": "https://vietnamnet.vn/napas-va-vietinbank-thuc-day-thanh-toan-qr-xuyen-bien-gioi-tai-viet-nam-2583552.html",
-"summary": "NAPAS và VietinBank hợp tác cùng các đối tác quốc tế, doanh nghiệp bán lẻ, du lịch mở rộng mạng lưới thanh toán VietQRGlobal, hướng tới nâng cao trải nghiệm cho du khách và hỗ trợ doanh nghiệp Việt.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/9/napas-va-vietinbank-thuc-day-thanh-toan-qr-xuyen-bien-gioi-tai-viet-nam-2726.jpg?width=0&s=Rs1XMUzD9BvXjrFvyuXHUA",
-"source": "VietnamNet",
-"cat": "tc",
-"published": "2026-12-09T17:00:00+07:00",
-"found": "2026-12-09T19:29:46+07:00"
-},
-{
-"id": "9f367b47d2c4",
-"title": "Công an TP.HCM tìm bị hại vụ giả bác sĩ phẫu thuật thẩm mỹ tại phòng khám Skinbee",
-"link": "https://thanhnien.vn/cong-an-tphcm-tim-bi-hai-vu-gia-bac-si-phau-thuat-tham-my-tai-phong-kham-skinbee-185261209162033491.htm",
-"summary": "Cơ quan Cảnh sát điều tra Công an TP.HCM vừa phát thông báo tìm bị hại trong vụ án hình sự 'lừa đảo chiếm đoạt tài sản' xảy ra tại Công ty TNHH phòng khám phẫu thuật thẩm mỹ Skinbee (TP.HCM).",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/9/2aoboriicefxjt3jlttyehhuwxmfpj1lzi4catzc-1796810051969135735786-229-0-869-1024-crop-17968100954721278638496.jpg",
-"source": "Thanh Niên",
-"cat": "xh",
-"published": "2026-12-09T16:59:00+07:00",
-"found": "2026-12-09T19:29:46+07:00"
-},
-{
-"id": "f942858ec021",
-"title": "Ngày 9/12, gửi dưới 100 triệu đồng kỳ hạn 36 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
-"link": "https://cafef.vn/ngay-9-12-gui-duoi-100-trieu-dong-ky-han-36-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261209165941275.chn",
-"summary": "Lãi suất tiết kiệm kỳ hạn 36 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank dao động từ 4,85% đến 7%/năm. Với khoản tiền gửi 90 triệu đồng, khách hàng có thể nhận được từ gần 13,1 triệu đến 18,9 triệu đồng tiền lãi sau 3 năm.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/9/avatar1796810300953-17968103012502078043919.jpg",
-"source": "CafeF",
-"cat": "tc",
-"published": "2026-12-09T16:58:00+07:00",
 "found": "2026-12-09T19:29:46+07:00"
 }
 ]
