@@ -1,22 +1,20 @@
 {
-"updated": "2026-12-13T07:26:54+07:00",
-"new": 4,
+"updated": "2026-12-13T07:30:09+07:00",
+"new": 8,
 "sources": [
 {
 "name": "VnExpress",
 "cat": "bds",
 "url": "https://vnexpress.net/rss/bat-dong-san.rss",
-"ok": false,
-"count": 0,
-"error": "HTTPError: HTTP Error 504: Gateway Timeout"
+"ok": true,
+"count": 60
 },
 {
 "name": "VnExpress",
 "cat": "tc",
 "url": "https://vnexpress.net/rss/kinh-doanh.rss",
-"ok": false,
-"count": 0,
-"error": "TimeoutError: The read operation timed out"
+"ok": true,
+"count": 60
 },
 {
 "name": "CafeF",
@@ -99,17 +97,15 @@
 "name": "VnExpress",
 "cat": "xh",
 "url": "https://vnexpress.net/rss/thoi-su.rss",
-"ok": false,
-"count": 0,
-"error": "HTTPError: HTTP Error 504: Gateway Timeout"
+"ok": true,
+"count": 60
 },
 {
 "name": "VnExpress",
 "cat": "xh",
 "url": "https://vnexpress.net/rss/phap-luat.rss",
-"ok": false,
-"count": 0,
-"error": "HTTPError: HTTP Error 504: Gateway Timeout"
+"ok": true,
+"count": 60
 },
 {
 "name": "Dân Trí",
@@ -178,9 +174,8 @@
 "name": "VnExpress",
 "cat": "mxh",
 "url": "https://vnexpress.net/rss/tin-noi-bat.rss",
-"ok": false,
-"count": 0,
-"error": "HTTPError: HTTP Error 504: Gateway Timeout"
+"ok": true,
+"count": 26
 },
 {
 "name": "Thanh Niên",
@@ -203,6 +198,17 @@
 },
 "fix_kenh14_tz": true,
 "items": [
+{
+"id": "9025a1fb7d98",
+"title": "[Video] Tồn kho bất động sản tại thành phố Hồ Chí Minh đạt hơn 11,6 nghìn tỷ đồng",
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZ0U0YWRLUVFzdUo2M2ZWTDE5QW5vYUVRMDFNRG1FOTlBN2ZXUkttVk5GUmdpXy1PT3hfQjdITDN6VXBxX1Q3dGwtN0dUMUtkUzFNLWF2ZHdjVzhsR0htWG1uVTdsakZEWmdCUm5PM19fZXNkZU5SZ2VLY09DZDczdVdaLUdzZjBNeE1Yekl0X0NSeDk5QlpWS2xXdmYzWHBoRFN0WTdYS091bWRIYVdPYkx3?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "bds",
+"published": "2026-12-13T07:24:00+07:00",
+"found": "2026-12-13T07:30:09+07:00"
+},
 {
 "id": "0917706fc1c0",
 "title": "Bắt tài xế taxi chống người thi hành công vụ tại sân bay Tân Sơn Nhất",
@@ -451,6 +457,28 @@
 "found": "2026-12-13T06:38:17+07:00"
 },
 {
+"id": "0fdfb224f46a",
+"title": "Phở sắn, phở vịt tìm cơ hội mở rộng thị trường tại TP.HCM",
+"link": "https://tuoitre.vn/pho-san-pho-vit-tim-co-hoi-mo-rong-thi-truong-tai-tphcm-100261212175435804.htm",
+"summary": "Với mức đồng giá 50.000 đồng/tô, Ngày của Phở 2026 mở ra cơ hội để các món phở mang bản sắc địa phương tiếp cận người tiêu dùng, từng bước tìm chỗ đứng tại thị trường TP.HCM.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/12/img2240-17970714810101944252126-81-0-1681-2560-crop-1797072564126766468445-236-280-1229-1869-crop-17971166414141826167147.jpg",
+"source": "Tuổi Trẻ",
+"cat": "tc",
+"published": "2026-12-13T06:06:00+07:00",
+"found": "2026-12-13T07:30:09+07:00"
+},
+{
+"id": "46cd7e0d2b75",
+"title": "Cuộc đua xây tháp trăm tầng tại Hà Nội",
+"link": "https://vnexpress.net/cuoc-dua-xay-thap-tram-tang-tai-ha-noi-5155402.html",
+"summary": "Sau hơn một thập kỷ kể từ khi Landmark 72 hoàn thành, Hà Nội tiếp tục cuộc đua phát triển siêu tháp, với loạt dự án cao hơn trăm tầng.",
+"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/12/wm1-wm1-thaphn2-1797081954-7265-1797082003.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=z2Ut4THV9bYzQSze2ht5sg",
+"source": "VnExpress",
+"cat": "bds",
+"published": "2026-12-13T06:05:00+07:00",
+"found": "2026-12-13T07:30:09+07:00"
+},
+{
 "id": "f7090cbf8165",
 "title": "Vĩnh Long kiến nghị Trung ương hỗ trợ làm đường ven biển và cao tốc CT.33",
 "link": "https://cafef.vn/vinh-long-kien-nghi-trung-uong-ho-tro-lam-duong-ven-bien-va-cao-toc-ct33-188261212220246711.chn",
@@ -493,6 +521,39 @@
 "cat": "tc",
 "published": "2026-12-13T06:00:00+07:00",
 "found": "2026-12-13T06:38:17+07:00"
+},
+{
+"id": "84051e798d01",
+"title": "Biến 500 ha đất phèn thành cánh đồng thu lãi 28 tỷ đồng",
+"link": "https://vnexpress.net/bien-500-ha-dat-phen-thanh-canh-dong-thu-lai-28-ty-dong-5155143.html",
+"summary": "Từ vùng đất trũng nhiễm phèn, ông Tuấn ở xã Hòa Điền cải tạo thành cánh đồng lúa hiện đại, thu lãi khoảng 28 tỷ đồng mỗi năm.",
+"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/11/nd-1796985785-1737-1796985838.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=cmByvKu1ppk_OmgCXHhq_g",
+"source": "VnExpress",
+"cat": "xh",
+"published": "2026-12-13T06:00:00+07:00",
+"found": "2026-12-13T07:30:09+07:00"
+},
+{
+"id": "07a20d4c6d3c",
+"title": "Nhà thờ hồng Tân Định 'khoác áo mới' đón tuổi 150",
+"link": "https://vnexpress.net/nha-tho-hong-tan-dinh-khoac-ao-moi-don-tuoi-150-5155052.html",
+"summary": "Nhà thờ Tân Định xây thêm công trình kiến trúc, tất bật trang hoàng đón Giáng sinh và kỷ niệm 150 năm thành lập vào ngày 16/12.",
+"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/12/wm1-0594a27b21d1a18ff8c0-1797041363.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=qI5PAdZAGuTCa6GVOQ06QA",
+"source": "VnExpress",
+"cat": "xh",
+"published": "2026-12-13T06:00:00+07:00",
+"found": "2026-12-13T07:30:09+07:00"
+},
+{
+"id": "0510652f6382",
+"title": "Cha mải xem phim, mặc con trai 2 tuổi mắc kẹt trong máy giặt",
+"link": "https://vnexpress.net/cha-mai-xem-phim-mac-con-trai-2-tuoi-mac-ket-trong-may-giat-5155467.html",
+"summary": "Biết con trai 2 tuổi rơi đầu xuống máy giặt, nghe tiếng khóc nhưng người cha không cứu mà đóng cửa phòng, tiếp tục xem phim truyền hình, khiến bé tử vong.",
+"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/12/taisaomaygiatcuatrengiatkemsac-8615-4100-1797074298.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=OVOeho1_rk6Vl1mffPpJdQ",
+"source": "VnExpress",
+"cat": "xh",
+"published": "2026-12-13T06:00:00+07:00",
+"found": "2026-12-13T07:30:09+07:00"
 },
 {
 "id": "962f4f630d46",
@@ -610,6 +671,17 @@
 "found": "2026-12-13T06:54:29+07:00"
 },
 {
+"id": "4903210aa381",
+"title": "Đại gia bán lẻ Thái Lan thu 1 tỷ USD ở Việt Nam",
+"link": "https://vnexpress.net/dai-gia-ban-le-thai-lan-thu-1-ty-usd-o-viet-nam-5155537.html",
+"summary": "Central Retail (Thái Lan) đã thu khoảng 34,1 tỷ baht, tương đương gần 1 tỷ USD, tại Việt Nam trong 9 tháng đầu năm.",
+"image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/13/go-nha-trang-store-1797102265-3641-1797102316.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=2vJPZFkC9t_AEJxRZWimMQ",
+"source": "VnExpress",
+"cat": "tc",
+"published": "2026-12-13T05:07:01+07:00",
+"found": "2026-12-13T07:30:09+07:00"
+},
+{
 "id": "16f65bc8bf02",
 "title": "thứ hạng của como 1907 gặp bologna",
 "link": "https://www.24h.com.vn/bong-da/ket-qua-bong-da-como-bologna-nguoc-dong-man-nhan-serie-a-c48a1818709.html",
@@ -656,6 +728,17 @@
 "published": "2026-12-13T04:10:00+07:00",
 "traffic": "500+",
 "found": "2026-12-13T06:38:17+07:00"
+},
+{
+"id": "8de7f25c9b4c",
+"title": "Cò nhạn quý hiếm về hồ thủy lợi trú ngụ",
+"link": "https://vnexpress.net/co-nhan-quy-hiem-ve-ho-thuy-loi-tru-ngu-5155395.html",
+"summary": "Sau một ngày kiếm ăn trên đồng ruộng, hàng nghìn con cò nhạn, bay về hồ Vân Tiền, xã Trung Thuần, đậu kín các tán cây ven hồ.",
+"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/12/anh-1797067344.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=zYzYWyUdSHiC544ksyEYxA",
+"source": "VnExpress",
+"cat": "xh",
+"published": "2026-12-13T04:00:00+07:00",
+"found": "2026-12-13T07:30:09+07:00"
 },
 {
 "id": "fc187d5d33ea",
@@ -27834,94 +27917,6 @@
 "source": "Tuổi Trẻ",
 "cat": "xh",
 "published": "2026-12-09T17:12:00+07:00",
-"found": "2026-12-09T19:29:46+07:00"
-},
-{
-"id": "eae02f508959",
-"title": "Vu khống chủ nợ 'cho vay nặng lãi' khi bị đòi tiền",
-"link": "https://vnexpress.net/vu-khong-chu-no-cho-vay-nang-lai-khi-bi-doi-tien-5154336.html",
-"summary": "Bị kiện đòi khoản nợ hơn 400 triệu đồng, bà Nguyễn Thị Hồng Cúc tố cáo chủ nợ cho vay nặng lãi, đe dọa tinh thần, nhưng bị xác định là vu khống.",
-"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/09/PHIENTOAXUBACUC-1796809667-5550-1796809852.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=SMimW1Odj2954y1mquKrZg",
-"source": "VnExpress",
-"cat": "xh",
-"published": "2026-12-09T17:08:11+07:00",
-"found": "2026-12-09T19:29:46+07:00"
-},
-{
-"id": "6005d0c6a910",
-"title": "Bế mạc kỳ họp HĐND TP.HCM, thông qua 106 nghị quyết",
-"link": "https://thanhnien.vn/be-mac-ky-hop-hdnd-tphcm-thong-qua-106-nghi-quyet-185261209160617366.htm",
-"summary": "Chiều 9.12, kỳ họp thứ 8, HĐND TP.HCM đã họp phiên bế mạc, thông qua 106 nghị quyết với nhiều nội dung quan trọng quyết định mục tiêu, giải pháp và cân đối nguồn lực cho năm 2027 và ban hành các cơ chế, chính sách đặc thù…",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/9/tnw-anh-1-h-17968068988551075842509-36-0-1636-2560-crop-1796806961225266594564.jpg",
-"source": "Thanh Niên",
-"cat": "xh",
-"published": "2026-12-09T17:07:00+07:00",
-"found": "2026-12-09T19:29:46+07:00"
-},
-{
-"id": "b852e9b80a5a",
-"title": "Đồng Nai có phường đông dân nhất nước",
-"link": "https://vnexpress.net/dong-nai-co-phuong-dong-dan-nhat-nuoc-5154197.html",
-"summary": "Sau khi hình thành Khu kinh tế đặc biệt Long Thành, phường cùng tên có dân số trên 367.000 người, nhiều hơn địa phương đông thứ hai cả nước khoảng 120.000 người.",
-"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/09/1796808761791-f7c991894de468cb-3928-2592-1796810692.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=fHx-iXEqJkoQPDJek9XWAg",
-"source": "VnExpress",
-"cat": "xh",
-"published": "2026-12-09T17:06:27+07:00",
-"found": "2026-12-09T19:29:46+07:00"
-},
-{
-"id": "474bd4076275",
-"title": "Vì sao các thành viên APEC đồng thuận với nhiều sáng kiến của Việt Nam?",
-"link": "https://thanhnien.vn/vi-sao-cac-thanh-vien-apec-dong-thuan-voi-nhieu-sang-kien-cua-viet-nam-1852612091614363.htm",
-"summary": "Nhiều sáng kiến Việt Nam đề xuất cho Năm APEC 2027, từ nâng cao năng suất lao động đến chuyển đổi số, đổi mới sáng tạo, nhận được sự đồng thuận của các nền kinh tế thành viên.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/9/z85778112524753ddc8233b0bf21ad98de28de5791da89-17968072380801890165426-22-0-1130-1772-crop-1796807660012604414367.jpg",
-"source": "Thanh Niên",
-"cat": "xh",
-"published": "2026-12-09T17:06:00+07:00",
-"found": "2026-12-09T19:29:46+07:00"
-},
-{
-"id": "13b3c591eaff",
-"title": "‘Lái’ tàu chiến, xe tăng, tiêm kích tại Triển lãm Quốc phòng 2026",
-"link": "https://thanhnien.vn/lai-tau-chien-xe-tang-tiem-kich-tai-trien-lam-quoc-phong-2026-185261209160529907.htm",
-"summary": "Tại Triển lãm Quốc phòng quốc tế Việt Nam 2026 diễn ra ở sân bay Gia Lâm (Hà Nội), khách tham quan có dịp bước vào buồng điều khiển mô phỏng tàu chiến, ngồi cabin lái xe tăng T-54 hay 'hóa thân' thành phi công tiêm kích MiG-21.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/9/tnw-trien-lam-quoc-phong-2026-09122026-20-1796806930699492422736-202-0-3622-5472-crop-1796806952168351621688.jpg",
-"source": "Thanh Niên",
-"cat": "xh",
-"published": "2026-12-09T17:06:00+07:00",
-"found": "2026-12-09T19:29:46+07:00"
-},
-{
-"id": "2ac54519f745",
-"title": "Thương hiệu trang sức cao cấp MHJ chính thức ra mắt tại Dinh Độc Lập",
-"link": "https://vietnamnet.vn/trang-suc-mhj-ra-mat-tai-dinh-doc-lap-2583512.html",
-"summary": "Tối 5/12, tại Dinh Độc Lập (TP.HCM), Tập đoàn Bảo Tín ra mắt thương hiệu trang sức cao cấp MHJ với ba bộ sưu tập đầu tay gồm M by MHJ, M-Muse và Nghê Việt; đồng thời khai trương cửa hàng flagship đầu tiên tại 74/2 Hai Bà Trưng, TP.HCM.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/9/thuong-hieu-trang-suc-cao-cap-mhj-chinh-thuc-ra-mat-tai-dinh-doc-lap-2587.jpg?width=0&s=SMQj2j3QHZKVtbeYafKZVw",
-"source": "VietnamNet",
-"cat": "tc",
-"published": "2026-12-09T17:05:00+07:00",
-"found": "2026-12-09T19:29:46+07:00"
-},
-{
-"id": "1371bf451236",
-"title": "Phụ huynh đăng tin nhắn tố thầy giáo, nhưng lạ lắm: phụ huynh bảo đem con về nhà tự dạy, giáo viên thở phào: may quá mình không gặp phụ huynh như này",
-"link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNT2FkTi1XTmQ2WlJ6dGZnRFN6eWd6czRmR2UydUYtSVQ5UDFuOXdhYkYwTGQ3dFR5ekdJSEFtemRvc25FUjVJbXlVc0VITmkxcVI0TzdPaVlIZkVsZm1MRDJXZG9IU0dJMFR1SDVtdll3MXhkeHl3ejBzWVJQMWNXd1NwMGdlT2hHaXFycVdDZ0tnM0wwb21XN3ZqUmYwbUxiTzFaSUFBVnBUYXpveV95RmVTbzFwRlZlbGpEMjJyQjJIUEZJWWZ3SW1DWU5WcHFrUnZwbTlkdFlpRDZjU0pjVzV5Snh2OENYM3lGZ1c2cVI2NkVnSC1ZWlBsOS1yZ2RpVldEUVhSNA?oc=5",
-"summary": "Nguồn: Home.vn",
-"image": "",
-"source": "Google News",
-"cat": "xh",
-"published": "2026-12-09T17:03:49+07:00",
-"found": "2026-12-09T20:00:12+07:00"
-},
-{
-"id": "52a8084ec705",
-"title": "Gia Lai mở “luồng xanh”, xử lý nội bộ thủ tục đầu tư trong 24 giờ",
-"link": "https://dantri.com.vn/kinh-doanh/gia-lai-mo-luong-xanh-xu-ly-noi-bo-thu-tuc-dau-tu-trong-24-gio-20261209102754600.htm",
-"summary": "(Dân trí) - Với cơ chế “luồng xanh”, Gia Lai đặt mục tiêu xử lý nội bộ giữa các cơ quan trong 24 giờ làm việc đối với dự án trọng điểm, rút ngắn đáng kể thời gian thực hiện thủ tục đầu tư.",
-"image": "https://cdnphoto.dantri.com.vn/zdrfV73-u0Os-lq9bDgBrs3A8_M=/2026/12/09/kinh-doanh-gia-lai-mo-luong-xanh-xu-ly-noi-bo-thu-tuc-dau-tu-trong-24-giodung-nhanjpg-1796785993453.jpg",
-"source": "Dân Trí",
-"cat": "tc",
-"published": "2026-12-09T17:00:27+07:00",
 "found": "2026-12-09T19:29:46+07:00"
 }
 ]
