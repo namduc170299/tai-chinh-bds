@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-13T17:16:37+07:00",
-"new": 115,
+"updated": "2026-12-13T17:31:49+07:00",
+"new": 16,
 "sources": [
 {
 "name": "VnExpress",
@@ -147,7 +147,7 @@
 "cat": "xh",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=(%22b%E1%BB%A9c+x%C3%BAc%22+OR+%22nh%E1%BB%A9c+nh%E1%BB%91i%22+OR+%22ph%E1%BA%ABn+n%E1%BB%99%22+OR+%22g%C3%A2y+x%C3%B4n+xao%22)+when:2d",
 "ok": true,
-"count": 37
+"count": 38
 },
 {
 "name": "Kenh14",
@@ -199,6 +199,50 @@
 "fix_kenh14_tz": true,
 "items": [
 {
+"id": "c02176ac007c",
+"title": "Bắt tạm giam giám đốc công ty lừa đảo 30 tỷ đồng tiền mua đất",
+"link": "https://cafef.vn/bat-tam-giam-giam-doc-cong-ty-lua-dao-30-ty-dong-tien-mua-dat-188261213172456517.chn",
+"summary": "Cơ quan Cảnh sát điều tra Công an thành phố Bắc Ninh đã khởi tố, bắt tạm giam Nguyễn Văn Dương, Giám đốc Công ty TNHH Đại Hoàng Dương, để điều tra hành vi lừa đảo chiếm đoạt tài sản.",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/13/avatar1797157187170-1797157187407316505496.webp",
+"source": "CafeF",
+"cat": "bds",
+"published": "2026-12-13T17:31:00+07:00",
+"found": "2026-12-13T17:31:49+07:00"
+},
+{
+"id": "d8a8edf3dc97",
+"title": "Sắp hoàn thành tàu hộ vệ chống ngầm đa năng đầu tiên do Việt Nam chế tạo",
+"link": "https://thanhnien.vn/sap-hoan-thanh-tau-ho-ve-chong-ngam-da-nang-dau-tien-do-viet-nam-che-tao-185261213145844655.htm",
+"summary": "Tại Triển lãm Quốc phòng quốc tế Việt Nam 2026, mô hình tàu hộ vệ chống ngầm đa năng đầu tiên do Việt Nam tự chủ thiết kế, chế tạo với tỷ lệ nội địa hóa hơn 90% đã chính thức lộ diện.",
+"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/13/tnw-trien-lam-quoc-phong-2026-13122026-42-1797147712593479420575-90-0-1690-2560-crop-1797148713870757475369.jpg",
+"source": "Thanh Niên",
+"cat": "xh",
+"published": "2026-12-13T17:27:00+07:00",
+"found": "2026-12-13T17:31:49+07:00"
+},
+{
+"id": "2e6e0d557bd2",
+"title": "Người lính mũ nồi xanh Việt Nam gieo mầm yêu thương giữa vùng đất Nam Sudan",
+"link": "https://thanhnien.vn/nguoi-linh-mu-noi-xanh-viet-nam-gieo-mam-yeu-thuong-giua-vung-dat-nam-sudan-185261213165611585.htm",
+"summary": "Tại Mayom và thị trấn Bentiu (Nam Sudan), những người lính mũ nồi xanh Việt Nam thuộc Bệnh viện dã chiến cấp 2 số 8 (BVDC2.8) đã mang đến nhiều hoạt động sẻ chia giản dị mà ấm áp, từ trao quà, hướng dẫn phòng bệnh đến cùng trẻ em in bức tranh dấu tay lan tỏa thông điệp hòa bình.",
+"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/13/whatsapp-image-2026-12-12-at-122844-7-17971555498541211198363-117-148-1624-2560-crop-1797155715908580778618.jpeg",
+"source": "Thanh Niên",
+"cat": "xh",
+"published": "2026-12-13T17:21:00+07:00",
+"found": "2026-12-13T17:31:49+07:00"
+},
+{
+"id": "0fe4c263e41f",
+"title": "Miền Bắc sắp rét dài ngày",
+"link": "https://kenh14.vn/mien-bac-sap-ret-dai-ngay-215261213162238743.chn",
+"summary": "Từ rạng sáng ngày 14/12, không khí lạnh tăng cường sẽ bắt đầu ảnh hưởng đến miền Bắc nước ta, sau đó liên tục bổ sung khiến miền Bắc bước vào đợt rét kéo dài nhất từ đầu mùa đông.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/13/avatar1797153716051-17971537166531302076821.webp",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-13T17:15:00+07:00",
+"found": "2026-12-13T17:31:49+07:00"
+},
+{
 "id": "3c433351789a",
 "title": "Tân Sơn Nhất vận hành cổng AutoGate thế hệ mới, hộ chiếu cũ vẫn đi veo veo",
 "link": "https://thanhnien.vn/tan-son-nhat-van-hanh-cong-autogate-the-he-moi-ho-chieu-cu-van-di-veo-veo-185261213170432377.htm",
@@ -219,6 +263,17 @@
 "cat": "bds",
 "published": "2026-12-13T17:08:00+07:00",
 "found": "2026-12-13T17:16:37+07:00"
+},
+{
+"id": "986b1050dadc",
+"title": "Những chuyên án nổi bật của Công an tỉnh Phú Thọ năm 2026",
+"link": "https://dantri.com.vn/phap-luat/nhung-chuyen-an-noi-bat-cua-cong-an-tinh-phu-tho-nam-2026-20261213165532089.htm",
+"summary": "(Dân trí) - Công an Phú Thọ đấu tranh với các loại tội phạm mới, nhiều lần đi đầu trong nhận diện, khắc phục lỗ hổng quản lý kinh tế - xã hội, được lãnh đạo Bộ Công an thông báo kinh nghiệm trên toàn quốc.",
+"image": "https://cdnphoto.dantri.com.vn/l1Anp7vBKxwnMaZ5jWJiXHOmmm8=/2026/12/13/giam-doc-cong-an-tinh-phu-tho-1774402020225-1797155028875.jpg",
+"source": "Dân Trí",
+"cat": "xh",
+"published": "2026-12-13T17:07:03+07:00",
+"found": "2026-12-13T17:31:49+07:00"
 },
 {
 "id": "b59d243d4c42",
@@ -244,6 +299,17 @@
 "found": "2026-12-13T17:16:37+07:00"
 },
 {
+"id": "2dd917733867",
+"title": "Giấc ngủ - nền tảng của sức khỏe và chất lượng sống",
+"link": "https://dantri.com.vn/bat-dong-san/giac-ngu-nen-tang-cua-suc-khoe-va-chat-luong-song-20261213140113493.htm",
+"summary": "(Dân trí) - Một số nghiên cứu kinh tế và y khoa cho thấy, thiếu ngủ có thể làm giảm năng suất và ảnh hưởng đến sức khỏe. Vì vậy, chất lượng giấc ngủ và một không gian sống phù hợp với nhịp sinh học ngày càng được quan tâm.",
+"image": "https://cdnphoto.dantri.com.vn/J_3pQfwAyX4xmciWOPJtxToxpIg=/2026/12/13/dantri-h1-ava-cropped-1797145174911.jpg",
+"source": "Dân Trí",
+"cat": "bds",
+"published": "2026-12-13T17:00:00+07:00",
+"found": "2026-12-13T17:31:49+07:00"
+},
+{
 "id": "a2611d1be4a5",
 "title": "Có dẹp được nạn hàng rong chiếm bãi đậu ô tô đường ven biển Vũng Tàu?",
 "link": "https://thanhnien.vn/co-dep-duoc-nan-hang-rong-chiem-bai-dau-o-to-duong-ven-bien-vung-tau-18526121316152828.htm",
@@ -255,6 +321,17 @@
 "found": "2026-12-13T17:16:37+07:00"
 },
 {
+"id": "f1e051ad6ef4",
+"title": "Chủ chuỗi siêu thị GO!, Tops Market thu hơn 26.000 tỷ đồng tại Việt Nam",
+"link": "https://dantri.com.vn/kinh-doanh/chu-chuoi-sieu-thi-go-tops-market-thu-hon-26000-ty-dong-tai-viet-nam-20261213153453063.htm",
+"summary": "(Dân trí) - Chủ chuỗi GO!, Tops Market ghi nhận doanh thu tại Việt Nam giảm gần 4% trong 9 tháng nhưng vẫn xấp xỉ 1 tỷ USD (hơn 26.000 tỷ đồng) và dự kiến tiếp tục mở rộng mạng lưới.",
+"image": "https://cdnphoto.dantri.com.vn/uR1Y2cnDSD5UVEi5PtJcoDoC_W0=/2026/12/13/go-hoa-thanh-4-1024x576-cropped-1797150638800.jpg",
+"source": "Dân Trí",
+"cat": "tc",
+"published": "2026-12-13T16:55:59+07:00",
+"found": "2026-12-13T17:31:49+07:00"
+},
+{
 "id": "f39f93e277ad",
 "title": "Những dự án đất vàng dang dở, bỏ hoang của BMC ở Nghệ An",
 "link": "https://cafef.vn/nhung-du-an-dat-vang-dang-do-bo-hoang-cua-bmc-o-nghe-an-188261213153042521.chn",
@@ -264,6 +341,17 @@
 "cat": "bds",
 "published": "2026-12-13T16:55:00+07:00",
 "found": "2026-12-13T17:16:37+07:00"
+},
+{
+"id": "da88255c0e30",
+"title": "Công an hỗ trợ cựu tay đua Tây Ban Nha đi bộ xuyên quốc gia",
+"link": "https://vnexpress.net/cong-an-ho-tro-cuu-tay-dua-tay-ban-nha-di-bo-xuyen-quoc-gia-5155646.html",
+"summary": "Cựu tay đua môtô Axel Pons cùng bạn gái được Công an xã Đức Quang hỗ trợ ăn uống, nghỉ ngơi và chỉ đường trong hành trình đi bộ xuyên quốc gia.",
+"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/13/ho-tro-du-khach-di-lac-1797153-6226-9071-1797153962.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=koy2lBWNilXErjIJqWpQGw",
+"source": "VnExpress",
+"cat": "xh",
+"published": "2026-12-13T16:52:40+07:00",
+"found": "2026-12-13T17:31:49+07:00"
 },
 {
 "id": "dd0b86a951f2",
@@ -301,6 +389,17 @@
 "found": "2026-12-13T17:16:37+07:00"
 },
 {
+"id": "c857679542f3",
+"title": "Năm 2027, doanh nghiệp ứng dụng AI sẽ soi kỹ bài toán chi phí thay vì chạy theo trào lưu",
+"link": "https://tuoitre.vn/nam-2027-doanh-nghiep-ung-dung-ai-se-soi-ky-bai-toan-chi-phi-thay-vi-chay-theo-trao-luu-100261213152257086.htm",
+"summary": "Các doanh nghiệp sẽ tập trung vào việc quản trị các tác nhân AI (Agentic AI) và tối ưu chi phí vận hành thay vì chỉ thử nghiệm khả năng của công nghệ.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/13/dell-tac-nhan-ai-tri-tue-nhan-tao-doanh-nghiep-1797150059628882734394-150-47-689-910-crop-1797150113218569352137.png",
+"source": "Tuổi Trẻ",
+"cat": "tc",
+"published": "2026-12-13T16:50:00+07:00",
+"found": "2026-12-13T17:31:49+07:00"
+},
+{
 "id": "a64b2efeb4dd",
 "title": "Đà Nẵng khảo sát vị trí nghi hố chôn tập thể liệt sĩ ở Tây Hồ",
 "link": "https://thanhnien.vn/da-nang-khao-sat-vi-tri-nghi-ho-chon-tap-the-liet-si-o-tay-ho-185261213151040647.htm",
@@ -321,6 +420,17 @@
 "cat": "xh",
 "published": "2026-12-13T16:47:00+07:00",
 "found": "2026-12-13T17:16:37+07:00"
+},
+{
+"id": "16308146a1e9",
+"title": "Dựng bộ chữ 'khủng' trên đảo Trí Nguyên quảng bá thi hoa hậu, chính quyền nói gì?",
+"link": "https://tuoitre.vn/dung-bo-chu-khung-tren-dao-tri-nguyen-quang-ba-thi-hoa-hau-chinh-quyen-noi-gi-100261213155949454.htm",
+"summary": "Liên quan đến hình ảnh bộ chữ quảng cáo đang được dựng trên đảo Trí Nguyên (phường Nha Trang, tỉnh Khánh Hòa) gây xôn xao, UBND phường Nha Trang xác nhận đã có văn bản chấp thuận cho công trình này.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/13/dji0401-1797149982024928416114-144-568-886-1755-crop-17971516767541780274950.jpg",
+"source": "Tuổi Trẻ",
+"cat": "tc",
+"published": "2026-12-13T16:47:00+07:00",
+"found": "2026-12-13T17:31:49+07:00"
 },
 {
 "id": "57bce9eeddbe",
@@ -427,6 +537,18 @@
 "published": "2026-12-13T16:40:00+07:00",
 "traffic": "100+",
 "found": "2026-12-13T17:16:37+07:00"
+},
+{
+"id": "0550d1da6b64",
+"title": "xsmt chủ nhật",
+"link": "https://vietnamnet.vn/ket-qua-xo-so-mien-trung-hom-nay-ngay-12-12-2026-xsmt-thu-bay-12-12-2584419.html",
+"summary": "Kết quả xổ số miền Trung hôm nay ngày 12/12/2026: XSMT thứ Bảy 12/12 (Báo VietNamNet)",
+"image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTSk1FnnL_ZqL6hhYg60sdmw5sU05smvtDlDyFhMvG8xnjEFOmNePJGMq4fb8U",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-13T16:40:00+07:00",
+"traffic": "20000+",
+"found": "2026-12-13T17:31:49+07:00"
 },
 {
 "id": "568a71175991",
@@ -583,6 +705,17 @@
 "found": "2026-12-13T17:16:37+07:00"
 },
 {
+"id": "eca55611bd7c",
+"title": "Thưởng thức trà chanh miễn phí, chọn tour du lịch 'may đo' tại Ngày của Phở",
+"link": "https://tuoitre.vn/thuong-thuc-tra-chanh-mien-phi-chon-tour-du-lich-may-do-tai-ngay-cua-pho-100261213160857651.htm",
+"summary": "Không chỉ dừng lại ở việc thưởng thức các món phở nóng hổi, nhiều gia đình và bạn trẻ đến với lễ hội Ngày của Phở còn thích thú giải nhiệt miễn phí với trà chanh Zuzu và tranh thủ tìm hiểu các gói tour du lịch tự thiết kế cho kỳ nghỉ sắp tới.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/13/pesico-2-1797152014766327110839-100-142-1396-2217-crop-1797153905356142489720.jpg",
+"source": "Tuổi Trẻ",
+"cat": "tc",
+"published": "2026-12-13T16:20:00+07:00",
+"found": "2026-12-13T17:31:49+07:00"
+},
+{
 "id": "9618efb3c03e",
 "title": "Những dự án đất vàng dang dở, bỏ hoang của BMC ở Nghệ An",
 "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTnZvVk5xcWo1bTFvSUswUlA2aWhVRFdCY1VHQ3NLX3lrNVZTb2VScEtHRk1zRFJGNnJKQTRyWU15Qzg5aEJya05oU3lFaHdZRUJYdWVqQjNJdHB1QlZmdHI5bmdHMXV3ZFVfbF9YLVZMeXJjVmhZa0hUV1JnRFJidzZVR190OHJIbFhtSXZCQkxsZw?oc=5",
@@ -704,6 +837,17 @@
 "found": "2026-12-13T17:16:37+07:00"
 },
 {
+"id": "20ca322f9317",
+"title": "Vụ ‘về Việt Nam chữa ho, ra sân bay về Úc mới biết bị tạm hoãn xuất cảnh’: Làm sao chặn nạn mạo danh?",
+"link": "https://tuoitre.vn/vu-ve-viet-nam-chua-ho-ra-san-bay-ve-uc-moi-biet-bi-tam-hoan-xuat-canh-lam-sao-chan-nan-mao-danh-100261212201208745.htm",
+"summary": "Nhiều bạn đọc cho rằng cần bịt những “lỗ hổng” trong đăng ký doanh nghiệp, ngăn tình trạng mạo danh người khác đứng tên chủ doanh nghiệp, khiến người vô can bị tạm hoãn xuất cảnh vì những khoản nợ thuế không phải của mình.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/13/thue-17971545489561778415244-140-37-1259-1828-crop-17971545862161956000863.jpg",
+"source": "Tuổi Trẻ",
+"cat": "tc",
+"published": "2026-12-13T15:59:00+07:00",
+"found": "2026-12-13T17:31:49+07:00"
+},
+{
 "id": "a0ac6da40c04",
 "title": "Kỳ 3: Mở rộng cánh cửa tài chính nơi phên giậu Tổ quốc",
 "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ3JSSDhTN3dfeUxKcE5SdUo4SlBXbmRHSDhMdkN3TDhrY3IyVl9XRmhwTnVfbm05Zk9wUXI0NUx6bGhKUGpPenhZTnhELUZNSWYxMjJ0eUg5VnNWR1FPMWhUc2dLZTVQMnBhdktJMUtFa1psbDJuNXdNTUVtRGVHNkdkZEtGdFl5NXhSODNlOA?oc=5",
@@ -735,6 +879,17 @@
 "cat": "bds",
 "published": "2026-12-13T15:50:00+07:00",
 "found": "2026-12-13T17:16:37+07:00"
+},
+{
+"id": "9bd0e937fc84",
+"title": "Mang hương vị phở bò kho tại Ngày của Phở về bếp nhà chỉ với một gói xốt",
+"link": "https://tuoitre.vn/mang-huong-vi-pho-bo-kho-tai-ngay-cua-pho-ve-bep-nha-chi-voi-mot-goi-xot-100261213154028176.htm",
+"summary": "Không chỉ dừng lại ở việc thưởng thức tại chỗ, khu vực gian hàng của Cholimex Food tại Ngày của Phở còn thu hút đông đảo khách tham quan tìm mua các dòng gia vị chế biến sẵn mang về.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/13/cholimex-food-2-17971487123762129049254-106-0-1706-2560-crop-17971492155681647937530.jpg",
+"source": "Tuổi Trẻ",
+"cat": "tc",
+"published": "2026-12-13T15:50:00+07:00",
+"found": "2026-12-13T17:31:49+07:00"
 },
 {
 "id": "52c05406907a",
@@ -834,6 +989,17 @@
 "cat": "bds",
 "published": "2026-12-13T15:30:00+07:00",
 "found": "2026-12-13T17:16:37+07:00"
+},
+{
+"id": "204d8eb2f39b",
+"title": "VN-Index tiếp tục tích lũy, dòng tiền chờ tín hiệu mới",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOWdnenJHNFozaHFWSkN1Zzg3bVdUU1BwTUFhOWpYdFU1WlJaVUhRZkRQbVJsQ2U3eE1FbS1uWVZRS3ZNSkJwSWVVS1hVZ0dkWVpiUUlhVXo3M1BCWDRqTVdDQXcwYVEzTTNlaDBpUkJjOVhFY3J6bm5TMjBrYlU3R05jV3N2SnpTQWlXYkVzRQ?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-12-13T15:29:00+07:00",
+"found": "2026-12-13T17:31:49+07:00"
 },
 {
 "id": "98fd48bbfb03",
@@ -5893,6 +6059,17 @@
 "cat": "bds",
 "published": "2026-12-12T17:15:00+07:00",
 "found": "2026-12-13T01:29:51+07:00"
+},
+{
+"id": "80715cffcf07",
+"title": "Chứng khoán Dầu khí vừa bị phạt, lợi nhuận quý III giảm gần một nửa",
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQlZteFBEZVl4UE1uRU9FUklCdmJkRDBTVzg2dmhKUEtVOVRQc0F1dVR2WmZHMFVNS0tBMGVDSjdueDVMaUhUSnAwcTE4NnVYYWVNMEthSHp3WmNMY1FMVC1SaUlyYVdmNFotUU1JOWF0akxRWTUtaDNUVmdTeUViWFVJbFNYS01fdHNMU1VENkhYOVNmbHl4MDdXTWQwc25y?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-12-12T17:14:00+07:00",
+"found": "2026-12-13T17:31:49+07:00"
 },
 {
 "id": "1fca26026b2e",
@@ -27731,182 +27908,6 @@
 "source": "VnExpress",
 "cat": "tc",
 "published": "2026-12-10T09:00:00+07:00",
-"found": "2026-12-10T13:29:45+07:00"
-},
-{
-"id": "f6c8ebb8c7e8",
-"title": "Kéo dài tuổi lao động, người trẻ mong mỏi gì?",
-"link": "https://thanhnien.vn/keo-dai-tuoi-lao-dong-nguoi-tre-mong-moi-gi-185261209210238085.htm",
-"summary": "Một hành trình nghề nghiệp kéo dài hàng chục năm không chỉ đòi hỏi năng lực chuyên môn mà còn cần sức bền về thể chất, tinh thần. Làm thế nào để duy trì nhiệt huyết và tinh thần cống hiến trong suốt chặng đường ấy?",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/9/anh-1-1796824708652624798376-250-0-1500-2000-crop-17968247295002022388609.jpeg",
-"source": "Thanh Niên",
-"cat": "mxh",
-"published": "2026-12-10T09:00:00+07:00",
-"found": "2026-12-10T13:29:45+07:00"
-},
-{
-"id": "fa380cd4f1d8",
-"title": "Đại biểu HĐND TP.HCM chất vấn về dự án Novaland gặp vướng mắc kéo dài suốt 10 năm",
-"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOHg3SndCQk9yVkl6aEw5eHozaWVOUkU3RlBFNkVLeEJBWUZiczBzN3VDdjdjTzNtNzV3VWRoZHVXN1RIcDNJUDBLNlllLTdKRVNyNVlOOTZ1elNKdTZLTWxFaWlVU2t5MFhWaldhbmp3S1B3MDJZMm5PaWw4cF9RblZxYldrZmlqWXNjZm01NGx0QTJ0TDJ1OWw5dWY1b2JpY2x3VVZaU2JvN1pXZTMzOUgtSmo?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "bds",
-"published": "2026-12-10T08:58:00+07:00",
-"found": "2026-12-10T13:29:45+07:00"
-},
-{
-"id": "ba58731185eb",
-"title": "Đâu là 'cứ điểm' hút dòng tiền trên thị trường địa ốc cuối năm 2026",
-"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMzNZWFZCZWk3VWtQaVRZTDVLbDQwcFN0emFBbFlIazBwVWRuOWxKWnY4SDdNanBWdUNYUF9XZlZCa0F1LUFRRVE0aWlqYnVyclBMMHhhNGhyMV90VHJ6bWZqQkw3dDdiN2U1aDFFTDN6bW41TnpjcWJwbXVzYncxYW5FTlQtMVd4VVlKZmdiYVlJTG1nc2RGM21NTmFTTWc?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "bds",
-"published": "2026-12-10T08:58:00+07:00",
-"found": "2026-12-10T13:29:45+07:00"
-},
-{
-"id": "eab9e7baaa57",
-"title": "Tín dụng tăng nhanh, ngân hàng chật vật cân đối nguồn vốn",
-"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYWxCSGd4NnlSWHY0RHlfaWNTTmtGamVOdTBQZ2tZRXpoYU84OEFBVWhwMFJzcmRxZHZMVXpHXy1LWURWaDV4bDd2VENYVzZ0T3EzNE54R0pmRXhuclZqSzd6QlJvQlpneUVzVGZ5Wk1hUUNNSDlMVk5ockpPN2FKMFZKcW5hS3R0OWZGd3prVXQ5azg?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-12-10T08:58:00+07:00",
-"found": "2026-12-10T13:29:45+07:00"
-},
-{
-"id": "6b16a046e34c",
-"title": "Giá vàng thế giới vượt mốc 3.800 USD/oz sau động thái tăng lãi suất của Fed",
-"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSHR5aEljMm1jb0tYTk1ENmpGT3J0dTNKTXdWdkRidmJNYVRRMHVwdE5nQW54dm5SOS11MUFOb0FYQ196RVpBcDlILVpkWVVoR0JETmVYR0dyNlpaOUw2aHlBR2ZZVU9KWGk4R255dHJQWmY4aFJMRDFfUmEtZnQ5MGgwenZ1bHA4ZzZ5V2NyWHFwV1hWNS0tZHRyQURER3M5TTdLZFZfdnEyYjBv?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-12-10T08:55:05+07:00",
-"found": "2026-12-10T14:15:13+07:00"
-},
-{
-"id": "f79540911096",
-"title": "Khối mái thép nặng gần 4.800 tấn được nâng lên độ cao 50m, có thể đóng mở tự động trong 30 phút tại sân vận động 106.000 tỷ đồng, lớn gấp 1,2 lần Mỹ Đình",
-"link": "https://cafef.vn/khoi-mai-thep-nang-gan-4800-tan-duoc-nang-len-do-cao-50m-co-the-dong-mo-tu-dong-trong-30-phut-tai-san-van-dong-106000-ty-dong-lon-gap-12-lan-my-dinh-188261210085553398.chn",
-"summary": "Để hoàn thiện sân vận động 50.000 chỗ ngồi tại Hong Kong, các kỹ sư phải sử dụng công nghệ kích cáp nâng những cấu kiện mái thép nặng hàng nghìn tấn lên độ cao khoảng 50m.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/10/avatar1796867704908-17968677056642010335771.jpg",
-"source": "CafeF",
-"cat": "bds",
-"published": "2026-12-10T08:55:00+07:00",
-"found": "2026-12-10T13:29:45+07:00"
-},
-{
-"id": "addb71cafafe",
-"title": "Tháng 11, HNX huy động 23.974 tỷ đồng qua đấu thầu trái phiếu",
-"link": "https://vneconomy.vn/thang-11-hnx-huy-dong-23974-ty-dong-qua-dau-thau-trai-phieu.htm",
-"summary": "Sở Giao dịch chứng khoán Hà Nội (HNX) cho biết tháng 11/2026, HNX đã tổ chức 16 đợt đấu thầu trái phiếu Chính phủ do Kho bạc Nhà nước phát hành, huy động được 23.974 tỷ đồng, đạt 80% kế hoạch phát hành tháng 11.",
-"image": "https://premedia.vneconomy.vn/files/uploads/2026/12/09/e4da1ee41d7440e39d3e8e3b5240572e-142476.png?w=1200&h=630&mode=crop",
-"source": "VnEconomy",
-"cat": "tc",
-"published": "2026-12-10T08:54:08+07:00",
-"found": "2026-12-10T13:29:45+07:00"
-},
-{
-"id": "f9507a0f5444",
-"title": "Fed tăng lãi suất lần thứ hai trong ba tháng, dự báo tiếp tục tăng trong năm 2027",
-"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVkJ2N2hqZzlKUGN1UTVKSjlrRFpJbUtxVHFFNEY3ZS13Zk5NYnN1VjFrVnFoWTAxcHlaNU1pM2lpRktOdld3X1dTbG9JT2FHaXJoUjAzRXFaRzREam43b0M5endaTUlLeXc2Rk9aZWVFWmcwWmpwbF9zR2FxSzBKejg4NktKMjNjcWVOMmt0UmhGbklqYXFta2tNbUtvME5CNkhXenR5VjlUUXRDSXQ2TUFHRQ?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-12-10T08:54:00+07:00",
-"found": "2026-12-10T14:15:13+07:00"
-},
-{
-"id": "ae3b3df2f3e9",
-"title": "Nhìn lại 17 lần Fed tăng lãi suất, chuyên gia hé lộ một quy luật đáng chú ý của VN-Index",
-"link": "https://cafef.vn/nhin-lai-17-lan-fed-tang-lai-suat-chuyen-gia-he-lo-mot-quy-luat-dang-chu-y-cua-vn-index-188261210085136923.chn",
-"summary": "Diễn biến của chứng khoán Việt Nam sau thông tin Fed tăng lãi suất là điều nhà đầu tư quan tâm lúc này.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/10/avatar1796867475768-1796867476559911193396.jpg",
-"source": "CafeF",
-"cat": "tc",
-"published": "2026-12-10T08:52:00+07:00",
-"found": "2026-12-10T13:29:45+07:00"
-},
-{
-"id": "5e8a7c9370b8",
-"title": "Tuyết phủ trắng đường băng, hãng hàng không ‘xé gió&apos; vẫn cất cánh đúng giờ",
-"link": "https://vietnamnet.vn/tuyet-phu-trang-duong-bang-hang-hang-khong-xe-gio-van-cat-canh-dung-gio-2583291.html",
-"summary": "TRUNG QUỐC - Giữa lúc sương mù dày đặc khiến nhiều chuyến bay tại Trung Quốc bị chậm, hủy, chuyến bay của Sơn Đông Airlines vẫn cất cánh. Điều này thu hút sự chú ý của cộng đồng mạng về năng lực khai thác và khả năng ứng phó thời tiết của hãng.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/10/tuyet-phu-trang-duong-bang-hang-hang-khong-xe-gio-van-cat-canh-dung-gio-250.png?width=0&s=xJuneTsH_hMMNeJiNfNuZw",
-"source": "VietnamNet",
-"cat": "tc",
-"published": "2026-12-10T08:49:13+07:00",
-"found": "2026-12-10T13:29:45+07:00"
-},
-{
-"id": "028ca0da5073",
-"title": "Cấp đổi sổ đỏ, đất vườn được ghi thành đất trồng cây hằng năm có đúng luật?",
-"link": "https://vietnamnet.vn/cap-doi-so-do-dat-vuon-duoc-ghi-thanh-dat-trong-cay-hang-nam-co-dung-luat-2583615.html",
-"summary": "Được cấp sổ đỏ ghi 200m2 đất ở và 940m2 đất vườn, khi làm thủ tục cấp đổi giấy chứng nhận mới thì phần đất vườn được ghi thành đất trồng cây hằng năm, ký hiệu NHK.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/10/cap-doi-so-do-dat-vuon-duoc-ghi-thanh-dat-trong-cay-hang-nam-co-dung-luat-237.jpg?width=0&s=mSvsCAsO9RZVe7izmnCSlw",
-"source": "VietnamNet",
-"cat": "bds",
-"published": "2026-12-10T08:47:25+07:00",
-"found": "2026-12-10T13:29:45+07:00"
-},
-{
-"id": "16de4b20d7cf",
-"title": "Khoản phụ cấp nào phải tính đóng BHXH bắt buộc?",
-"link": "https://vietnamnet.vn/khoan-phu-cap-nao-phai-tinh-dong-bhxh-bat-buoc-2582383.html",
-"summary": "Tiền lương làm căn cứ đóng BHXH bắt buộc bao gồm mức lương, các khoản phụ cấp và khoản bổ sung được thỏa thuận, chi trả thường xuyên, ổn định. Tuy nhiên, không phải mọi khoản phụ cấp ghi trong hợp đồng lao động đều phải tính đóng BHXH.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/9/khoan-phu-cap-nao-phai-tinh-dong-bhxh-bat-buoc-3967.jpg?width=0&s=71_FtPh6rkXbHx9LlTd-FA",
-"source": "VietnamNet",
-"cat": "xh",
-"published": "2026-12-10T08:46:34+07:00",
-"found": "2026-12-10T07:29:39+07:00"
-},
-{
-"id": "7213439e08f6",
-"title": "Việt Nam khai mạc Triển lãm Quốc phòng quốc tế lớn nhất từ trước đến nay",
-"link": "https://vnexpress.net/khai-mac-trien-lam-quoc-phong-quoc-te-viet-nam-2026-5154365-tong-thuat.html",
-"summary": "Tổng Bí thư, Chủ tịch nước Tô Lâm cùng khoảng 80 đoàn đại biểu từ 44 quốc gia dự lễ khai mạc Triển lãm Quốc phòng Quốc tế 2026 với màn trình diễn của 9 trực thăng, 19 UAV và gần 3.000 cán bộ, chiến sĩ, nghệ sĩ.",
-"image": "https://i1-vnexpress.vnecdn.net/2026/12/10/1796873728209-g413867760620220-7417-2123-1796876374.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=7SQ0E5zTUy2BCAAPOYMqvw",
-"source": "VnExpress",
-"cat": "xh",
-"published": "2026-12-10T08:45:00+07:00",
-"found": "2026-12-10T13:29:45+07:00"
-},
-{
-"id": "76a35e423d3f",
-"title": "Điều đáng lo hơn cả quyết định tăng lãi suất của Fed",
-"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQlhXVm11eXhRcHRnZld0dHVGZVZ2T1JONDBTMXhzUDZPOEtyb05LZmNhaXZkb0R3Y0RRUVo1ZURjNmh4WnhNLVBpVzl4b1VHbmJrNTRvS0k4RDRyR3dZQTVqNlp1TUNCNDJRYzV6cGhvbVpqU2g2OU9TbDNhUVNscUZNUU9CQTBvdHhHQkZn?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-12-10T08:44:43+07:00",
-"found": "2026-12-10T14:15:13+07:00"
-},
-{
-"id": "6bd9d2eb40f6",
-"title": "Bộ Y tế lên tiếng về việc bệnh viện áp dụng KPI, bác sĩ phải chạy chỉ tiêu đang gây xôn xao dư luận",
-"link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZEN5YnJyS0ZKR0dabmotNGMxR1J6YThGTnNDaG5LeC1JV0RQcjY1WUdwYjFEeGl5aE5pVlIxRnhhQ3dac29wYXNsZ2wxQnhyRTVoLUFSeEZvRmRkMmt1YVVkdWw4a3YwbVBxcENqc3MyNVlPVXpjdGZMYkRhRk1OVUVQcU5SRHVBRjJGczhxZ3hpanRvV3dCcVBzSmtIa0JoOEUxWTF6bWhlS0UyYXk3cWl0Q2dDWG9lRkNXVUFlZGlRenFjc2w4NkhhTk83dHFKeUtYMEZERE5OYzlrQmc?oc=5",
-"summary": "Nguồn: Techz.vn",
-"image": "",
-"source": "Google News",
-"cat": "xh",
-"published": "2026-12-10T08:43:49+07:00",
-"found": "2026-12-10T13:29:45+07:00"
-},
-{
-"id": "48d269fd23ac",
-"title": "Thị trường M&A năm 2027: Kỳ vọng đón dòng vốn ngoại mới",
-"link": "https://vneconomy.vn/thi-truong-ma-nam-2027-ky-vong-don-dong-von-ngoai-moi.htm",
-"summary": "Dù chưa thực sự sôi động về số lượng thương vụ, thị trường mua bán, sáp nhập doanh nghiệp (M&A) năm 2026 ghi nhận những chuyển biến rõ nét về chiều sâu và chất lượng giao dịch. Những cải cách về môi trường đầu tư cùng hiệu ứng nâng hạng thị trường chứng khoán được kỳ vọng sẽ tạo…",
-"image": "https://premedia.vneconomy.vn/files/uploads/2026/12/10/d87a501149064b959dcba1e7620c890e-142653.png?w=1200&h=630&mode=crop",
-"source": "VnEconomy",
-"cat": "tc",
-"published": "2026-12-10T08:42:52+07:00",
 "found": "2026-12-10T13:29:45+07:00"
 }
 ]
