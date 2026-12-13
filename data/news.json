@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-13T06:54:29+07:00",
-"new": 5,
+"updated": "2026-12-13T07:10:42+07:00",
+"new": 11,
 "sources": [
 {
 "name": "VnExpress",
@@ -151,7 +151,7 @@
 "cat": "xh",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=(%22b%E1%BB%A9c+x%C3%BAc%22+OR+%22nh%E1%BB%A9c+nh%E1%BB%91i%22+OR+%22ph%E1%BA%ABn+n%E1%BB%99%22+OR+%22g%C3%A2y+x%C3%B4n+xao%22)+when:2d",
 "ok": true,
-"count": 44
+"count": 43
 },
 {
 "name": "Kenh14",
@@ -178,9 +178,8 @@
 "name": "VnExpress",
 "cat": "mxh",
 "url": "https://vnexpress.net/rss/tin-noi-bat.rss",
-"ok": false,
-"count": 0,
-"error": "HTTPError: HTTP Error 429: Too Many Requests"
+"ok": true,
+"count": 26
 },
 {
 "name": "Thanh Niên",
@@ -198,9 +197,121 @@
 }
 ],
 "bad_dates": {},
-"tz_fixed": {},
+"tz_fixed": {
+"Kenh14": "-7h"
+},
 "fix_kenh14_tz": true,
 "items": [
+{
+"id": "5fb253ba2719",
+"title": "Tỷ giá USD hôm nay (13-12): Đồng USD giữ chuỗi tăng giá tuần thứ bảy liên tiếp",
+"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUE44bTY4Q053MGJ3RWJqVGxIYkZ3M1UzMER4Z3k5dTZDNFRSa2d5TDBpbGhncmNiTXZGeVpkTVpQOHdwYXFZb0hwbkFaZG94WW13cXN2ekxFeEt6RkpwSFBJNkhpMjhmVGpBR2YyR3JMWjR0bDNad2pWZ2FqWXJSYXBDRHdOdFJaaF9tbGl6LWV1VEtDdl9xUUQ0bHdKZ0U0MnphMVJTZ2NhOERm?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-12-13T07:07:00+07:00",
+"found": "2026-12-13T07:10:42+07:00"
+},
+{
+"id": "45966bcb7951",
+"title": "Giảm gánh nặng chi phí y tế",
+"link": "https://thanhnien.vn/giam-ganh-nang-chi-phi-y-te-185261212224738722.htm",
+"summary": "Các giải pháp giúp giảm hơn nữa gánh nặng chi phí y tế cho người bệnh được Bộ Y tế trình Chính phủ trong năm 2027, trong đó sẽ giảm mức cùng chi trả khi khám, chữa bệnh Bảo hiểm y tế với một số nhóm.",
+"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/12/tnw-kham-chua-benh-tai-benh-vien-da-khoa-khu-vuc-thu-duc-tphcmanh-nhat-thinh-5-1797090084234994276386-85-0-1365-2048-crop-1797090116994654125715.jpg",
+"source": "Thanh Niên",
+"cat": "xh",
+"published": "2026-12-13T07:04:00+07:00",
+"found": "2026-12-13T07:10:42+07:00"
+},
+{
+"id": "d917ac34c167",
+"title": "TP.HCM hỗ trợ chi phí khám chữa bệnh cho nhiều trường hợp",
+"link": "https://thanhnien.vn/tphcm-ho-tro-chi-phi-kham-chua-benh-cho-nhieu-truong-hop-185261212223304809.htm",
+"summary": "Việc TP.HCM hỗ trợ phần chi phí cùng chi trả BHYT không chỉ giúp người bệnh giảm gánh nặng viện phí, duy trì điều trị mà còn góp phần hạn chế nguy cơ tái nghèo do bệnh tật.",
+"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/12/o-tro-100-phan-chi-phi-cung-chi-tra-bhyt-khi-chay-than-nhan-tao-chu-ky-hoac-loc-mang-bung-chu-kyanh-duy-tinh-1797089248712-129-0-929-1280-crop-17970893171221703424120.jpg",
+"source": "Thanh Niên",
+"cat": "xh",
+"published": "2026-12-13T07:04:00+07:00",
+"found": "2026-12-13T07:10:42+07:00"
+},
+{
+"id": "62d758019a0d",
+"title": "Chỉnh trang nhà ven kênh rạch TP.HCM: Sau an cư là lạc nghiệp",
+"link": "https://thanhnien.vn/chinh-trang-nha-ven-kenh-rach-tphcm-sau-an-cu-la-lac-nghiep-185261212221737838.htm",
+"summary": "Bạn đọc tin tưởng chủ trương di dời nhà ven kênh rạch TP.HCM sẽ đạt hiệu quả cao khi đi đôi với kế hoạch bảo đảm sinh kế, chất lượng sống sau tái định cư.",
+"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/12/uong-thi-hien-thoai-mai-voi-cuoc-song-moi-trong-chung-cu-481-ben-ba-dinh-pchanh-hung-tphcmanh-sy-dong-17970884657441514552568-46-0-574-845-crop-1797088483707711757516.png",
+"source": "Thanh Niên",
+"cat": "xh",
+"published": "2026-12-13T07:01:00+07:00",
+"found": "2026-12-13T07:10:42+07:00"
+},
+{
+"id": "1438cb222648",
+"title": "Hàng triệu kg thịt lợn bệnh bị tuồn ra thị trường gây phẫn nộ",
+"link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRndGd19IQTVqZlNhWW52TFFESlF3bkN2Mk1sRjVScVNBZzdnZG5DMmdCWjR6UHdyY1dUZHAweVlNRGpwNjZxcWREQS10cHNNQnNLUVZXTnVDamNaUG53WEdOcDhGellST3FmTkFiN0stelhEdXhQZ09vMjVPSk4xNnhPc2ZldEVDc3V0NlRVenY1dGMzREdaSnNUUm0xZVJYeHdKS28xQ2FOSlIwWXllLWN1bGo2b1N4QngxNFR2bmZvLTlm?oc=5",
+"summary": "Nguồn: Tạp chí Saostar",
+"image": "",
+"source": "Google News",
+"cat": "xh",
+"published": "2026-12-13T07:00:00+07:00",
+"found": "2026-12-13T07:10:42+07:00"
+},
+{
+"id": "d0718aba264e",
+"title": "Chi hàng trăm triệu đồng 'săn' vật phẩm thần tượng, người trẻ được gì?",
+"link": "https://thanhnien.vn/chi-hang-tram-trieu-dong-san-vat-pham-than-tuong-nguoi-tre-duoc-gi-185261212220436204.htm",
+"summary": "Văn hóa thần tượng ngày càng phổ biến trong giới trẻ. Không chỉ dừng lại ở việc theo dõi qua màn ảnh, nhiều bạn trẻ sẵn sàng chi mạnh tay để sưu tầm vật phẩm thần tượng, thậm chí bay ra nước ngoài tham dự sự kiện và \"săn\" những món đồ độc quyền của thần tượng.",
+"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/12/anh-1-1797084862522851760552-105-0-1005-1440-crop-17970877988191487104165.jpeg",
+"source": "Thanh Niên",
+"cat": "mxh",
+"published": "2026-12-13T07:00:00+07:00",
+"found": "2026-12-13T07:10:42+07:00"
+},
+{
+"id": "5a038380baf0",
+"title": "Gốc mít cổ và truyền kỳ kho báu vua Hàm Nghi",
+"link": "https://thanhnien.vn/goc-mit-co-va-truyen-ky-kho-bau-vua-ham-nghi-185261212221149487.htm",
+"summary": "Sau gần 1,5 thế kỷ, những truyền kỳ về kho báu của nhà vua Hàm Nghi vẫn đang lưu truyền ở thung lũng Hóa Sơn, xã Kim Điền (Quảng Trị). Người kể thì nhiều, câu chuyện cũng không ít, nhưng dấu tích duy nhất còn lại chỉ là gốc mít cổ nằm im lìm trong vườn nhà dân.",
+"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/12/n-200-m2-dat-de-chinh-quyen-quy-hoach-di-tich-ngay-trong-vuon-nha-nay-da-duoc-cam-mocanh-nguyen-phuc-17970879902521478754870-0-38-1440-2342-crop-179708833285583686159.jpg",
+"source": "Thanh Niên",
+"cat": "xh",
+"published": "2026-12-13T06:59:00+07:00",
+"found": "2026-12-13T07:10:42+07:00"
+},
+{
+"id": "2b577784110d",
+"title": "Cựu chiến binh xúc động, người trẻ háo hức xem triển lãm quốc phòng",
+"link": "https://thanhnien.vn/cuu-chien-binh-xuc-dong-nguoi-tre-hao-huc-xem-trien-lam-quoc-phong-185261212223003977.htm",
+"summary": "Sáng 12.12, Triển lãm Quốc phòng quốc tế Việt Nam 2026 chính thức mở cửa đón công chúng.",
+"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/12/tnw-photo-1797088663341-1797088664163196443443-17970886787581921308128-250-0-1500-2000-crop-1797088691739804412685.jpeg",
+"source": "Thanh Niên",
+"cat": "xh",
+"published": "2026-12-13T06:56:00+07:00",
+"found": "2026-12-13T07:10:42+07:00"
+},
+{
+"id": "7367eecc26a0",
+"title": "Những người hùng bước ra từ một ngày rất đỗi bình thường của năm 2026",
+"link": "https://kenh14.vn/nhung-nguoi-hung-buoc-ra-tu-mot-ngay-rat-doi-binh-thuong-cua-nam-2026-215261212085926695.chn",
+"summary": "Cô giáo mất một chân để cứu học trò, người đàn ông 59 tuổi lao ra đường ray kéo nạn nhân trước mũi tàu, nam sinh 17 tuổi vượt sóng dữ cứu trẻ đuối nước... Họ vốn là những người bình thường, nhưng đã làm nên những điều phi thường.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797040699931-17970407003491289151525.jpg",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-13T06:52:00+07:00",
+"found": "2026-12-13T07:10:42+07:00"
+},
+{
+"id": "411ac85a1104",
+"title": "AI có thể đe dọa tương lai của bitcoin ra sao?",
+"link": "https://dantri.com.vn/kinh-doanh/ai-co-the-de-doa-tuong-lai-cua-bitcoin-ra-sao-20261213062831387.htm",
+"summary": "(Dân trí) - Hàng loạt nhà đầu tư lâu năm bất ngờ bán tháo bitcoin khi nỗi sợ trí tuệ nhân tạo (AI) và máy tính lượng tử có thể bẻ gãy hệ thống mật mã bảo vệ đồng tiền này ngày một lớn dần.",
+"image": "https://cdnphoto.dantri.com.vn/xJYeTc3PQA1EUtOV6gZolrqBqDo=/2026/12/13/bitcoin-cropped-1797117481693.jpg",
+"source": "Dân Trí",
+"cat": "tc",
+"published": "2026-12-13T06:42:15+07:00",
+"found": "2026-12-13T07:10:42+07:00"
+},
 {
 "id": "b5c1e23de076",
 "title": "Thêm cơ chế hoán đổi đất, xử lý diện tích còn lại sau thu hồi từ năm 2027",
@@ -232,7 +343,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-13T06:30:00+07:00",
-"traffic": "200+",
+"traffic": "500+",
 "found": "2026-12-13T06:54:29+07:00"
 },
 {
@@ -248,17 +359,6 @@
 "found": "2026-12-13T06:54:29+07:00"
 },
 {
-"id": "dbaad83bcd33",
-"title": "Thành phố trực thuộc Trung ương trẻ nhất Việt Nam đang triển khai dự án đường vành đai dài 22km, dự kiến khởi công vào tháng 9 năm sau",
-"link": "https://kenh14.vn/thanh-pho-truc-thuoc-trung-uong-tre-nhat-viet-nam-dang-trien-khai-du-an-duong-vanh-dai-dai-22km-du-kien-khoi-cong-vao-thang-9-nam-sau-21526121220283236.chn",
-"summary": "Địa phương phấn đấu khởi công Dự án trong tháng 9/2027, cơ bản hoàn thành trong năm 2030 và đưa vào khai thác năm 2031.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797081994751-179708199647066904105.png",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-13T06:20:00+07:00",
-"found": "2026-12-13T01:29:51+07:00"
-},
-{
 "id": "cd04ed110f83",
 "title": "lịch cúp điện cần thơ",
 "link": "https://bnews.vn/lich-cat-dien-can-tho-ngay-mai-13-12-cap-nhat-moi-nhat/466756.html",
@@ -267,8 +367,20 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-13T06:20:00+07:00",
-"traffic": "100+",
+"traffic": "200+",
 "found": "2026-12-13T06:54:29+07:00"
+},
+{
+"id": "433935d5ee90",
+"title": "quảng trị",
+"link": "https://thanhnien.vn/quang-tri-mo-luong-xanh-moi-goi-doanh-nghiep-khanh-hoa-dau-tu-185261212130534903.htm",
+"summary": "Quảng Trị mở 'luồng xanh', mời gọi doanh nghiệp Khánh Hòa đầu tư (Thanh Niên)",
+"image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQNYnbbRxmdAVoTlKaR07erV_cxGO-5lA-A74E_e_kROeaMiPc1YIkgfSR0BQo",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-13T06:20:00+07:00",
+"traffic": "100+",
+"found": "2026-12-13T07:10:42+07:00"
 },
 {
 "id": "1d6072938060",
@@ -429,17 +541,6 @@
 "found": "2026-12-13T06:38:17+07:00"
 },
 {
-"id": "736eae912169",
-"title": "Xúc động ngày trở về của người lính hy sinh trong trận chiến chống biệt kích sau 55 năm",
-"link": "https://kenh14.vn/xuc-dong-ngay-tro-ve-cua-nguoi-linh-hy-sinh-trong-tran-chien-chong-biet-kich-sau-55-nam-215261212202242212.chn",
-"summary": "Hy sinh ở tuổi 20 trong trận chiến chống biệt kích địch ở Quảng Trị, liệt sĩ Nguyễn Quang Diệu nằm lại chiến trường suốt 55 năm. Sau hơn nửa thế kỷ xa cách, người lính trẻ nay được trở về quê mẹ Nghệ An, trong niềm xúc động nghẹn ngào của gia đình, dòng họ.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797081739253-1797081741100404373768.webp",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-13T05:15:00+07:00",
-"found": "2026-12-13T01:29:51+07:00"
-},
-{
 "id": "bddac571d0fb",
 "title": "Vụ tranh chấp tài sản của nghệ sĩ Vũ Linh qua các lần xét xử",
 "link": "https://vietnamnet.vn/vu-tranh-chap-tai-san-cua-nghe-si-vu-linh-qua-cac-lan-xet-xu-2584605.html",
@@ -463,28 +564,6 @@
 "found": "2026-12-13T06:54:29+07:00"
 },
 {
-"id": "0444e543faf6",
-"title": "Tập đoàn của tỷ phú Phạm Nhật Vượng chơi lớn, tung ra 4.400 căn nhà, giá chỉ từ hơn 600 triệu",
-"link": "https://kenh14.vn/tap-doan-cua-ty-phu-pham-nhat-vuong-choi-lon-tung-ra-4400-can-nha-gia-chi-tu-hon-600-trieu-215261212205722341.chn",
-"summary": "Dự án này đáp ứng nhu cầu an cư của số đông với nhiều lựa chọn diện tích.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797083778571-1797083779109223821509.jpg",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-13T04:58:00+07:00",
-"found": "2026-12-13T01:29:51+07:00"
-},
-{
-"id": "3f4eb96ec66b",
-"title": "Grab phát thông báo quan trọng đến người dùng tại Hà Nội và TP.HCM",
-"link": "https://kenh14.vn/grab-phat-thong-bao-quan-trong-den-nguoi-dung-tai-ha-noi-va-tphcm-215261212202004426.chn",
-"summary": "Người dùng Grab tại 2 khu vực Hà Nội và TP.HCM cần chú ý thông báo mới nhất từ ứng dụng.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797081558106-17970815592941963681464.jpg",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-13T04:52:00+07:00",
-"found": "2026-12-13T01:29:51+07:00"
-},
-{
 "id": "16f65bc8bf02",
 "title": "thứ hạng của como 1907 gặp bologna",
 "link": "https://www.24h.com.vn/bong-da/ket-qua-bong-da-como-bologna-nguoc-dong-man-nhan-serie-a-c48a1818709.html",
@@ -497,17 +576,6 @@
 "found": "2026-12-13T06:38:17+07:00"
 },
 {
-"id": "0d81f661503a",
-"title": "Suối Tiên trả lại 5.500m2 đất cho TP.HCM",
-"link": "https://kenh14.vn/suoi-tien-tra-lai-5500m2-dat-cho-tphcm-215261212213848783.chn",
-"summary": "UBND TP.HCM đã ban hành Thông báo về việc thu hồi khu đất có diện tích 5.539,7m2 tại phường Tăng Nhơn Phú của Công ty CP Du lịch Văn hóa Suối Tiên. Tiền thân của khu du lịch này là một lâm trại nuôi trăn.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797086285178-17970862859761248106738.jpg",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-13T04:31:00+07:00",
-"found": "2026-12-13T01:29:51+07:00"
-},
-{
 "id": "c4426209c34c",
 "title": "kết quả bóng đá pháp",
 "link": "https://laodong.vn/the-thao/u17-italy-doi-dau-u17-tay-ban-nha-o-chung-ket-u17-world-cup-2026-1815140.ldo",
@@ -518,17 +586,6 @@
 "published": "2026-12-13T04:30:00+07:00",
 "traffic": "200+",
 "found": "2026-12-13T06:38:17+07:00"
-},
-{
-"id": "e611afd9ee8d",
-"title": "Đang tuần tra rừng, người đàn ông ở Nghệ An phát hiện hang sâu 200m, bên trong có thứ ánh lên như kim loại",
-"link": "https://kenh14.vn/dang-tuan-tra-rung-nguoi-dan-ong-o-nghe-an-phat-hien-hang-sau-200m-ben-trong-co-thu-anh-len-nhu-kim-loai-215261212201440848.chn",
-"summary": "Hang sâu 200m được phát hiện giữa rừng nguyên sinh ở Nghệ An sở hữu những đặc điểm tự nhiên đáng chú ý.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797081113754-1797081117234464409854.jpeg",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-13T04:29:00+07:00",
-"found": "2026-12-13T01:29:51+07:00"
 },
 {
 "id": "74729bb3ce66",
@@ -555,28 +612,6 @@
 "found": "2026-12-13T06:38:17+07:00"
 },
 {
-"id": "8f6ec14e4db6",
-"title": "Bắt tạm giam tài xế taxi tát công an ở sân bay Tân Sơn Nhất",
-"link": "https://kenh14.vn/bat-tam-giam-tai-xe-taxi-tat-cong-an-o-san-bay-tan-son-nhat-215261212205926119.chn",
-"summary": "Bị nhắc nhở vì chèo kéo hành khách tại sân bay Tân Sơn Nhất, Phan Anh Tuấn không chấp hành mà còn lăng mạ, thách thức, tát vào mặt một chiến sĩ công an.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797083925375-1797083926386490540747.webp",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-13T03:52:00+07:00",
-"found": "2026-12-13T01:29:51+07:00"
-},
-{
-"id": "afc377042494",
-"title": "Hơn 100 người gửi đơn đến Công an Hà Nội tố giác bị mạo danh lập doanh nghiệp",
-"link": "https://kenh14.vn/hon-100-nguoi-gui-don-den-cong-an-ha-noi-to-giac-bi-mao-danh-lap-doanh-nghiep-215261212200058144.chn",
-"summary": "Theo Công an Hà Nội, mặc dù việc đứng tên trên Giấy chứng nhận đăng ký doanh nghiệp không đồng nghĩa với việc phải chịu trách nhiệm hình sự, nhưng quá trình chứng minh bản thân vô can khiến người dân mất rất nhiều thời gian, công sức.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797080436536-17970804370741813916363.webp",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-13T03:47:00+07:00",
-"found": "2026-12-13T01:29:51+07:00"
-},
-{
 "id": "fc187d5d33ea",
 "title": "s",
 "link": "https://www.aljazeera.com/news/2026/12/12/iraq-denies-it-is-seeking-to-buy-russian-s-400-air-defences",
@@ -587,17 +622,6 @@
 "published": "2026-12-13T03:40:00+07:00",
 "traffic": "100+",
 "found": "2026-12-13T06:38:17+07:00"
-},
-{
-"id": "fc3a8b74e6a2",
-"title": "Tất cả người dân sắp có lương hưu chú ý quy định mới nhất trong năm 2027",
-"link": "https://kenh14.vn/tat-ca-nguoi-dan-sap-co-luong-huu-chu-y-quy-dinh-moi-nhat-trong-nam-2027-215261212200746071.chn",
-"summary": "Năm 2027, người lao động nghỉ hưu ở độ tuổi nào? Đóng BHXH bao nhiêu năm thì được hưởng lương hưu với tỷ lệ tương ứng? là những thông tin được nhiều người lao động quan tâm.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797080818623-179708081906811985416.jpg",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-13T03:29:00+07:00",
-"found": "2026-12-13T01:29:51+07:00"
 },
 {
 "id": "48ad72d6b566",
@@ -622,83 +646,6 @@
 "published": "2026-12-13T03:10:00+07:00",
 "traffic": "100+",
 "found": "2026-12-13T06:38:17+07:00"
-},
-{
-"id": "3c277b989017",
-"title": "Phát hiện hài cốt liệt sĩ cùng bình tông khắc chữ 'Ngọc Tình' ở đồi 500",
-"link": "https://kenh14.vn/phat-hien-hai-cot-liet-si-cung-binh-tong-khac-chu-ngoc-tinh-o-doi-500-215261212200345605.chn",
-"summary": "Đội quy tập hài cốt liệt sĩ Đoàn Kinh tế - Quốc phòng 337 phát hiện hài cốt liệt sĩ cùng chiếc bình tông có khắc chữ \"Ngọc Tịnh\" hoặc \"Ngọc Tình\" ở đồi 500.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797080593691-17970805940631637489726.jpg",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-13T02:56:00+07:00",
-"found": "2026-12-12T20:15:24+07:00"
-},
-{
-"id": "b0d60ce11ec9",
-"title": "Hà Nội tiếp tục khởi công mới dự án nhà ở xã hội 6.257 tỷ đồng",
-"link": "https://kenh14.vn/ha-noi-tiep-tuc-khoi-cong-moi-du-an-nha-o-xa-hoi-6257-ty-dong-215261212190239086.chn",
-"summary": "Nhà ở xã hội không đơn thuần là một phân khúc bất động sản hay chỉ tiêu số lượng căn hộ. Đây là cấu phần quan trọng của hệ thống an sinh đô thị, là điều kiện để thị trường lao động vận hành ổn định, để người lao động yên tâm làm việc và các gia đình có nền tảng xây dựng cuộc…",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797076912985-179707691420920362263.jpg",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-13T02:33:00+07:00",
-"found": "2026-12-12T19:45:04+07:00"
-},
-{
-"id": "181050cbddfb",
-"title": "Camera vụ xe khách giường nằm vượt ẩu khiến 2 người đi xe máy tử vong",
-"link": "https://kenh14.vn/camera-vu-xe-khach-giuong-nam-vuot-au-khien-2-nguoi-di-xe-may-tu-vong-215261212190035898.chn",
-"summary": "Vụ tai nạn xảy ra trên quốc lộ 20, đoạn qua xã Hòa Ninh, tỉnh Lâm Đồng, khiến 2 người đi xe máy tử vong. Cơ quan công an đã tạm giữ hình sự tài xế xe khách để điều tra.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797076788690-17970767891091155204083-0-16-189-318-crop-17970768067611889072695.gif",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-13T02:26:00+07:00",
-"found": "2026-12-12T19:45:04+07:00"
-},
-{
-"id": "586be7a8baef",
-"title": "Sau 11 năm bị buộc tội oan, người đàn ông ở Quảng Ngãi được xin lỗi công khai",
-"link": "https://kenh14.vn/sau-11-nam-bi-buoc-toi-oan-nguoi-dan-ong-o-quang-ngai-duoc-xin-loi-cong-khai-2152612121858476.chn",
-"summary": "Sau 11 năm bị khởi tố về tội cướp tài sản và hơn 2 năm được đình chỉ điều tra bị can, ông Lê Tấn Hồ (tỉnh Quảng Ngãi) được cơ quan tố tụng xin lỗi, cải chính công khai và phục hồi danh dự.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797076647578-1797076647831805204540.webp",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-13T02:13:00+07:00",
-"found": "2026-12-12T19:29:54+07:00"
-},
-{
-"id": "62578618fc8d",
-"title": "Công an xác minh giao dịch bán vàng lấy 200 triệu đồng tiền mặt của Tăng Mộng Hoàng SN 1972",
-"link": "https://kenh14.vn/cong-an-xac-minh-giao-dich-ban-vang-lay-200-trieu-dong-tien-mat-cua-tang-mong-hoang-sn-1972-215261212191202542.chn",
-"summary": "Công an phường Long Khánh, thành phố Đồng Nai vừa phối hợp ngân hàng Nam Á kịp thời ngăn chặn vụ lừa đảo qua mạng, kịp thời giúp người dân tránh thiệt hại 200 triệu đồng.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797077467700-17970774682971428372571.jpg",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-13T02:04:00+07:00",
-"found": "2026-12-12T19:29:54+07:00"
-},
-{
-"id": "3fdceb7ea106",
-"title": "Công an sẽ điều tra các giao dịch quét xác thực sinh trắc học và chuyển tiền như sau",
-"link": "https://kenh14.vn/cong-an-se-dieu-tra-cac-giao-dich-quet-xac-thuc-sinh-trac-hoc-va-chuyen-tien-nhu-sau-215261212155941127.chn",
-"summary": "Theo cơ quan công an, đây là một trong các phương thức và thủ đoạn mới nhằm chiếm quyền SIM, sử dụng ảnh chân dung bẻ khóa sinh trắc học, chiếm đoạt tài sản.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/bc48fdad-cb2b-4b2d-b99e-3dccf0e90a37-copy-1793832170049-1793832170852151169358-17970658514161013358873-0-0-991-1586-crop-17970658550552093945930.jpg",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-13T01:53:00+07:00",
-"found": "2026-12-12T19:29:54+07:00"
-},
-{
-"id": "7a579b839c66",
-"title": "Người phụ nữ bị hoãn xuất cảnh vì bỗng dưng đứng tên 3 công ty \"ma\"",
-"link": "https://kenh14.vn/nguoi-phu-nu-bi-hoan-xuat-canh-vi-bong-dung-dung-ten-3-cong-ty-ma-21526121216250895.chn",
-"summary": "Công an Hà Nội nhận hơn 100 đơn tố giác về việc bị mạo danh đăng ký kinh doanh, trong đó một phụ nữ bị lấy thông tin cá nhân lập 3 doanh nghiệp khống.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797067467172-17970674674811699957065.jpg",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-13T01:26:00+07:00",
-"found": "2026-12-12T19:29:54+07:00"
 },
 {
 "id": "badebe7475d0",
@@ -737,17 +684,6 @@
 "found": "2026-12-13T01:29:51+07:00"
 },
 {
-"id": "cefdb259ab42",
-"title": "Trợ cấp 540.000 đồng/tháng cho người cao tuổi không có lương hưu: Ai nhận từ tuổi 70, ai cần đợi đến 75?",
-"link": "https://kenh14.vn/tro-cap-540000-dong-thang-cho-nguoi-cao-tuoi-khong-co-luong-huu-ai-nhan-tu-tuoi-70-ai-can-doi-den-75-215261212162304258.chn",
-"summary": "Cả hai nhóm tuổi đều áp dụng cho công dân Việt Nam có đề nghị hưởng trợ cấp.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/cs-17968941691971255643602-1797067272789-17970672733242018239387-182-0-582-640-crop-17970673066731482561310.jpg",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-13T01:10:00+07:00",
-"found": "2026-12-12T19:29:54+07:00"
-},
-{
 "id": "4530183254df",
 "title": "Thời tiết hôm nay 13-12: Cả nước chủ đạo là nắng, Nam Bộ nắng nóng như mùa hè",
 "link": "https://tuoitre.vn/thoi-tiet-hom-nay-13-12-ca-nuoc-chu-dao-la-nang-nam-bo-nang-nong-nhu-mua-he-100261212155438668.htm",
@@ -780,17 +716,6 @@
 "cat": "tc",
 "published": "2026-12-13T00:59:00+07:00",
 "found": "2026-12-13T01:45:03+07:00"
-},
-{
-"id": "ab57819e313f",
-"title": "Lộ diện 7 sân bay mới sắp được xây dựng tại Việt Nam",
-"link": "https://kenh14.vn/lo-dien-7-san-bay-moi-sap-duoc-xay-dung-tai-viet-nam-215261212163115383.chn",
-"summary": "7 sân bay mới đang được xúc tiến quy hoạch, sẽ bổ sung cho hệ thống cảng hàng không toàn quốc tầm nhìn đến năm 2050.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797067826000-179706782621838069869.jpg",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-13T00:56:00+07:00",
-"found": "2026-12-12T19:29:54+07:00"
 },
 {
 "id": "cb5249fcab78",
@@ -841,17 +766,6 @@
 "found": "2026-12-13T01:29:51+07:00"
 },
 {
-"id": "a9d91458020d",
-"title": "Công an đồng loạt kiểm tra 2 địa điểm có 6 người phụ nữ đang sinh sống",
-"link": "https://kenh14.vn/cong-an-dong-loat-kiem-tra-2-dia-diem-co-6-nguoi-phu-nu-dang-sinh-song-215261212171131808.chn",
-"summary": "Qua xác minh ban đầu, cả 6 phụ nữ trên đều chưa đăng ký tạm trú hoặc thường trú tại địa phương, trong đó có 4 người dương tính với ma túy.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797070242456-1797070243194814171573-0-0-366-586-crop-179707026054372058884.jpg",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-13T00:42:00+07:00",
-"found": "2026-12-12T19:29:54+07:00"
-},
-{
 "id": "96bfe7010422",
 "title": "saudi pro league",
 "link": "https://www.bbc.com/sport/football/live/ck1wr4xv4yjdt",
@@ -886,17 +800,6 @@
 "published": "2026-12-13T00:30:00+07:00",
 "traffic": "500+",
 "found": "2026-12-13T01:29:51+07:00"
-},
-{
-"id": "b9d3274d4160",
-"title": "Kênh đào hơn 107 triệu USD, giúp rút ngắn hành trình di chuyển từ hơn 5 giờ xuống 30 phút của Việt Nam đón tin vui",
-"link": "https://kenh14.vn/kenh-dao-hon-107-trieu-usd-giup-rut-ngan-hanh-trinh-di-chuyen-tu-hon-5-gio-xuong-30-phut-cua-viet-nam-don-tin-vui-215261212145034296.chn",
-"summary": "Sau hơn 23 ngày gián đoạn, hoạt động lưu thông qua Âu tàu Nghĩa Hưng đã được khôi phục.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797061724594-1797061725414381992345.jpg",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-13T00:30:00+07:00",
-"found": "2026-12-12T19:29:54+07:00"
 },
 {
 "id": "59d89e8096e0",
@@ -1054,17 +957,6 @@
 "found": "2026-12-13T01:29:51+07:00"
 },
 {
-"id": "8de5b32592d0",
-"title": "Miền Bắc liên tiếp đón đợt không khí lạnh mới, Hà Nội chuyển mưa rét từ ngày 14/12: Nhiệt độ thấp nhất bao nhiêu?",
-"link": "https://kenh14.vn/mien-bac-lien-tiep-don-dot-khong-khi-lanh-moi-ha-noi-chuyen-mua-ret-tu-ngay-14-12-nhiet-do-thap-nhat-bao-nhieu-215261212155314581.chn",
-"summary": "Không khí lạnh dự báo ảnh hưởng đến miền Bắc từ ngày 14/12 khiến nhiều nơi chuyển mưa rét, nhiệt độ thấp nhất ở Đông Bắc Bộ phổ biến 16-19 độ C, vùng núi cao có nơi dưới 14 độ C.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797065520223-17970655206991245431176.jpg",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-12T23:58:00+07:00",
-"found": "2026-12-12T19:29:54+07:00"
-},
-{
 "id": "7bc73b5b1ac7",
 "title": "Anh Bùi Quang Huy hội đàm với Quyền Chủ tịch Đội Cận vệ trẻ Nước Nga Thống nhất",
 "link": "https://thanhnien.vn/anh-bui-quang-huy-hoi-dam-voi-quyen-chu-tich-doi-can-ve-tre-nuoc-nga-thong-nhat-185261212233052495.htm",
@@ -1099,15 +991,15 @@
 "found": "2026-12-13T01:29:51+07:00"
 },
 {
-"id": "276d92e0079d",
-"title": "Phát hiện 40 thùng nhựa chứa nội tạng trâu, bò ngâm trong nước pha vôi và phèn chua: Chủ cơ sở nói gì?",
-"link": "https://kenh14.vn/phat-hien-40-thung-nhua-chua-noi-tang-trau-bo-ngam-trong-nuoc-pha-voi-va-phen-chua-chu-co-so-noi-gi-215261212155430871.chn",
-"summary": "Công an TP Đồng Nai phát hiện hơn 5 tấn nội tạng trâu, bò không rõ nguồn gốc được ngâm trong nước pha vôi và phèn chua tại một cơ sở sơ chế thực phẩm ở phường Hố Nai.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797065625970-1797065626223768156307.jpg",
+"id": "dbaad83bcd33",
+"title": "Thành phố trực thuộc Trung ương trẻ nhất Việt Nam đang triển khai dự án đường vành đai dài 22km, dự kiến khởi công vào tháng 9 năm sau",
+"link": "https://kenh14.vn/thanh-pho-truc-thuoc-trung-uong-tre-nhat-viet-nam-dang-trien-khai-du-an-duong-vanh-dai-dai-22km-du-kien-khoi-cong-vao-thang-9-nam-sau-21526121220283236.chn",
+"summary": "Địa phương phấn đấu khởi công Dự án trong tháng 9/2027, cơ bản hoàn thành trong năm 2030 và đưa vào khai thác năm 2031.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797081994751-179708199647066904105.png",
 "source": "Kenh14",
 "cat": "xh",
-"published": "2026-12-12T23:27:00+07:00",
-"found": "2026-12-12T19:29:54+07:00"
+"published": "2026-12-12T23:20:00+07:00",
+"found": "2026-12-13T01:29:51+07:00"
 },
 {
 "id": "aadaf0568847",
@@ -1132,28 +1024,6 @@
 "found": "2026-12-13T01:29:51+07:00"
 },
 {
-"id": "bc9f337a2b57",
-"title": "Bắt nghi phạm cướp giật dây chuyền vàng ở Đồng Nai",
-"link": "https://kenh14.vn/bat-nghi-pham-cuop-giat-day-chuyen-vang-o-dong-nai-215261212141306657.chn",
-"summary": "Sau khi cướp giật dây chuyền vàng tại một tiệm vàng ở TP Đồng Nai, nghi phạm liên tục thay đổi phương tiện, quần áo và lộ trình lên tỉnh Gia Lai nhằm trốn tránh sự truy bắt.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797059524900-17970595258981547118897.webp",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-12T23:14:00+07:00",
-"found": "2026-12-12T19:29:54+07:00"
-},
-{
-"id": "14e14052885b",
-"title": "Tất cả người dân hát karaoke tại nhà chú ý quy định mới nhất đã áp dụng từ 14/11",
-"link": "https://kenh14.vn/tat-ca-nguoi-dan-hat-karaoke-tai-nha-chu-y-quy-dinh-moi-nhat-da-ap-dung-tu-14-11-215261212160054086.chn",
-"summary": "Nghị định mới quy định rất chặt chẽ về việc xử lý vi phạm về ô nhiễm tiếng ồn, người dân cần nắm rõ để tránh vi phạm.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797066022159-17970660229791286098010.jpg",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-12T23:09:00+07:00",
-"found": "2026-12-12T19:29:54+07:00"
-},
-{
 "id": "eb0daed4f178",
 "title": "Triệt phá đường dây bán hươu sao, tắc kè, chiếm đoạt hơn 53 tỷ đồng",
 "link": "https://dantri.com.vn/phap-luat/triet-pha-duong-day-ban-huou-sao-tac-ke-chiem-doat-hon-53-ty-dong-20261212220508353.htm",
@@ -1165,17 +1035,6 @@
 "found": "2026-12-13T01:29:51+07:00"
 },
 {
-"id": "1e0b80a5a3d1",
-"title": "Công an yêu cầu người dân chủ động đến cơ quan chức năng khai báo giao dịch chuyển khoản 1 triệu, 5 triệu đồng trong trường hợp sau",
-"link": "https://kenh14.vn/cong-an-yeu-cau-nguoi-dan-chu-dong-den-co-quan-chuc-nang-khai-bao-giao-dich-chuyen-khoan-1-trieu-5-trieu-dong-trong-truong-hop-sau-215261212145206699.chn",
-"summary": "Công an ảnh báo người dân khi thực hiện những giao dịch chuyển khoản trong trường hợp dưới đây.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797061877271-1797061877600990107584.jpg",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-12T22:41:00+07:00",
-"found": "2026-12-12T19:29:54+07:00"
-},
-{
 "id": "c774c7cb294e",
 "title": "Có gì ở gian trưng bày của Mỹ tại triển lãm quốc phòng mà người dân xếp hàng chờ chụp ảnh?",
 "link": "https://thanhnien.vn/co-gi-o-gian-trung-bay-cua-my-tai-trien-lam-quoc-phong-ma-nguoi-dan-xep-hang-cho-chup-anh-185261212190718679.htm",
@@ -1184,6 +1043,17 @@
 "source": "Thanh Niên",
 "cat": "xh",
 "published": "2026-12-12T22:30:00+07:00",
+"found": "2026-12-13T01:29:51+07:00"
+},
+{
+"id": "736eae912169",
+"title": "Xúc động ngày trở về của người lính hy sinh trong trận chiến chống biệt kích sau 55 năm",
+"link": "https://kenh14.vn/xuc-dong-ngay-tro-ve-cua-nguoi-linh-hy-sinh-trong-tran-chien-chong-biet-kich-sau-55-nam-215261212202242212.chn",
+"summary": "Hy sinh ở tuổi 20 trong trận chiến chống biệt kích địch ở Quảng Trị, liệt sĩ Nguyễn Quang Diệu nằm lại chiến trường suốt 55 năm. Sau hơn nửa thế kỷ xa cách, người lính trẻ nay được trở về quê mẹ Nghệ An, trong niềm xúc động nghẹn ngào của gia đình, dòng họ.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797081739253-1797081741100404373768.webp",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-12T22:15:00+07:00",
 "found": "2026-12-13T01:29:51+07:00"
 },
 {
@@ -1253,6 +1123,17 @@
 "found": "2026-12-13T01:29:51+07:00"
 },
 {
+"id": "0444e543faf6",
+"title": "Tập đoàn của tỷ phú Phạm Nhật Vượng chơi lớn, tung ra 4.400 căn nhà, giá chỉ từ hơn 600 triệu",
+"link": "https://kenh14.vn/tap-doan-cua-ty-phu-pham-nhat-vuong-choi-lon-tung-ra-4400-can-nha-gia-chi-tu-hon-600-trieu-215261212205722341.chn",
+"summary": "Dự án này đáp ứng nhu cầu an cư của số đông với nhiều lựa chọn diện tích.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797083778571-1797083779109223821509.jpg",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-12T21:58:00+07:00",
+"found": "2026-12-13T01:29:51+07:00"
+},
+{
 "id": "b8e36eed78b2",
 "title": "Sắp khánh thành dự án chống ngập 10.000 tỷ đồng ở TPHCM",
 "link": "https://cafef.vn/sap-khanh-thanh-du-an-chong-ngap-10000-ty-dong-o-tphcm-188261212215801299.chn",
@@ -1275,15 +1156,15 @@
 "found": "2026-12-13T01:29:51+07:00"
 },
 {
-"id": "3f6b8e6ab51e",
-"title": "Thông tin mới vụ bị sa thải vì khiếm nhã \"sờ mông\" đồng nghiệp nữ ở Bắc Ninh",
-"link": "https://kenh14.vn/thong-tin-moi-vu-bi-sa-thai-vi-khiem-nha-so-mong-dong-nghiep-nu-o-bac-ninh-215261212141559846.chn",
-"summary": "Sau phán quyết của phiên sơ thẩm của TAND khu vực 7 thành phố Bắc Ninh, ông L.V.M - người bị Công ty TNHH AT Việt Nam ở Bắc Ninh sa thải vì khiếm nhã \"sờ mông\" đồng nghiệp nữ tại nơi làm việc, đã có đơn kháng cáo.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797059707855-1797059708088198172316.webp",
+"id": "3f4eb96ec66b",
+"title": "Grab phát thông báo quan trọng đến người dùng tại Hà Nội và TP.HCM",
+"link": "https://kenh14.vn/grab-phat-thong-bao-quan-trong-den-nguoi-dung-tai-ha-noi-va-tphcm-215261212202004426.chn",
+"summary": "Người dùng Grab tại 2 khu vực Hà Nội và TP.HCM cần chú ý thông báo mới nhất từ ứng dụng.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797081558106-17970815592941963681464.jpg",
 "source": "Kenh14",
 "cat": "xh",
-"published": "2026-12-12T21:55:00+07:00",
-"found": "2026-12-12T15:12:26+07:00"
+"published": "2026-12-12T21:52:00+07:00",
+"found": "2026-12-13T01:29:51+07:00"
 },
 {
 "id": "1b9961f14e22",
@@ -1308,17 +1189,6 @@
 "found": "2026-12-13T01:29:51+07:00"
 },
 {
-"id": "fca5eab885b8",
-"title": "Hôm nay, lần đầu tiên 11.000 m² đường băng sân bay Gia Lâm biến thành khu trải nghiệm quốc phòng, người dân được lái mô phỏng tiêm kích MiG-21, xe tăng ngay giữa lòng Hà Nội",
-"link": "https://kenh14.vn/hom-nay-lan-dau-tien-11000-m-duong-bang-san-bay-gia-lam-bien-thanh-khu-trai-nghiem-quoc-phong-nguoi-dan-duoc-lai-mo-phong-tiem-kich-mig-21-xe-tang-ngay-giua-long-ha-noi-215261212143824897.chn",
-"summary": "Dù 9h mới mở cửa đón khách, từ sáng sớm 12/12, hàng nghìn người dân đã đổ về sân bay Gia Lâm (Hà Nội), xếp hàng chờ tham quan Triển lãm Quốc phòng Quốc tế Việt Nam 2026. Trong dòng người đông đúc có rất đông cựu chiến binh, nhiều gia đình đưa trẻ nhỏ đến trải nghiệm.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797060825130-1797060825374656980127.gif",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-12T21:39:00+07:00",
-"found": "2026-12-12T14:57:16+07:00"
-},
-{
 "id": "37f9a9d3577a",
 "title": "Việt Nam xem xét tự sản xuất ray đường sắt tốc độ cao",
 "link": "https://cafef.vn/viet-nam-xem-xet-tu-san-xuat-ray-duong-sat-toc-do-cao-188261212213825503.chn",
@@ -1341,26 +1211,26 @@
 "found": "2026-12-13T01:29:51+07:00"
 },
 {
-"id": "9f339a5cb61c",
-"title": "Cô gái 19 tuổi ngã tử vong khi truy đuổi hung thủ cướp giật túi xách",
-"link": "https://kenh14.vn/co-gai-19-tuoi-nga-tu-vong-khi-truy-duoi-hung-thu-cuop-giat-tui-xach-215261212141425969.chn",
-"summary": "Bị đối tượng đi xe máy áp sát cướp giật túi xách, hai cô gái 19 tuổi ở Tuyên Quang đã truy đuổi theo và không may gặp tai nạn khiến một người tử vong. Lực lượng Công an xã Tam Đảo (tỉnh Phú Thọ) đã nhanh chóng truy vết, bắt giữ nghi phạm N.V.N. sau khoảng 2 giờ gây án.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797059618225-17970596185351234228194.webp",
+"id": "0d81f661503a",
+"title": "Suối Tiên trả lại 5.500m2 đất cho TP.HCM",
+"link": "https://kenh14.vn/suoi-tien-tra-lai-5500m2-dat-cho-tphcm-215261212213848783.chn",
+"summary": "UBND TP.HCM đã ban hành Thông báo về việc thu hồi khu đất có diện tích 5.539,7m2 tại phường Tăng Nhơn Phú của Công ty CP Du lịch Văn hóa Suối Tiên. Tiền thân của khu du lịch này là một lâm trại nuôi trăn.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797086285178-17970862859761248106738.jpg",
 "source": "Kenh14",
 "cat": "xh",
 "published": "2026-12-12T21:31:00+07:00",
-"found": "2026-12-12T14:57:16+07:00"
+"found": "2026-12-13T01:29:51+07:00"
 },
 {
-"id": "8fb429f31e49",
-"title": "Môi giới bất động sản chật vật, phải chạy thêm xe ôm, đi bán lịch Tết",
-"link": "https://kenh14.vn/moi-gioi-bat-dong-san-chat-vat-phai-chay-them-xe-om-di-ban-lich-tet-215261212141041533.chn",
-"summary": "Thị trường trầm lắng khiến nhiều môi giới nhà đất phải tìm thêm việc làm để trang trải cuộc sống. Các sàn giao dịch cũng xoay xở với các hướng kinh doanh mới để duy trì hoạt động.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797059399708-17970594001031882793380.webp",
+"id": "e611afd9ee8d",
+"title": "Đang tuần tra rừng, người đàn ông ở Nghệ An phát hiện hang sâu 200m, bên trong có thứ ánh lên như kim loại",
+"link": "https://kenh14.vn/dang-tuan-tra-rung-nguoi-dan-ong-o-nghe-an-phat-hien-hang-sau-200m-ben-trong-co-thu-anh-len-nhu-kim-loai-215261212201440848.chn",
+"summary": "Hang sâu 200m được phát hiện giữa rừng nguyên sinh ở Nghệ An sở hữu những đặc điểm tự nhiên đáng chú ý.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797081113754-1797081117234464409854.jpeg",
 "source": "Kenh14",
 "cat": "xh",
-"published": "2026-12-12T21:30:00+07:00",
-"found": "2026-12-12T14:57:16+07:00"
+"published": "2026-12-12T21:29:00+07:00",
+"found": "2026-12-13T01:29:51+07:00"
 },
 {
 "id": "e6142645ae01",
@@ -1383,17 +1253,6 @@
 "cat": "bds",
 "published": "2026-12-12T21:20:48+07:00",
 "found": "2026-12-13T01:29:51+07:00"
-},
-{
-"id": "e8e0a76be791",
-"title": "Nhà máy điện hạt nhân đầu tiên của Việt Nam có tín hiệu quan trọng về công nghệ",
-"link": "https://kenh14.vn/nha-may-dien-hat-nhan-dau-tien-cua-viet-nam-co-tin-hieu-quan-trong-ve-cong-nghe-215261212132558287.chn",
-"summary": "Việt Nam chuẩn bị đồng bộ hạ tầng, nhân lực để đưa điện hạt nhân Ninh Thuận vào vận hành.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797056711871-1797056712166134322104.jpg",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-12T21:18:00+07:00",
-"found": "2026-12-12T14:57:16+07:00"
 },
 {
 "id": "8f77f0942964",
@@ -1440,6 +1299,17 @@
 "found": "2026-12-13T01:29:51+07:00"
 },
 {
+"id": "8f6ec14e4db6",
+"title": "Bắt tạm giam tài xế taxi tát công an ở sân bay Tân Sơn Nhất",
+"link": "https://kenh14.vn/bat-tam-giam-tai-xe-taxi-tat-cong-an-o-san-bay-tan-son-nhat-215261212205926119.chn",
+"summary": "Bị nhắc nhở vì chèo kéo hành khách tại sân bay Tân Sơn Nhất, Phan Anh Tuấn không chấp hành mà còn lăng mạ, thách thức, tát vào mặt một chiến sĩ công an.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797083925375-1797083926386490540747.webp",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-12T20:52:00+07:00",
+"found": "2026-12-13T01:29:51+07:00"
+},
+{
 "id": "ecca1e30a126",
 "title": "Trăm người bị lừa mua hươu sao, tắc kè hoa gắn 'mác' nhập khẩu",
 "link": "https://vnexpress.net/tram-nguoi-bi-lua-mua-huou-sao-tac-ke-hoa-gan-mac-nhap-khau-5155490.html",
@@ -1448,6 +1318,17 @@
 "source": "VnExpress",
 "cat": "xh",
 "published": "2026-12-12T20:47:47+07:00",
+"found": "2026-12-13T01:29:51+07:00"
+},
+{
+"id": "afc377042494",
+"title": "Hơn 100 người gửi đơn đến Công an Hà Nội tố giác bị mạo danh lập doanh nghiệp",
+"link": "https://kenh14.vn/hon-100-nguoi-gui-don-den-cong-an-ha-noi-to-giac-bi-mao-danh-lap-doanh-nghiep-215261212200058144.chn",
+"summary": "Theo Công an Hà Nội, mặc dù việc đứng tên trên Giấy chứng nhận đăng ký doanh nghiệp không đồng nghĩa với việc phải chịu trách nhiệm hình sự, nhưng quá trình chứng minh bản thân vô can khiến người dân mất rất nhiều thời gian, công sức.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797080436536-17970804370741813916363.webp",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-12T20:47:00+07:00",
 "found": "2026-12-13T01:29:51+07:00"
 },
 {
@@ -1462,37 +1343,15 @@
 "found": "2026-12-13T01:29:51+07:00"
 },
 {
-"id": "7ee276a66be8",
-"title": "Tập đoàn du lịch tích hợp hàng đầu châu Á xây tháp cao 79m, mái rộng 44m lấy cảm hứng từ khăn của hoàng hậu cuối cùng của Việt Nam: Du khách được đi cáp treo giữ kỷ lục Guinness không giới hạn số lần",
-"link": "https://kenh14.vn/tap-doan-du-lich-tich-hop-hang-dau-chau-a-xay-thap-cao-79m-mai-rong-44m-lay-cam-hung-tu-khan-cua-hoang-hau-cuoi-cung-cua-viet-nam-du-khach-duoc-di-cap-treo-giu-ky-luc-guinness-khong-gioi-han-so-lan-215261212132446508.chn",
-"summary": "Bên cạnh những công trình kiến trúc mang đậm bản sắc văn hóa Việt Nam, khu nghỉ dưỡng vừa khai trương tại Phú Quốc còn mang đến cho du khách hàng loạt đặc quyền trong cùng một gói lưu trú.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797056636670-17970566423071115668436.jpg",
+"id": "fc3a8b74e6a2",
+"title": "Tất cả người dân sắp có lương hưu chú ý quy định mới nhất trong năm 2027",
+"link": "https://kenh14.vn/tat-ca-nguoi-dan-sap-co-luong-huu-chu-y-quy-dinh-moi-nhat-trong-nam-2027-215261212200746071.chn",
+"summary": "Năm 2027, người lao động nghỉ hưu ở độ tuổi nào? Đóng BHXH bao nhiêu năm thì được hưởng lương hưu với tỷ lệ tương ứng? là những thông tin được nhiều người lao động quan tâm.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797080818623-179708081906811985416.jpg",
 "source": "Kenh14",
 "cat": "xh",
-"published": "2026-12-12T20:39:00+07:00",
-"found": "2026-12-12T14:00:11+07:00"
-},
-{
-"id": "938fcd7e8f52",
-"title": "Việt Nam có thêm sân vận động 20.000 chỗ ngồi, rộng hơn 9,4ha tại miền Tây",
-"link": "https://kenh14.vn/viet-nam-co-them-san-van-dong-20000-cho-ngoi-rong-hon-94ha-tai-mien-tay-215261212131552608.chn",
-"summary": "Dự án Sân vận động tỉnh An Giang chính thức được khởi công tại phường Long Xuyên, tỉnh An Giang vào sáng ngày 10/12. Công trình có diện tích hơn 9,4ha, sức chứa 20.000 chỗ ngồi, tổng mức đầu tư sau điều chỉnh là 546,6 tỷ đồng.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797056100499-17970561008641030642133.png",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-12T20:25:00+07:00",
-"found": "2026-12-12T13:45:00+07:00"
-},
-{
-"id": "a270c50e9c64",
-"title": "Trước Tết Nguyên đán 2027, một số nhóm người Việt Nam sẽ được nhận khoản hỗ trợ từ 240.000 đồng đến 10 triệu đồng",
-"link": "https://kenh14.vn/truoc-tet-nguyen-dan-2027-mot-so-nhom-nguoi-viet-nam-se-duoc-nhan-khoan-ho-tro-tu-240000-dong-den-10-trieu-dong-215261212132652086.chn",
-"summary": "Những nhóm người Việt Nam sẽ được nhận khoản hỗ trợ bao gồm những ai?",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797056798672-17970567990331811999913.png",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-12T20:19:00+07:00",
-"found": "2026-12-12T13:29:50+07:00"
+"published": "2026-12-12T20:29:00+07:00",
+"found": "2026-12-13T01:29:51+07:00"
 },
 {
 "id": "daef3ebd90f5",
@@ -1517,28 +1376,6 @@
 "found": "2026-12-13T01:29:51+07:00"
 },
 {
-"id": "b6ba0b3654b2",
-"title": "5 cá nhân ở Hà Nội, Hải Phòng đứng sau thương vụ 18.313 tỷ đồng mua 3.790 căn hộ Thủ Thiêm",
-"link": "https://kenh14.vn/5-ca-nhan-o-ha-noi-hai-phong-dung-sau-thuong-vu-18313-ty-dong-mua-3790-can-ho-thu-thiem-215261212131207181.chn",
-"summary": "Công ty CP Đầu tư và Phát triển Bất động sản Solistia, đơn vị trúng đấu giá 3.790 căn hộ tái định cư tại Thủ Thiêm với giá hơn 18.313 tỷ đồng, được thành lập bởi 5 cá nhân, có địa chỉ tại Hà Nội và Hải Phòng.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797055895978-1797055896396746279767.png",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-12T20:04:00+07:00",
-"found": "2026-12-12T13:29:50+07:00"
-},
-{
-"id": "627daea22de5",
-"title": "Trượt chân ngã xuống sông, cháu bé 6 tuổi chết đuối thương tâm",
-"link": "https://kenh14.vn/truot-chan-nga-xuong-song-chau-be-6-tuoi-chet-duoi-thuong-tam-215261212130906649.chn",
-"summary": "Cháu bé 6 tuổi ra khu vực gần sông Hương đoạn qua phường Kim Long (TP Huế) chơi nhưng không may trượt chân ngã xuống nước, chết đuối thương tâm.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797055697524-1797055697863896615360.jpg",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-12T20:01:00+07:00",
-"found": "2026-12-12T13:29:50+07:00"
-},
-{
 "id": "5cfddaa504cd",
 "title": "lịch thi đấu ngoại hạng",
 "link": "https://www.qdnd.vn/the-thao/quoc-te/lich-thi-dau-vong-15-giai-ngoai-hang-anh-2026-2027-tam-diem-tren-san-etihad-1068520",
@@ -1551,15 +1388,15 @@
 "found": "2026-12-12T20:15:24+07:00"
 },
 {
-"id": "e435be10f828",
-"title": "Ép bé gái 15 tuổi về phòng trọ hành hung, giao cấu nhiều lần chỉ vì ghen tuông",
-"link": "https://kenh14.vn/ep-be-gai-15-tuoi-ve-phong-tro-hanh-hung-giao-cau-nhieu-lan-chi-vi-ghen-tuong-215261212120830073.chn",
-"summary": "Nghi ngờ bé gái 15 tuổi có tình cảm với người khác, Bùi Văn Trường (22 tuổi, trú tại Phú Thọ) đã ép nạn nhân về phòng trọ, dùng vũ lực khống chế, hành hung rồi nhiều lần thực hiện hành vi giao cấu.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797052097469-17970520988421105648760.webp",
+"id": "3c277b989017",
+"title": "Phát hiện hài cốt liệt sĩ cùng bình tông khắc chữ 'Ngọc Tình' ở đồi 500",
+"link": "https://kenh14.vn/phat-hien-hai-cot-liet-si-cung-binh-tong-khac-chu-ngoc-tinh-o-doi-500-215261212200345605.chn",
+"summary": "Đội quy tập hài cốt liệt sĩ Đoàn Kinh tế - Quốc phòng 337 phát hiện hài cốt liệt sĩ cùng chiếc bình tông có khắc chữ \"Ngọc Tịnh\" hoặc \"Ngọc Tình\" ở đồi 500.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797080593691-17970805940631637489726.jpg",
 "source": "Kenh14",
 "cat": "xh",
-"published": "2026-12-12T19:53:00+07:00",
-"found": "2026-12-12T13:29:50+07:00"
+"published": "2026-12-12T19:56:00+07:00",
+"found": "2026-12-12T20:15:24+07:00"
 },
 {
 "id": "40d941f60522",
@@ -1573,15 +1410,15 @@
 "found": "2026-12-12T20:00:15+07:00"
 },
 {
-"id": "b8088c6d3cf9",
-"title": "Thanh tra Chính phủ: 70 loại thuốc nhập khẩu đến tay người bệnh 'chênh giá' lên gần 75%",
-"link": "https://kenh14.vn/thanh-tra-chinh-phu-70-loai-thuoc-nhap-khau-den-tay-nguoi-benh-chenh-gia-len-gan-75-215261212120940798.chn",
-"summary": "Qua xác minh 70 thuốc nhập khẩu của 32 doanh nghiệp, Thanh tra Chính phủ ghi nhận giá bán đến người bệnh cao hơn giá nhập khẩu bình quân 74,5%. Trong đó, có 13 thuốc có giá bán cao hơn giá nhập khẩu trên 100%.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797052143467-17970521440021870967910.webp",
+"id": "b0d60ce11ec9",
+"title": "Hà Nội tiếp tục khởi công mới dự án nhà ở xã hội 6.257 tỷ đồng",
+"link": "https://kenh14.vn/ha-noi-tiep-tuc-khoi-cong-moi-du-an-nha-o-xa-hoi-6257-ty-dong-215261212190239086.chn",
+"summary": "Nhà ở xã hội không đơn thuần là một phân khúc bất động sản hay chỉ tiêu số lượng căn hộ. Đây là cấu phần quan trọng của hệ thống an sinh đô thị, là điều kiện để thị trường lao động vận hành ổn định, để người lao động yên tâm làm việc và các gia đình có nền tảng xây dựng cuộc…",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797076912985-179707691420920362263.jpg",
 "source": "Kenh14",
 "cat": "xh",
-"published": "2026-12-12T19:37:00+07:00",
-"found": "2026-12-12T13:29:50+07:00"
+"published": "2026-12-12T19:33:00+07:00",
+"found": "2026-12-12T19:45:04+07:00"
 },
 {
 "id": "d76e94dec8b8",
@@ -1615,6 +1452,17 @@
 "cat": "tc",
 "published": "2026-12-12T19:30:00+07:00",
 "found": "2026-12-13T01:29:51+07:00"
+},
+{
+"id": "181050cbddfb",
+"title": "Camera vụ xe khách giường nằm vượt ẩu khiến 2 người đi xe máy tử vong",
+"link": "https://kenh14.vn/camera-vu-xe-khach-giuong-nam-vuot-au-khien-2-nguoi-di-xe-may-tu-vong-215261212190035898.chn",
+"summary": "Vụ tai nạn xảy ra trên quốc lộ 20, đoạn qua xã Hòa Ninh, tỉnh Lâm Đồng, khiến 2 người đi xe máy tử vong. Cơ quan công an đã tạm giữ hình sự tài xế xe khách để điều tra.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797076788690-17970767891091155204083-0-16-189-318-crop-17970768067611889072695.gif",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-12T19:26:00+07:00",
+"found": "2026-12-12T19:45:04+07:00"
 },
 {
 "id": "c18d35c88812",
@@ -1683,6 +1531,17 @@
 "published": "2026-12-12T19:20:00+07:00",
 "traffic": "2000+",
 "found": "2026-12-12T20:15:24+07:00"
+},
+{
+"id": "586be7a8baef",
+"title": "Sau 11 năm bị buộc tội oan, người đàn ông ở Quảng Ngãi được xin lỗi công khai",
+"link": "https://kenh14.vn/sau-11-nam-bi-buoc-toi-oan-nguoi-dan-ong-o-quang-ngai-duoc-xin-loi-cong-khai-2152612121858476.chn",
+"summary": "Sau 11 năm bị khởi tố về tội cướp tài sản và hơn 2 năm được đình chỉ điều tra bị can, ông Lê Tấn Hồ (tỉnh Quảng Ngãi) được cơ quan tố tụng xin lỗi, cải chính công khai và phục hồi danh dự.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797076647578-1797076647831805204540.webp",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-12T19:13:00+07:00",
+"found": "2026-12-12T19:29:54+07:00"
 },
 {
 "id": "3d00bc313fd1",
@@ -1754,6 +1613,17 @@
 "found": "2026-12-12T20:00:15+07:00"
 },
 {
+"id": "62578618fc8d",
+"title": "Công an xác minh giao dịch bán vàng lấy 200 triệu đồng tiền mặt của Tăng Mộng Hoàng SN 1972",
+"link": "https://kenh14.vn/cong-an-xac-minh-giao-dich-ban-vang-lay-200-trieu-dong-tien-mat-cua-tang-mong-hoang-sn-1972-215261212191202542.chn",
+"summary": "Công an phường Long Khánh, thành phố Đồng Nai vừa phối hợp ngân hàng Nam Á kịp thời ngăn chặn vụ lừa đảo qua mạng, kịp thời giúp người dân tránh thiệt hại 200 triệu đồng.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797077467700-17970774682971428372571.jpg",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-12T19:04:00+07:00",
+"found": "2026-12-12T19:29:54+07:00"
+},
+{
 "id": "d8ddbda88c3a",
 "title": "Cảnh sát giao thông TP.HCM xử lý nhiều tàu thuyền, sà lan che khuất, bong tróc số đăng ký",
 "link": "https://tuoitre.vn/canh-sat-giao-thong-tphcm-xu-ly-nhieu-tau-thuyen-sa-lan-che-khuat-bong-troc-so-dang-ky-100261212182352785.htm",
@@ -1809,6 +1679,17 @@
 "found": "2026-12-12T19:45:04+07:00"
 },
 {
+"id": "3fdceb7ea106",
+"title": "Công an sẽ điều tra các giao dịch quét xác thực sinh trắc học và chuyển tiền như sau",
+"link": "https://kenh14.vn/cong-an-se-dieu-tra-cac-giao-dich-quet-xac-thuc-sinh-trac-hoc-va-chuyen-tien-nhu-sau-215261212155941127.chn",
+"summary": "Theo cơ quan công an, đây là một trong các phương thức và thủ đoạn mới nhằm chiếm quyền SIM, sử dụng ảnh chân dung bẻ khóa sinh trắc học, chiếm đoạt tài sản.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/bc48fdad-cb2b-4b2d-b99e-3dccf0e90a37-copy-1793832170049-1793832170852151169358-17970658514161013358873-0-0-991-1586-crop-17970658550552093945930.jpg",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-12T18:53:00+07:00",
+"found": "2026-12-12T19:29:54+07:00"
+},
+{
 "id": "cae7daf844c2",
 "title": "Bắt tài xế taxi dù tát công an ở sân bay Tân Sơn Nhất",
 "link": "https://vietnamnet.vn/bat-tai-xe-taxi-du-tat-cong-an-o-san-bay-tan-son-nhat-2584567.html",
@@ -1829,17 +1710,6 @@
 "cat": "xh",
 "published": "2026-12-12T18:44:00+07:00",
 "found": "2026-12-12T19:45:04+07:00"
-},
-{
-"id": "dd03ac15a24c",
-"title": "Bất ngờ giá đất ở Phong Nha, có lô cao gấp 12 lần giá khởi điểm",
-"link": "https://kenh14.vn/bat-ngo-gia-dat-o-phong-nha-co-lo-cao-gap-12-lan-gia-khoi-diem-215261212110555115.chn",
-"summary": "Trong khi thị trường bất động sản ở khu vực trung tâm Đồng Hới (Quảng Trị) khá trầm lắng, có những lô đất đưa ra đấu giá lần thứ hai vẫn không có người tham gia, thì phiên đấu giá 31 lô đất tại xã Phong Nha lại gây bất ngờ khi thu về 58,2 tỷ đồng, gần gấp 4 lần tổng giá khởi…",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797048322623-1797048323555142256949.webp",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-12T18:41:00+07:00",
-"found": "2026-12-12T13:29:50+07:00"
 },
 {
 "id": "767a4072af9c",
@@ -1922,6 +1792,17 @@
 "found": "2026-12-12T19:29:54+07:00"
 },
 {
+"id": "7a579b839c66",
+"title": "Người phụ nữ bị hoãn xuất cảnh vì bỗng dưng đứng tên 3 công ty \"ma\"",
+"link": "https://kenh14.vn/nguoi-phu-nu-bi-hoan-xuat-canh-vi-bong-dung-dung-ten-3-cong-ty-ma-21526121216250895.chn",
+"summary": "Công an Hà Nội nhận hơn 100 đơn tố giác về việc bị mạo danh đăng ký kinh doanh, trong đó một phụ nữ bị lấy thông tin cá nhân lập 3 doanh nghiệp khống.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797067467172-17970674674811699957065.jpg",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-12T18:26:00+07:00",
+"found": "2026-12-12T19:29:54+07:00"
+},
+{
 "id": "cb493b2235d0",
 "title": "xsmb",
 "link": "https://vietnamnet.vn/ket-qua-xo-so-mien-bac-hom-nay-ngay-12-12-2026-xsmb-thu-bay-12-12-2584421.html",
@@ -1989,6 +1870,17 @@
 "source": "Báo Mới",
 "cat": "tc",
 "published": "2026-12-12T18:10:20+07:00",
+"found": "2026-12-12T19:29:54+07:00"
+},
+{
+"id": "cefdb259ab42",
+"title": "Trợ cấp 540.000 đồng/tháng cho người cao tuổi không có lương hưu: Ai nhận từ tuổi 70, ai cần đợi đến 75?",
+"link": "https://kenh14.vn/tro-cap-540000-dong-thang-cho-nguoi-cao-tuoi-khong-co-luong-huu-ai-nhan-tu-tuoi-70-ai-can-doi-den-75-215261212162304258.chn",
+"summary": "Cả hai nhóm tuổi đều áp dụng cho công dân Việt Nam có đề nghị hưởng trợ cấp.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/cs-17968941691971255643602-1797067272789-17970672733242018239387-182-0-582-640-crop-17970673066731482561310.jpg",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-12T18:10:00+07:00",
 "found": "2026-12-12T19:29:54+07:00"
 },
 {
@@ -2069,17 +1961,6 @@
 "found": "2026-12-12T19:29:54+07:00"
 },
 {
-"id": "3053ef1a63f7",
-"title": "Hơn 1.000 km dây đèn biến Nhà thờ Đức Bà Sài Gòn thành \"tọa độ\" rực rỡ, nhiều người tràn xuống lòng đường check-in",
-"link": "https://kenh14.vn/hon-1000-km-day-den-bien-nha-tho-duc-ba-sai-gon-thanh-toa-do-ruc-ro-nhieu-nguoi-tran-xuong-long-duong-check-in-215261212100723315.chn",
-"summary": "Khi hệ thống đèn trang trí Nhà thờ Đức Bà Sài Gòn được thắp sáng, khu vực xung quanh nhanh chóng trở thành điểm check-in thu hút đông đảo người dân và du khách. Tuy nhiên, lượng khách đổ về quá đông khiến nhiều người tràn xuống lòng đường chụp ảnh, gây ảnh hưởng đến việc lưu…",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797044698744-1797044702671751936445.gif",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-12T18:00:00+07:00",
-"found": "2026-12-12T13:29:50+07:00"
-},
-{
 "id": "42312cea4bde",
 "title": "Đình chỉ hoạt động 105 ngày cơ sở bánh mì Ông Bảy ở Quảng Ngãi sau vụ ngộ độc",
 "link": "https://thanhnien.vn/tam-dinh-chi-hoat-dong-co-so-banh-mi-ong-bay-o-quang-ngai-sau-vu-ngo-doc-185261212171926632.htm",
@@ -2088,6 +1969,17 @@
 "source": "Thanh Niên",
 "cat": "xh",
 "published": "2026-12-12T17:57:00+07:00",
+"found": "2026-12-12T19:29:54+07:00"
+},
+{
+"id": "ab57819e313f",
+"title": "Lộ diện 7 sân bay mới sắp được xây dựng tại Việt Nam",
+"link": "https://kenh14.vn/lo-dien-7-san-bay-moi-sap-duoc-xay-dung-tai-viet-nam-215261212163115383.chn",
+"summary": "7 sân bay mới đang được xúc tiến quy hoạch, sẽ bổ sung cho hệ thống cảng hàng không toàn quốc tầm nhìn đến năm 2050.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797067826000-179706782621838069869.jpg",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-12T17:56:00+07:00",
 "found": "2026-12-12T19:29:54+07:00"
 },
 {
@@ -2102,17 +1994,6 @@
 "found": "2026-12-12T19:29:54+07:00"
 },
 {
-"id": "18cbe2f92b2a",
-"title": "Samsung rót 1,85 tỷ USD, LG chi thêm 1 tỷ USD, tuyên bố tuyển toàn bộ nhân viên mới tại Việt Nam: Hai ông lớn Hàn Quốc đang đua sản xuất thứ gì tại Việt Nam?",
-"link": "https://kenh14.vn/samsung-rot-185-ty-usd-lg-chi-them-1-ty-usd-tuyen-bo-tuyen-toan-bo-nhan-vien-moi-tai-viet-nam-hai-ong-lon-han-quoc-dang-dua-san-xuat-thu-gi-tai-viet-nam-215261212101543512.chn",
-"summary": "Sau một thập kỷ xây dựng cứ điểm sản xuất có doanh thu lũy kế 25 tỷ USD tại Việt Nam, LG Innotek đang đưa một lĩnh vực kinh doanh có biên lợi nhuận cao gấp 3 lần mảng sản xuất camera đến Hải Phòng.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797045312960-1797045315207938079594.jpg",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-12T17:53:00+07:00",
-"found": "2026-12-12T13:29:50+07:00"
-},
-{
 "id": "cc054011ca88",
 "title": "Khởi tố, bắt tạm giam tài xế taxi 'dù' đánh công an tại sân bay Tân Sơn Nhất",
 "link": "https://tuoitre.vn/khoi-to-bat-tam-giam-tai-xe-taxi-du-danh-cong-an-tai-san-bay-tan-son-nhat-100261212173522036.htm",
@@ -2122,6 +2003,17 @@
 "cat": "xh",
 "published": "2026-12-12T17:46:00+07:00",
 "found": "2026-12-12T19:45:04+07:00"
+},
+{
+"id": "a9d91458020d",
+"title": "Công an đồng loạt kiểm tra 2 địa điểm có 6 người phụ nữ đang sinh sống",
+"link": "https://kenh14.vn/cong-an-dong-loat-kiem-tra-2-dia-diem-co-6-nguoi-phu-nu-dang-sinh-song-215261212171131808.chn",
+"summary": "Qua xác minh ban đầu, cả 6 phụ nữ trên đều chưa đăng ký tạm trú hoặc thường trú tại địa phương, trong đó có 4 người dương tính với ma túy.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797070242456-1797070243194814171573-0-0-366-586-crop-179707026054372058884.jpg",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-12T17:42:00+07:00",
+"found": "2026-12-12T19:29:54+07:00"
 },
 {
 "id": "227ea9aa3ee6",
@@ -2204,6 +2096,17 @@
 "found": "2026-12-12T19:29:54+07:00"
 },
 {
+"id": "b9d3274d4160",
+"title": "Kênh đào hơn 107 triệu USD, giúp rút ngắn hành trình di chuyển từ hơn 5 giờ xuống 30 phút của Việt Nam đón tin vui",
+"link": "https://kenh14.vn/kenh-dao-hon-107-trieu-usd-giup-rut-ngan-hanh-trinh-di-chuyen-tu-hon-5-gio-xuong-30-phut-cua-viet-nam-don-tin-vui-215261212145034296.chn",
+"summary": "Sau hơn 23 ngày gián đoạn, hoạt động lưu thông qua Âu tàu Nghĩa Hưng đã được khôi phục.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797061724594-1797061725414381992345.jpg",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-12T17:30:00+07:00",
+"found": "2026-12-12T19:29:54+07:00"
+},
+{
 "id": "192a2e1f0b30",
 "title": "Hai thanh niên cầm nón bảo hiểm đánh nhau ở trung tâm TP.HCM",
 "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSnJvTVJJRDlTVzFuZl9hWjYzZW5Hb2RtaXFYYk92eVN3eFdqbTFOQ2Z6bEp4UDQ1cXNWR0swcGk0bTVXcHZ5TWtoU0RiZ3NXVVhiWTQtV0doMGRzR2RWTUxQYnVHX2JkbFoweTVYR1NIcGNwQnprRWZyWkhKVi13MjVlLXNCMklWTUJDQktfTWM0djZXbUd1eU9kU21USW8wdzdZ?oc=5",
@@ -2246,17 +2149,6 @@
 "cat": "xh",
 "published": "2026-12-12T17:25:52+07:00",
 "found": "2026-12-12T19:29:54+07:00"
-},
-{
-"id": "c0d3376c7172",
-"title": "Việt Nam có ngọn núi cao 1.382m, nằm cạnh vùng suối khoáng nóng nổi tiếng lên tới 72 độ C: Khu vực này sắp hình thành quần thể đô thị nghỉ dưỡng gần 1.850ha, sẽ nghiên cứu làm cáp treo lên đỉnh núi",
-"link": "https://kenh14.vn/viet-nam-co-ngon-nui-cao-1382m-nam-canh-vung-suoi-khoang-nong-noi-tieng-len-toi-72-do-c-khu-vuc-nay-sap-hinh-thanh-quan-the-do-thi-nghi-duong-gan-1850ha-se-nghien-cuu-lam-cap-treo-len-dinh-nui-215261212101805611.chn",
-"summary": "Quy hoạch Quần thể đô thị nghỉ dưỡng và du lịch sinh thái Thạch Bích - Núi Chúa sẽ nghiên cứu tuyến cáp treo kết nối chân núi, thân núi và đỉnh Núi Chúa.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797045388260-17970453889201188351984.png",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-12T17:25:00+07:00",
-"found": "2026-12-12T13:29:50+07:00"
 },
 {
 "id": "c337ec08137b",
@@ -2446,6 +2338,17 @@
 "found": "2026-12-12T19:29:54+07:00"
 },
 {
+"id": "8de5b32592d0",
+"title": "Miền Bắc liên tiếp đón đợt không khí lạnh mới, Hà Nội chuyển mưa rét từ ngày 14/12: Nhiệt độ thấp nhất bao nhiêu?",
+"link": "https://kenh14.vn/mien-bac-lien-tiep-don-dot-khong-khi-lanh-moi-ha-noi-chuyen-mua-ret-tu-ngay-14-12-nhiet-do-thap-nhat-bao-nhieu-215261212155314581.chn",
+"summary": "Không khí lạnh dự báo ảnh hưởng đến miền Bắc từ ngày 14/12 khiến nhiều nơi chuyển mưa rét, nhiệt độ thấp nhất ở Đông Bắc Bộ phổ biến 16-19 độ C, vùng núi cao có nơi dưới 14 độ C.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797065520223-17970655206991245431176.jpg",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-12T16:58:00+07:00",
+"found": "2026-12-12T19:29:54+07:00"
+},
+{
 "id": "61b5f110db01",
 "title": "Khách hào hứng săn topping, rinh quà cùng Phở Đệ Nhất tại Ngày của Phở",
 "link": "https://tuoitre.vn/khach-hao-hung-san-topping-rinh-qua-cung-pho-de-nhat-tai-ngay-cua-pho-100261212130451526.htm",
@@ -2488,17 +2391,6 @@
 "cat": "xh",
 "published": "2026-12-12T16:54:00+07:00",
 "found": "2026-12-12T19:29:54+07:00"
-},
-{
-"id": "377b913fa5b5",
-"title": "Tỷ phú Trần Đình Long hợp tác với đơn vị thuộc Bộ Quốc phòng làm chủ công nghệ sản xuất ray đường sắt tốc độ cao",
-"link": "https://kenh14.vn/ty-phu-tran-dinh-long-hop-tac-voi-don-vi-thuoc-bo-quoc-phong-lam-chu-cong-nghe-san-xuat-ray-duong-sat-toc-do-cao-215261212083941559.chn",
-"summary": "Hòa Phát (HPG) sẽ phối hợp với Viện Công nghệ thuộc Tổng cục Công nghiệp Quốc phòng nghiên cứu sản xuất ray và phụ kiện đường sắt theo tiêu chuẩn châu Âu, hướng tới sản xuất hàng loạt tại Việt Nam.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797039507334-1797039508862179799725.jpg",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-12T16:54:00+07:00",
-"found": "2026-12-12T13:29:50+07:00"
 },
 {
 "id": "d1b371adacca",
@@ -2622,17 +2514,6 @@
 "found": "2026-12-12T19:29:54+07:00"
 },
 {
-"id": "7238c4dc4a1b",
-"title": "Xôn xao bữa tiệc gần 4,8 triệu đồng cho 16 người ở Phan Thiết: Khách tố đồ ăn ít, chủ dịch vụ lên tiếng, chính quyền tiến hành xác minh",
-"link": "https://kenh14.vn/xon-xao-bua-tiec-gan-48-trieu-dong-cho-16-nguoi-o-phan-thiet-khach-to-do-an-it-chu-dich-vu-len-tieng-chinh-quyen-tien-hanh-xac-minh-21526121209243838.chn",
-"summary": "Mạng xã hội đang xôn xao trước phản ánh của một nữ du khách về bữa tiệc BBQ gần 4,8 triệu đồng dành cho 16 người tại Phan Thiết. Sau những tranh cãi giữa khách hàng và người cung cấp dịch vụ, chính quyền địa phương đã vào cuộc xác minh và xác định vụ việc không xảy ra tại Mũi Né…",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797042253301-1797042253963363644640.jpg",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-12T16:31:00+07:00",
-"found": "2026-12-12T13:29:50+07:00"
-},
-{
 "id": "60a1fa7c92be",
 "title": "Sun Group đặt kế hoạch tăng gấp đôi đội bay trong năm 2027",
 "link": "https://vnexpress.net/sun-group-dat-ke-hoach-tang-gap-doi-doi-bay-trong-nam-2027-5155442.html",
@@ -2685,6 +2566,17 @@
 "source": "Thanh Niên",
 "cat": "xh",
 "published": "2026-12-12T16:28:00+07:00",
+"found": "2026-12-12T19:29:54+07:00"
+},
+{
+"id": "276d92e0079d",
+"title": "Phát hiện 40 thùng nhựa chứa nội tạng trâu, bò ngâm trong nước pha vôi và phèn chua: Chủ cơ sở nói gì?",
+"link": "https://kenh14.vn/phat-hien-40-thung-nhua-chua-noi-tang-trau-bo-ngam-trong-nuoc-pha-voi-va-phen-chua-chu-co-so-noi-gi-215261212155430871.chn",
+"summary": "Công an TP Đồng Nai phát hiện hơn 5 tấn nội tạng trâu, bò không rõ nguồn gốc được ngâm trong nước pha vôi và phèn chua tại một cơ sở sơ chế thực phẩm ở phường Hố Nai.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797065625970-1797065626223768156307.jpg",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-12T16:27:00+07:00",
 "found": "2026-12-12T19:29:54+07:00"
 },
 {
@@ -2754,6 +2646,17 @@
 "found": "2026-12-12T19:29:54+07:00"
 },
 {
+"id": "bc9f337a2b57",
+"title": "Bắt nghi phạm cướp giật dây chuyền vàng ở Đồng Nai",
+"link": "https://kenh14.vn/bat-nghi-pham-cuop-giat-day-chuyen-vang-o-dong-nai-215261212141306657.chn",
+"summary": "Sau khi cướp giật dây chuyền vàng tại một tiệm vàng ở TP Đồng Nai, nghi phạm liên tục thay đổi phương tiện, quần áo và lộ trình lên tỉnh Gia Lai nhằm trốn tránh sự truy bắt.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797059524900-17970595258981547118897.webp",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-12T16:14:00+07:00",
+"found": "2026-12-12T19:29:54+07:00"
+},
+{
 "id": "866b4c032e54",
 "title": "Đề xuất ngân hàng tư nhân được nhận tiền gửi của Kho bạc Nhà nước",
 "link": "https://cafef.vn/de-xuat-ngan-hang-tu-nhan-duoc-nhan-tien-gui-cua-kho-bac-nha-nuoc-188261212161146514.chn",
@@ -2762,6 +2665,17 @@
 "source": "CafeF",
 "cat": "tc",
 "published": "2026-12-12T16:11:00+07:00",
+"found": "2026-12-12T19:29:54+07:00"
+},
+{
+"id": "14e14052885b",
+"title": "Tất cả người dân hát karaoke tại nhà chú ý quy định mới nhất đã áp dụng từ 14/11",
+"link": "https://kenh14.vn/tat-ca-nguoi-dan-hat-karaoke-tai-nha-chu-y-quy-dinh-moi-nhat-da-ap-dung-tu-14-11-215261212160054086.chn",
+"summary": "Nghị định mới quy định rất chặt chẽ về việc xử lý vi phạm về ô nhiễm tiếng ồn, người dân cần nắm rõ để tránh vi phạm.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797066022159-17970660229791286098010.jpg",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-12T16:09:00+07:00",
 "found": "2026-12-12T19:29:54+07:00"
 },
 {
@@ -2842,17 +2756,6 @@
 "found": "2026-12-12T19:29:54+07:00"
 },
 {
-"id": "ec5a08bdaffc",
-"title": "Sập bẫy AI livestream, hơn 400 tỷ đồng \"bốc hơi\"",
-"link": "https://kenh14.vn/sap-bay-ai-livestream-hon-400-ty-dong-boc-hoi-215261212080532304.chn",
-"summary": "Quảng bá ứng dụng AI livestream bán hàng tự động, hứa trả hoa hồng hấp dẫn, nhóm đối tượng đứng sau TATAO LIVE đã dụ dỗ người dân nộp tiền đầu tư rồi đánh sập hệ thống, chiếm đoạt hơn 400 tỷ đồng.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797037509278-1797037510098899195594.webp",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-12T15:56:00+07:00",
-"found": "2026-12-12T13:29:50+07:00"
-},
-{
 "id": "b6ae7a371130",
 "title": "Ai chịu trách nhiệm nếu nước rỉ rác tiếp tục chảy ra vịnh Nha Phu?",
 "link": "https://thanhnien.vn/ai-chiu-trach-nhiem-neu-nuoc-ri-rac-tiep-tuc-chay-ra-vinh-nha-phu-185261212141433743.htm",
@@ -2862,17 +2765,6 @@
 "cat": "xh",
 "published": "2026-12-12T15:55:00+07:00",
 "found": "2026-12-12T19:29:54+07:00"
-},
-{
-"id": "bf8cf6fdef7f",
-"title": "Quy định mới về thiết bị giám sát, ghi nhận hình ảnh trên xe ô tô sẽ chính thức có hiệu lực từ 1/7/2027",
-"link": "https://kenh14.vn/quy-dinh-moi-ve-thiet-bi-giam-sat-ghi-nhan-hinh-anh-tren-xe-o-to-se-chinh-thuc-co-hieu-luc-tu-1-7-2027-215261211210039906.chn",
-"summary": "Dưới đây là quy định về lộ trình lắp đặt thiết bị; yêu cầu quản lý dữ liệu giám sát theo quy định mới.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/11/avatar1796997516767-17969975208951063236301.png",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-12T15:54:00+07:00",
-"found": "2026-12-12T13:29:50+07:00"
 },
 {
 "id": "9f5bf9f1b05e",
@@ -2927,6 +2819,17 @@
 "source": "VnExpress",
 "cat": "xh",
 "published": "2026-12-12T15:44:29+07:00",
+"found": "2026-12-12T19:29:54+07:00"
+},
+{
+"id": "1e0b80a5a3d1",
+"title": "Công an yêu cầu người dân chủ động đến cơ quan chức năng khai báo giao dịch chuyển khoản 1 triệu, 5 triệu đồng trong trường hợp sau",
+"link": "https://kenh14.vn/cong-an-yeu-cau-nguoi-dan-chu-dong-den-co-quan-chuc-nang-khai-bao-giao-dich-chuyen-khoan-1-trieu-5-trieu-dong-trong-truong-hop-sau-215261212145206699.chn",
+"summary": "Công an ảnh báo người dân khi thực hiện những giao dịch chuyển khoản trong trường hợp dưới đây.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797061877271-1797061877600990107584.jpg",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-12T15:41:00+07:00",
 "found": "2026-12-12T19:29:54+07:00"
 },
 {
@@ -3018,17 +2921,6 @@
 "found": "2026-12-12T19:29:54+07:00"
 },
 {
-"id": "cddac478ed9a",
-"title": "Camera AI ở Hà Nội phát hiện 377 tài xế chạy quá tốc độ",
-"link": "https://kenh14.vn/camera-ai-o-ha-noi-phat-hien-377-tai-xe-chay-qua-toc-do-215261212075642192.chn",
-"summary": "Theo thống kê trong 7 ngày, hệ thống camera AI của Công an TP Hà Nội phát hiện 377 trường hợp người điều khiển phương tiện chạy quá tốc độ.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797036940201-17970369408271283822519.webp",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-12T15:35:00+07:00",
-"found": "2026-12-12T13:29:50+07:00"
-},
-{
 "id": "59ae25963008",
 "title": "Đồng Nai khởi công khu công nghiệp hơn 484ha, đón doanh nghiệp công nghệ cao",
 "link": "https://vietnamnet.vn/dong-nai-khoi-cong-khu-cong-nghiep-hon-484ha-don-doanh-nghiep-cong-nghe-cao-2584526.html",
@@ -3106,17 +2998,6 @@
 "found": "2026-12-12T15:42:57+07:00"
 },
 {
-"id": "2990ad349641",
-"title": "Từ 9h hôm nay, Triển lãm Quốc phòng mở cửa miễn phí đón người dân",
-"link": "https://kenh14.vn/tu-9h-hom-nay-trien-lam-quoc-phong-mo-cua-mien-phi-don-nguoi-dan-215261212075945161.chn",
-"summary": "Người dân có hai ngày cuối tuần (ngày 12 đến 13/12) để khám phá vũ khí, khí tài tại sân bay Gia Lâm (Hà Nội), trải nghiệm lái tiêm kích qua công nghệ thực tế ảo và thử sức với các hoạt động quân sự. Khách cần lưu ý đăng ký, giấy tờ và đường vào triển lãm.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797037151014-17970371513531687402475.webp",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-12T15:16:00+07:00",
-"found": "2026-12-12T13:29:50+07:00"
-},
-{
 "id": "246b1b269588",
 "title": "Zalopay ra mắt tính năng Mua sắm hoàn tiền",
 "link": "https://vietnamnet.vn/zalopay-ra-mat-tinh-nang-mua-sam-hoan-tien-2584527.html",
@@ -3148,17 +3029,6 @@
 "cat": "mxh",
 "published": "2026-12-12T15:11:00+07:00",
 "found": "2026-12-12T15:12:26+07:00"
-},
-{
-"id": "7c0398b8ecb9",
-"title": "Miền Bắc đón không khí lạnh tăng cường",
-"link": "https://kenh14.vn/mien-bac-don-khong-khi-lanh-tang-cuong-215261212080101421.chn",
-"summary": "Hôm nay (12/12), trời tiếp tục mưa rét về đêm và sáng. Ngày mai nền nhiệt tăng mạnh. Sau đó từ ngày 14-16/12, miền Bắc đón thêm không khí lạnh tăng cường khiến thời tiết tiếp tục mưa rét.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797037233850-17970372344641832968537.webp",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-12T15:10:00+07:00",
-"found": "2026-12-12T13:29:50+07:00"
 },
 {
 "id": "fbd0f18b1f3d",
@@ -3239,6 +3109,17 @@
 "found": "2026-12-12T15:42:57+07:00"
 },
 {
+"id": "3f6b8e6ab51e",
+"title": "Thông tin mới vụ bị sa thải vì khiếm nhã \"sờ mông\" đồng nghiệp nữ ở Bắc Ninh",
+"link": "https://kenh14.vn/thong-tin-moi-vu-bi-sa-thai-vi-khiem-nha-so-mong-dong-nghiep-nu-o-bac-ninh-215261212141559846.chn",
+"summary": "Sau phán quyết của phiên sơ thẩm của TAND khu vực 7 thành phố Bắc Ninh, ông L.V.M - người bị Công ty TNHH AT Việt Nam ở Bắc Ninh sa thải vì khiếm nhã \"sờ mông\" đồng nghiệp nữ tại nơi làm việc, đã có đơn kháng cáo.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797059707855-1797059708088198172316.webp",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-12T14:55:00+07:00",
+"found": "2026-12-12T15:12:26+07:00"
+},
+{
 "id": "9d5cdae41dc3",
 "title": "Bất ngờ giá đất ở Phong Nha, có lô cao gấp 12 lần giá khởi điểm",
 "link": "https://cafef.vn/bat-ngo-gia-dat-o-phong-nha-co-lo-cao-gap-12-lan-gia-khoi-diem-188261212145816971.chn",
@@ -3317,6 +3198,17 @@
 "found": "2026-12-12T14:57:16+07:00"
 },
 {
+"id": "fca5eab885b8",
+"title": "Hôm nay, lần đầu tiên 11.000 m² đường băng sân bay Gia Lâm biến thành khu trải nghiệm quốc phòng, người dân được lái mô phỏng tiêm kích MiG-21, xe tăng ngay giữa lòng Hà Nội",
+"link": "https://kenh14.vn/hom-nay-lan-dau-tien-11000-m-duong-bang-san-bay-gia-lam-bien-thanh-khu-trai-nghiem-quoc-phong-nguoi-dan-duoc-lai-mo-phong-tiem-kich-mig-21-xe-tang-ngay-giua-long-ha-noi-215261212143824897.chn",
+"summary": "Dù 9h mới mở cửa đón khách, từ sáng sớm 12/12, hàng nghìn người dân đã đổ về sân bay Gia Lâm (Hà Nội), xếp hàng chờ tham quan Triển lãm Quốc phòng Quốc tế Việt Nam 2026. Trong dòng người đông đúc có rất đông cựu chiến binh, nhiều gia đình đưa trẻ nhỏ đến trải nghiệm.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797060825130-1797060825374656980127.gif",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-12T14:39:00+07:00",
+"found": "2026-12-12T14:57:16+07:00"
+},
+{
 "id": "25da8d278805",
 "title": "Toàn cảnh diện mạo khu vực quy hoạch TOD tổ hợp ga Thủ Thiêm",
 "link": "https://tuoitre.vn/toan-canh-dien-mao-khu-vuc-quy-hoach-tod-to-hop-ga-thu-thiem-100261212095829096.htm",
@@ -3326,17 +3218,6 @@
 "cat": "xh",
 "published": "2026-12-12T14:39:00+07:00",
 "found": "2026-12-12T15:42:57+07:00"
-},
-{
-"id": "6b05fb7d21e7",
-"title": "Quỹ của vợ chồng ông Phạm Nhật Vượng vừa khánh thành thêm 1 cây cầu ở vùng biên giới: Dài hơn 37m, rộng 7,5m, tổng vốn đầu tư hơn 12 tỷ đồng",
-"link": "https://kenh14.vn/quy-cua-vo-chong-ong-pham-nhat-vuong-vua-khanh-thanh-them-1-cay-cau-o-vung-bien-gioi-dai-hon-37m-rong-75m-tong-von-dau-tu-hon-12-ty-dong-215261211212209207.chn",
-"summary": "Công trình được xây dựng bằng bê tông cốt thép và bê tông cốt thép dự ứng lực, có chiều dài toàn cầu 37,1m, chiều rộng mặt cầu 7,5m.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/11/avatar1796998811363-17969988118282122300936.jpg",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-12T14:37:00+07:00",
-"found": "2026-12-12T08:00:14+07:00"
 },
 {
 "id": "c47d3e6f986e",
@@ -3380,6 +3261,28 @@
 "source": "Dân Trí",
 "cat": "xh",
 "published": "2026-12-12T14:31:41+07:00",
+"found": "2026-12-12T14:57:16+07:00"
+},
+{
+"id": "9f339a5cb61c",
+"title": "Cô gái 19 tuổi ngã tử vong khi truy đuổi hung thủ cướp giật túi xách",
+"link": "https://kenh14.vn/co-gai-19-tuoi-nga-tu-vong-khi-truy-duoi-hung-thu-cuop-giat-tui-xach-215261212141425969.chn",
+"summary": "Bị đối tượng đi xe máy áp sát cướp giật túi xách, hai cô gái 19 tuổi ở Tuyên Quang đã truy đuổi theo và không may gặp tai nạn khiến một người tử vong. Lực lượng Công an xã Tam Đảo (tỉnh Phú Thọ) đã nhanh chóng truy vết, bắt giữ nghi phạm N.V.N. sau khoảng 2 giờ gây án.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797059618225-17970596185351234228194.webp",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-12T14:31:00+07:00",
+"found": "2026-12-12T14:57:16+07:00"
+},
+{
+"id": "8fb429f31e49",
+"title": "Môi giới bất động sản chật vật, phải chạy thêm xe ôm, đi bán lịch Tết",
+"link": "https://kenh14.vn/moi-gioi-bat-dong-san-chat-vat-phai-chay-them-xe-om-di-ban-lich-tet-215261212141041533.chn",
+"summary": "Thị trường trầm lắng khiến nhiều môi giới nhà đất phải tìm thêm việc làm để trang trải cuộc sống. Các sàn giao dịch cũng xoay xở với các hướng kinh doanh mới để duy trì hoạt động.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797059399708-17970594001031882793380.webp",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-12T14:30:00+07:00",
 "found": "2026-12-12T14:57:16+07:00"
 },
 {
@@ -3446,6 +3349,17 @@
 "source": "Thanh Niên",
 "cat": "tc",
 "published": "2026-12-12T14:21:00+07:00",
+"found": "2026-12-12T14:57:16+07:00"
+},
+{
+"id": "e8e0a76be791",
+"title": "Nhà máy điện hạt nhân đầu tiên của Việt Nam có tín hiệu quan trọng về công nghệ",
+"link": "https://kenh14.vn/nha-may-dien-hat-nhan-dau-tien-cua-viet-nam-co-tin-hieu-quan-trong-ve-cong-nghe-215261212132558287.chn",
+"summary": "Việt Nam chuẩn bị đồng bộ hạ tầng, nhân lực để đưa điện hạt nhân Ninh Thuận vào vận hành.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797056711871-1797056712166134322104.jpg",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-12T14:18:00+07:00",
 "found": "2026-12-12T14:57:16+07:00"
 },
 {
@@ -3670,6 +3584,17 @@
 "found": "2026-12-12T14:00:11+07:00"
 },
 {
+"id": "7ee276a66be8",
+"title": "Tập đoàn du lịch tích hợp hàng đầu châu Á xây tháp cao 79m, mái rộng 44m lấy cảm hứng từ khăn của hoàng hậu cuối cùng của Việt Nam: Du khách được đi cáp treo giữ kỷ lục Guinness không giới hạn số lần",
+"link": "https://kenh14.vn/tap-doan-du-lich-tich-hop-hang-dau-chau-a-xay-thap-cao-79m-mai-rong-44m-lay-cam-hung-tu-khan-cua-hoang-hau-cuoi-cung-cua-viet-nam-du-khach-duoc-di-cap-treo-giu-ky-luc-guinness-khong-gioi-han-so-lan-215261212132446508.chn",
+"summary": "Bên cạnh những công trình kiến trúc mang đậm bản sắc văn hóa Việt Nam, khu nghỉ dưỡng vừa khai trương tại Phú Quốc còn mang đến cho du khách hàng loạt đặc quyền trong cùng một gói lưu trú.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797056636670-17970566423071115668436.jpg",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-12T13:39:00+07:00",
+"found": "2026-12-12T14:00:11+07:00"
+},
+{
 "id": "84cd103674a8",
 "title": "TP.HCM tìm nhân chứng về mộ liệt sĩ Mậu Thân ở khu vực Chợ Lớn",
 "link": "https://thanhnien.vn/tphcm-tim-nhan-chung-ve-mo-liet-si-mau-than-o-khu-vuc-cho-lon-185261212132100602.htm",
@@ -3737,6 +3662,17 @@
 "found": "2026-12-12T14:00:11+07:00"
 },
 {
+"id": "938fcd7e8f52",
+"title": "Việt Nam có thêm sân vận động 20.000 chỗ ngồi, rộng hơn 9,4ha tại miền Tây",
+"link": "https://kenh14.vn/viet-nam-co-them-san-van-dong-20000-cho-ngoi-rong-hon-94ha-tai-mien-tay-215261212131552608.chn",
+"summary": "Dự án Sân vận động tỉnh An Giang chính thức được khởi công tại phường Long Xuyên, tỉnh An Giang vào sáng ngày 10/12. Công trình có diện tích hơn 9,4ha, sức chứa 20.000 chỗ ngồi, tổng mức đầu tư sau điều chỉnh là 546,6 tỷ đồng.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797056100499-17970561008641030642133.png",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-12T13:25:00+07:00",
+"found": "2026-12-12T13:45:00+07:00"
+},
+{
 "id": "15c23575cff1",
 "title": "Chuỗi bánh ngọt nổi tiếng Thái Lan After You sắp có mặt tại TP.HCM?",
 "link": "https://tuoitre.vn/chuoi-banh-ngot-noi-tieng-thai-lan-after-you-sap-co-mat-tai-tphcm-100261211234005781.htm",
@@ -3767,6 +3703,17 @@
 "source": "VietnamNet",
 "cat": "xh",
 "published": "2026-12-12T13:22:59+07:00",
+"found": "2026-12-12T13:29:50+07:00"
+},
+{
+"id": "a270c50e9c64",
+"title": "Trước Tết Nguyên đán 2027, một số nhóm người Việt Nam sẽ được nhận khoản hỗ trợ từ 240.000 đồng đến 10 triệu đồng",
+"link": "https://kenh14.vn/truoc-tet-nguyen-dan-2027-mot-so-nhom-nguoi-viet-nam-se-duoc-nhan-khoan-ho-tro-tu-240000-dong-den-10-trieu-dong-215261212132652086.chn",
+"summary": "Những nhóm người Việt Nam sẽ được nhận khoản hỗ trợ bao gồm những ai?",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797056798672-17970567990331811999913.png",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-12T13:19:00+07:00",
 "found": "2026-12-12T13:29:50+07:00"
 },
 {
@@ -3860,6 +3807,17 @@
 "found": "2026-12-12T13:29:50+07:00"
 },
 {
+"id": "b6ba0b3654b2",
+"title": "5 cá nhân ở Hà Nội, Hải Phòng đứng sau thương vụ 18.313 tỷ đồng mua 3.790 căn hộ Thủ Thiêm",
+"link": "https://kenh14.vn/5-ca-nhan-o-ha-noi-hai-phong-dung-sau-thuong-vu-18313-ty-dong-mua-3790-can-ho-thu-thiem-215261212131207181.chn",
+"summary": "Công ty CP Đầu tư và Phát triển Bất động sản Solistia, đơn vị trúng đấu giá 3.790 căn hộ tái định cư tại Thủ Thiêm với giá hơn 18.313 tỷ đồng, được thành lập bởi 5 cá nhân, có địa chỉ tại Hà Nội và Hải Phòng.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797055895978-1797055896396746279767.png",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-12T13:04:00+07:00",
+"found": "2026-12-12T13:29:50+07:00"
+},
+{
 "id": "e890f86bed68",
 "title": "Bỗng dưng thành chủ doanh nghiệp vì lộ thông tin cá nhân",
 "link": "https://vietnamnet.vn/bong-dung-thanh-chu-doanh-nghiep-vi-lo-thong-tin-ca-nhan-2584493.html",
@@ -3868,6 +3826,17 @@
 "source": "VietnamNet",
 "cat": "xh",
 "published": "2026-12-12T13:01:06+07:00",
+"found": "2026-12-12T13:29:50+07:00"
+},
+{
+"id": "627daea22de5",
+"title": "Trượt chân ngã xuống sông, cháu bé 6 tuổi chết đuối thương tâm",
+"link": "https://kenh14.vn/truot-chan-nga-xuong-song-chau-be-6-tuoi-chet-duoi-thuong-tam-215261212130906649.chn",
+"summary": "Cháu bé 6 tuổi ra khu vực gần sông Hương đoạn qua phường Kim Long (TP Huế) chơi nhưng không may trượt chân ngã xuống nước, chết đuối thương tâm.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797055697524-1797055697863896615360.jpg",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-12T13:01:00+07:00",
 "found": "2026-12-12T13:29:50+07:00"
 },
 {
@@ -3890,6 +3859,17 @@
 "source": "VnExpress",
 "cat": "xh",
 "published": "2026-12-12T12:57:10+07:00",
+"found": "2026-12-12T13:29:50+07:00"
+},
+{
+"id": "e435be10f828",
+"title": "Ép bé gái 15 tuổi về phòng trọ hành hung, giao cấu nhiều lần chỉ vì ghen tuông",
+"link": "https://kenh14.vn/ep-be-gai-15-tuoi-ve-phong-tro-hanh-hung-giao-cau-nhieu-lan-chi-vi-ghen-tuong-215261212120830073.chn",
+"summary": "Nghi ngờ bé gái 15 tuổi có tình cảm với người khác, Bùi Văn Trường (22 tuổi, trú tại Phú Thọ) đã ép nạn nhân về phòng trọ, dùng vũ lực khống chế, hành hung rồi nhiều lần thực hiện hành vi giao cấu.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797052097469-17970520988421105648760.webp",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-12T12:53:00+07:00",
 "found": "2026-12-12T13:29:50+07:00"
 },
 {
@@ -3970,6 +3950,17 @@
 "source": "VietnamNet",
 "cat": "xh",
 "published": "2026-12-12T12:37:05+07:00",
+"found": "2026-12-12T13:29:50+07:00"
+},
+{
+"id": "b8088c6d3cf9",
+"title": "Thanh tra Chính phủ: 70 loại thuốc nhập khẩu đến tay người bệnh 'chênh giá' lên gần 75%",
+"link": "https://kenh14.vn/thanh-tra-chinh-phu-70-loai-thuoc-nhap-khau-den-tay-nguoi-benh-chenh-gia-len-gan-75-215261212120940798.chn",
+"summary": "Qua xác minh 70 thuốc nhập khẩu của 32 doanh nghiệp, Thanh tra Chính phủ ghi nhận giá bán đến người bệnh cao hơn giá nhập khẩu bình quân 74,5%. Trong đó, có 13 thuốc có giá bán cao hơn giá nhập khẩu trên 100%.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797052143467-17970521440021870967910.webp",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-12T12:37:00+07:00",
 "found": "2026-12-12T13:29:50+07:00"
 },
 {
@@ -4296,6 +4287,17 @@
 "found": "2026-12-12T13:29:50+07:00"
 },
 {
+"id": "dd03ac15a24c",
+"title": "Bất ngờ giá đất ở Phong Nha, có lô cao gấp 12 lần giá khởi điểm",
+"link": "https://kenh14.vn/bat-ngo-gia-dat-o-phong-nha-co-lo-cao-gap-12-lan-gia-khoi-diem-215261212110555115.chn",
+"summary": "Trong khi thị trường bất động sản ở khu vực trung tâm Đồng Hới (Quảng Trị) khá trầm lắng, có những lô đất đưa ra đấu giá lần thứ hai vẫn không có người tham gia, thì phiên đấu giá 31 lô đất tại xã Phong Nha lại gây bất ngờ khi thu về 58,2 tỷ đồng, gần gấp 4 lần tổng giá khởi…",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797048322623-1797048323555142256949.webp",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-12T11:41:00+07:00",
+"found": "2026-12-12T13:29:50+07:00"
+},
+{
 "id": "1e153c1c6fcd",
 "title": "Sau hơn 12 năm, Tây Ninh chấm dứt dự án Nhà máy bột giấy Phương Nam 3.400 tỉ đồng",
 "link": "https://tuoitre.vn/sau-hon-12-nam-tay-ninh-cham-dut-du-an-nha-may-bot-giay-phuong-nam-3400-ti-dong-100261212095904968.htm",
@@ -4530,6 +4532,17 @@
 "found": "2026-12-12T13:29:50+07:00"
 },
 {
+"id": "3053ef1a63f7",
+"title": "Hơn 1.000 km dây đèn biến Nhà thờ Đức Bà Sài Gòn thành \"tọa độ\" rực rỡ, nhiều người tràn xuống lòng đường check-in",
+"link": "https://kenh14.vn/hon-1000-km-day-den-bien-nha-tho-duc-ba-sai-gon-thanh-toa-do-ruc-ro-nhieu-nguoi-tran-xuong-long-duong-check-in-215261212100723315.chn",
+"summary": "Khi hệ thống đèn trang trí Nhà thờ Đức Bà Sài Gòn được thắp sáng, khu vực xung quanh nhanh chóng trở thành điểm check-in thu hút đông đảo người dân và du khách. Tuy nhiên, lượng khách đổ về quá đông khiến nhiều người tràn xuống lòng đường chụp ảnh, gây ảnh hưởng đến việc lưu…",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797044698744-1797044702671751936445.gif",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-12T11:00:00+07:00",
+"found": "2026-12-12T13:29:50+07:00"
+},
+{
 "id": "970087c5001b",
 "title": "Từ Beyond Success - Vượt trên thành công tới góc nhìn mới về sự thịnh vượng của VPBank Diamond",
 "link": "https://cafef.vn/tu-beyond-success-vuot-tren-thanh-cong-toi-goc-nhin-moi-ve-su-thinh-vuong-cua-vpbank-diamond-188261212105407239.chn",
@@ -4582,6 +4595,17 @@
 "source": "VnExpress",
 "cat": "mxh",
 "published": "2026-12-12T10:55:41+07:00",
+"found": "2026-12-12T13:29:50+07:00"
+},
+{
+"id": "18cbe2f92b2a",
+"title": "Samsung rót 1,85 tỷ USD, LG chi thêm 1 tỷ USD, tuyên bố tuyển toàn bộ nhân viên mới tại Việt Nam: Hai ông lớn Hàn Quốc đang đua sản xuất thứ gì tại Việt Nam?",
+"link": "https://kenh14.vn/samsung-rot-185-ty-usd-lg-chi-them-1-ty-usd-tuyen-bo-tuyen-toan-bo-nhan-vien-moi-tai-viet-nam-hai-ong-lon-han-quoc-dang-dua-san-xuat-thu-gi-tai-viet-nam-215261212101543512.chn",
+"summary": "Sau một thập kỷ xây dựng cứ điểm sản xuất có doanh thu lũy kế 25 tỷ USD tại Việt Nam, LG Innotek đang đưa một lĩnh vực kinh doanh có biên lợi nhuận cao gấp 3 lần mảng sản xuất camera đến Hải Phòng.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797045312960-1797045315207938079594.jpg",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-12T10:53:00+07:00",
 "found": "2026-12-12T13:29:50+07:00"
 },
 {
@@ -4758,6 +4782,17 @@
 "source": "VnExpress",
 "cat": "mxh",
 "published": "2026-12-12T10:25:39+07:00",
+"found": "2026-12-12T13:29:50+07:00"
+},
+{
+"id": "c0d3376c7172",
+"title": "Việt Nam có ngọn núi cao 1.382m, nằm cạnh vùng suối khoáng nóng nổi tiếng lên tới 72 độ C: Khu vực này sắp hình thành quần thể đô thị nghỉ dưỡng gần 1.850ha, sẽ nghiên cứu làm cáp treo lên đỉnh núi",
+"link": "https://kenh14.vn/viet-nam-co-ngon-nui-cao-1382m-nam-canh-vung-suoi-khoang-nong-noi-tieng-len-toi-72-do-c-khu-vuc-nay-sap-hinh-thanh-quan-the-do-thi-nghi-duong-gan-1850ha-se-nghien-cuu-lam-cap-treo-len-dinh-nui-215261212101805611.chn",
+"summary": "Quy hoạch Quần thể đô thị nghỉ dưỡng và du lịch sinh thái Thạch Bích - Núi Chúa sẽ nghiên cứu tuyến cáp treo kết nối chân núi, thân núi và đỉnh Núi Chúa.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797045388260-17970453889201188351984.png",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-12T10:25:00+07:00",
 "found": "2026-12-12T13:29:50+07:00"
 },
 {
@@ -5080,6 +5115,17 @@
 "found": "2026-12-12T13:29:50+07:00"
 },
 {
+"id": "377b913fa5b5",
+"title": "Tỷ phú Trần Đình Long hợp tác với đơn vị thuộc Bộ Quốc phòng làm chủ công nghệ sản xuất ray đường sắt tốc độ cao",
+"link": "https://kenh14.vn/ty-phu-tran-dinh-long-hop-tac-voi-don-vi-thuoc-bo-quoc-phong-lam-chu-cong-nghe-san-xuat-ray-duong-sat-toc-do-cao-215261212083941559.chn",
+"summary": "Hòa Phát (HPG) sẽ phối hợp với Viện Công nghệ thuộc Tổng cục Công nghiệp Quốc phòng nghiên cứu sản xuất ray và phụ kiện đường sắt theo tiêu chuẩn châu Âu, hướng tới sản xuất hàng loạt tại Việt Nam.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797039507334-1797039508862179799725.jpg",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-12T09:54:00+07:00",
+"found": "2026-12-12T13:29:50+07:00"
+},
+{
 "id": "c7a9f99ff08e",
 "title": "MB (MBB) hoàn tất chào bán gần 200 triệu cổ phiếu riêng lẻ, nâng vốn điều lệ lên hơn 102.686 tỷ đồng",
 "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUmwyU3VuNmxtb21QSjFNQ05qcjB4VkVDMV9EVURyQzJtVXpWMXBwWmN4dng3YlJnVFlwd05UcGlLQVZ4MVpTZk0tTDg5MGZrV3JXZW1tNG5hWmZlQ0RMNWVCTGJVbzRrT3Z1a1JzSmdUYk5IYXgyV2JQUThpb29ldDJyQWpvSTZXdi1ncmpMSWlvdUg2dzI0dFZ2dnZZUXdIOG5TNlMtSGtuZjQwQ1Q4SFFoVzUtV2NiNzdQMFN4Ni1reVFnVjBRVXpn?oc=5",
@@ -5264,6 +5310,17 @@
 "source": "Dân Trí",
 "cat": "bds",
 "published": "2026-12-12T09:31:17+07:00",
+"found": "2026-12-12T13:29:50+07:00"
+},
+{
+"id": "7238c4dc4a1b",
+"title": "Xôn xao bữa tiệc gần 4,8 triệu đồng cho 16 người ở Phan Thiết: Khách tố đồ ăn ít, chủ dịch vụ lên tiếng, chính quyền tiến hành xác minh",
+"link": "https://kenh14.vn/xon-xao-bua-tiec-gan-48-trieu-dong-cho-16-nguoi-o-phan-thiet-khach-to-do-an-it-chu-dich-vu-len-tieng-chinh-quyen-tien-hanh-xac-minh-21526121209243838.chn",
+"summary": "Mạng xã hội đang xôn xao trước phản ánh của một nữ du khách về bữa tiệc BBQ gần 4,8 triệu đồng dành cho 16 người tại Phan Thiết. Sau những tranh cãi giữa khách hàng và người cung cấp dịch vụ, chính quyền địa phương đã vào cuộc xác minh và xác định vụ việc không xảy ra tại Mũi Né…",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797042253301-1797042253963363644640.jpg",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-12T09:31:00+07:00",
 "found": "2026-12-12T13:29:50+07:00"
 },
 {
@@ -5542,6 +5599,28 @@
 "found": "2026-12-12T13:29:50+07:00"
 },
 {
+"id": "ec5a08bdaffc",
+"title": "Sập bẫy AI livestream, hơn 400 tỷ đồng \"bốc hơi\"",
+"link": "https://kenh14.vn/sap-bay-ai-livestream-hon-400-ty-dong-boc-hoi-215261212080532304.chn",
+"summary": "Quảng bá ứng dụng AI livestream bán hàng tự động, hứa trả hoa hồng hấp dẫn, nhóm đối tượng đứng sau TATAO LIVE đã dụ dỗ người dân nộp tiền đầu tư rồi đánh sập hệ thống, chiếm đoạt hơn 400 tỷ đồng.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797037509278-1797037510098899195594.webp",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-12T08:56:00+07:00",
+"found": "2026-12-12T13:29:50+07:00"
+},
+{
+"id": "bf8cf6fdef7f",
+"title": "Quy định mới về thiết bị giám sát, ghi nhận hình ảnh trên xe ô tô sẽ chính thức có hiệu lực từ 1/7/2027",
+"link": "https://kenh14.vn/quy-dinh-moi-ve-thiet-bi-giam-sat-ghi-nhan-hinh-anh-tren-xe-o-to-se-chinh-thuc-co-hieu-luc-tu-1-7-2027-215261211210039906.chn",
+"summary": "Dưới đây là quy định về lộ trình lắp đặt thiết bị; yêu cầu quản lý dữ liệu giám sát theo quy định mới.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/11/avatar1796997516767-17969975208951063236301.png",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-12T08:54:00+07:00",
+"found": "2026-12-12T13:29:50+07:00"
+},
+{
 "id": "4e3db96fa50c",
 "title": "Tỷ giá USD hôm nay 12/12: USD trong nước giảm trái chiều thế giới, nhiều thành viên Fed dự báo tăng lãi suất 3 lần",
 "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONm00ZW9OVzNxRVNvamI3djhfVno2MkR3bEN1YmNPR2hMWUdUcnE2cmJMakI5QjFzRlp0WlRxNE9taWdaWnVmZmtHNzVPcHZ4cE0tSTBLZWFDUjdjLWNtQzBTc2JhVnFTMHo5Mm5LVXJJZ0JwbGozZ0NFUXNPRndRcGZ0T1NreEdoVkI3ZGMxQ0hfZDZxMzhIc2xJTklGTE53aWFZWkZjUzdNUW9NU0lDaDNNWm1VR2wxR2lCSnRObFB1aXI0SnNGZkhhS3dOWHNWTnlieE4tRjJCUG5wZ3c?oc=5",
@@ -5608,6 +5687,17 @@
 "found": "2026-12-12T13:29:50+07:00"
 },
 {
+"id": "cddac478ed9a",
+"title": "Camera AI ở Hà Nội phát hiện 377 tài xế chạy quá tốc độ",
+"link": "https://kenh14.vn/camera-ai-o-ha-noi-phat-hien-377-tai-xe-chay-qua-toc-do-215261212075642192.chn",
+"summary": "Theo thống kê trong 7 ngày, hệ thống camera AI của Công an TP Hà Nội phát hiện 377 trường hợp người điều khiển phương tiện chạy quá tốc độ.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797036940201-17970369408271283822519.webp",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-12T08:35:00+07:00",
+"found": "2026-12-12T13:29:50+07:00"
+},
+{
 "id": "6a695eb16ed0",
 "title": "Người trẻ cần làm gì để khởi nghiệp trong kinh tế số?",
 "link": "https://thanhnien.vn/nguoi-tre-can-lam-gi-de-khoi-nghiep-trong-kinh-te-so-185261211231032688.htm",
@@ -5649,6 +5739,17 @@
 "source": "Tuổi Trẻ",
 "cat": "mxh",
 "published": "2026-12-12T08:19:00+07:00",
+"found": "2026-12-12T13:29:50+07:00"
+},
+{
+"id": "2990ad349641",
+"title": "Từ 9h hôm nay, Triển lãm Quốc phòng mở cửa miễn phí đón người dân",
+"link": "https://kenh14.vn/tu-9h-hom-nay-trien-lam-quoc-phong-mo-cua-mien-phi-don-nguoi-dan-215261212075945161.chn",
+"summary": "Người dân có hai ngày cuối tuần (ngày 12 đến 13/12) để khám phá vũ khí, khí tài tại sân bay Gia Lâm (Hà Nội), trải nghiệm lái tiêm kích qua công nghệ thực tế ảo và thử sức với các hoạt động quân sự. Khách cần lưu ý đăng ký, giấy tờ và đường vào triển lãm.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797037151014-17970371513531687402475.webp",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-12T08:16:00+07:00",
 "found": "2026-12-12T13:29:50+07:00"
 },
 {
@@ -5705,6 +5806,17 @@
 "cat": "tc",
 "published": "2026-12-12T08:10:31+07:00",
 "found": "2026-12-12T08:15:24+07:00"
+},
+{
+"id": "7c0398b8ecb9",
+"title": "Miền Bắc đón không khí lạnh tăng cường",
+"link": "https://kenh14.vn/mien-bac-don-khong-khi-lanh-tang-cuong-215261212080101421.chn",
+"summary": "Hôm nay (12/12), trời tiếp tục mưa rét về đêm và sáng. Ngày mai nền nhiệt tăng mạnh. Sau đó từ ngày 14-16/12, miền Bắc đón thêm không khí lạnh tăng cường khiến thời tiết tiếp tục mưa rét.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797037233850-17970372344641832968537.webp",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-12T08:10:00+07:00",
+"found": "2026-12-12T13:29:50+07:00"
 },
 {
 "id": "94fe34b5fafe",
@@ -5881,6 +5993,17 @@
 "cat": "mxh",
 "published": "2026-12-12T07:40:00+07:00",
 "traffic": "100+",
+"found": "2026-12-12T08:00:14+07:00"
+},
+{
+"id": "6b05fb7d21e7",
+"title": "Quỹ của vợ chồng ông Phạm Nhật Vượng vừa khánh thành thêm 1 cây cầu ở vùng biên giới: Dài hơn 37m, rộng 7,5m, tổng vốn đầu tư hơn 12 tỷ đồng",
+"link": "https://kenh14.vn/quy-cua-vo-chong-ong-pham-nhat-vuong-vua-khanh-thanh-them-1-cay-cau-o-vung-bien-gioi-dai-hon-37m-rong-75m-tong-von-dau-tu-hon-12-ty-dong-215261211212209207.chn",
+"summary": "Công trình được xây dựng bằng bê tông cốt thép và bê tông cốt thép dự ứng lực, có chiều dài toàn cầu 37,1m, chiều rộng mặt cầu 7,5m.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/11/avatar1796998811363-17969988118282122300936.jpg",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-12T07:37:00+07:00",
 "found": "2026-12-12T08:00:14+07:00"
 },
 {
@@ -27798,127 +27921,6 @@
 "cat": "tc",
 "published": "2026-12-09T16:58:00+07:00",
 "found": "2026-12-09T19:29:46+07:00"
-},
-{
-"id": "ab26009ecdc6",
-"title": "Siêu thị TP.HCM giảm giá sâu loạt mặt hàng, sản phẩm phục vụ Tết rộn ràng lên kệ",
-"link": "https://tuoitre.vn/sieu-thi-tphcm-giam-gia-sau-loat-mat-hang-san-pham-phuc-vu-tet-ron-rang-len-ke-100261209151411498.htm",
-"summary": "Không khí mua sắm đang nhộn nhịp tại các hệ thống siêu thị ở TP.HCM, với hàng loạt chương trình giảm giá sâu trên nhiều ngành hàng thiết yếu và các mặt hàng phục vụ Tết cũng đã lên kệ.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/9/mua-sam-17968025445882058086311-17968110269452048860642-0-303-1304-2389-crop-1796811051827675017581.jpg",
-"source": "Tuổi Trẻ",
-"cat": "tc",
-"published": "2026-12-09T16:57:00+07:00",
-"found": "2026-12-09T19:29:46+07:00"
-},
-{
-"id": "3e8d2407fe1a",
-"title": "Cà Mau xây Cung Thiếu nhi hơn 367 tỉ với sân hình trái đất",
-"link": "https://thanhnien.vn/ca-mau-xay-cung-thieu-nhi-hon-367-ti-voi-san-hinh-trai-dat-185261208171718007.htm",
-"summary": "Đối diện Công viên Thanh niên, Cà Mau sẽ xây Cung Thiếu nhi hơn 367 tỉ đồng. Điểm nhấn của khuôn viên rộng khoảng 6,25 ha là sân hình trái đất rộng 4.540 m², cùng quảng trường sân khấu ngoài trời và phòng chiếu phim.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/9/phoi-canh-cung-thieu-nhi-ca-mau-17968094544851943468368-91-121-906-1425-crop-17968094825821800353350.png",
-"source": "Thanh Niên",
-"cat": "mxh",
-"published": "2026-12-09T16:56:00+07:00",
-"found": "2026-12-09T19:29:46+07:00"
-},
-{
-"id": "b9c707aaf681",
-"title": "Sân bay Long Thành trước bài toán tái cấu trúc hàng không phía Nam",
-"link": "https://dantri.com.vn/kinh-doanh/san-bay-long-thanh-truoc-bai-toan-tai-cau-truc-hang-khong-phia-nam-20261209080343941.htm",
-"summary": "(Dân trí) - Sân bay Long Thành được kỳ vọng mở ra cấu trúc mới cho hàng không phía Nam. Tuy vậy, kết nối giao thông, phân chia đường bay với Tân Sơn Nhất và mức độ sẵn sàng của hãng bay vẫn là những bài toán cần được giải quyết thấu đáo.",
-"image": "https://cdnphoto.dantri.com.vn/CU9jUUrA12kHj6tfSh2_tZDCb6g=/2026/12/09/2aoborid8l6edoq68zmztiqvvdsy1zybrko1lggu-1796777113191.jpg",
-"source": "Dân Trí",
-"cat": "tc",
-"published": "2026-12-09T16:54:56+07:00",
-"found": "2026-12-09T19:29:46+07:00"
-},
-{
-"id": "57a4989cbcd8",
-"title": "Cận cảnh khu đất sắp xây tòa tháp Trump Tower 86 tầng, cao nhất Thủ đô",
-"link": "https://kenh14.vn/can-canh-khu-dat-sap-xay-toa-thap-trump-tower-86-tang-cao-nhat-thu-do-215261209150419941.chn",
-"summary": "Khu đất dự kiến xây dựng Trump Tower 86 tầng nằm tại vị trí đắc địa Ngoại giao đoàn, đối diện Thiso Mall và gần nhiều công trình lớn như bệnh viện Quốc tế Mặt Trời Hà Nội, Trung tâm R&D Samsung và Công viên Hòa Bình.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/9/avatar1796803414702-17968034151621375774643.jpg",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-09T16:54:00+07:00",
-"found": "2026-12-09T19:29:46+07:00"
-},
-{
-"id": "d4b7c9ea023b",
-"title": "Chuyển khoản nhầm 1 tỉ đồng, người phụ nữ nhận lại tiền sau chưa đầy 24 giờ",
-"link": "https://thanhnien.vn/chuyen-khoan-nham-1-ti-dong-nguoi-phu-nu-nhan-lai-tien-sau-chua-day-24-gio-185261209151246749.htm",
-"summary": "Công an phường Quy Nhơn Nam (Gia Lai) phối hợp Ngân hàng ACB xác minh, vận động người nhận tiền hoàn trả 1 tỉ đồng cho người phụ nữ chuyển khoản nhầm.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/9/edit-93578387919145864860398027793315918271310556n-17968035370861628669645-342-255-1327-1832-crop-179680379267837554866.jpeg",
-"source": "Thanh Niên",
-"cat": "xh",
-"published": "2026-12-09T16:53:00+07:00",
-"found": "2026-12-09T19:29:46+07:00"
-},
-{
-"id": "b3e289aced12",
-"title": "Xác minh, xử lý vụ học sinh đánh bạn",
-"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeWt1WDhuaERicmhkMUZ4N2FNai01RC1QM1hwWENpallIUm5jVGphdm9sNlByRkVKVXNUUzlSMTVMTUl6TEZhcC1qRWZzT2FwZ3FxeHA0TGdNYVp2TDc0NkkwLVFFLWdsaE5ZeW16Tmc3V3I2MlBGUTdjeUhRV0xSaF9kZUZjdERSUnZJ?oc=5",
-"summary": "Nguồn: chinhsachcuocsong.vnanet.vn",
-"image": "",
-"source": "Google News",
-"cat": "xh",
-"published": "2026-12-09T16:50:00+07:00",
-"found": "2026-12-09T19:29:46+07:00"
-},
-{
-"id": "9e25a116db69",
-"title": "Đà Nẵng làm cách nào để giải bài toán nơi thừa, nơi thiếu cán bộ cấp xã?",
-"link": "https://thanhnien.vn/da-nang-lam-cach-nao-de-giai-bai-toan-noi-thua-noi-thieu-can-bo-cap-xa-185261209135947764.htm",
-"summary": "Trước tình trạng nơi thừa, nơi thiếu nhân lực sau sắp xếp đơn vị hành chính, thành phố Đà Nẵng dự kiến thành lập 7 - 10 tổ liên ngành hỗ trợ xã, phường, đồng thời điều chuyển cán bộ, công chức đến những địa bàn đang thiếu nhân lực.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/9/tnw-img1625-1796799453666786213382-0-0-1585-2536-crop-17967995367461206959736.jpg",
-"source": "Thanh Niên",
-"cat": "xh",
-"published": "2026-12-09T16:48:00+07:00",
-"found": "2026-12-09T19:29:46+07:00"
-},
-{
-"id": "37febe30e12f",
-"title": "Ba cha con đánh nam nhân viên bảo vệ gãy 6 xương sườn",
-"link": "https://vietnamnet.vn/danh-nam-nhan-vien-bao-ve-gay-6-xuong-suon-ba-cha-con-bi-khoi-to-2583535.html",
-"summary": "Ba cha con ở Nghệ An vừa bị khởi tố sau khi hành hung nhân viên bảo vệ của một công ty, khiến nạn nhân bị gãy 6 xương sườn.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/9/danh-nam-nhan-vien-bao-ve-gay-6-xuong-suon-ba-cha-con-bi-khoi-to-2662.webp?width=0&s=NcZYfsC3mweY2K7OdxpGEg",
-"source": "VietnamNet",
-"cat": "xh",
-"published": "2026-12-09T16:47:09+07:00",
-"found": "2026-12-09T19:29:46+07:00"
-},
-{
-"id": "384f6f1ca1b8",
-"title": "TPHCM xem xét nới điều kiện tách thửa đất",
-"link": "https://cafef.vn/tphcm-xem-xet-noi-dieu-kien-tach-thua-dat-188261209144707039.chn",
-"summary": "Ông Nguyễn Toàn Thắng - Giám đốc Sở Nông nghiệp và Môi trường TPHCM cho biết, đang tổng hợp ý kiến, có thể sửa theo hướng một trong hai loại đất ở hoặc đất nông nghiệp đủ điều kiện thì sẽ được tách thửa nhằm đáp ứng nhu cầu của người dân.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/9/avatar1796802399692-1796802403244993751344.webp",
-"source": "CafeF",
-"cat": "bds",
-"published": "2026-12-09T16:47:00+07:00",
-"found": "2026-12-09T19:29:46+07:00"
-},
-{
-"id": "4924cbfc1e1d",
-"title": "Tin không khí lạnh mới nhất: Miền Bắc đón gió mùa Đông Bắc nhiều nơi rét dưới 15 độ, nền nhiệt Hà Nội giảm còn bao nhiêu?",
-"link": "https://kenh14.vn/tin-khong-khi-lanh-moi-nhat-mien-bac-don-gio-mua-dong-bac-nhieu-noi-ret-duoi-15-do-nen-nhiet-ha-noi-giam-con-bao-nhieu-215261209155707196.chn",
-"summary": "Không khí lạnh tràn xuống từ đêm 9/12 khiến miền Bắc chuyển rét, nhiệt độ thấp nhất phổ biến 16-19 độ C, vùng núi có nơi dưới 15 độ C, Hà Nội giảm còn 17-19 độ C.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/9/avatar1796806544179-17968065446551546453605.jpg",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-09T16:47:00+07:00",
-"found": "2026-12-09T19:29:46+07:00"
-},
-{
-"id": "1c8f6251f990",
-"title": "Sân bay Long Thành lùi khai thác, bất động sản Đồng Nai ảnh hưởng",
-"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMlBjZ1lxQ1I3YV9QX3A5bDluZnMzWE1lVXIxZFdCUTEzZjByTVVyTTA1UWV6MndvbVozRTdUZU5QQ3RVeFRpRlR4YlpObWl4aXBrZW1DUWZqMjlKUm54aktWWjhvaWtyRzJFYlRVUzYtUUxuWWtWWlVaR1ZMU3ZtMmFrOG1Qc1dyNWIwY3I5YV9lVXM0NUZfcGozS19rUQ?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "bds",
-"published": "2026-12-09T16:46:05+07:00",
-"found": "2026-12-11T07:29:55+07:00"
 }
 ]
 }
