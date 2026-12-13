@@ -12,6 +12,7 @@ import json
 import re
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -126,10 +127,21 @@ def parse_date(value: str | None) -> datetime | None:
     return dt.astimezone(VN_TZ)
 
 
-def fetch(url: str) -> bytes:
+def fetch(url: str, tries: int = 3) -> bytes:
+    """Tải RSS; thử lại khi máy chủ lỗi tạm thời (5xx/429) hoặc quá thời gian chờ."""
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/rss+xml, application/xml, text/xml, */*"})
-    with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
-        return resp.read()
+    for i in range(tries):
+        try:
+            with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
+                return resp.read()
+        except urllib.error.HTTPError as e:
+            if i == tries - 1 or (e.code < 500 and e.code != 429):
+                raise
+        except (TimeoutError, urllib.error.URLError):
+            if i == tries - 1:
+                raise
+        time.sleep(3 * (i + 1))
+    raise RuntimeError("unreachable")
 
 
 def bing_fallback(url: str) -> str | None:
