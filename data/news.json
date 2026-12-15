@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-15T19:45:11+07:00",
-"new": 11,
+"updated": "2026-12-15T20:00:21+07:00",
+"new": 32,
 "sources": [
 {
 "name": "VnExpress",
@@ -147,7 +147,7 @@
 "cat": "xh",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=(%22b%E1%BB%A9c+x%C3%BAc%22+OR+%22nh%E1%BB%A9c+nh%E1%BB%91i%22+OR+%22ph%E1%BA%ABn+n%E1%BB%99%22+OR+%22g%C3%A2y+x%C3%B4n+xao%22)+when:2d",
 "ok": true,
-"count": 39
+"count": 40
 },
 {
 "name": "Kenh14",
@@ -199,6 +199,61 @@
 "fix_kenh14_tz": true,
 "items": [
 {
+"id": "b17b8142e704",
+"title": "Bắt Nguyễn Thị Mai Trang liên quan vụ hành hung tài xế taxi ở Móng Cái",
+"link": "https://vietnamnet.vn/bat-nguyen-thi-mai-trang-vu-hanh-hung-hoi-dong-taxi-tai-mong-cai-2585573.html",
+"summary": "Sau thời gian lẩn trốn và bị truy nã, Nguyễn Thị Mai Trang đã bị Công an TP Quảng Ninh bắt giữ để điều tra về hành vi gây rối trật tự công cộng, liên quan vụ nhóm người hành hung tài xế taxi ở Móng Cái.",
+"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/15/bat-nguyen-thi-mai-trang-vu-hanh-hung-hoi-dong-taxi-tai-mong-cai-2490.png?width=0&s=1MBg4uQhTmYOaNSoA4vqkQ",
+"source": "VietnamNet",
+"cat": "xh",
+"published": "2026-12-15T19:53:28+07:00",
+"found": "2026-12-15T20:00:21+07:00"
+},
+{
+"id": "59b3d508d18d",
+"title": "Thông tin về dự kiến kỳ họp thứ 3 của Quốc hội",
+"link": "https://tuoitre.vn/thong-tin-ve-du-kien-ky-hop-thu-3-cua-quoc-hoi-100261215191520271.htm",
+"summary": "Kỳ họp thứ 3 của Quốc hội khóa XVI diễn ra theo hình thức họp tập trung trong khoảng 15 ngày. Quốc hội dự kiến bố trí 2 ngày cho hoạt động chất vấn - trả lời chất vấn.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/15/1215143451690317973200747102162376588907177512g3194982797251543164b29fec86ff13376776513f66f54f5ea9-17973361108362020525787-28-0-1153-1800-crop-17973361913361647157353.jpg",
+"source": "Tuổi Trẻ",
+"cat": "xh",
+"published": "2026-12-15T19:51:00+07:00",
+"found": "2026-12-15T20:00:21+07:00"
+},
+{
+"id": "8edb7d195b62",
+"title": "Đồng Nai muốn lập tam giác logistics, điều phối hàng hóa cả vùng",
+"link": "https://vietnamnet.vn/dong-nai-muon-lap-tam-giac-logistics-dieu-phoi-hang-hoa-ca-vung-2585502.html",
+"summary": "Đồng Nai đặt mục tiêu chuyển từ trung tâm sản xuất lớn thành đầu mối điều phối hàng hóa của cả vùng thông qua kết nối sân bay Long Thành, cảng biển và hệ thống ICD.",
+"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/15/dong-nai-muon-lap-tam-giac-logistics-dieu-phoi-hang-hoa-ca-vung-2496.jpg?width=0&s=bpxc-dHoqwyQ8dyN8qCoAA",
+"source": "VietnamNet",
+"cat": "tc",
+"published": "2026-12-15T19:49:58+07:00",
+"found": "2026-12-15T20:00:21+07:00"
+},
+{
+"id": "902ac4866993",
+"title": "Phú Quốc, Hội An đón thêm thương hiệu khách sạn quốc tế, tăng tốc đón khách",
+"link": "https://tuoitre.vn/phu-quoc-hoi-an-don-them-thuong-hieu-khach-san-quoc-te-tang-toc-don-khach-100261215191322488.htm",
+"summary": "Thị trường nghỉ dưỡng Việt Nam tiếp tục đón thêm nguồn cung cao cấp khi các thương hiệu khách sạn quốc tế mở rộng hiện diện tại những điểm đến trọng điểm như Phú Quốc và Hội An.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/15/thumb-62a3243jpg-17973346741841035793022-1797334676751838907279-401-454-1100-1572-crop-17973390908081934677240.jpeg",
+"source": "Tuổi Trẻ",
+"cat": "tc",
+"published": "2026-12-15T19:47:00+07:00",
+"found": "2026-12-15T20:00:21+07:00"
+},
+{
+"id": "0febc174d00a",
+"title": "Thứ trưởng Bộ Công an: Cảnh sát hình sự cần hiện đại hóa phương thức đấu tranh để kéo giảm tội phạm",
+"link": "https://tuoitre.vn/thu-truong-bo-cong-an-canh-sat-hinh-su-can-hien-dai-hoa-phuong-thuc-dau-tranh-de-keo-giam-toi-pham-100261215185447075.htm",
+"summary": "Thượng tướng Nguyễn Văn Long, Thứ trưởng Bộ Công an, đề nghị lực lượng Cảnh sát hình sự triển khai đồng bộ các giải pháp phòng ngừa, phát hiện, hiện đại hóa các phương thức đấu tranh để kéo giảm tội phạm.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/15/1797314717968-1564887545729361842-6334546333895342829-e69935e542d7500a43593cba8e31efa2-1797334-546-822-896-1382-crop-179733-49-70-297-467-crop-17973388887051537395716.jpg",
+"source": "Tuổi Trẻ",
+"cat": "xh",
+"published": "2026-12-15T19:45:00+07:00",
+"found": "2026-12-15T20:00:21+07:00"
+},
+{
 "id": "d6f9f6325f7d",
 "title": "Thanh tra Chính phủ chuyển Bộ Công an 2 hành vi liên quan Công ty Việt Mỹ",
 "link": "https://thanhnien.vn/thanh-tra-chinh-phu-chuyen-bo-cong-an-2-hanh-vi-lien-quan-cong-ty-viet-my-185261215190817953.htm",
@@ -221,6 +276,65 @@
 "found": "2026-12-15T19:45:11+07:00"
 },
 {
+"id": "1013d7d046e5",
+"title": "vietlott power 6/55",
+"link": "https://laodong.vn/ldt/tin-tuc/ket-qua-xo-so-vietlott-ngay-1512-power-655-va-max-3d-pro-1816237.ldo",
+"summary": "Kết quả xổ số Vietlott ngày 15.12: Power 6/55 và Max 3D Pro (Laodong.vn)",
+"image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbFc_Y5EA0UviSUkqEPl2uKwX5-cG1kqInbDy_uGICiiGGvz4SuEIg4FDQNVQ",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-15T19:40:00+07:00",
+"traffic": "200+",
+"found": "2026-12-15T20:00:21+07:00"
+},
+{
+"id": "10c455b7f88f",
+"title": "đội tuyển bóng đá quốc gia malaysia",
+"link": "https://dantri.com.vn/the-thao/bong-da-malaysia-nhan-them-an-trung-phat-tu-fifa-20261215145932025.htm",
+"summary": "Bóng đá Malaysia nhận thêm án trừng phạt từ FIFA (Báo Dân trí)",
+"image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRAOyhT5doEQg7-jEXJzuDg0gH_9huJDysuI03PP74I9Hww2Mjqgq3GatYYmOc",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-15T19:40:00+07:00",
+"traffic": "100+",
+"found": "2026-12-15T20:00:21+07:00"
+},
+{
+"id": "41b7ba9610a8",
+"title": "dune",
+"link": "https://variety.com/2026/film/reviews/dune-part-three-review-1236969859/",
+"summary": "‘Dune: Part Three’ Review: Colossal Spectacle Enthralls in Denis Villeneuve’s Trilogy Closer, Even When the Story Ices Us Out (Variety)",
+"image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYWerj_DK8ww31SfWK7Hb5p0hT3TkTRPbwwoPj_7fe2jlF00zaXB97Rjtzfrs",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-15T19:40:00+07:00",
+"traffic": "100+",
+"found": "2026-12-15T20:00:21+07:00"
+},
+{
+"id": "0bd6759b69c0",
+"title": "yemen",
+"link": "https://vnexpress.net/khoanh-khac-houthi-ha-uav-hang-chuc-trieu-usd-cua-arab-saudi-5156242.html",
+"summary": "Khoảnh khắc Houthi hạ UAV hàng chục triệu USD của Arab Saudi (VnExpress)",
+"image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSFlQRZjp868uEo1DWBtUVot21GJ474IGhyFF-ZSPTzH80AL1S9LhvJSyZHQG0",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-15T19:40:00+07:00",
+"traffic": "100+",
+"found": "2026-12-15T20:00:21+07:00"
+},
+{
+"id": "c356cb012e06",
+"title": "Doanh nghiệp xuất khẩu: Mừng vì tránh được kịch bản bất lợi, tập trung đàm phán giữ chân khách Mỹ",
+"link": "https://tuoitre.vn/doanh-nghiep-xuat-khau-mung-vi-tranh-duoc-kich-ban-bat-loi-tap-trung-dam-phan-giu-chan-khach-my-100261215155602782.htm",
+"summary": "Mối quan tâm của doanh nghiệp, đặc biệt là doanh nghiệp xuất khẩu Việt Nam sau khi kết thúc đàm phán đó là sớm ký kết Hiệp định thương mại đối ứng, công bằng và cân bằng Việt - Mỹ để khai thác hiệu quả các cơ hội.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/15/1o0a6612-17973246053641005279597-132-129-655-966-crop-17973384624261294398185.jpg",
+"source": "Tuổi Trẻ",
+"cat": "tc",
+"published": "2026-12-15T19:39:00+07:00",
+"found": "2026-12-15T20:00:21+07:00"
+},
+{
 "id": "81ea0143c6e7",
 "title": "Xác cá heo nặng hơn 200kg trôi dạt vào bờ biển Phan Thiết",
 "link": "https://vietnamnet.vn/ca-heo-nang-hon-200kg-troi-dat-vao-bo-bien-phan-thiet-2585570.html",
@@ -230,6 +344,17 @@
 "cat": "xh",
 "published": "2026-12-15T19:37:24+07:00",
 "found": "2026-12-15T19:45:11+07:00"
+},
+{
+"id": "82e7a4af5c4a",
+"title": "Miệt mài từng ngày ở công viên Lê Thị Riêng, đã có 1.261 liệt sĩ về với đồng đội",
+"link": "https://tuoitre.vn/miet-mai-tung-ngay-o-cong-vien-le-thi-rieng-da-co-1261-liet-si-ve-voi-dong-doi-100261215184756923.htm",
+"summary": "Tính đến hết ngày 15-12, lực lượng đã phát hiện, quy tập tổng cộng 1.261 hài cốt liệt sĩ tại công viên Lê Thị Riêng (TP.HCM), trong đó có 390 bộ kèm theo di vật.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/15/17973342590461361871137352888817g43953286467466380561aa46128bf170a01de2d81a7ff7c4327-17973350078941686372227-63-0-1663-2560-crop-17973351771361005368891.jpg",
+"source": "Tuổi Trẻ",
+"cat": "xh",
+"published": "2026-12-15T19:36:00+07:00",
+"found": "2026-12-15T20:00:21+07:00"
 },
 {
 "id": "48025480962f",
@@ -254,6 +379,17 @@
 "found": "2026-12-15T19:45:11+07:00"
 },
 {
+"id": "b313456e6f1a",
+"title": "Phó tổng Thanh tra Chính phủ nói 'day dứt' khi một số thuốc đến tay người bệnh 'đội giá' gần 75%",
+"link": "https://tuoitre.vn/pho-tong-thanh-tra-chinh-phu-noi-day-dut-khi-mot-so-thuoc-den-tay-nguoi-benh-doi-gia-gan-75-100261215184248002.htm",
+"summary": "Dẫn những con số chênh lệch lớn về giá thuốc qua thanh tra, Phó tổng Thanh tra Chính phủ Nguyễn Văn Cường bày tỏ sự day dứt khi người bệnh và gia đình phải gánh những khoản chi phí bất hợp lý, đồng thời đề nghị Bộ Y tế sớm có phương án điều chỉnh giảm giá thuốc.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/15/thuoc-4-1797334522428654997556-198-988-970-2223-crop-1797338069087110398358.jpg",
+"source": "Tuổi Trẻ",
+"cat": "xh",
+"published": "2026-12-15T19:30:00+07:00",
+"found": "2026-12-15T20:00:21+07:00"
+},
+{
 "id": "28e1d33218a1",
 "title": "TP.HCM tìm lời giải để trở thành trung tâm logistics quốc tế",
 "link": "https://thanhnien.vn/tphcm-tim-loi-giai-de-tro-thanh-trung-tam-logistics-quoc-te-185261215190949211.htm",
@@ -263,6 +399,39 @@
 "cat": "tc",
 "published": "2026-12-15T19:25:00+07:00",
 "found": "2026-12-15T19:30:00+07:00"
+},
+{
+"id": "b23281ea8475",
+"title": "Khởi tố 65 đối tượng ma túy trong ngày đầu trấn áp tội phạm ở TPHCM",
+"link": "https://dantri.com.vn/dt360/khoi-to-65-doi-tuong-ma-tuy-trong-ngay-dau-tran-ap-toi-pham-o-tphcm-20261215165521189.htm",
+"summary": "(Dân trí) - Trong ngày đầu ra quân tấn công trấn áp tội phạm, Công an TPHCM đã khởi tố 65 đối tượng trong 2 đường dây ma túy.",
+"image": "https://cdnphoto.dantri.com.vn/cJ2pV-XuCImUfXMrMPbWVUgk-Qg=/2026/12/15/ma-tuy-cropped-1797328247124.jpg",
+"source": "Dân Trí",
+"cat": "xh",
+"published": "2026-12-15T19:24:16+07:00",
+"found": "2026-12-15T20:00:21+07:00"
+},
+{
+"id": "b75898e4f583",
+"title": "Ra tù 10 tháng, người đàn ông tiếp tục cắt trộm dây điện ở Tây Ninh",
+"link": "https://dantri.com.vn/phap-luat/ra-tu-10-thang-nguoi-dan-ong-tiep-tuc-cat-trom-day-dien-o-tay-ninh-20261215191104374.htm",
+"summary": "(Dân trí) - Phát hiện dây cáp điện phục vụ xông đèn thanh long không có người trông coi ở xã Tầm Vu (Tây Ninh), Điệp dùng kìm cộng lực cắt 10 sợi dây, mang bán phế liệu lấy 1,8 triệu đồng.",
+"image": "https://cdnphoto.dantri.com.vn/vucbE6tOec99-vhCJgl_dlXR4O4=/2026/12/15/1-1797336480209.jpg",
+"source": "Dân Trí",
+"cat": "xh",
+"published": "2026-12-15T19:23:34+07:00",
+"found": "2026-12-15T20:00:21+07:00"
+},
+{
+"id": "5a76faa5969a",
+"title": "Phó Bí thư Thành ủy Nguyễn Phước Lộc: Lấy người dân làm trung tâm trong mọi công tác mặt trận, đoàn thể",
+"link": "https://tuoitre.vn/pho-bi-thu-thanh-uy-nguyen-phuoc-loc-lay-nguoi-dan-lam-trung-tam-trong-moi-cong-tac-mat-tran-doan-the-100261215175622811.htm",
+"summary": "Định hướng hoạt động Đảng bộ Mặt trận Tổ quốc, các đoàn thể TP.HCM năm 2027, Phó Bí thư Thành ủy TP.HCM Nguyễn Phước Lộc yêu cầu nâng cao chất lượng tham mưu công tác dân vận, nâng cao vai trò cầu nối, niềm tin giữa nhân dân với Đảng, chính quyền.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/15/hinho1-17973308343861247115847-430-368-1707-2412-crop-17973375076421813151882.jpeg",
+"source": "Tuổi Trẻ",
+"cat": "xh",
+"published": "2026-12-15T19:21:00+07:00",
+"found": "2026-12-15T20:00:21+07:00"
 },
 {
 "id": "1f6d8f4c2018",
@@ -287,6 +456,28 @@
 "found": "2026-12-15T19:45:11+07:00"
 },
 {
+"id": "61f2899d6215",
+"title": "Lùi thời hạn hoàn thành các hạng mục bổ sung của cao tốc Mỹ Thuận - Cần Thơ",
+"link": "https://tuoitre.vn/lui-thoi-han-hoan-thanh-cac-hang-muc-bo-sung-cua-cao-toc-my-thuan-can-tho-100261215183605524.htm",
+"summary": "Bộ Xây dựng vừa quyết định kéo dài thời gian thực hiện cao tốc Mỹ Thuận - Cần Thơ giai đoạn 1 thêm 7 tháng để hoàn thành các hạng mục bổ sung.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/15/anh-17973341416461324554004-185-0-812-1004-crop-1797334230624370669780.jpg",
+"source": "Tuổi Trẻ",
+"cat": "xh",
+"published": "2026-12-15T19:17:00+07:00",
+"found": "2026-12-15T20:00:21+07:00"
+},
+{
+"id": "000fea930ef4",
+"title": "Doanh nghiệp Việt xuất khẩu lớn, vì sao vẫn ở thế 'hàng cần tàu'?",
+"link": "https://tuoitre.vn/doanh-nghiep-viet-xuat-khau-lon-vi-sao-van-o-the-hang-can-tau-10026121518001361.htm",
+"summary": "Chi phí logistics có thể chiếm tới 40% với rau quả, 20-25% với sản phẩm gỗ. Các doanh nghiệp và hiệp hội đang tính chuyện gom hàng, đàm phán trực tiếp với hãng tàu để giảm chi phí trong năm 2027.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/15/dan-cau-1797337127579559694052-0-162-1499-2560-crop-17973371638781378773799.jpg",
+"source": "Tuổi Trẻ",
+"cat": "tc",
+"published": "2026-12-15T19:16:00+07:00",
+"found": "2026-12-15T20:00:21+07:00"
+},
+{
 "id": "762ff73cf327",
 "title": "Hàng trăm dự án được tháo gỡ, thị trường nhà ở TP.HCM vẫn thiếu sản phẩm vừa túi tiền",
 "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORmVpRGRmY3JFLTRmR096SVRDRUp0QnMzZkJkY202NU5UN1drWnBjRmpadE9LRlJtRWlJNkY5VjdBSC1Cc1FmYXFmQ1FJa3VvS3ZBYVMyNXl4d2dsU0taaGpDR2cxWExCQ19KUjRCbENKb0ltUzFiNmJTRGt3bllOMnV5OHRkeHRoc2t0amk5amp0aTVZNEw3aEN3cEhnR01LRHNrUVc3Y1pyRl9UM0kzRC1wQ3hHbGpR?oc=5",
@@ -296,6 +487,17 @@
 "cat": "bds",
 "published": "2026-12-15T19:14:00+07:00",
 "found": "2026-12-15T19:30:00+07:00"
+},
+{
+"id": "4c205a2249a3",
+"title": "Thu nhập lao động ngành đồ uống cao gấp đôi bình quân cả nước",
+"link": "https://vnexpress.net/thu-nhap-lao-dong-nganh-do-uong-cao-gap-doi-binh-quan-ca-nuoc-5156481.html",
+"summary": "Giai đoạn 2021-2025, lao động tại các doanh nghiệp đồ uống có thu nhập bình quân 16 triệu đồng một tháng, gấp đôi mức trung bình của doanh nghiệp cả nước.",
+"image": "https://i1-kinhdoanh.vnecdn.net/2026/12/15/dec15vbavcci62-1797323928-9816-1797327166.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=rlJ9DTla6B3oUwS1XlfMwQ",
+"source": "VnExpress",
+"cat": "tc",
+"published": "2026-12-15T19:11:22+07:00",
+"found": "2026-12-15T20:00:21+07:00"
 },
 {
 "id": "4082ef1974c2",
@@ -308,6 +510,17 @@
 "published": "2026-12-15T19:10:00+07:00",
 "traffic": "100+",
 "found": "2026-12-15T19:30:00+07:00"
+},
+{
+"id": "5056dadafa35",
+"title": "Buôn Ma Thuột muốn khẳng định vị thế 'thủ phủ cà phê Robusta thế giới' thông qua lễ hội cà phê",
+"link": "https://tuoitre.vn/buon-ma-thuot-muon-khang-dinh-vi-the-thu-phu-ca-phe-robusta-the-gioi-thong-qua-le-hoi-ca-phe-100261215174902113.htm",
+"summary": "Lễ hội Cà phê Buôn Ma Thuột lần thứ 10 kỳ vọng đón 1,3 triệu lượt khách, đồng thời quảng bá bản sắc Tây Nguyên và phát triển những sản phẩm du lịch có sức sống lâu dài.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/15/le-hoi-ca-phe-1797336821072613301650-406-399-1757-2560-crop-17973368702731253215199.jpg",
+"source": "Tuổi Trẻ",
+"cat": "tc",
+"published": "2026-12-15T19:07:00+07:00",
+"found": "2026-12-15T20:00:21+07:00"
 },
 {
 "id": "40523af4eef9",
@@ -341,6 +554,17 @@
 "cat": "mxh",
 "published": "2026-12-15T19:01:00+07:00",
 "found": "2026-12-15T19:30:00+07:00"
+},
+{
+"id": "b5caedae8d5f",
+"title": "FPT Retail vào Top 100 doanh nghiệp tiêu biểu 2026 của Bộ Công Thương",
+"link": "https://vnexpress.net/fpt-retail-vao-top-100-doanh-nghiep-tieu-bieu-2026-cua-bo-cong-thuong-5156523.html",
+"summary": "Bộ Công Thương xếp Công ty cổ phần Bán lẻ Kỹ thuật số FPT (FPT Retail) vào Top 100 doanh nghiệp \"Công nghiệp, Thương mại, Dịch vụ Việt Nam tiêu biểu\" năm 2026.",
+"image": "https://i1-kinhdoanh.vnecdn.net/2026/12/15/1-1797335395-2837-1797335434.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=Q9tlNj8EpYRLdellja73SQ",
+"source": "VnExpress",
+"cat": "tc",
+"published": "2026-12-15T19:00:00+07:00",
+"found": "2026-12-15T20:00:21+07:00"
 },
 {
 "id": "66f6e5cc536f",
@@ -406,7 +630,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-15T18:40:00+07:00",
-"traffic": "100+",
+"traffic": "200+",
 "found": "2026-12-15T19:30:00+07:00"
 },
 {
@@ -445,6 +669,17 @@
 "found": "2026-12-15T19:30:00+07:00"
 },
 {
+"id": "14ead8d3774a",
+"title": "Cảng Đà Nẵng đầu tư 12.800 tỉ đồng xây bến cảng mới, thay thế cảng Tiên Sa",
+"link": "https://tuoitre.vn/cang-da-nang-dau-tu-12800-ti-dong-xay-ben-cang-moi-thay-the-cang-tien-sa-100261215182106895.htm",
+"summary": "Công trình có tổng vốn đầu tư 12.800 tỉ đồng, được triển khai theo 2 giai đoạn, nhằm thay thế hoạt động khai thác hàng hóa tại cảng Tiên Sa (Đà Nẵng) theo quy hoạch.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/15/15-12-xay-dung-cang-roi-lien-chieu-1-17973330036421263134921-0-1159-833-2493-crop-17973362470762104262166.jpg",
+"source": "Tuổi Trẻ",
+"cat": "tc",
+"published": "2026-12-15T18:38:00+07:00",
+"found": "2026-12-15T20:00:21+07:00"
+},
+{
 "id": "ba1c5dad938f",
 "title": "24 năm tù cho kẻ lao ô tô vào quán nhậu gây chết người ở Gia Lai",
 "link": "https://kenh14.vn/24-nam-tu-cho-ke-lao-o-to-vao-quan-nhau-gay-chet-nguoi-o-gia-lai-215261215173649267.chn",
@@ -478,6 +713,17 @@
 "found": "2026-12-15T19:30:00+07:00"
 },
 {
+"id": "ce402f7465d0",
+"title": "Bán xe nhưng chưa sang tên, chủ xe phải phối hợp để xử lý phạt nguội",
+"link": "https://tuoitre.vn/ban-xe-nhung-chua-sang-ten-chu-xe-phai-phoi-hop-de-xu-ly-phat-nguoi-100261215174956055.htm",
+"summary": "Quá trình làm việc, cơ quan chức năng sẽ phối hợp với chủ xe để xác định, làm rõ ai là người điều khiển tại thời điểm xảy ra vi phạm hành chính.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/15/camera-ai-17923298989991365743928-89-0-1581-2387-crop-1797331427220995261605.jpg",
+"source": "Tuổi Trẻ",
+"cat": "xh",
+"published": "2026-12-15T18:31:00+07:00",
+"found": "2026-12-15T20:00:21+07:00"
+},
+{
 "id": "bac71d1474f5",
 "title": "Cà Mau cho thuê 31 khu đất công, giá thấp nhất từ 1.529 đồng/m2",
 "link": "https://dantri.com.vn/bat-dong-san/ca-mau-cho-thue-31-khu-dat-cong-gia-thap-nhat-tu-1529-dongm2-20261215155525548.htm",
@@ -489,6 +735,17 @@
 "found": "2026-12-15T19:30:00+07:00"
 },
 {
+"id": "705093054730",
+"title": "Hỗ trợ ít nhất 70% tiền đóng bảo hiểm y tế cho người dân tộc thiểu số",
+"link": "https://tuoitre.vn/ho-tro-it-nhat-70-tien-dong-bao-hiem-y-te-cho-nguoi-dan-toc-thieu-so-100261215181000618.htm",
+"summary": "Người dân tộc thiểu số thuộc diện thụ hưởng chỉ phải đóng tối đa 30% mức đóng bảo hiểm y tế, phần còn lại do ngân sách Nhà nước hỗ trợ.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/15/baohiemyte-1715340896200212829753-copy-1797334569018210579912-438-0-1333-1432-crop-17973346043072083588787.jpg",
+"source": "Tuổi Trẻ",
+"cat": "xh",
+"published": "2026-12-15T18:30:00+07:00",
+"found": "2026-12-15T20:00:21+07:00"
+},
+{
 "id": "b6f6da376cc6",
 "title": "Việt Nam cần 1.480 tỷ USD vốn đầu tư, đề nghị Citigroup tư vấn hút vốn",
 "link": "https://dantri.com.vn/kinh-doanh/viet-nam-can-1480-ty-usd-von-dau-tu-de-nghi-citigroup-tu-van-hut-von-20261215151657714.htm",
@@ -498,6 +755,17 @@
 "cat": "tc",
 "published": "2026-12-15T18:29:00+07:00",
 "found": "2026-12-15T19:30:00+07:00"
+},
+{
+"id": "a0b1b727507e",
+"title": "Thanh tra Chính phủ chỉ ra vụ giả chữ ký thẩm định giá hơn 828 tỉ, Việt Mỹ một mình trúng 8 gói thầu",
+"link": "https://tuoitre.vn/thanh-tra-chinh-phu-chi-ra-vu-gia-chu-ky-tham-dinh-gia-hon-828-ti-viet-my-mot-minh-trung-8-goi-thau-100261215175744924.htm",
+"summary": "Cả 8 gói thầu thiết bị y tế đều chỉ có Công ty Việt Mỹ dự thầu và trúng thầu. Thanh tra Chính phủ chỉ ra hàng loạt sai phạm có dấu hiệu hình sự, từ giả chữ ký thẩm định giá đến gian lận trong đấu thầu.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/15/179733638566170099811582575599797009981158257559979f58ead6b29daef91c24f6ecc8cc9b233-1797336584406133913792-220-254-845-1253-crop-17973366954391117130929.jpg",
+"source": "Tuổi Trẻ",
+"cat": "xh",
+"published": "2026-12-15T18:27:00+07:00",
+"found": "2026-12-15T20:00:21+07:00"
 },
 {
 "id": "f1afcef4d064",
@@ -557,6 +825,17 @@
 "found": "2026-12-15T19:30:00+07:00"
 },
 {
+"id": "8941d329eda6",
+"title": "Vốn tự có chỉ chiếm 10% tổng tài sản, ngân hàng Việt khó vươn ra biển lớn?",
+"link": "https://tuoitre.vn/von-tu-co-chi-chiem-10-tong-tai-san-ngan-hang-viet-kho-vuon-ra-bien-lon-100261215164412263.htm",
+"summary": "Tổng tài sản của hệ thống ngân hàng Việt Nam lên tới khoảng 31 triệu tỉ đồng nhưng vốn tự có chỉ gần 3 triệu tỉ đồng. Nguyên Phó Thống đốc cho rằng cần có cơ chế đủ mạnh để buộc các ngân hàng thương mại phải tăng năng lực tài chính.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/15/lai-suat-1789309139613976653934-38-0-828-1264-crop-17973275249951825058925.jpg",
+"source": "Tuổi Trẻ",
+"cat": "tc",
+"published": "2026-12-15T18:18:00+07:00",
+"found": "2026-12-15T20:00:21+07:00"
+},
+{
 "id": "bb11684aa470",
 "title": "Cận cảnh nút giao Vành đai 4 - Đại lộ Thăng Long dần hình thành",
 "link": "https://cafef.vn/can-canh-nut-giao-vanh-dai-4-dai-lo-thang-long-dan-hinh-thanh-188261215175434421.chn",
@@ -579,6 +858,28 @@
 "found": "2026-12-15T19:30:00+07:00"
 },
 {
+"id": "e6cbd5d2e659",
+"title": "TP.HCM tập trung bảo đảm an toàn thực phẩm trước, trong và sau Tết Nguyên đán 2027",
+"link": "https://tuoitre.vn/tphcm-tap-trung-bao-dam-an-toan-thuc-pham-truoc-trong-va-sau-tet-nguyen-dan-2027-100261215154134998.htm",
+"summary": "Ngày 15-12, Chi cục Chăn nuôi và Thú y TP.HCM tổ chức hội nghị tổng kết công tác phòng, chống dịch bệnh động vật và chương trình giám sát, xây dựng vùng, cơ sở an toàn dịch bệnh động vật trên địa bàn thành phố năm 2026.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/15/ho-truc-thanh-17973333837801359691605-237-210-955-1359-crop-17973334485642033105896.jpeg",
+"source": "Tuổi Trẻ",
+"cat": "xh",
+"published": "2026-12-15T18:11:00+07:00",
+"found": "2026-12-15T20:00:21+07:00"
+},
+{
+"id": "bc18d0950529",
+"title": "Đã bắt được Nguyễn Thị Mai Trang trốn truy nã sau vụ đánh hội đồng tài xế taxi ở Móng Cái",
+"link": "https://tuoitre.vn/da-bat-duoc-nguyen-thi-mai-trang-tron-truy-na-sau-vu-danh-hoi-dong-tai-xe-taxi-o-mong-cai-100261215175225282.htm",
+"summary": "Sau thời gian trốn truy nã, Nguyễn Thị Mai Trang - nữ bị can trong nhóm người đánh hội đồng nam tài xế taxi trước quán bar ở Móng Cái - đã bị cơ quan công an bắt giữ.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/15/mai-trang-1797332748909835324863-24-179-777-1384-crop-17973332944101599432972.jpg",
+"source": "Tuổi Trẻ",
+"cat": "xh",
+"published": "2026-12-15T18:10:00+07:00",
+"found": "2026-12-15T20:00:21+07:00"
+},
+{
 "id": "6d66b6abc554",
 "title": "Hà Nội định hướng giảm gần 54.000 người khu vực phố cổ, hồ Hoàn Kiếm và phố cũ",
 "link": "https://cafef.vn/ha-noi-dinh-huong-giam-gan-54000-nguoi-khu-vuc-pho-co-ho-hoan-kiem-va-pho-cu-188261215180149624.chn",
@@ -588,6 +889,17 @@
 "cat": "bds",
 "published": "2026-12-15T18:09:00+07:00",
 "found": "2026-12-15T19:30:00+07:00"
+},
+{
+"id": "08d58aa8d91b",
+"title": "Gần 4.400 tỉ đồng sang tay tại 3 mã ngân hàng, cổ phiếu PNJ 'cháy hàng'",
+"link": "https://tuoitre.vn/gan-4400-ti-dong-sang-tay-tai-3-ma-ngan-hang-co-phieu-pnj-chay-hang-100261215154913143.htm",
+"summary": "Thanh khoản chứng khoán tăng gần 28% trong phiên 15-12, với hàng loạt giao dịch thỏa thuận lớn tại nhóm ngân hàng. Cổ phiếu PNJ tăng trần 3 phiên liên tiếp, dư mua gần 5,9 triệu cổ phiếu tại giá trần.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/15/img0913-17973241707651776824050-107-0-1707-2560-crop-1797324277062262993377.jpg",
+"source": "Tuổi Trẻ",
+"cat": "tc",
+"published": "2026-12-15T18:07:00+07:00",
+"found": "2026-12-15T20:00:21+07:00"
 },
 {
 "id": "db70a9bd7c4f",
@@ -645,6 +957,17 @@
 "found": "2026-12-15T19:30:00+07:00"
 },
 {
+"id": "2a75af777cf5",
+"title": "Để TP.HCM vươn tầm trung tâm trung chuyển quốc tế, gỡ nút thắt nào?",
+"link": "https://tuoitre.vn/de-tphcm-vuon-tam-trung-tam-trung-chuyen-quoc-te-go-nut-that-nao-100261215165839793.htm",
+"summary": "Muốn vươn tầm trung tâm trung chuyển quốc tế, thúc đẩy tăng trưởng 2 con số, theo các chuyên gia, TP.HCM cần sớm nối đường sắt từ các khu công nghiệp ra Cái Mép, mở đường cho hàng hóa luân chuyển giữa các cảng và làm rõ lộ trình di dời cảng nội đô.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/15/178298309159263158264883337206986315826488333720698b82322efaa22a61bfc73b2d6f7c484af-1797326870349922295046-101-0-1701-2560-crop-17973373379481844093642.jpg",
+"source": "Tuổi Trẻ",
+"cat": "tc",
+"published": "2026-12-15T18:02:00+07:00",
+"found": "2026-12-15T20:00:21+07:00"
+},
+{
 "id": "e859167abbbf",
 "title": "Mất hơn 1 triệu USD vì lỗi chuyển Bitcoin",
 "link": "https://vnexpress.net/mat-hon-1-trieu-usd-vi-loi-chuyen-bitcoin-5156486.html",
@@ -676,6 +999,17 @@
 "cat": "bds",
 "published": "2026-12-15T17:59:00+07:00",
 "found": "2026-12-15T19:30:00+07:00"
+},
+{
+"id": "74fe5ffe77de",
+"title": "Mục tiêu giảm 50% thời gian xử lý hồ sơ và giảm 30% số lượng các thủ tục hành chính",
+"link": "https://tuoitre.vn/muc-tieu-giam-50-thoi-gian-xu-ly-ho-so-va-giam-30-so-luong-cac-thu-tuc-hanh-chinh-100261215151917271.htm",
+"summary": "Việt Nam đang xây dựng và triển khai vị trí việc làm, ứng dụng phần mềm nhằm giảm biên chế theo từng năm, để người dân, doanh nghiệp ngồi nhà cũng làm được thủ tục.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/15/thu-tuc-thue-1-2-1727089746778711275329-541-110-1498-1641-crop-1797333185610449241445.jpg",
+"source": "Tuổi Trẻ",
+"cat": "tc",
+"published": "2026-12-15T17:59:00+07:00",
+"found": "2026-12-15T20:00:21+07:00"
 },
 {
 "id": "537a2fe16a44",
@@ -1579,7 +1913,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-15T16:30:00+07:00",
-"traffic": "5000+",
+"traffic": "10000+",
 "found": "2026-12-15T19:30:00+07:00"
 },
 {
@@ -1780,6 +2114,17 @@
 "cat": "xh",
 "published": "2026-12-15T16:18:47+07:00",
 "found": "2026-12-15T19:30:00+07:00"
+},
+{
+"id": "7b1f6e1ef9c6",
+"title": "Bệnh nhân tử vong, người nhà livestream bức xúc và thách thức truyền thông",
+"link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdUNVM2RGcGZqZXlXY012U2VrYWpINlhIQXFNWTM0dnZ2QkRzUUQxVS1Tdjg5VkQteUtDZGhvcU1fYjdZMzJSeGYxeDh4X2RBMGxON2NnMHRpakRvZXBVOTJ4WDFiaEpiX1hNMVlqdDkxWktZWHdNRGJpWTFQN0c5V212elgwdHRwVncyS1gwRnFMZnA0S0ZqUmNwNEozd196VVZzOU9ZcGVCMFdia0FGbTQyQWNKei00R2F2Tnpua1hPVHZT?oc=5",
+"summary": "Nguồn: Báo Dân trí",
+"image": "",
+"source": "Google News",
+"cat": "xh",
+"published": "2026-12-15T16:18:47+07:00",
+"found": "2026-12-15T20:00:21+07:00"
 },
 {
 "id": "f948c2e355df",
@@ -5333,6 +5678,17 @@
 "cat": "tc",
 "published": "2026-12-15T10:53:00+07:00",
 "found": "2026-12-15T13:29:37+07:00"
+},
+{
+"id": "53f444625313",
+"title": "Thông tin bất ngờ vụ 3 nữ cán bộ uống rượu, xô xát tại công sở ở Thanh Hóa",
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMkR0SWgtWVByLWpITVh1VXhobXhmWUk0WFhlRm5PZTNqS0w1eVRvWFdPc1N6bEFmb2ZMd2xLX1VqWTBsbFd1MDk4c0YwUTgtRU1oZ1dkTll3d1R3VjlYZWhhU3Bza0YwOFFmRk0zMVhDdTA5LW1CcjdjUWdETG9jUUp0RExLWUpPZ0FXWnlEaTBDdDhQRk5KTC14M0xyb2ZoSGgtUXV5eWQyeGgtNUI4?oc=5",
+"summary": "Nguồn: Phụ nữ Mới",
+"image": "",
+"source": "Google News",
+"cat": "xh",
+"published": "2026-12-15T10:53:00+07:00",
+"found": "2026-12-15T20:00:21+07:00"
 },
 {
 "id": "d374d21c801e",
@@ -18312,18 +18668,6 @@
 "found": "2026-12-13T17:16:37+07:00"
 },
 {
-"id": "48736b919887",
-"title": "đội tuyển bóng đá quốc gia malaysia",
-"link": "https://thethao247.vn/461-cdv-malaysia-phan-ung-cuc-gat-khi-tiep-tuc-dan-dau-dna-bo-xa-doi-viet-nam-c1-d450931.html",
-"summary": "CĐV Malaysia phản ứng cực gắt khi tiếp tục dẫn đầu ĐNÁ, bỏ xa đội Việt Nam (Thể Thao 247)",
-"image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSsWtCIa4_j6kyE7QiJRYRNNNnrE3DCV6ovE7JyJIux6S_YoyEAW9PYc9foSyQ",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-12-13T17:10:00+07:00",
-"traffic": "100+",
-"found": "2026-12-13T17:46:59+07:00"
-},
-{
 "id": "f551c56b6861",
 "title": "Tòa tháp cao 186m mang thương hiệu khách sạn nổi tiếng thế giới lập cột mốc đặc biệt: Hoàn thành sàn tầng 30 chỉ trong 72 giờ, nhà thầu là DN của ông Nguyễn Bá Dương",
 "link": "https://cafef.vn/toa-thap-cao-186m-mang-thuong-hieu-khach-san-noi-tieng-the-gioi-lap-cot-moc-dac-biet-hoan-thanh-san-tang-30-chi-trong-72-gio-nha-thau-la-dn-cua-ong-nguyen-ba-duong-188261213171322781.chn",
@@ -27573,347 +27917,6 @@
 "cat": "tc",
 "published": "2026-12-12T09:45:00+07:00",
 "found": "2026-12-12T14:57:16+07:00"
-},
-{
-"id": "724cbcc39edb",
-"title": "Đưa dịch vụ tài chính số đến gần người dân",
-"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPX19iQVJlTFM3WlFpYTVOOHNkdWZteV9OYkVmVy1DVkU5amVuMWMtVkJramhILXZ1VDc2Q2Nxc0w1Szk4aXhBUXZNMHFJZUVweldaQW0tclRzeTFtSzVScG5scDlMX05GRWl2bjZRMnhTeUhiRGwtSEp1VUVub2FpbQ?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-12-12T09:45:00+07:00",
-"found": "2026-12-12T15:12:26+07:00"
-},
-{
-"id": "d2e05d06080b",
-"title": "TPHCM sẽ khởi công 7 dự án hơn 246.000 tỷ đồng dịp cuối năm 2026",
-"link": "https://vietnamnet.vn/tphcm-se-khoi-cong-7-du-an-hon-246-000-ty-dong-dip-cuoi-nam-2026-2584442.html",
-"summary": "Đường liên cảng Cát Lái, quốc lộ 22, trục Bắc - Nam và hai tuyến metro được TPHCM đẩy nhanh thủ tục để kịp khởi công ngày 31/12, riêng cầu Thủ Thiêm 4 tạm chưa đưa vào danh mục.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/12/tphcm-se-khoi-cong-7-du-an-hon-246-315.jpg?width=0&s=JGkaxAvny1dtiMTdOmKYKg",
-"source": "VietnamNet",
-"cat": "xh",
-"published": "2026-12-12T09:44:53+07:00",
-"found": "2026-12-12T13:29:50+07:00"
-},
-{
-"id": "01b0deb7c536",
-"title": "Vingroup tăng vốn dự án Hạ Long Xanh lên hơn nửa triệu tỷ đồng",
-"link": "https://vnexpress.net/vingroup-tang-von-du-an-ha-long-xanh-len-hon-nua-trieu-ty-dong-5155293.html",
-"summary": "Tập đoàn của tỷ phú Phạm Nhật Vượng đã điều chỉnh tổng mức đầu tư cho dự án Hạ Long Xanh lên 528.480 tỷ đồng, tăng hơn 71.800 tỷ.",
-"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/12/halongxanh-1797042411-6194-1797042448.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=QZebFJeUp6ori8wPhgMBSA",
-"source": "VnExpress",
-"cat": "bds",
-"published": "2026-12-12T09:42:40+07:00",
-"found": "2026-12-12T13:29:50+07:00"
-},
-{
-"id": "47b58271cd99",
-"title": "Ký kết hợp tác thanh niên Việt Nam - Liên bang Nga",
-"link": "https://thanhnien.vn/ky-ket-hop-tac-thanh-nien-viet-nam-lien-bang-nga-185261212091025978.htm",
-"summary": "Biên bản ghi nhớ hợp tác thanh niên giai đoạn 2026 - 2031 giữa T.Ư Đoàn TNCS Hồ Chí Minh và Cơ quan Liên bang về công tác thanh niên Liên bang Nga đã được ký kết, mở ra giai đoạn hợp tác mới giữa tổ chức thanh niên hai nước.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/12/anh5-1797041124310995711476-0-0-1182-1891-crop-17970411287091352598367.jpg",
-"source": "Thanh Niên",
-"cat": "mxh",
-"published": "2026-12-12T09:39:00+07:00",
-"found": "2026-12-12T13:29:50+07:00"
-},
-{
-"id": "7edaf28446b4",
-"title": "Việt Nam đang xây dựng tuyến cao tốc 121km qua địa hình hiểm trở bậc nhất Đông Bắc, vốn đầu tư 26.000 tỷ đồng: Có 64 cây cầu, hàng loạt hầm xuyên núi, kết nối 2 tỉnh biên giới",
-"link": "https://cafef.vn/viet-nam-dang-xay-dung-tuyen-cao-toc-121km-qua-dia-hinh-hiem-tro-bac-nhat-dong-bac-von-dau-tu-26000-ty-dong-co-64-cay-cau-hang-loat-ham-xuyen-nui-ket-noi-2-tinh-bien-gioi-188261212091901309.chn",
-"summary": "Tập đoàn Đèo Cả đang tập trung nguồn lực hoàn thiện đoạn Tân Thanh - Đông Khê dài 62km thuộc cao tốc Đồng Đăng - Trà Lĩnh, hướng tới khai thác tạm phục vụ người dân dịp Tết Nguyên đán 2027.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/12/avatar1797041630245-1797041630620777727641.png",
-"source": "CafeF",
-"cat": "bds",
-"published": "2026-12-12T09:36:00+07:00",
-"found": "2026-12-12T13:29:50+07:00"
-},
-{
-"id": "e14f9a6ccfea",
-"title": "Câu chuyện truyền cảm hứng của chủ nhân homestay Mù Cang Chải",
-"link": "https://cafef.vn/cau-chuyen-truyen-cam-hung-cua-chu-nhan-homestay-mu-cang-chai-188261212083655671.chn",
-"summary": "Từ câu chuyện khởi nghiệp homestay ở Mù Cang Chải đến hành trình giữ gìn bản sắc văn hóa tại Lô Lô Chải, các ý kiến tại Diễn đàn Du lịch xanh quốc gia năm 2026 đặt ra yêu cầu phát triển du lịch phải gắn với sinh kế, bảo đảm người dân là chủ thể và trực tiếp hưởng lợi từ việc…",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/12/avatar1797039399183-17970393998681493761071.webp",
-"source": "CafeF",
-"cat": "bds",
-"published": "2026-12-12T09:36:00+07:00",
-"found": "2026-12-12T13:29:50+07:00"
-},
-{
-"id": "8d2e93206a2e",
-"title": "Tuần tới, quỹ ETF gần 11.000 tỷ sẽ bán sạch 3 cổ phiếu Việt Nam, dự kiến mua mạnh VHM",
-"link": "https://cafef.vn/tuan-toi-quy-etf-gan-11000-ty-se-ban-sach-3-co-phieu-viet-nam-du-kien-mua-manh-vhm-188261212093616747.chn",
-"summary": "Đây là các hoạt động mua bán cổ phiếu trong kỳ cơ cấu danh mục quý 4 của VNM ETF.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/12/avatar1797042942528-1797042943338821807989.png",
-"source": "CafeF",
-"cat": "tc",
-"published": "2026-12-12T09:36:00+07:00",
-"found": "2026-12-12T13:29:50+07:00"
-},
-{
-"id": "a302623b262d",
-"title": "Chứng khoán Dầu khí vi phạm loạt quy định về công bố thông tin",
-"link": "https://cafef.vn/chung-khoan-dau-khi-vi-pham-loat-quy-dinh-ve-cong-bo-thong-tin-188261212093148474.chn",
-"summary": "Chứng khoán Dầu khí bị phạt tổng số tiền 197,5 triệu đồng do vướng loạt vi phạm về công bố thông tin.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/12/avatar1797042668263-17970426688901604277395.jpg",
-"source": "CafeF",
-"cat": "tc",
-"published": "2026-12-12T09:35:00+07:00",
-"found": "2026-12-12T13:29:50+07:00"
-},
-{
-"id": "428a8a2d7028",
-"title": "HSC dự chi gần 550 tỷ đồng tạm ứng cổ tức vào đầu năm 2027",
-"link": "https://cafef.vn/hsc-du-chi-gan-550-ty-dong-tam-ung-co-tuc-vao-dau-nam-2027-188261212093040131.chn",
-"summary": "HSC ước tính chi khoảng 549 tỷ đồng cho đợt tạm ứng cổ tức năm 2026. Thời gian thanh toán vào ngày 20/01/2027.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/12/avatar1797042614328-17970426148382058354182.jpg",
-"source": "CafeF",
-"cat": "tc",
-"published": "2026-12-12T09:34:00+07:00",
-"found": "2026-12-12T13:29:50+07:00"
-},
-{
-"id": "0e82970505a9",
-"title": "Tổng Bí thư, Chủ tịch nước Tô Lâm lên đường dự Hội nghị thượng đỉnh G20 tại Mỹ",
-"link": "https://tuoitre.vn/tong-bi-thu-chu-tich-nuoc-to-lam-len-duong-du-hoi-nghi-thuong-dinh-g20-tai-my-100261211221131462.htm",
-"summary": "Sáng 12-12, Tổng Bí thư, Chủ tịch nước Tô Lâm dẫn đầu đoàn đại biểu cấp cao Việt Nam rời Hà Nội, lên đường dự Hội nghị thượng đỉnh G20 và làm việc song phương tại Mỹ.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/12/-thu-roi-ha-noi-1797039417182273189862-98-0-1089-1586-crop-1797039921630429082045-32-41-808-1283-crop-1797048207028389618887-8-64-744-1242-crop-1797048224749143708712.jpg",
-"source": "Tuổi Trẻ",
-"cat": "xh",
-"published": "2026-12-12T09:34:00+07:00",
-"found": "2026-12-12T13:29:50+07:00"
-},
-{
-"id": "90184ebe5dae",
-"title": "Ngày của Phở không chỉ giới thiệu phở ngon, là ngày hội kết nối văn hóa, du lịch, thương mại, công nghệ",
-"link": "https://tuoitre.vn/ngay-cua-pho-khong-chi-gioi-thieu-pho-ngon-la-ngay-hoi-ket-noi-van-hoa-du-lich-thuong-mai-cong-nghe-100261212092338003.htm",
-"summary": "'Thành phố mong muốn Ngày của Phở không chỉ giới thiệu những tô phở ngon mà còn lan tỏa những mô hình kinh doanh có trách nhiệm, những cách làm hay và những giá trị tốt đẹp trong văn hóa phục vụ'.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/12/17970410972829187799591233221670g443787333975946884906b541e6611284b722f539ea4a4ebc05-1797041796092217171499-180-13-1692-2433-crop-17970418609251400855709.jpg",
-"source": "Tuổi Trẻ",
-"cat": "tc",
-"published": "2026-12-12T09:32:00+07:00",
-"found": "2026-12-12T13:29:50+07:00"
-},
-{
-"id": "452ad9eaec18",
-"title": "Cổ phiếu HNX chuyển sang HOSE sẽ giao dịch như thế nào?",
-"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbFUybUJkbEhEbnB1c1BUOGtMcGVCclIyU09mUUlCMFB5RS1pdEVxOUpiVVJaNTEzMW9zWFBleXJtQWUxYUotM3c5QlFmMGo3NGVfUWNTR3ZMUVllOWxHWDdKQ0p1REFRN2NTcFhhZGdZZ1h2WWRyV3ZVU3ZYRjFYdUhpTi0tYXBFcVppcjB3SWQ?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-12-12T09:31:27+07:00",
-"found": "2026-12-13T01:29:51+07:00"
-},
-{
-"id": "32e2b19a108f",
-"title": "Đất nông thôn giá khởi điểm hơn 335 triệu, trúng đấu giá gần 3,7 tỷ đồng",
-"link": "https://dantri.com.vn/bat-dong-san/dat-nong-thon-gia-khoi-diem-hon-335-trieu-trung-dau-gia-gan-37-ty-dong-20261212084319920.htm",
-"summary": "(Dân trí) - 31 thửa đất ở nông thôn tại xã Phong Nha, tỉnh Quảng Trị, thu hút đông đảo người dân và nhà đầu tư tham gia đấu giá. Trong đó, có thửa được trả giá gấp 11 lần so với mức khởi điểm.",
-"image": "https://cdnphoto.dantri.com.vn/ZkkUaVNyLaCrAK_xuYWTK-Sqch0=/2026/12/12/dau-gia-dat-phong-nhatien-thanh-1797040426983.jpg",
-"source": "Dân Trí",
-"cat": "bds",
-"published": "2026-12-12T09:31:17+07:00",
-"found": "2026-12-12T13:29:50+07:00"
-},
-{
-"id": "7238c4dc4a1b",
-"title": "Xôn xao bữa tiệc gần 4,8 triệu đồng cho 16 người ở Phan Thiết: Khách tố đồ ăn ít, chủ dịch vụ lên tiếng, chính quyền tiến hành xác minh",
-"link": "https://kenh14.vn/xon-xao-bua-tiec-gan-48-trieu-dong-cho-16-nguoi-o-phan-thiet-khach-to-do-an-it-chu-dich-vu-len-tieng-chinh-quyen-tien-hanh-xac-minh-21526121209243838.chn",
-"summary": "Mạng xã hội đang xôn xao trước phản ánh của một nữ du khách về bữa tiệc BBQ gần 4,8 triệu đồng dành cho 16 người tại Phan Thiết. Sau những tranh cãi giữa khách hàng và người cung cấp dịch vụ, chính quyền địa phương đã vào cuộc xác minh và xác định vụ việc không xảy ra tại Mũi Né…",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797042253301-1797042253963363644640.jpg",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-12T09:31:00+07:00",
-"found": "2026-12-12T13:29:50+07:00"
-},
-{
-"id": "c24e3553d359",
-"title": "Giá vàng hôm nay 12/12: Bật tăng trở lại khỏi mốc đáy tuần",
-"link": "https://cafef.vn/gia-vang-hom-nay-12-12-bat-tang-tro-lai-khoi-moc-day-tuan-188261212092816021.chn",
-"summary": "Giá vàng hôm nay có mức tăng từ 700.000 đồng đến 1 triệu đồng mỗi lượng so với sáng qua.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/12/avatar1797042458124-1797042458627853919676.jpg",
-"source": "CafeF",
-"cat": "tc",
-"published": "2026-12-12T09:31:00+07:00",
-"found": "2026-12-12T13:29:50+07:00"
-},
-{
-"id": "58380e35ab61",
-"title": "Thanh tra Chính phủ bóc loạt sai phạm tại Traphaco: Hàng trăm lô thuốc sản xuất chưa được phê duyệt",
-"link": "https://cafef.vn/thanh-tra-chinh-phu-boc-loat-sai-pham-tai-traphaco-hang-tram-lo-thuoc-san-xuat-chua-duoc-phe-duyet-188261212092708066.chn",
-"summary": "Thanh tra Chính phủ phát hiện Traphaco sử dụng nguyên liệu nhập khẩu sai mục đích, sản xuất 473 lô thuốc Methorphan theo quy trình chưa được phê duyệt, cung ứng Cebraton không đúng hồ sơ dự thầu và một công ty con nộp thiếu hơn 4,1 tỷ đồng tiền thuế.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/12/avatar1797042415940-1797042416916864266889.jpg",
-"source": "CafeF",
-"cat": "tc",
-"published": "2026-12-12T09:30:00+07:00",
-"found": "2026-12-12T13:29:50+07:00"
-},
-{
-"id": "0fd089980078",
-"title": "Chiến lược 2027–2035: KienlongBank hướng tới phát triển mô hình Private Banking theo chuẩn mực Thụy Sĩ",
-"link": "https://cafef.vn/chien-luoc-20272035-kienlongbank-huong-toi-phat-trien-mo-hinh-private-banking-theo-chuan-muc-thuy-si-188261212093108735.chn",
-"summary": "Từ mô hình ngân hàng thương mại truyền thống, Ngân hàng TMCP Kiên Long (KienlongBank, mã: KLB) đang hướng đến trở thành định chế tài chính quản trị tài sản theo chuẩn mực Thuỵ Sỹ, đồng hành cùng bài toán tích lũy và chuyển giao thịnh vượng của khách hàng Việt Nam.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/12/anh-1-1797042078906384802446-1797042492794-1797042495614939036538-0-68-1080-1796-crop-1797042566999894590886.png",
-"source": "CafeF",
-"cat": "tc",
-"published": "2026-12-12T09:30:00+07:00",
-"found": "2026-12-12T13:29:50+07:00"
-},
-{
-"id": "d14b179ce9a4",
-"title": "Nợ xấu ngân hàng có thể chạm đỉnh vào giữa năm 2027",
-"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcUE5aWl5dUd6d3VleXBaMTJQRFU1M3Joa2hjcWNkQm1GVzlMNjBKVF9ZXzZvVXN3cDZTWk9Da2oxMGRvZEtyMUZKYWYwc09uUGc3b2c5dGtYMElKX3c1bDhBQ0ZEMnJzNkdDMFgzN3dGaWc4bjlQNGItM0RHMmpnMVNxRmdQSVA1Y1dZTg?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-12-12T09:30:00+07:00",
-"found": "2026-12-12T13:29:50+07:00"
-},
-{
-"id": "381400a8409b",
-"title": "Bình luận xúc phạm 'đối thủ' trên Facebook, người phụ nữ bị phạt",
-"link": "https://vnexpress.net/binh-luan-xuc-pham-doi-thu-tren-facebook-nguoi-phu-nu-bi-phat-5155284.html",
-"summary": "Một phụ nữ ở xã Tiên Phước bị phạt 11,25 triệu đồng vì đăng bình luận xúc phạm danh dự, nhân phẩm người khác dưới bài viết trên Facebook.",
-"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/12/1797039547286-a5b55ad87fd0c139-4591-6018-1797042483.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=VxCuybjUOAslpKrqsNPdRQ",
-"source": "VnExpress",
-"cat": "xh",
-"published": "2026-12-12T09:29:13+07:00",
-"found": "2026-12-12T13:29:50+07:00"
-},
-{
-"id": "71be16e2bebc",
-"title": "Thông tin bất ngờ vụ bữa ăn 16 người gần 4,8 triệu đồng gây xôn xao",
-"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORl9YdkhabWZ6aE5NSlNFUExYRnQ1eFZfVG5NZnRTQTdJb2VYN0t3SUJGV0ViSl90MXV1eVRuWEQzX3Q2b3NOVHc1d25CeklyT3plUkN5UWxZVm9kTF83YWFjeFpvUlM5Rm40TlhtczVVdXBtUU5MRTJwMWVEQ28wZGhPSGlLQkhvZWtWbzVHWG5RSW9uWno4Vko2STE?oc=5",
-"summary": "Nguồn: 2SAO",
-"image": "",
-"source": "Google News",
-"cat": "xh",
-"published": "2026-12-12T09:28:00+07:00",
-"found": "2026-12-12T13:29:50+07:00"
-},
-{
-"id": "c14b94107918",
-"title": "Tuyến đường 15.000 tỷ đồng kết nối trung tâm Đà Nẵng với sân bay Chu Lai có diễn biến mới: Thành phố chi hơn 7.100 tỷ đồng xây 7 khu tái định cư, quy mô gần 249ha",
-"link": "https://cafef.vn/tuyen-duong-15000-ty-dong-ket-noi-trung-tam-da-nang-voi-san-bay-chu-lai-co-dien-bien-moi-thanh-pho-chi-hon-7100-ty-dong-xay-7-khu-tai-dinh-cu-quy-mo-gan-249ha-188261212091725207.chn",
-"summary": "HĐND TP Đà Nẵng đã thông qua chủ trương đầu tư 7 khu tái định cư với tổng diện tích gần 249ha, dự kiến cung cấp 5.362 lô đất ở.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/12/avatar1797041522637-17970415232631310459308.png",
-"source": "CafeF",
-"cat": "bds",
-"published": "2026-12-12T09:24:00+07:00",
-"found": "2026-12-12T13:29:50+07:00"
-},
-{
-"id": "bb3dbf8a0c55",
-"title": "Tư dinh hoàn thiện Đảo Ngọc mở lựa chọn an cư giữa thiên nhiên cho tuổi 60",
-"link": "https://dantri.com.vn/bat-dong-san/tu-dinh-hoan-thien-dao-ngoc-mo-lua-chon-an-cu-giua-thien-nhien-cho-tuoi-60-20261212084411580.htm",
-"summary": "(Dân trí) - Ở tuổi 60, sau nhiều năm gây dựng sự nghiệp và tích lũy, nhiều người ưu tiên thời gian bên gia đình và chất lượng sống. Tại Vinhomes Hải Vân Bay, tư dinh hoàn thiện tại Đảo Ngọc mang đến lựa chọn an cư, nghỉ dưỡng trong đô thị bên vịnh biển.",
-"image": "https://cdnphoto.dantri.com.vn/38DjWQKwUD0msRCX1uKc1kPk-fE=/2026/12/12/a3-2-5-1797039559866.jpg",
-"source": "Dân Trí",
-"cat": "bds",
-"published": "2026-12-12T09:21:09+07:00",
-"found": "2026-12-12T13:29:50+07:00"
-},
-{
-"id": "7b5dbc0a55e1",
-"title": "Doanh nghiệp nội giải bài toán chi phí ESG trước sức ép từ các \"đại bàng\"",
-"link": "https://dantri.com.vn/kinh-doanh/doanh-nghiep-noi-giai-bai-toan-chi-phi-esg-truoc-suc-ep-tu-cac-dai-bang-20261207215715695.htm",
-"summary": "(Dân trí) - Yêu cầu Scope 3 từ các tập đoàn toàn cầu mở ra cơ hội lớn cho nhà cung ứng tại chỗ nhưng chi phí chứng nhận đắt đỏ và rào cản báo cáo khiến doanh nghiệp trong nước đối mặt nguy cơ hụt hơi.",
-"image": "https://cdnphoto.dantri.com.vn/TXe6hSIixC9r_zDi7wCbNJYUEj4=/2026/12/07/congnhanmay-son-nguyen63-1796655150291.jpg",
-"source": "Dân Trí",
-"cat": "tc",
-"published": "2026-12-12T09:20:22+07:00",
-"found": "2026-12-12T13:29:50+07:00"
-},
-{
-"id": "f5586171a278",
-"title": "Tổng Bí thư, Chủ tịch nước lên đường dự hội nghị G20 ở Mỹ",
-"link": "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-len-duong-du-hoi-nghi-g20-o-my-5155278.html",
-"summary": "Tổng Bí thư, Chủ tịch nước Tô Lâm rời Hà Nội, lên đường dự Hội nghị Thượng đỉnh G20 và làm việc song phương tại Mỹ.",
-"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/12/wm30-wm30-vnapotaltongbithuchutichn-4683-7600-1797040244.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=8u2oPB_pyPJ38KJY86-7nw",
-"source": "VnExpress",
-"cat": "mxh",
-"published": "2026-12-12T09:20:08+07:00",
-"found": "2026-12-12T13:29:50+07:00"
-},
-{
-"id": "70fa67bf8c6a",
-"title": "Ông lão U80 được trả lại đất 'vàng' sau hơn 42 năm cho Nhà nước mượn",
-"link": "https://cafef.vn/ong-lao-u80-duoc-tra-lai-dat-vang-sau-hon-42-nam-cho-nha-nuoc-muon-188261211184542975.chn",
-"summary": "Khu đất số 6 đường Trần Hưng Đạo (phường Vũng Tàu, TPHCM) sẽ được cấp giấy chứng nhận quyền sử dụng đất cho ông Phan Ngọc Hiền (78 tuổi, hiện đang sinh sống tại phường Phú Nhuận, TPHCM) sau hơn 42 năm ông viết đơn cho mượn đất.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/11/avatar1796989499251-1796989499594515608443.webp",
-"source": "CafeF",
-"cat": "bds",
-"published": "2026-12-12T09:20:00+07:00",
-"found": "2026-12-12T13:29:50+07:00"
-},
-{
-"id": "87eb489148af",
-"title": "Mâu thuẫn tại quán ăn ở Bắc Ninh, nhóm 4 thanh niên gây án mạng",
-"link": "https://vietnamnet.vn/mau-thuan-tai-quan-an-o-bac-ninh-nhom-4-thanh-nien-gay-an-mang-2584441.html",
-"summary": "Sau mâu thuẫn tại quán ăn trên đường Lê Thái Tổ (Bắc Ninh), nhóm 4 đối tượng tấn công 2 người, khiến một nạn nhân tử vong, một người bị thương nặng.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/12/mau-thuan-tai-quan-an-o-bac-ninh-nhom-4-thanh-nien-gay-an-mang-243.jpeg?width=0&s=Bnihvg2DmIwBPnA1-Uqz6w",
-"source": "VietnamNet",
-"cat": "xh",
-"published": "2026-12-12T09:14:56+07:00",
-"found": "2026-12-12T13:29:50+07:00"
-},
-{
-"id": "5bfd68df2493",
-"title": "Việt Nam có thêm sân vận động 20.000 chỗ ngồi, rộng hơn 9,4ha tại miền Tây",
-"link": "https://cafef.vn/viet-nam-co-them-san-van-dong-20000-cho-ngoi-rong-hon-94ha-tai-mien-tay-18826121209151307.chn",
-"summary": "Dự án Sân vận động tỉnh An Giang chính thức được khởi công tại phường Long Xuyên, tỉnh An Giang vào sáng ngày 10/12. Công trình có diện tích hơn 9,4ha, sức chứa 20.000 chỗ ngồi, tổng mức đầu tư sau điều chỉnh là 546,6 tỷ đồng.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/12/avatar1797041322660-17970413229221133952753.png",
-"source": "CafeF",
-"cat": "bds",
-"published": "2026-12-12T09:10:00+07:00",
-"found": "2026-12-12T13:29:50+07:00"
-},
-{
-"id": "484b1eaec477",
-"title": "Biến mỏ đá bỏ hoang thành quán cà phê, từng bán gần 9.000 cốc/ngày",
-"link": "https://vietnamnet.vn/bien-mo-da-bo-hoang-thanh-quan-ca-phe-2584031.html",
-"summary": "TRUNG QUỐC - Từ một mỏ đá bỏ hoang hơn 10 năm, nhóm thanh niên hồi hương đã biến nơi đây thành điểm du lịch độc đáo, thu hút gần 1 triệu lượt khách và đạt doanh thu hơn 118 tỷ đồng kể từ khi đi vào hoạt động.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/12/ngay-234.png?width=0&s=F-kmp5dIpKJ2SQo4UBGQXQ",
-"source": "VietnamNet",
-"cat": "tc",
-"published": "2026-12-12T09:09:40+07:00",
-"found": "2026-12-12T13:29:50+07:00"
-},
-{
-"id": "0d350abed300",
-"title": "Ngày nóng nhất tháng 12 ở TP.HCM và Nam bộ nhiệt độ sẽ trên 36 độ C",
-"link": "https://thanhnien.vn/ngay-nong-nhat-thang-12-o-tphcm-va-nam-bo-nhiet-do-se-tren-36-do-c-185261212085344163.htm",
-"summary": "TP.HCM và Nam bộ ghi nhận ngày nắng nóng nhất tháng 12 với nhiệt độ cao nhất trên 36 độ C và nhiệt độ cảm nhận tăng thêm từ 3 - 5 độ C.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/12/tnw-179689794029520012550051415708763568764129611676799c80da48946892113715f46202b1595ad-1796983775799246376694-103-0-1703-2560-crop-17970403290541199936940.jpg",
-"source": "Thanh Niên",
-"cat": "tc",
-"published": "2026-12-12T09:09:00+07:00",
-"found": "2026-12-12T13:29:50+07:00"
-},
-{
-"id": "600ed4cd797c",
-"title": "Xây dựng Cơ sở dữ liệu quốc gia về phòng, chống tham nhũng, lãng phí, tiêu cực",
-"link": "https://tuoitre.vn/xay-dung-co-so-du-lieu-quoc-gia-ve-phong-chong-tham-nhung-lang-phi-tieu-cuc-100261212072545523.htm",
-"summary": "Bộ Chính trị thống nhất chủ trương phê duyệt đề án xây dựng Cơ sở dữ liệu quốc gia về phòng, chống tham nhũng, lãng phí, tiêu cực.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/12/tran-cam-tu-1781914253293137739151-12-0-762-1200-crop-1797034594241450421321-31-0-709-1086-crop-1797041412981207565564.jpg",
-"source": "Tuổi Trẻ",
-"cat": "xh",
-"published": "2026-12-12T09:08:00+07:00",
-"found": "2026-12-12T13:29:50+07:00"
-},
-{
-"id": "a9b058755d32",
-"title": "Giá xăng dầu hôm nay 12/12: Thế giới giảm mạnh, xăng E5 dưới 18.000 đồng/lít",
-"link": "https://vietnamnet.vn/gia-xang-dau-hom-nay-12-12-the-gioi-giam-xang-18-000-dong-lit-2584430.html",
-"summary": "Giá xăng dầu hôm nay (12/12) trên thị trường quốc tế giảm mạnh. Trong nước, giá xăng dầu được điều chỉnh từ chiều 10/12. Giá xăng E5 RON92 vẫn dưới 18.000 đồng/lít.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/12/lit-231.png?width=0&s=EZblCCSf334nyZ7aPqSB_A",
-"source": "VietnamNet",
-"cat": "tc",
-"published": "2026-12-12T09:07:33+07:00",
-"found": "2026-12-12T13:29:50+07:00"
 }
 ]
 }
