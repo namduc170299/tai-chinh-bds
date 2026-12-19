@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-19T16:25:13+07:00",
-"new": 6,
+"updated": "2026-12-19T16:40:24+07:00",
+"new": 17,
 "sources": [
 {
 "name": "VnExpress",
@@ -147,7 +147,7 @@
 "cat": "xh",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=(%22b%E1%BB%A9c+x%C3%BAc%22+OR+%22nh%E1%BB%A9c+nh%E1%BB%91i%22+OR+%22ph%E1%BA%ABn+n%E1%BB%99%22+OR+%22g%C3%A2y+x%C3%B4n+xao%22)+when:2d",
 "ok": true,
-"count": 39
+"count": 40
 },
 {
 "name": "Kenh14",
@@ -199,6 +199,105 @@
 "fix_kenh14_tz": true,
 "items": [
 {
+"id": "f7ff2da4a6c5",
+"title": "Hai phụ nữ lộ hành vi buôn lậu vì đeo cả kg vàng 9999 trên người",
+"link": "https://thanhnien.vn/hai-phu-nu-lo-hanh-vi-buon-lau-vi-deo-ca-kg-vang-9999-tren-nguoi-185261219155057587.htm",
+"summary": "Sau khi mua gần 2 kg vàng 9999 từ Lào, 2 người phụ nữ ở Sơn La chia nhau đeo trên người như đồ trang sức để nhập cảnh về Việt Nam.",
+"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/19/anh-2-17976700058081278622352-36-0-1636-2560-crop-179767016430948336885.jpg",
+"source": "Thanh Niên",
+"cat": "xh",
+"published": "2026-12-19T16:34:00+07:00",
+"found": "2026-12-19T16:40:24+07:00"
+},
+{
+"id": "516d1f70a249",
+"title": "Việt Nam sắp \"hồi sinh\" một sân bay suốt 22 năm không có chuyến bay nào, cần 5.260 tỷ đồng đầu tư: Quy hoạch hơn 544ha, có thể khai thác máy bay Airbus A320, A321",
+"link": "https://cafef.vn/viet-nam-sap-hoi-sinh-mot-san-bay-suot-22-nam-khong-co-chuyen-bay-nao-can-5260-ty-dong-dau-tu-quy-hoach-hon-544ha-co-the-khai-thac-may-bay-airbus-a320-a321-188261219154127722.chn",
+"summary": "Cảng hàng không Nà Sản (Sơn La) vừa tiến thêm một bước trong quá trình chuẩn bị đầu tư khi quy hoạch chi tiết thời kỳ 2021-2030, tầm nhìn đến năm 2050.",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/19/avatar1797669622722-17976696236161773542328.png",
+"source": "CafeF",
+"cat": "bds",
+"published": "2026-12-19T16:33:00+07:00",
+"found": "2026-12-19T16:40:24+07:00"
+},
+{
+"id": "a70590815ff3",
+"title": "Người dân tuyệt đối không chuyển tiền vào 5 tài khoản ngân hàng tại VIB, MB Bank, VPBank, SHB sau: Công an cảnh báo",
+"link": "https://kenh14.vn/nguoi-dan-tuyet-doi-khong-chuyen-tien-vao-5-tai-khoan-ngan-hang-tai-vib-mb-bank-vpbank-shb-sau-cong-an-canh-bao-215261219154641327.chn",
+"summary": "Công an xã Ứng Hòa (TP Hà Nội) cảnh báo 5 tài khoản ngân hàng tại VIB, MB Bank, VPBank và SHB có dấu hiệu liên quan đến lừa đảo trực tuyến trên không gian mạng.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/19/avatar1797669946967-17976699472021150120864.jpg",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-19T16:29:00+07:00",
+"found": "2026-12-19T16:40:24+07:00"
+},
+{
+"id": "57859f884242",
+"title": "Bộ Công an đề nghị quy định kiểm soát số lượng người Việt vào casino",
+"link": "https://cafef.vn/bo-cong-an-de-nghi-quy-dinh-kiem-soat-so-luong-nguoi-viet-vao-casino-188261219162729591.chn",
+"summary": "Bộ Công an đề nghị Bộ Tài chính bổ sung quy định kiểm soát của cơ quan có thẩm quyền đối với việc doanh nghiệp kê khai số lượng người Việt Nam mua vé vào casino",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/19/avatar1797672425461-17976724256741717688824.webp",
+"source": "CafeF",
+"cat": "tc",
+"published": "2026-12-19T16:27:00+07:00",
+"found": "2026-12-19T16:40:24+07:00"
+},
+{
+"id": "e93fafbead4e",
+"title": "4 đoạn đường trung tâm TPHCM lưu thông một chiều: Nhiều người còn bỡ ngỡ",
+"link": "https://cafef.vn/4-doan-duong-trung-tam-tphcm-luu-thong-mot-chieu-nhieu-nguoi-con-bo-ngo-188261219152628159.chn",
+"summary": "Từ ngày 19/12, TPHCM tổ chức lưu thông một chiều trên 4 đoạn đường quanh ngã sáu Dân Chủ để phục vụ thi công nhà ga thuộc tuyến metro số 2. Trong ngày đầu áp dụng, nhiều người đi đường chưa quen với hướng lưu thông mới, phải nhờ lực lượng chức năng hướng dẫn.",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/19/avatar1797668757884-1797668758861310069650.webp",
+"source": "CafeF",
+"cat": "bds",
+"published": "2026-12-19T16:26:00+07:00",
+"found": "2026-12-19T16:40:24+07:00"
+},
+{
+"id": "7d3765f4f3f0",
+"title": "Lý do nhiều doanh nghiệp kéo dài đăng ký mua cổ phiếu",
+"link": "https://cafef.vn/ly-do-nhieu-doanh-nghiep-keo-dai-dang-ky-mua-co-phieu-188261219162621422.chn",
+"summary": "Lần thứ 2, Công ty CP Đầu tư Thương mại SMC phải kéo dài thời gian đăng ký và nộp tiền mua gần 37 triệu đơn vị trong đợt phát hành cổ phiếu.",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/19/avatar1797672349813-17976723502861261389335.webp",
+"source": "CafeF",
+"cat": "tc",
+"published": "2026-12-19T16:26:00+07:00",
+"found": "2026-12-19T16:40:24+07:00"
+},
+{
+"id": "7475b3184815",
+"title": "Doanh nghiệp Mỹ tìm cơ hội trồng quả mọng tại Việt Nam",
+"link": "https://tuoitre.vn/doanh-nghiep-my-tim-co-hoi-trong-qua-mong-tai-viet-nam-100261219151316338.htm",
+"summary": "Một doanh nghiệp chuyên về quả mọng tại bang California (Mỹ) đang tìm kiếm cơ hội hợp tác với doanh nghiệp Việt Nam, hướng tới phát triển nguồn cung cho thị trường châu Á và Mỹ.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/19/1776865844658-1797667646776472901211-0-0-838-1341-crop-17976678759121838428518.jpeg",
+"source": "Tuổi Trẻ",
+"cat": "tc",
+"published": "2026-12-19T16:20:00+07:00",
+"found": "2026-12-19T16:40:24+07:00"
+},
+{
+"id": "c633e1b08513",
+"title": "Còn chưa đầy hai tuần để làm sạch dữ liệu tài khoản khai hải quan điện tử",
+"link": "https://tuoitre.vn/con-chua-day-hai-tuan-de-lam-sach-du-lieu-tai-khoan-khai-hai-quan-dien-tu-100261219143141315.htm",
+"summary": "Từ ngày 1-1-2027, cơ quan hải quan sẽ áp dụng biện pháp kiểm soát chặt chẽ đối với những doanh nghiệp chưa hoàn thành việc làm sạch dữ liệu tài khoản khai hải quan điện tử.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/19/du-lieu-hai-quan-1793160918251517108444-189-0-1387-1917-crop-17976649350972124021206.jpg",
+"source": "Tuổi Trẻ",
+"cat": "tc",
+"published": "2026-12-19T16:19:00+07:00",
+"found": "2026-12-19T16:40:24+07:00"
+},
+{
+"id": "df75f935d6b2",
+"title": "Giá vàng nhẫn trơn, vàng miếng chiều 19/12 tại PNJ, DOJI, SJC, Bảo Tín Minh Châu và Bảo Tín Mạnh Hải",
+"link": "https://cafef.vn/gia-vang-nhan-tron-vang-mieng-chieu-19-12-tai-pnj-doji-sjc-bao-tin-minh-chau-va-bao-tin-manh-hai-188261218210741481.chn",
+"summary": "Chiều 19/12, giá vàng trong nước đi ngang so với buổi sáng. So với cuối phiên hôm qua, giá bán vàng miếng SJC tại phần lớn thương hiệu giảm 500.000 đồng/lượng, về mức 135,5 triệu đồng/lượng, trong khi giá vàng nhẫn tại SJC và DOJI giảm từ 200.000-500.000 đồng/lượng.",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/19/avatar1797671879585-1797671879822328508480.jpg",
+"source": "CafeF",
+"cat": "tc",
+"published": "2026-12-19T16:17:00+07:00",
+"found": "2026-12-19T16:40:24+07:00"
+},
+{
 "id": "3c8cca67c546",
 "title": "Cùng mua vàng, người mất 35% vốn, người thu lãi hơn 26%",
 "link": "https://vietnamnet.vn/cung-mua-vang-nguoi-mat-35-von-nguoi-thu-lai-hon-26-2586620.html",
@@ -210,6 +309,17 @@
 "found": "2026-12-19T16:25:13+07:00"
 },
 {
+"id": "2d5a59d05cf6",
+"title": "Thu hồi giấy phép lữ hành quốc tế của Saigon Tourism, doanh nghiệp nói gì?",
+"link": "https://tuoitre.vn/thu-hoi-giay-phep-lu-hanh-quoc-te-cua-saigon-tourism-doanh-nghiep-noi-gi-100261219133653592.htm",
+"summary": "Cục Du lịch Quốc gia Việt Nam vừa ban hành Quyết định số 568/QĐ-CDLQGVN ngày 18-12-2026, về thu hồi giấy phép kinh doanh dịch vụ lữ hành quốc tế của Công ty TNHH Du lịch Saigon Tourism.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/19/timthumbphp-3-17976618903571320470406.jpeg",
+"source": "Tuổi Trẻ",
+"cat": "tc",
+"published": "2026-12-19T16:10:00+07:00",
+"found": "2026-12-19T16:40:24+07:00"
+},
+{
 "id": "671ec47788f7",
 "title": "Khu du lịch Đại Nam ra thông báo mới liên quan đến tòa Bảo Tháp 9 tầng",
 "link": "https://kenh14.vn/khu-du-lich-dai-nam-ra-thong-bao-moi-lien-quan-den-toa-bao-thap-9-tang-215261219153936339.chn",
@@ -219,6 +329,28 @@
 "cat": "xh",
 "published": "2026-12-19T16:09:00+07:00",
 "found": "2026-12-19T16:25:13+07:00"
+},
+{
+"id": "db61d3f334a9",
+"title": "Phát huy bản lĩnh, trách nhiệm của lực lượng gìn giữ hòa bình Việt Nam tại Abyei",
+"link": "https://tuoitre.vn/phat-huy-ban-linh-trach-nhiem-cua-luc-luong-gin-giu-hoa-binh-viet-nam-tai-abyei-10026121912354463.htm",
+"summary": "Trong khuôn khổ chuyến công tác tại khu vực Abyei, Đoàn công tác liên ngành Việt Nam do Thượng tướng Nguyễn Trường Thắng, Thứ trưởng Bộ Quốc phòng, Tổ trưởng Tổ công tác liên ngành về việc Việt Nam tham gia hoạt động gìn giữ hòa bình Liên hợp quốc làm trưởng đoàn, đã đến thăm,…",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/19/img6556-17976581123241759760679-85-0-1366-2049-crop-17976584661971102405715.jpg",
+"source": "Tuổi Trẻ",
+"cat": "mxh",
+"published": "2026-12-19T16:00:00+07:00",
+"found": "2026-12-19T16:40:24+07:00"
+},
+{
+"id": "09d3a6ff26b2",
+"title": "Tình cảm đặc biệt của người dân Abyei dành cho đoàn công tác liên ngành Việt Nam",
+"link": "https://tuoitre.vn/tinh-cam-dac-biet-cua-nguoi-dan-abyei-danh-cho-doan-cong-tac-lien-nganh-viet-nam-100261219105943139.htm",
+"summary": "Đoàn công tác liên ngành Việt Nam do Thượng tướng Nguyễn Trường Thắng, Thứ trưởng Bộ Quốc phòng, làm trưởng đoàn, đã được người dân Abyei đón tiếp nồng hậu trong chuyến thăm và làm việc tại phái bộ UNISFA.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/19/img6508-1797652408351461463177-107-0-1707-2560-crop-17976526147781180574514-229-0-1250-1633-crop-17976716008991044844475.jpg",
+"source": "Tuổi Trẻ",
+"cat": "mxh",
+"published": "2026-12-19T16:00:00+07:00",
+"found": "2026-12-19T16:40:24+07:00"
 },
 {
 "id": "958b1b6d4e5f",
@@ -252,6 +384,17 @@
 "cat": "tc",
 "published": "2026-12-19T15:58:00+07:00",
 "found": "2026-12-19T16:10:00+07:00"
+},
+{
+"id": "466d48a79a99",
+"title": "Học sinh lập tài khoản “Tổng thống Thái Bình”, đăng video chia rẽ vùng miền",
+"link": "https://dantri.com.vn/phap-luat/hoc-sinh-lap-tai-khoan-tong-thong-thai-binh-dang-video-chia-re-vung-mien-20261219154356590.htm",
+"summary": "(Dân trí) - Muốn thu hút lượt xem, tăng tương tác, một học sinh ở Hưng Yên đã đăng nhiều video có nội dung phân biệt vùng miền giữa Thái Bình cũ và Hưng Yên cũ.",
+"image": "https://cdnphoto.dantri.com.vn/TEamegkMHVWFm4B7B80rIEKsjPw=/2026/12/19/cong-an-hung-yen-lam-viec-voi-giao-vien-chu-nhiem-va-hoc-sinh-vi-pham-edited-1797669757812.jpg",
+"source": "Dân Trí",
+"cat": "xh",
+"published": "2026-12-19T15:57:36+07:00",
+"found": "2026-12-19T16:40:24+07:00"
 },
 {
 "id": "4a7ec5ef0af7",
@@ -386,6 +529,17 @@
 "cat": "xh",
 "published": "2026-12-19T15:39:00+07:00",
 "found": "2026-12-19T16:10:00+07:00"
+},
+{
+"id": "3e8a4ad87359",
+"title": "Nhật Bản cảnh báo nguy cơ động đất mạnh 8 độ trong tuần tới",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVDRGMzBzR1lNN3FxU01hZGJnYWZ0QXpkUTQxaUhGeU9SeHFvLXl3b3Q2YUdfclk4Y25qSWRRNXVOWGJMQTR3RnZIeWlmSEFETWxydmN1RUxrZ3o0eE9QS3BuN20zNmtLYWpyaUJFakp0UU40SlVOX2w3cml2TnN1WGlDTlJySEFmRXFoOXJSelNJYTZGUE9WcDlWNG1VQnhQemc?oc=5",
+"summary": "Nguồn: Kenh14.vn",
+"image": "",
+"source": "Google News",
+"cat": "xh",
+"published": "2026-12-19T15:38:00+07:00",
+"found": "2026-12-19T16:40:24+07:00"
 },
 {
 "id": "9b96bca453b2",
@@ -820,6 +974,18 @@
 "cat": "xh",
 "published": "2026-12-19T14:12:00+07:00",
 "found": "2026-12-19T15:54:49+07:00"
+},
+{
+"id": "6d652ddf69c2",
+"title": "giá vàng sjc",
+"link": "https://tuoitre.vn/gia-vang-bien-dong-manh-do-ap-luc-lai-suat-ve-nguong-3650-usd-ounce-100261219001815338.htm",
+"summary": "Giá vàng biến động mạnh do áp lực lãi suất, về ngưỡng 3.650 USD/ounce (Báo Tuổi Trẻ)",
+"image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT6j7DVMU4TvOC-a0dbR2YaUzcDu4lluyyqZF2nQttlbsCXzLdaN_RUAI5WAtw",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-19T14:10:00+07:00",
+"traffic": "1000+",
+"found": "2026-12-19T16:40:24+07:00"
 },
 {
 "id": "dec07321fb1a",
@@ -7302,6 +7468,17 @@
 "found": "2026-12-18T17:41:05+07:00"
 },
 {
+"id": "842589341258",
+"title": "Nguyên nhân thầy giáo ở Hà Nội tát, véo tai nam sinh lớp 9 trước cả lớp",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQS0g1NVUzUE1kZm1EQkU5cEVjVFYxTjRYNklqaS0wLTJzbFFiOGUybHF2YTZBRzUtaW9mamJVODNlMWhFS3VGWVZBVVFLY0VCb2ZZVkFCbE02VzlJdGhJbld0Tk1oaF9CQ1YxX1AyTWo2aGdRYWdhUkRlMDY2NHl5VzhhSGw4bU5ZVDZYR3RWeWIxejJPYUhLeW9JbHVQWmx3cWJPVGN0RDViNDBYWXc?oc=5",
+"summary": "Nguồn: SOHA",
+"image": "",
+"source": "Google News",
+"cat": "xh",
+"published": "2026-12-18T16:35:00+07:00",
+"found": "2026-12-19T16:40:24+07:00"
+},
+{
 "id": "b1c9eccc7262",
 "title": "Triệt phá đường dây mua bán thận nhắm vào người khó khăn: 9 đối tượng môi giới thành công 7 ca, thu hơn 4 tỷ đồng",
 "link": "https://kenh14.vn/triet-pha-duong-day-mua-ban-than-nham-vao-nguoi-kho-khan-9-doi-tuong-moi-gioi-thanh-cong-7-ca-thu-hon-4-ty-dong-215261218155516247.chn",
@@ -7798,6 +7975,17 @@
 "cat": "xh",
 "published": "2026-12-18T15:42:15+07:00",
 "found": "2026-12-18T17:41:05+07:00"
+},
+{
+"id": "f2e6432a10ea",
+"title": "Chủ tịch Công ty Nhật Nam trả lợi nhuận cao gấp hơn 10 lần lãi suất ngân hàng",
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNW41VGN1WEw1V3BIa0RhOVBNeFNCMjJ6bVhvZGtCdFdOU1JyRU9oZmtDLWsyYzJ1S1dfSE9SZmJ1NnRzNWZLNlVmMU5OZ3llT3BzZ2pCRzN5Zk9TXzRWeXBWRFJVLVRkeks2Y2pLd2tDdXFQUEdXQnFibkswX29VaHRmeDBJV01TSmJnMjQwekZQU1htZXJkWUp1M1JDRnNWWmN1YUFLY05mT1hneHhV?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-12-18T15:42:00+07:00",
+"found": "2026-12-19T16:40:24+07:00"
 },
 {
 "id": "b1962155c3d4",
@@ -21636,18 +21824,6 @@
 "found": "2026-12-17T10:30:57+07:00"
 },
 {
-"id": "d304d8c1c947",
-"title": "giá vàng sjc",
-"link": "https://tuoitre.vn/gia-vang-the-gioi-giam-90-usd-ounce-do-dong-usd-tang-cao-100261217005422564.htm",
-"summary": "Giá vàng thế giới giảm 90 USD/ounce do đồng USD tăng cao (Báo Tuổi Trẻ)",
-"image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT80TQDyMUHF2zmFqQQ4lTExRsg2i2SA7p1qWK7-UQfIkbGiiaIV8pTaBmElG0",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-12-17T09:30:00+07:00",
-"traffic": "200+",
-"found": "2026-12-17T10:30:57+07:00"
-},
-{
 "id": "c167ab931314",
 "title": "Thanh tra Chính phủ chuyển thông tin sai phạm đấu thầu thiết bị y tế sang Bộ Công an, có gói máy xạ trị 127 tỉ",
 "link": "https://tuoitre.vn/thanh-tra-chinh-phu-chuyen-thong-tin-sai-pham-dau-thau-thiet-bi-y-te-sang-bo-cong-an-co-goi-may-xa-tri-127-ti-100261216185304963.htm",
@@ -27768,182 +27944,6 @@
 "source": "Tuổi Trẻ",
 "cat": "xh",
 "published": "2026-12-16T14:51:00+07:00",
-"found": "2026-12-16T19:29:51+07:00"
-},
-{
-"id": "94dff11042c0",
-"title": "Người mẹ kể phút gặp lại con trai 9 tuổi sau nhiều ngày mất liên lạc",
-"link": "https://vietnamnet.vn/nguoi-me-ke-phut-gap-lai-con-trai-9-tuoi-sau-nhieu-ngay-mat-lien-lac-2585806.html",
-"summary": "Sau nhiều ngày mất liên lạc, bé trai 9 tuổi ở Đồng Nai được tìm thấy. Người mẹ kể lại khoảnh khắc đón con về trong tâm trạng vừa mừng vừa lo lắng.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/16/nguoi-me-ke-phut-gap-lai-con-trai-9-tuoi-sau-nhieu-ngay-mat-lien-lac-1727.jpg?width=0&s=IXE93xoueAmY613Zj8-OUg",
-"source": "VietnamNet",
-"cat": "xh",
-"published": "2026-12-16T14:50:51+07:00",
-"found": "2026-12-16T15:01:18+07:00"
-},
-{
-"id": "3cdb46c21cfb",
-"title": "Bi kịch sau những đồng lãi nhận mỗi ngày từ Bất động sản Nhật Nam",
-"link": "https://vnexpress.net/bi-kich-sau-nhung-dong-lai-nhan-moi-ngay-tu-bat-dong-san-nhat-nam-5156765.html",
-"summary": "Từ vài trăm nghìn đồng tiền lãi nhận mỗi ngày, nhiều người dần đặt niềm tin vào Bất động sản Nhật Nam, dốc cả tiền dành dụm, lương hưu, thậm chí vay ngân hàng để đầu tư.",
-"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/16/wm1-wm1-2aoborjpfccg3pbiggzah635o6-2845-9778-1797401863.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=nX-ax-UNbX1swlxyCxoDfg",
-"source": "VnExpress",
-"cat": "xh",
-"published": "2026-12-16T14:50:08+07:00",
-"found": "2026-12-16T19:29:51+07:00"
-},
-{
-"id": "45efde48648c",
-"title": "Gỡ vướng dự án, mở rộng cơ hội tiếp cận nhà ở",
-"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRE1kOUZZSWQ3Q1FrR2NPYlNDaUlwYUdTbm1jekppZmZBRXU0UGpxM2RjV0J1cHdmd21ycGlTay01dURIcWxRVXJ2bXpGWWVoU2s2UUgtaFloZThMMzFTcENQYkFDdi1adEhSVXRaNEs0bGRlb3ZzQWRBY2hsRmJYeElpaw?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "bds",
-"published": "2026-12-16T14:49:40+07:00",
-"found": "2026-12-16T15:01:18+07:00"
-},
-{
-"id": "b2c94c9b17f4",
-"title": "Công an làm việc với người tung tin bán vé tham quan cây thông cô đơn ở Đà Lạt",
-"link": "https://tuoitre.vn/cong-an-lam-viec-voi-nguoi-tung-tin-ban-ve-tham-quan-cay-thong-co-don-o-da-lat-100261216142413625.htm",
-"summary": "Công an phường Lang Biang - Đà Lạt đã làm rõ chủ tài khoản Facebook đăng tin sai sự thật về việc bán vé tham quan khu vực cây thông cô đơn.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/16/base64-17968706459081246564388-17974056646421518500135-193-0-640-716-crop-179740750545073295801.jpeg",
-"source": "Tuổi Trẻ",
-"cat": "xh",
-"published": "2026-12-16T14:49:00+07:00",
-"found": "2026-12-16T19:29:51+07:00"
-},
-{
-"id": "00d32acd2b56",
-"title": "Thị trường đón tín hiệu đáng lo từ Mỹ",
-"link": "https://vietnamnet.vn/thi-truong-don-tin-hieu-dang-lo-tu-my-2585733.html",
-"summary": "Thị trường phản ánh xác suất gần 86% Fed tăng lãi suất trong tháng 1/2027. Đây là tín hiệu đáng lo ngại khi cuộc đua hút vốn, phát triển AI và chống lạm phát vẫn nóng, có thể gây sức ép lên tài chính, bất động sản và giá thiết bị điện tử toàn cầu.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/16/thi-truong-don-tin-hieu-dang-lo-tu-my-1708.jpg?width=0&s=J9hNZp72eHBy0hRxFLfgFg",
-"source": "VietnamNet",
-"cat": "tc",
-"published": "2026-12-16T14:48:11+07:00",
-"found": "2026-12-16T15:01:18+07:00"
-},
-{
-"id": "029740bee032",
-"title": "Truy tố ông Đinh Quốc Thái và 4 cựu Phó Chủ tịch Đồng Nai",
-"link": "https://cafef.vn/truy-to-ong-dinh-quoc-thai-va-4-cuu-pho-chu-tich-dong-nai-188261216144814249.chn",
-"summary": "Ông Đinh Quốc Thái (nguyên Chủ tịch UBND tỉnh Đồng Nai) và 4 cựu Phó Chủ tịch vừa bị truy tố về tội Vi phạm quy định về quản lý, sử dụng tài sản Nhà nước gây thất thoát, lãng phí.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/16/avatar1797407284422-1797407284762251123884.jpg",
-"source": "CafeF",
-"cat": "bds",
-"published": "2026-12-16T14:48:00+07:00",
-"found": "2026-12-16T15:01:18+07:00"
-},
-{
-"id": "1b47614ec695",
-"title": "Chủ tịch doanh nghiệp BĐS nói thẳng: Chỉ có 10–15% người mua nhà có khả năng thanh toán bằng nguồn vốn tự có",
-"link": "https://cafef.vn/chu-tich-doanh-nghiep-bds-noi-thang-chi-co-1015-nguoi-mua-nha-co-kha-nang-thanh-toan-bang-nguon-von-tu-co-188261216144725646.chn",
-"summary": "Chủ tịch Hội đồng Quản trị GP.Invest ông Nguyễn Quốc Hiệp cho biết, theo ghi nhận từ thực tiễn doanh nghiệp, khoảng 10–15% khách hàng có khả năng thanh toán bằng nguồn vốn tự có, trong khi phần lớn khách hàng còn lại có nhu cầu sử dụng vốn vay ngân hàng.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/16/avatar1797407229232-17974072294251208058814.jpg",
-"source": "CafeF",
-"cat": "bds",
-"published": "2026-12-16T14:47:00+07:00",
-"found": "2026-12-16T15:01:18+07:00"
-},
-{
-"id": "9d1ad89ecc1f",
-"title": "Phát huy vai trò của bảo hiểm tiền gửi trong bảo đảm an toàn hệ thống ngân hàng",
-"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ0daSkF6Q3hJNmFOdVdieTloM3JjTFk0ZFg3cXdwRERfVnU2dEhvSmlCcW9CNGpRVkRvTmRRT3dvUW9mMVdzRS03YVZ4bmV4NDl4MWNaX255dmN0bnhKU0EzT3poMEN4dmh0clZVZE5raDgxUnRfV3ZYcWtJVlJSWUY0d1k5eXlNSzBoR0hIZVQ5WjRMLVdFZUJGNXI2WlVZS3RrUFV6OFA1THJuU3ZheDJn?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-12-16T14:43:17+07:00",
-"found": "2026-12-17T10:30:57+07:00"
-},
-{
-"id": "24fa3beaa899",
-"title": "Tuyến metro TP.HCM qua phường Thủ Dầu Một, giá bồi thường dự kiến trên 108 triệu đồng/m2",
-"link": "https://thanhnien.vn/tuyen-metro-tphcm-qua-phuong-thu-dau-mot-gia-boi-thuong-du-kien-tren-108-trieu-dong-m2-18526121614052412.htm",
-"summary": "Ngày 16.12, UBND phường Thủ Dầu Một (TP.HCM) đã ban hành dự thảo phương án bồi thường, hỗ trợ, tái định cư tuyến metro Thủ Dầu Một – TP.HCM. Trong đó, giá dự kiến bồi thường cao nhất trên 108 triệu đồng/m2.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/16/tnw-anh-2-mtre-17974042580451057516345-0-178-1440-2482-crop-17974043177371809713753.jpg",
-"source": "Thanh Niên",
-"cat": "xh",
-"published": "2026-12-16T14:43:00+07:00",
-"found": "2026-12-16T14:46:08+07:00"
-},
-{
-"id": "44b548de4770",
-"title": "Sau doanh thu tỷ USD, Bảo hiểm PVI xác lập cột mốc mới",
-"link": "https://dantri.com.vn/kinh-doanh/sau-doanh-thu-ty-usd-bao-hiem-pvi-xac-lap-cot-moc-moi-20261216142413837.htm",
-"summary": "(Dân trí) - Ngày 14/12, Bảo hiểm PVI ghi nhận tổng doanh thu đạt 30.000 tỷ đồng, cao nhất từ trước tới nay. Kết quả này tiếp nối chuỗi tăng trưởng ấn tượng, phản ánh sự chuyển mình mạnh mẽ về quy mô, năng lực cạnh tranh sau ba thập kỷ phát triển.",
-"image": "https://cdnphoto.dantri.com.vn/3cvnUVjULdbdR6ogev09BEDCSBM=/2026/12/16/dantripvi-editeddocx-1797405675018.jpeg",
-"source": "Dân Trí",
-"cat": "tc",
-"published": "2026-12-16T14:40:05+07:00",
-"found": "2026-12-16T19:29:51+07:00"
-},
-{
-"id": "f0698e291992",
-"title": "Xác minh thông tin bác sĩ nhiều lần hành hung vợ ở nhà riêng",
-"link": "https://kenh14.vn/xac-minh-thong-tin-bac-si-nhieu-lan-hanh-hung-vo-o-nha-rieng-215261216144657097.chn",
-"summary": "Ngành Y tế TP Quảng Ninh đang xác minh thông tin một bác sĩ sản khoa nhiều lần hành hung vợ tại nhà riêng.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/16/avatar1797407178978-179740717934240286232.png",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-16T14:39:00+07:00",
-"found": "2026-12-16T15:01:18+07:00"
-},
-{
-"id": "b8079e3d8644",
-"title": "Fed để ngỏ khả năng tiếp tục tăng lãi suất do sức ép lạm phát từ AI",
-"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSS1sNDU0TjI2WjJZNzM1Z19uaE1obmxPaXZuYVBCR1ZCVGd0aVRYNUVQVFZhMkYxRzBnTEN0RjVHS045cGY1cGpScFNPamxjc09RSUF6cURMaU5VaUE0QTFSRUtJa3JWTVdTSnlXR2JFSU9nUkJYbmtzb0tLWGV0QVJsbEhyV2FyYmVJMGVKQWpIZXUtcjdwTXZwSVBmVGxPbkE?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-12-16T14:38:00+07:00",
-"found": "2026-12-17T10:30:57+07:00"
-},
-{
-"id": "de0cf4d2cbec",
-"title": "Xã An Khánh: Quyết liệt lập lại kỷ cương đất đai, trật tự xây dựng",
-"link": "https://cafef.vn/xa-an-khanh-quyet-liet-lap-lai-ky-cuong-dat-dai-trat-tu-xay-dung-188261216133649397.chn",
-"summary": "Thực hiện Kết luận số 114-KL/TU của Ban Thường vụ Thành ủy và Kế hoạch số 363/KH-UBND của UBND thành phố Hà Nội, cấp ủy, chính quyền xã An Khánh đang dồn toàn lực kiểm tra, xử lý dứt điểm các công trình vi phạm đất đai, trật tự xây dựng và phòng cháy, chữa cháy (PCCC) tồn đọng…",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/16/avatar1797402993625-1797402993869481671462.jpg",
-"source": "CafeF",
-"cat": "bds",
-"published": "2026-12-16T14:37:00+07:00",
-"found": "2026-12-16T14:46:08+07:00"
-},
-{
-"id": "d34ea7b5741a",
-"title": "Công an kiểm tra các cán bộ, nhân viên cơ quan Ủy ban Mặt trận Tổ quốc phường",
-"link": "https://kenh14.vn/cong-an-kiem-tra-cac-can-bo-nhan-vien-co-quan-uy-ban-mat-tran-to-quoc-phuong-215261216144515324.chn",
-"summary": "Kết quả xét nghiệm cho thấy 100% số người được xét nghiệm có kết quả âm tính với ma tuý.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/16/avatar1797407077447-1797407077864857353313.jpg",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-16T14:37:00+07:00",
-"found": "2026-12-16T15:01:18+07:00"
-},
-{
-"id": "2eaa19c622b0",
-"title": "Vụ bé trai 3,5 tháng tuổi bị chôn sau nhà: Công an truy tìm người mẹ sinh năm 1999",
-"link": "https://vietnamnet.vn/vu-be-trai-3-5-thang-bi-chon-sau-nha-truy-tim-nguoi-me-sinh-nam-1999-2585771.html",
-"summary": "Công an tỉnh Cà Mau truy tìm người phụ nữ 27 tuổi sau khi tiếp nhận tin báo về việc phát hiện thi thể bé trai 3,5 tháng tuổi bị chôn sau nhà.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/16/vu-be-trai-35-thang-tuoi-bi-chon-sau-nha-cong-an-truy-tim-nguoi-me-sinh-nam-1999-1368.jpeg?width=0&s=UkQZT68-GflLLbl_wdVOQA",
-"source": "VietnamNet",
-"cat": "xh",
-"published": "2026-12-16T14:36:44+07:00",
-"found": "2026-12-16T13:29:45+07:00"
-},
-{
-"id": "885c0184c3ea",
-"title": "Cần Thơ: Tòa án khu vực thụ lý hơn 10.500 vụ ly hôn, hé lộ nhiều nguyên nhân",
-"link": "https://tuoitre.vn/can-tho-toa-an-khu-vuc-thu-ly-hon-10500-vu-ly-hon-he-lo-nhieu-nguyen-nhan-100261216141032432.htm",
-"summary": "Đối với các vụ án ly hôn có yếu tố nước ngoài, đây là loại án mới thuộc thẩm quyền giải quyết của tòa án khu vực, tiến độ giải quyết còn gặp nhiều khó khăn.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/16/ly-di-17974070196471513271232-37-78-921-1493-crop-17974070595091380247365.png",
-"source": "Tuổi Trẻ",
-"cat": "xh",
-"published": "2026-12-16T14:36:00+07:00",
 "found": "2026-12-16T19:29:51+07:00"
 }
 ]
