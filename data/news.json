@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-20T23:28:01+07:00",
-"new": 2,
+"updated": "2026-12-20T23:43:30+07:00",
+"new": 3,
 "sources": [
 {
 "name": "VnExpress",
@@ -147,7 +147,7 @@
 "cat": "xh",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=(%22b%E1%BB%A9c+x%C3%BAc%22+OR+%22nh%E1%BB%A9c+nh%E1%BB%91i%22+OR+%22ph%E1%BA%ABn+n%E1%BB%99%22+OR+%22g%C3%A2y+x%C3%B4n+xao%22)+when:2d",
 "ok": true,
-"count": 40
+"count": 41
 },
 {
 "name": "Kenh14",
@@ -199,6 +199,17 @@
 "fix_kenh14_tz": true,
 "items": [
 {
+"id": "554372941ebc",
+"title": "Jeff Bezos và 2 quỹ tỷ phú rót vốn cho starup hút CO2 của cựu bộ trưởng Mỹ",
+"link": "https://dantri.com.vn/kinh-doanh/jeff-bezos-va-2-quy-ty-phu-rot-von-cho-starup-hut-co2-cua-cuu-bo-truong-my-20261220130001620.htm",
+"summary": "(Dân trí) - Startup Catharos do nhà khoa học đoạt giải Nobel Steven Chu đồng sáng lập huy động 68 triệu USD, hướng tới giảm chi phí công nghệ thu giữ CO2 trực tiếp từ khí quyển.",
+"image": "https://cdnphoto.dantri.com.vn/LP6O_UCdAWnhO8jyJNzWhsdex7Q=/2026/12/20/gettyimages-1148401100-cropped-1797746275027.jpg",
+"source": "Dân Trí",
+"cat": "tc",
+"published": "2026-12-20T23:17:07+07:00",
+"found": "2026-12-20T23:43:30+07:00"
+},
+{
 "id": "9b476f46b49b",
 "title": "union berlin đấu với hoffenheim",
 "link": "https://bongdaplus.vn/bundesliga/nhan-dinh-bong-da-union-berlin-vs-hoffenheim-23h30-ngay-20-12-chu-nha-kho-thoat-nguy-hiem-5320232612.html",
@@ -231,6 +242,18 @@
 "cat": "tc",
 "published": "2026-12-20T22:54:00+07:00",
 "found": "2026-12-20T23:12:36+07:00"
+},
+{
+"id": "62aea11c0478",
+"title": "lịch thi đấu mu",
+"link": "https://www.24h.com.vn/bong-da/video-bong-da-dong-nai-slna-doi-cong-phuong-gap-kho-v-league-c48a1820720.html",
+"summary": "Video bóng đá Đồng Nai - SLNA: Nghẹt thở 2 bàn & thẻ đỏ (V-League) (Tin tức 24h)",
+"image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9zS56oVW6yZddWzLrMDiQvpY17gq9-_YSjpVrgOwamsVCptAXrgJ-chei10g",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-20T22:50:00+07:00",
+"traffic": "10000+",
+"found": "2026-12-20T23:43:30+07:00"
 },
 {
 "id": "ecd3cf405e71",
@@ -367,7 +390,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-20T22:20:00+07:00",
-"traffic": "100+",
+"traffic": "200+",
 "found": "2026-12-20T22:57:05+07:00"
 },
 {
@@ -437,6 +460,18 @@
 "published": "2026-12-20T22:00:00+07:00",
 "traffic": "100+",
 "found": "2026-12-20T22:57:05+07:00"
+},
+{
+"id": "96b85cbd96a4",
+"title": "concert trái tim phương nam",
+"link": "https://vtv.vn/da-lab-khuay-dao-v-concert-2026-voi-loat-hit-thanh-xuan-100261220060915174.htm",
+"summary": "Da LAB khuấy đảo 'V Concert 2026' với loạt hit thanh xuân (VTV.vn)",
+"image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT0qrp-Eulp0uyIbyQ2rwFnNJmoyynCjcVT_wZ5GvH1ly_KGDF9S3FPeVMxraI",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-20T22:00:00+07:00",
+"traffic": "2000+",
+"found": "2026-12-20T23:43:30+07:00"
 },
 {
 "id": "efd5d20df918",
@@ -27974,39 +28009,6 @@
 "source": "Thanh Niên",
 "cat": "xh",
 "published": "2026-12-17T14:18:00+07:00",
-"found": "2026-12-17T17:31:15+07:00"
-},
-{
-"id": "98475a439d59",
-"title": "Miền Bắc rét sâu, Mẫu Sơn xuống 4 độ C",
-"link": "https://vnexpress.net/mien-bac-ret-sau-mau-son-xuong-4-do-c-5157219.html",
-"summary": "Nhiệt độ miền Bắc tiếp tục giảm trong ngày 17/12, nhiều trạm vùng núi dưới 11 độ, riêng Mẫu Sơn (Lạng Sơn) xuống 4 độ C.",
-"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/17/img-jpg-1797491268-7430-1797491295.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=65LnWxBUYUjPS9Rah2_5nw",
-"source": "VnExpress",
-"cat": "xh",
-"published": "2026-12-17T14:17:37+07:00",
-"found": "2026-12-17T17:31:15+07:00"
-},
-{
-"id": "3f4ed3916e8f",
-"title": "Ôtô đầu kéo cháy ngùn ngụt trên cao tốc Bến Lức - Long Thành",
-"link": "https://vnexpress.net/oto-dau-keo-chay-ngun-ngut-tren-cao-toc-ben-luc-long-thanh-5157220.html",
-"summary": "Xe chở ván ép bất ngờ bốc cháy khi chạy qua cầu Bình Khánh trên cao tốc Bến Lức - Long Thành, khiến giao thông gián đoạn khoảng 30 phút, trưa 17/12.",
-"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/17/attHnl0LnRg83CJeAXrE0gBDbP3Ilx-1199-3555-1797492327.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=h4XySt20FBT2JEeogSN5PA&t=image",
-"source": "VnExpress",
-"cat": "xh",
-"published": "2026-12-17T14:17:00+07:00",
-"found": "2026-12-17T17:31:15+07:00"
-},
-{
-"id": "a952724cbada",
-"title": "Người đàn ông bất ngờ vung chân định đạp nữ cảnh sát giữa đường rồi bỏ chạy: Camera ghi lại toàn bộ diễn biến khiến dân mạng phẫn nộ",
-"link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPVG45Z2Z5dWZ6cVNMNlRGU1pmZjg5c1M5bWdhWUdtT0VlcHZGblByRktGeWluZzJHZlVwRnhMSU9oOE5SREdSNmdmWFRXNVVFM1l0R0REWDZBWHNlcUJMbE9UWFhNcnFhTk9CRHlWZFNJNzRRa0lKUDgwQXBaVlk4TDRwX0ZBUmVwQnBNZndMbE5pUmZOZjhFWVh2eWdUcVBxbnZ4YUtHZC1SQ1NTQ2Zpb3Q0OWxMRFpIajJXWFNnbGwyVW40bjR1SFJ3RTlrRkQ0bVpqTVpuNll3cmZOdWQ2ZkJqNnlzVy12YkV3WlZRWlhfSklfTnNmbmNDN09vejF3N3ppU1BjQWQ5QmM?oc=5",
-"summary": "Nguồn: Góc nhìn pháp lý",
-"image": "",
-"source": "Google News",
-"cat": "xh",
-"published": "2026-12-17T14:15:44+07:00",
 "found": "2026-12-17T17:31:15+07:00"
 }
 ]
