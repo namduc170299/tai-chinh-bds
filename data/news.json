@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-20T17:58:43+07:00",
-"new": 146,
+"updated": "2026-12-20T18:14:12+07:00",
+"new": 9,
 "sources": [
 {
 "name": "VnExpress",
@@ -147,7 +147,7 @@
 "cat": "xh",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=(%22b%E1%BB%A9c+x%C3%BAc%22+OR+%22nh%E1%BB%A9c+nh%E1%BB%91i%22+OR+%22ph%E1%BA%ABn+n%E1%BB%99%22+OR+%22g%C3%A2y+x%C3%B4n+xao%22)+when:2d",
 "ok": true,
-"count": 42
+"count": 41
 },
 {
 "name": "Kenh14",
@@ -199,6 +199,50 @@
 "fix_kenh14_tz": true,
 "items": [
 {
+"id": "8d096e98a1f7",
+"title": "Nhộn nhịp giao dịch thỏa thuận, hai mã ngân hàng được sang tay hơn 10.000 tỷ đồng",
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc21fc2VrcGg4TmdVcGtyMHIzRjVLQ184VVdOaEFBUDZ2RUlzaXdqUTVVVk5SZ290b1Q3aWxUV3JmcEdDMHhmUWRvMTdRd3JzXzV3eDZfOEdRd05TTlBYeWo3M0EydVFxUnJBYk92eVlSMXdqRmJ6NnBoSnZWX1lFRk9oR0J6OW9yODZFallQem94Yjgyd1c2Y0NwbGtJOHFuNWUwRWVlNm55R0hkVmU5R0o1dw?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-12-20T18:08:00+07:00",
+"found": "2026-12-20T18:14:12+07:00"
+},
+{
+"id": "34e88d936b0e",
+"title": "Người vay ngân hàng qua đời, người thừa kế có phải dùng tài sản riêng trả nợ?",
+"link": "https://kenh14.vn/nguoi-vay-ngan-hang-qua-doi-nguoi-thua-ke-co-phai-dung-tai-san-rieng-tra-no-215261220173228059.chn",
+"summary": "Người vay ngân hàng qua đời khi chưa trả hết nợ, tiền lãi được tính thế nào? Người thừa kế có phải dùng tài sản riêng để trả nợ nếu tài sản của người đã mất không đủ thanh toán?",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/20/avatar1797762717615-17977627178271618461305.jpg",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-20T18:05:00+07:00",
+"found": "2026-12-20T18:14:12+07:00"
+},
+{
+"id": "475a35b809d0",
+"title": "Bitcoin dự báo đối mặt năm 2027 nhiều thách thức",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRzJPT1FMN2VkTzhxS0o0bjIyMFNpcEM4RExUZkNQa2hET0Z5bU15YTk3M1FjdVp5Nzc1UGxDMDNJNmhfaE95ekZLMEVCSmJOY3R4cXZCcl91TjRNdUdhMUJ6Yk1OTldWLU95MG9NSGo3c3hQcXI4V3ZWcFA4QTUwX2V4RU1XRy1O?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-12-20T17:59:00+07:00",
+"found": "2026-12-20T18:14:12+07:00"
+},
+{
+"id": "30ed5effa139",
+"title": "Nam sinh Ngô Bảo Châu ở Hà Nội mất liên lạc, gia đình rất lo lắng",
+"link": "https://vietnamnet.vn/nam-sinh-ngo-bao-chau-o-ha-noi-mat-lien-lac-gia-dinh-rat-lo-lang-2586910.html",
+"summary": "Sau giờ tan học ngày 16/12, nam sinh Ngô Bảo Châu không trở về nhà, gia đình mất liên lạc. Sáng 20/12, cháu đã gọi điện về nhà nhưng không tiết lộ nơi ở khiến người thân vô cùng lo lắng.",
+"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/20/nam-sinh-ngo-bao-chau-o-ha-noi-mat-lien-lac-gia-dinh-rat-lo-lang-1378.jpg?width=0&s=C2x5-XZnVUL2CtJHeenZ7w",
+"source": "VietnamNet",
+"cat": "xh",
+"published": "2026-12-20T17:58:32+07:00",
+"found": "2026-12-20T18:14:12+07:00"
+},
+{
 "id": "78d9e577a067",
 "title": "Lãi suất liên ngân hàng giảm mạnh, thêm nhiều ngân hàng hạ lãi suất huy động",
 "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZnlYQjRJTFlFTi1fWDFKaGVqbFRacXV5TFhPaTRnLW85eEpHU2hsSUh6a0NBbVdDaFVKQmJ4TzFrTEFGMk8xZ1NGeXNldkFieFhzUktodVVxYW54ZmxLQ0x6YlhEOEV4R25XUzFqVGVNRUhlYVVYNl9iQVNJT0NkRlV5a1BPajczV3E4V0dKMjNhVGFHYk5hMV85bTFtbE5KclZlYlZqbmVPVFpT?oc=5",
@@ -219,6 +263,18 @@
 "cat": "xh",
 "published": "2026-12-20T17:50:00+07:00",
 "found": "2026-12-20T17:58:43+07:00"
+},
+{
+"id": "d7414c5a40a4",
+"title": "v concert 2026",
+"link": "https://petrotimes.vn/agribank-dong-hanh-cung-dai-nhac-hoi-v-concert-trai-tim-phuong-nam-749532.html",
+"summary": "Agribank đồng hành cùng Đại nhạc hội “V-Concert - Trái tim Phương Nam” (PetroTimes)",
+"image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZr7_gL3lP-10aoic7sj1hVfa3MmIWRVlMKBS1cCdLMRSEopRM7VynDVoh4oY",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-20T17:50:00+07:00",
+"traffic": "100+",
+"found": "2026-12-20T18:14:12+07:00"
 },
 {
 "id": "9005d6b24aa3",
@@ -263,6 +319,18 @@
 "cat": "bds",
 "published": "2026-12-20T17:43:00+07:00",
 "found": "2026-12-20T17:58:43+07:00"
+},
+{
+"id": "3a73d7aa6595",
+"title": "đồng nai đấu với sông lam nghệ an",
+"link": "https://www.24h.com.vn/bong-da/truc-tiep-bong-da-dong-nai-slna-noi-mach-thang-hoa-v-league-c48a1820679.html",
+"summary": "Trực tiếp bóng đá Đồng Nai - SLNA: Nối mạch thăng hoa (V-League) (Tin tức 24h)",
+"image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJ3mSCXd5QBisnjp-iGOwx3C6K1cJ_uHEB-Xk5MyiTMoVpOWMCB-7OlcF8nyc",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-20T17:40:00+07:00",
+"traffic": "2000+",
+"found": "2026-12-20T18:14:12+07:00"
 },
 {
 "id": "648540071693",
@@ -440,6 +508,18 @@
 "cat": "xh",
 "published": "2026-12-20T17:00:05+07:00",
 "found": "2026-12-20T17:58:43+07:00"
+},
+{
+"id": "3ef5a3f7c841",
+"title": "thời tiết rét đậm",
+"link": "https://www.24h.com.vn/tin-tuc-trong-ngay/khi-nao-mien-bac-chuyen-nang-am-dai-ngay-c46a1820732.html",
+"summary": "Khi nào miền Bắc chuyển nắng ấm dài ngày? (Tin tức 24h)",
+"image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS9iDD3Wu5xAjOMIyt4-bDdhK8GAIxuV4VQXZUsUQCHZqujk7mOr_ftR6w95dU",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-20T17:00:00+07:00",
+"traffic": "200000+",
+"found": "2026-12-20T18:14:12+07:00"
 },
 {
 "id": "2a0b1f5fb452",
@@ -3792,6 +3872,17 @@
 "found": "2026-12-20T07:46:45+07:00"
 },
 {
+"id": "390fe745a104",
+"title": "Người đàn ông phá kính, túm áo lôi tài xế taxi ra ngoài gây xôn xao ở TP.HCM",
+"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMjBXa3h2Y3luMC12S1FkbVJnNi1vWjNRMW9DbVlQdjM2ek5SMy1RX2ZzODVKd05qOFExR25LS2pCQ01YRmc1cWlBbVFWV09MRHM0VzdycVV5RjFIOUJHcUNfSWRHSlNucEJiQXNVYVI3VHBIYzhYT0FQLVlXMjNSb0g5bmZtRHZFSXJPVVJCYUNXQjJDSGRicjVRY3l5Z2xyNWFNWWpZeDEzSnYt?oc=5",
+"summary": "Nguồn: Znews",
+"image": "",
+"source": "Google News",
+"cat": "xh",
+"published": "2026-12-20T06:43:32+07:00",
+"found": "2026-12-19T21:48:13+07:00"
+},
+{
 "id": "0d4fc00d9987",
 "title": "ukraina",
 "link": "https://dantri.com.vn/the-gioi/lanh-dao-eu-sat-canh-cung-ukraine-thuc-day-tien-trinh-kiev-gia-nhap-20261217093652364.htm",
@@ -4832,6 +4923,17 @@
 "cat": "tc",
 "published": "2026-12-19T23:13:00+07:00",
 "found": "2026-12-20T01:30:02+07:00"
+},
+{
+"id": "86569cf443fb",
+"title": "TCBS: VN-Index có thể lên 2.293 điểm trong kịch bản tích cực, thu nhập cố định là nền tảng của mọi danh mục",
+"link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZkJVbnFpbUFhNjNXeE5EUlJ4RzVnSFRTRnRJUHl0ZFlsQVktM0hZQzhyVng1V0drZk00Slc0cmFCWnV0YXB1b2VkX2Z6cFVUSkNSSDFaVm9YM3dwV2JNb2w1b1BLV2d4V0pLdDlLTFRXcE01UEFfREhjZ2JneGpwVFEtSnZkTFlvdjRObmowdUQ4dktSTzBjNmtLNUNkek5BQndycFM5UV9OVjJmZ1dFX2FfWHR5dml3VjRIUW1lMjlTQTVUcFFTaHA4bXpsR2FZa3YwQw?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-12-19T23:13:00+07:00",
+"found": "2026-12-20T18:14:12+07:00"
 },
 {
 "id": "6fabfd54ee07",
@@ -10075,6 +10177,17 @@
 "found": "2026-12-19T10:14:08+07:00"
 },
 {
+"id": "0797682705e9",
+"title": "Phố Wall bùng nổ, Nvidia tăng gần 12%, giá dầu Brent vượt 90 USD/thùng",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOUFjSEUxa3gzc3dHS1ZpUFVYVDJPekNiZF9nNWtON0lEUk5IRGVHb05La0NSRmlad1VtVDhzVVBzYWgtb0V5cWM1NUpPT0NyVldrQ3NnNWFqSE5KekxNNlR0YVdVVC05Q3pCTEVtVzA5NXJtazVXVkkyNElfaDNST3J2bHRJQWllMERSZ3A3OVVlb3A0c0tRYXFFaEYxclppQ2c?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-12-19T09:50:00+07:00",
+"found": "2026-12-20T18:14:12+07:00"
+},
+{
 "id": "ef0781044c61",
 "title": "Công an TP.HCM đề nghị Tổng giám đốc Công ty TNHH Nghệ sĩ Quyền Linh lên làm việc",
 "link": "https://tuoitre.vn/cong-an-tphcm-de-nghi-tong-giam-doc-cong-ty-tnhh-nghe-si-quyen-linh-len-lam-viec-100261219093508178.htm",
@@ -11939,17 +12052,6 @@
 "cat": "xh",
 "published": "2026-12-19T05:39:00+07:00",
 "found": "2026-12-19T06:54:16+07:00"
-},
-{
-"id": "390fe745a104",
-"title": "Người đàn ông phá kính, túm áo lôi tài xế taxi ra ngoài gây xôn xao ở TP.HCM",
-"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMjBXa3h2Y3luMC12S1FkbVJnNi1vWjNRMW9DbVlQdjM2ek5SMy1RX2ZzODVKd05qOFExR25LS2pCQ01YRmc1cWlBbVFWV09MRHM0VzdycVV5RjFIOUJHcUNfSWRHSlNucEJiQXNVYVI3VHBIYzhYT0FQLVlXMjNSb0g5bmZtRHZFSXJPVVJCYUNXQjJDSGRicjVRY3l5Z2xyNWFNWWpZeDEzSnYt?oc=5",
-"summary": "Nguồn: Znews",
-"image": "",
-"source": "Google News",
-"cat": "xh",
-"published": "2026-12-19T05:35:00+07:00",
-"found": "2026-12-19T21:48:13+07:00"
 },
 {
 "id": "82c65f186f5a",
@@ -27887,105 +27989,6 @@
 "cat": "mxh",
 "published": "2026-12-17T11:50:00+07:00",
 "traffic": "100+",
-"found": "2026-12-17T13:29:46+07:00"
-},
-{
-"id": "dd7840ea743d",
-"title": "Thuế hộ kinh doanh trên sàn dồn về 5 địa phương, Kiểm toán Nhà nước kiến nghị phân bổ lại",
-"link": "https://thanhnien.vn/thue-ho-kinh-doanh-tren-san-don-ve-5-dia-phuong-kiem-toan-nha-nuoc-kien-nghi-phan-bo-lai-185261217112211991.htm",
-"summary": "Hơn 1.700 tỉ đồng thuế sàn thương mại điện tử nộp thay hộ, cá nhân kinh doanh nửa cuối năm 2025 được nộp tại 5 địa phương nơi sàn đặt trụ sở, thay vì nơi người bán kinh doanh. Kiểm toán Nhà nước kiến nghị rà soát, phân bổ lại.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/17/oi-dan-mua-sam-tren-cac-san-thuong-mai-dien-tu-mang-xa-hoi-anh-nhat-thinh-7-17220971653731025817635-17974806611811121652238-0-0-1600-2560-crop-17974807196801624894651.jpg",
-"source": "Thanh Niên",
-"cat": "tc",
-"published": "2026-12-17T11:49:00+07:00",
-"found": "2026-12-17T13:29:46+07:00"
-},
-{
-"id": "7cd986073429",
-"title": "Công ty đứng sau tòa tháp Trump 86 tầng tại Hà Nội đang tuyển người, có vị trí phải tốt nghiệp 1 trong 2 trường đại học này",
-"link": "https://kenh14.vn/cong-ty-dung-sau-toa-thap-trump-86-tang-tai-ha-noi-dang-tuyen-nguoi-co-vi-tri-phai-tot-nghiep-1-trong-2-truong-dai-hoc-nay-215261217115350517.chn",
-"summary": "Hàng loạt vị trí từ giám đốc, quản lý đến kỹ sư, thư ký dự án đang được Trump International Việt Nam tìm kiếm tại Hà Nội và Hưng Yên.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/17/avatar1797483153602-1797483154304529833650.jpg",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-17T11:46:00+07:00",
-"found": "2026-12-17T13:29:46+07:00"
-},
-{
-"id": "499b2324238b",
-"title": "Ngân hàng Trung ương châu Âu có Chủ tịch mới",
-"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQN0YxbFpIaDk5UkY3TDJYUVRuMnVCeWZMZWNoeTcyZ1RTQ2lGSXFzcVFOVEl5ajl3cTdzMEE0X0RRdEtQYlVMWFJHekF6MUhsZlNpNGlpeGU0Z3Jaem90OURlcFl4amFROWxLUm1lbExOX0ppakRCckxla2ZNb2JsOWpraw?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-12-17T11:44:00+07:00",
-"found": "2026-12-17T13:29:46+07:00"
-},
-{
-"id": "b43135b58a62",
-"title": "Tuyên án Shark Thủy: Bao giờ bị hại có thể lấy lại được 8.400 tỷ đồng bị chiếm đoạt?",
-"link": "https://kenh14.vn/tuyen-an-shark-thuy-bao-gio-bi-hai-co-the-lay-lai-duoc-8400-ty-dong-bi-chiem-doat-215261217112657691.chn",
-"summary": "TAND TP Hà Nội sẽ tuyên án Shark Thủy cùng em ruột, em rể và các đồng phạm trong chiếm đoạt hơn 8.400 tỷ đồng của nhà đầu tư. Bản án còn được nhà đầu tư mong đợi về phần dân sự vì hàng nghìn người vẫn chưa được bồi thường, trong khi Shark Thủy và đồng phạm khai 'không còn tiền'.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/17/avatar1797481610102-17974816117931476057055.webp",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-17T11:44:00+07:00",
-"found": "2026-12-17T13:29:46+07:00"
-},
-{
-"id": "ab4308c93c31",
-"title": "Siêu máy bay 251 tấn của tỷ phú Nguyễn Thị Phương Thảo vừa có chuyến bay 133 phút trên bầu trời Pháp, thêm một bước trước ngày về Việt Nam",
-"link": "https://kenh14.vn/sieu-may-bay-251-tan-cua-ty-phu-nguyen-thi-phuong-thao-vua-co-chuyen-bay-133-phut-tren-bau-troi-phap-them-mot-buoc-truoc-ngay-ve-viet-nam-215261217112301719.chn",
-"summary": "Sở hữu cặp động cơ Rolls-Royce với đường kính quạt gần 3 m, dòng máy bay này có thể chở tới 465 hành khách và bay thẳng hơn 13.000 km.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/17/avatar1797481269506-179748127035785255053.jpg",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-17T11:44:00+07:00",
-"found": "2026-12-17T13:29:46+07:00"
-},
-{
-"id": "de9a34c58be4",
-"title": "Việt Nam ghi nhận mức sinh thấp nhất lịch sử",
-"link": "https://vnexpress.net/viet-nam-ghi-nhan-muc-sinh-thap-nhat-lich-su-5157144.html",
-"summary": "Tổng tỷ suất sinh (TFR) năm 2026 giảm còn 1,9 con/phụ nữ, thấp nhất từ trước đến nay, làm tăng nguy cơ già hóa và thu hẹp dân số.",
-"image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/17/dsc-1797481020-2106-1797481059.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=EOe3aQUk1F0h8sK6HS-_8Q",
-"source": "VnExpress",
-"cat": "mxh",
-"published": "2026-12-17T11:43:35+07:00",
-"found": "2026-12-17T13:29:46+07:00"
-},
-{
-"id": "50a70e1462b6",
-"title": "Sau vụ cháy tiểu cảnh trước Diamond Plaza, công an cảnh báo khẩn",
-"link": "https://vietnamnet.vn/sau-vu-chay-tieu-canh-truoc-diamond-plaza-cong-an-canh-bao-khan-2586071.html",
-"summary": "Công an TPHCM cảnh báo nguy cơ cháy nổ trang trí Giáng sinh sau vụ tiểu cảnh trước Diamond Plaza bốc cháy khiến khách vội vã di tản chiều 16/12.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/17/sau-vu-chay-tieu-canh-truoc-diamond-plaza-cong-an-canh-bao-khan-1010.jpg?width=0&s=3kiKDO5Gt6sSuKvfKuC8cw",
-"source": "VietnamNet",
-"cat": "xh",
-"published": "2026-12-17T11:43:29+07:00",
-"found": "2026-12-17T13:29:46+07:00"
-},
-{
-"id": "f84d82bbc648",
-"title": "Vì sao lãi suất cho vay giảm chậm hơn lãi suất huy động?",
-"link": "https://cafef.vn/vi-sao-lai-suat-cho-vay-giam-cham-hon-lai-suat-huy-dong-188261217120401606.chn",
-"summary": "Dù nhiều ngân hàng tiếp tục điều chỉnh giảm lãi suất huy động trong những tháng cuối năm, mặt bằng lãi suất cho vay vẫn giảm chậm hơn kỳ vọng. Độ trễ trong việc giảm chi phí vốn, chênh lệch giữa tăng trưởng tín dụng và huy động vốn, cùng với áp lực dự phòng rủi ro đang ảnh hưởng…",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/17/avatar1797483792616-1797483793095743643594.jpg",
-"source": "CafeF",
-"cat": "tc",
-"published": "2026-12-17T11:43:00+07:00",
-"found": "2026-12-17T13:29:46+07:00"
-},
-{
-"id": "9e7dae3738b3",
-"title": "Chương trình lớp 1-12 dự kiến giảm tải 10%",
-"link": "https://vnexpress.net/chuong-trinh-lop-1-12-du-kien-giam-tai-10-5157088.html",
-"summary": "Những kiến thức quá khó, hàn lâm, trùng lặp dự kiến được lược bỏ, đưa tổng số yêu cầu của 12 môn và hoạt động giáo dục từ gần 4.300 xuống còn hơn 3.800.",
-"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/17/huy-copy-1797476586-6579-1797476642.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Let5JSiWg7xOOKwoB-c7dQ",
-"source": "VnExpress",
-"cat": "mxh",
-"published": "2026-12-17T11:40:25+07:00",
 "found": "2026-12-17T13:29:46+07:00"
 }
 ]
