@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-21T01:45:07+07:00",
-"new": 3,
+"updated": "2026-12-21T02:00:18+07:00",
+"new": 5,
 "sources": [
 {
 "name": "VnExpress",
@@ -147,7 +147,7 @@
 "cat": "xh",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=(%22b%E1%BB%A9c+x%C3%BAc%22+OR+%22nh%E1%BB%A9c+nh%E1%BB%91i%22+OR+%22ph%E1%BA%ABn+n%E1%BB%99%22+OR+%22g%C3%A2y+x%C3%B4n+xao%22)+when:2d",
 "ok": true,
-"count": 40
+"count": 41
 },
 {
 "name": "Kenh14",
@@ -199,6 +199,29 @@
 "fix_kenh14_tz": true,
 "items": [
 {
+"id": "107102d704f7",
+"title": "Erling Haaland bức xúc lên tiếng về tranh cãi trận Arsenal vs MU",
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeXlaSkd1d2I5NWwxeS1QWkptNXFuSE1MSUlFWmQtOGpRU1d5Q3NZVEhMc1pyUHdremg5SXJHZnRVRzQ0TllNNHNCd0p6WFlZSFNDVngxakhsblJBVzM1NjdrTTEzRDVYYlBrc2xUWlRTQ0JLX24yNTdKNzFJSm5fek16aWI4Q09STHR4Szd3ekdZdjZsUDRYdFVqWVR5VmpRSE5oZXVhS3FzQQ?oc=5",
+"summary": "Nguồn: Thể Thao 247",
+"image": "",
+"source": "Google News",
+"cat": "xh",
+"published": "2026-12-21T01:53:00+07:00",
+"found": "2026-12-21T02:00:18+07:00"
+},
+{
+"id": "ff59052006ab",
+"title": "bang xep hang anh",
+"link": "https://thanhnien.vn/bang-xep-hang-ngoai-hang-anh-moi-nhat-man-city-ap-sat-ngoi-dau-cua-arsenal-liverpool-vao-top-3-185261220023044966.htm",
+"summary": "Bảng xếp hạng Ngoại hạng Anh mới nhất: Man City áp sát ngôi đầu của Arsenal, Liverpool vào tốp 3 (Báo Thanh Niên)",
+"image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdBWNEB-jTJGbxBp4FOnA7EIc7V3EAmLTOL9WnaO0mkziMMtmWx18mwODLFlk",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-21T01:40:00+07:00",
+"traffic": "100+",
+"found": "2026-12-21T02:00:18+07:00"
+},
+{
 "id": "3039ed40315f",
 "title": "bxh ngoại hạng anh",
 "link": "https://vnexpress.net/man-utd-va-nghich-ly-291-pha-dut-diem-5158056.html",
@@ -211,6 +234,18 @@
 "found": "2026-12-21T01:45:07+07:00"
 },
 {
+"id": "2ed57949fa76",
+"title": "premier league 26/27",
+"link": "https://www.24h.com.vn/bong-da/ngoai-hang-anh-co-bao-nhieu-cau-thu-thuc-su-dang-cap-the-gioi-c48a1818873.html",
+"summary": "Ngoại hạng Anh có bao nhiêu cầu thủ thực sự đẳng cấp thế giới? (Tin tức 24h)",
+"image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTL3wn66U8ffR914sELclqU0KLo8ccMvEfnobT8HOCb3e6xZwnwKErIWfGtW58",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-21T01:30:00+07:00",
+"traffic": "100+",
+"found": "2026-12-21T02:00:18+07:00"
+},
+{
 "id": "660bb0cf4933",
 "title": "bxh ngoai hang anh",
 "link": "https://www.24h.com.vn/bong-da/video-bong-da-man-city-hull-city-haaland-mo-diem-ngoai-hang-anh-c48a1820587.html",
@@ -221,6 +256,17 @@
 "published": "2026-12-21T01:20:00+07:00",
 "traffic": "200+",
 "found": "2026-12-21T01:45:07+07:00"
+},
+{
+"id": "cedabd8b3c48",
+"title": "Đường ven biển phía bắc Quảng Trị sắp hoàn thành",
+"link": "https://vnexpress.net/duong-ven-bien-phia-bac-quang-tri-sap-hoan-thanh-5157976.html",
+"summary": "Tuyến đường ven biển dài 80 km qua địa phận tỉnh Quảng Bình cũ, tổng vốn đầu tư 2.487 tỷ đồng, dự kiến thông xe kỹ thuật trước ngày 31/1/2027.",
+"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/19/anh-1797676184.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=cExdZydsQcX8St1xzgLjuA",
+"source": "VnExpress",
+"cat": "xh",
+"published": "2026-12-21T01:00:00+07:00",
+"found": "2026-12-21T02:00:18+07:00"
 },
 {
 "id": "d215f18ec881",
@@ -8614,6 +8660,17 @@
 "cat": "bds",
 "published": "2026-12-19T17:02:00+07:00",
 "found": "2026-12-19T19:29:58+07:00"
+},
+{
+"id": "015ef3fbc3bb",
+"title": "DATC hướng tới vai trò định chế tài chính dẫn đầu trong xử lý nợ, tái cơ cấu doanh nghiệp",
+"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZ1gzWlFUelJ0cTk3R1lEM1ZMY1lHdWtfT2NMOE5VZHJ1M2tvbmQ2Y0RYNWY4OTY2bUF5TkNYOEI3bGpfeXg5NU11YUNMY3J2WU5XVVExVklQa2pSRl92MkNDMWVpOTZfSThJOEZxYmUzeWVFSVBtamFUdzhsZW5fdHRjbko5bzUwRlc4b1pLSF9TTTdDTFRhNjJlbkdpWWxrVUhyd1FkcnBMRjliZzZRQ0FrVHd2VjRUM1IzUzhB?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-12-19T17:02:00+07:00",
+"found": "2026-12-21T02:00:18+07:00"
 },
 {
 "id": "660ed72f061b",
@@ -27962,62 +28019,6 @@
 "source": "Thanh Niên",
 "cat": "xh",
 "published": "2026-12-17T14:50:00+07:00",
-"found": "2026-12-17T17:31:15+07:00"
-},
-{
-"id": "c13a1ef6adaf",
-"title": "sông lam nghệ an gặp shb đà nẵng",
-"link": "https://tuoitre.vn/hlv-van-sy-son-cho-cau-thu-viet-kieu-abdel-amine-tran-roi-san-sau-chua-day-20-phut-100261216215539556.htm",
-"summary": "HLV Văn Sỹ Sơn cho cầu thủ Việt kiều Abdel-Amine Tran rời sân sau chưa đầy 20 phút (Báo Tuổi Trẻ)",
-"image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTA6I4BiiC4Cmb2zjMiAL_G9B-cHiQeShZJlobi3sp012ls2RQQslqdhS7sLBc",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-12-17T14:50:00+07:00",
-"traffic": "10000+",
-"found": "2026-12-17T17:46:26+07:00"
-},
-{
-"id": "b4d380ea4d0b",
-"title": "Đồng Nai: khởi công dự án nhà ở xã hội tại phường Long Bình",
-"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeVhoWDdsaEFrLVZvaUZGMnRlQUYyVm1HX0Z4b3lyZ2lORkgtMm16dzM0TEU3ZE5FM1RZY1ZBYnN5WEhHQmR1dlJ2UTlxRS1QUkFXUlRGdHBiQXczME1MbUtrZk8zaVVPRkh3RHpYR0lsNnhaQW1rb3IzNDJnNS1rUUY3NVJNcVVZVTFTSFVWdXZMNFROOVE?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "bds",
-"published": "2026-12-17T14:50:00+07:00",
-"found": "2026-12-20T18:29:22+07:00"
-},
-{
-"id": "a45000e3ea91",
-"title": "Đồng Nai khởi công khu nhà ở xã hội cao 24 tầng, vốn hơn 3.700 tỉ đồng",
-"link": "https://tuoitre.vn/dong-nai-khoi-cong-khu-nha-o-xa-hoi-cao-24-tang-von-hon-3700-ti-dong-10026121713543206.htm",
-"summary": "Dự án nhà ở xã hội cao 24 tầng tại phường Long Bình, TP Đồng Nai sẽ cung cấp gần 1.700 căn hộ, góp phần đáp ứng nhu cầu cấp thiết về chỗ ở cho công nhân, người lao động.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/17/khoi-cong-noxh-long-binh-17974902005781738758060-151-625-984-1957-crop-17974939894451917685420.jpg",
-"source": "Tuổi Trẻ",
-"cat": "xh",
-"published": "2026-12-17T14:48:00+07:00",
-"found": "2026-12-17T17:31:15+07:00"
-},
-{
-"id": "e81ef5c7a2a8",
-"title": "Mất hơn 500 triệu đồng vì viên đá được quảng cáo 'làm nứt kính'",
-"link": "https://vnexpress.net/mat-hon-500-trieu-dong-vi-vien-da-duoc-quang-cao-lam-nut-kinh-5157226.html",
-"summary": "Tin viên đá có thể làm nứt kính qua video do Puih Phyũ dàn dựng, người đàn ông ở Hà Nội đã chi hơn 500 triệu đồng để mua thiên thạch giả.",
-"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/17/z8608287669875e1871bd6628c7105-7525-8457-1797492066.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=aRu9kQLclEPHmqQ864LdNg",
-"source": "VnExpress",
-"cat": "xh",
-"published": "2026-12-17T14:46:34+07:00",
-"found": "2026-12-17T17:31:15+07:00"
-},
-{
-"id": "d4c971067646",
-"title": "Thượng viện Mỹ thông qua dự luật cấm ô tô Trung Quốc đến năm 2042",
-"link": "https://tuoitre.vn/thuong-vien-my-thong-qua-du-luat-cam-o-to-trung-quoc-den-nam-2042-100261217141413817.htm",
-"summary": "Thượng viện Mỹ đã thông qua dự luật cấm nhập khẩu, bán và sản xuất ô tô Trung Quốc tại thị trường này đến năm 2042.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/17/hinh-anh-17-12-26-luc-1326-17974902554711256680542-47-0-928-1410-crop-1797490489877149200420.png",
-"source": "Tuổi Trẻ",
-"cat": "tc",
-"published": "2026-12-17T14:46:00+07:00",
 "found": "2026-12-17T17:31:15+07:00"
 }
 ]
