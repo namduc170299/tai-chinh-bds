@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-21T13:45:05+07:00",
-"new": 9,
+"updated": "2026-12-21T14:00:14+07:00",
+"new": 3,
 "sources": [
 {
 "name": "VnExpress",
@@ -147,7 +147,7 @@
 "cat": "xh",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=(%22b%E1%BB%A9c+x%C3%BAc%22+OR+%22nh%E1%BB%A9c+nh%E1%BB%91i%22+OR+%22ph%E1%BA%ABn+n%E1%BB%99%22+OR+%22g%C3%A2y+x%C3%B4n+xao%22)+when:2d",
 "ok": true,
-"count": 40
+"count": 41
 },
 {
 "name": "Kenh14",
@@ -199,6 +199,50 @@
 "fix_kenh14_tz": true,
 "items": [
 {
+"id": "16abc21f78aa",
+"title": "Phát hiện 3 người tử vong bên xe máy",
+"link": "https://vietnamnet.vn/phat-hien-3-nguoi-tu-vong-ben-chiec-xe-may-tai-bo-ke-dam-cu-mong-2587090.html",
+"summary": "Ba người được phát hiện tử vong bên cạnh chiếc xe máy tại khu vực bờ kè đầm Cù Mông, xã Xuân Cảnh, tỉnh Đắk Lắk. Công an đang điều tra nguyên nhân vụ việc.",
+"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/21/phat-hien-3-nguoi-tu-vong-ben-xe-may-o-bo-ke-dam-cu-mong-1698.jpg?width=0&s=tRRn5KLZL40ZX_3TSoYsnA",
+"source": "VietnamNet",
+"cat": "xh",
+"published": "2026-12-21T13:59:31+07:00",
+"found": "2026-12-21T13:29:56+07:00"
+},
+{
+"id": "54c311fcfbed",
+"title": "Hà Nội giải tỏa 335 ngôi mộ chờ tại nghĩa trang xã Vật Lại",
+"link": "https://vietnamnet.vn/ha-noi-giai-toa-335-ngoi-mo-cho-tai-nghia-trang-2587104.html",
+"summary": "335 ngôi mộ chờ cùng các công trình xây dựng trái phép tại hai nghĩa trang ở xã Vật Lại, Hà Nội, vừa bị giải tỏa nhằm khôi phục quỹ đất chung và lập lại trật tự quản lý.",
+"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/21/ha-noi-giai-toa-335-ngoi-mo-cho-tai-nghia-trang-1829.jpg?width=0&s=eqnGrGAHahCU6eHsxRqzQw",
+"source": "VietnamNet",
+"cat": "xh",
+"published": "2026-12-21T13:57:58+07:00",
+"found": "2026-12-21T13:45:05+07:00"
+},
+{
+"id": "e8107cdde666",
+"title": "Kẻ sát hại 3 người trong một gia đình ở Đồng Nai kháng cáo án tử hình",
+"link": "https://vietnamnet.vn/chuan-bi-xu-phuc-tham-ke-sat-hai-3-nguoi-o-dong-nai-2587113.html",
+"summary": "Ngày 25/12, Tòa Phúc thẩm TAND Tối cao tại TPHCM dự kiến xét xử phúc thẩm Nguyễn Đức Anh (21 tuổi, quê Ninh Bình, tạm trú phường Hố Nai, TP Đồng Nai), người bị tuyên án tử hình vì sát hại 3 người trong một gia đình.",
+"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/21/ke-sat-hai-3-nguoi-trong-mot-gia-dinh-o-dong-nai-khang-cao-an-tu-hinh-1845.jpg?width=0&s=__n8G0d4AQzeBR-swLzkIA",
+"source": "VietnamNet",
+"cat": "xh",
+"published": "2026-12-21T13:49:58+07:00",
+"found": "2026-12-21T14:00:14+07:00"
+},
+{
+"id": "c4859ae0839a",
+"title": "Bất động sản vẫn chiếm vị trí chủ lực trong tài sản thế chấp ngân hàng",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcUducGdCZzZoMTNwOEdrS1lxR1VWNXI1THFSNjdRYnRsLUNOYWdtUGVfOXJrbWNsOHJRN3R2ZVlUdFFQek9YTXlkR1hYcnVmSzJFblIzZ2tUZDYxbHV5SG9oazR6MUdFY295YTZlZTRORVoxT21yelEyUXRVTXZZdmZaVTFJZXFDLXIzb2pGWU1fNWxwaHN4UVZ2bUhBaTFHWHRhWDB3?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "bds",
+"published": "2026-12-21T13:43:00+07:00",
+"found": "2026-12-21T14:00:14+07:00"
+},
+{
 "id": "5e0daaff7edb",
 "title": "Tăng án tù với tài xế gây tai nạn, gia đình mất con trai 15 tuổi vẫn còn bức xúc",
 "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQWk3WDB6bUVPSnFRM3Z4RldMd3lZRTVJUkJoLWlqR1R4OHFlWHFzRnBuTTYwT3VkMUNuakk0ekxleDE5S0dvSEo1cDI4dGlJOXpid0JyejYwWDBwZ1dreTdFaE4zNnRMZ1h6SFJkN0tIS3F4MVpNMWF0VmIycVR5bWZBM1BzeGc0RmFGYkRqbVZyaTU3eVZmYUlRbFRKaHNjbV93WmVZamRlZHQxMVVMX2Fhb2VjX25CeDFXcUZoZTF0ZVA4azROakc0cTNsVDQ?oc=5",
@@ -210,26 +254,16 @@
 "found": "2026-12-21T13:45:05+07:00"
 },
 {
-"id": "54c311fcfbed",
-"title": "Hà Nội giải tỏa 335 ngôi mộ chờ tại nghĩa trang xã Vật Lại",
-"link": "https://vietnamnet.vn/ha-noi-giai-toa-335-ngoi-mo-cho-tai-nghia-trang-2587104.html",
-"summary": "335 ngôi mộ chờ cùng các công trình xây dựng trái phép tại hai nghĩa trang ở xã Vật Lại, Hà Nội, vừa bị giải tỏa nhằm khôi phục quỹ đất chung và lập lại trật tự quản lý.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/21/ha-noi-giai-toa-335-ngoi-mo-cho-tai-nghia-trang-1829.jpg?width=0&s=eqnGrGAHahCU6eHsxRqzQw",
-"source": "VietnamNet",
-"cat": "xh",
-"published": "2026-12-21T13:38:24+07:00",
-"found": "2026-12-21T13:45:05+07:00"
-},
-{
-"id": "16abc21f78aa",
-"title": "Phát hiện 3 người tử vong bên xe máy",
-"link": "https://vietnamnet.vn/phat-hien-3-nguoi-tu-vong-ben-chiec-xe-may-tai-bo-ke-dam-cu-mong-2587090.html",
-"summary": "Ba người được phát hiện tử vong bên cạnh chiếc xe máy tại khu vực bờ kè đầm Cù Mông, xã Xuân Cảnh, tỉnh Đắk Lắk. Công an đang điều tra nguyên nhân vụ việc.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/21/phat-hien-3-nguoi-tu-vong-ben-xe-may-o-bo-ke-dam-cu-mong-1698.jpg?width=0&s=tRRn5KLZL40ZX_3TSoYsnA",
-"source": "VietnamNet",
-"cat": "xh",
-"published": "2026-12-21T13:34:42+07:00",
-"found": "2026-12-21T13:29:56+07:00"
+"id": "a0b50f152fc4",
+"title": "bão áp thấp nhiệt đới",
+"link": "https://laodong.vn/du-lich/cong-dong/ap-thap-tren-thai-binh-duong-co-kha-nang-manh-len-thanh-bao-1820412.html",
+"summary": "Áp thấp trên Thái Bình Dương có khả năng mạnh lên thành bão (Laodong.vn)",
+"image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzvQIcROFbIg28Q6h4tCw6dFJycZ8qIM4m_f33ymNCeJdrWTVB9i5j4JHPeUQ",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-21T13:40:00+07:00",
+"traffic": "500+",
+"found": "2026-12-21T14:00:14+07:00"
 },
 {
 "id": "e84e66b87576",
@@ -27995,40 +28029,6 @@
 "source": "Thanh Niên",
 "cat": "tc",
 "published": "2026-12-18T06:00:00+07:00",
-"found": "2026-12-18T06:59:31+07:00"
-},
-{
-"id": "ead5f745e288",
-"title": "Nghịch lý thiếu lao động và thất nghiệp cùng tăng",
-"link": "https://thanhnien.vn/nghich-ly-thieu-lao-dong-va-that-nghiep-cung-tang-185261217212448407.htm",
-"summary": "Giữa \"cơn khát\" lao động ở nhiều ngành kinh tế thì số liệu từ Cục Thống kê lại cho thấy đến quý 3/2026, cả nước ghi nhận khoảng 1,6 triệu thanh niên trong độ tuổi từ 15 - 24 thuộc nhóm \"3 không\" (không việc làm, không học tập, không tham gia đào tạo), chiếm tới 11,2% tổng số…",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/17/tnw-a1-17975166193211054209737-83-0-1333-2000-crop-17975166393541238651710.jpg",
-"source": "Thanh Niên",
-"cat": "tc",
-"published": "2026-12-18T06:00:00+07:00",
-"found": "2026-12-18T06:59:31+07:00"
-},
-{
-"id": "bcf3a64dc543",
-"title": "Luật sư có thể bị xử lý hình sự nếu không tố giác thân chủ chuẩn bị rửa tiền, giết người",
-"link": "https://vnexpress.net/luat-su-co-the-bi-xu-ly-hinh-su-neu-khong-to-giac-than-chu-chuan-bi-rua-tien-giet-nguoi-5156292.html",
-"summary": "Bộ luật Hình sự 2026 quy định luật sư phải chịu trách nhiệm hình sự nếu không tố giác thân chủ đang chuẩn bị thực hiện một trong 34 tội danh, trong đó có giết người, khủng bố, cướp tài sản và nhiều tội nghiêm trọng khác.",
-"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/15/1-jpeg-1797308646-7100-1797308687.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=AqS6I1YbvxXH3TkeE9SItg",
-"source": "VnExpress",
-"cat": "xh",
-"published": "2026-12-18T06:00:00+07:00",
-"found": "2026-12-18T06:59:31+07:00"
-},
-{
-"id": "86c8261b3bfa",
-"title": "quảng trị",
-"link": "https://cafef.vn/hon-3-thang-nua-nha-ga-hon-1750-ty-dong-tai-san-bay-thuoc-tinh-hep-nhat-viet-nam-du-kien-hoan-thanh-phuc-vu-3-trieu-khach-nam-188261216200128718.chn",
-"summary": "Hơn 3 tháng nữa, nhà ga hơn 1.750 tỷ đồng tại sân bay thuộc tỉnh hẹp nhất Việt Nam dự kiến hoàn thành, phục vụ 3 triệu khách/năm (CafeF)",
-"image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2GU6PvR6y3A4EpI9-aqDvBw4v8yJbdFMw9DW37r9W70pMqsI8Kg8TKFuEFSE",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-12-18T06:00:00+07:00",
-"traffic": "200+",
 "found": "2026-12-18T06:59:31+07:00"
 }
 ]
