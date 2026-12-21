@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-21T08:16:20+07:00",
-"new": 19,
+"updated": "2026-12-21T08:41:22+07:00",
+"new": 6,
 "sources": [
 {
 "name": "VnExpress",
@@ -147,7 +147,7 @@
 "cat": "xh",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=(%22b%E1%BB%A9c+x%C3%BAc%22+OR+%22nh%E1%BB%A9c+nh%E1%BB%91i%22+OR+%22ph%E1%BA%ABn+n%E1%BB%99%22+OR+%22g%C3%A2y+x%C3%B4n+xao%22)+when:2d",
 "ok": true,
-"count": 39
+"count": 40
 },
 {
 "name": "Kenh14",
@@ -199,6 +199,50 @@
 "fix_kenh14_tz": true,
 "items": [
 {
+"id": "58692dda450c",
+"title": "Giá USD hôm nay 21.12.2026: Tỷ giá trung tâm quay đầu giảm",
+"link": "https://thanhnien.vn/gia-usd-hom-nay-21122026-ty-gia-trung-tam-quay-dau-giam-185261221073529783.htm",
+"summary": "Giá USD trong một số ngân hàng tăng nhẹ dù tỷ giá trung tâm quay đầu đi xuống sáng đầu tuần.",
+"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/21/tnw-usd-ngoc-thang-1676855547046438856439-17978165033241039564020-0-66-371-660-crop-1797816508813617608136.jpg",
+"source": "Thanh Niên",
+"cat": "tc",
+"published": "2026-12-21T08:38:00+07:00",
+"found": "2026-12-21T08:41:22+07:00"
+},
+{
+"id": "f610119e912d",
+"title": "HAGL bị từ chối 2 bàn thắng, HLV Lê Quang Trãi bức xúc với trọng tài",
+"link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORnhCVnM0R01odzRwVXhhRGJlZ3JJTGZBVWNjQW9IUXhkemtWd3ZqalBnNVQ2UF8wUmFHb1gteUNZOWJfcUxnYlR0YzlpZEk1eW5wS0VUUUcyaV9KaWk3eDZlVVk5ZDFzNUtwV0xjR3NGdWt4WF9UdHlkbWlQWEd6R2hCcGlaWmF6UzJPby00ZE81T2taSk9Xa0RhenBKc2I4MnNpby14S0hBWU9pb2wtbXRiSUhHeHFKdTF3S0lfNGNoX1hR?oc=5",
+"summary": "Nguồn: Góc nhìn pháp lý",
+"image": "",
+"source": "Google News",
+"cat": "xh",
+"published": "2026-12-21T08:34:55+07:00",
+"found": "2026-12-21T08:41:22+07:00"
+},
+{
+"id": "34fbe4424f4c",
+"title": "Hạ tầng liên vùng gia tăng lợi thế bất động sản Nam Hà Nội",
+"link": "https://vietnamnet.vn/ha-tang-lien-vung-gia-tang-loi-the-bat-dong-san-nam-ha-noi-2586508.html",
+"summary": "Việc đầu tư Vành đai 5, mở rộng cao tốc Cầu Giẽ - Ninh Bình và phát triển các trục giao thông Đông - Tây đang định hình không gian kinh tế mới, nâng cao lợi thế kết nối và giá trị khai thác bất động sản Nam Hà Nội.",
+"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/18/ha-tang-lien-vung-gia-tang-loi-the-bat-dong-san-nam-ha-noi-1671.jpg?width=0&s=gO-P7IRYGDZMwf5CYeC0QA",
+"source": "VietnamNet",
+"cat": "bds",
+"published": "2026-12-21T08:16:20+07:00",
+"found": "2026-12-21T08:00:52+07:00"
+},
+{
+"id": "2935aab2340c",
+"title": "Thêm lựa chọn an cư khi chỉnh trang đô thị",
+"link": "https://cafef.vn/them-lua-chon-an-cu-khi-chinh-trang-do-thi-188261221075210313.chn",
+"summary": "Kỳ họp thứ 8 HĐND TPHCM khóa XI thông qua chính sách, biện pháp, tiêu chí hỗ trợ người dân bị ảnh hưởng bởi các dự án cải tạo, chỉnh trang, tái thiết đô thị. Để chính sách đi vào thực tế, chính quyền cơ sở phải rà soát đúng đối tượng, chuẩn bị quỹ nhà tái định cư, phương án tạm…",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/21/avatar1797813982159-17978139826291322325057.webp",
+"source": "CafeF",
+"cat": "bds",
+"published": "2026-12-21T08:16:00+07:00",
+"found": "2026-12-21T08:41:22+07:00"
+},
+{
 "id": "3536233ac8a0",
 "title": "6h sáng nay 21/12: Mẫu Sơn thấp nhất 0,4 độ, Hà Nội 13,6 độ",
 "link": "https://vietnamnet.vn/nhiet-do-quan-trac-luc-6h-sang-nay-21-12-ha-noi-13-6-do-2582474.html",
@@ -230,6 +274,17 @@
 "cat": "tc",
 "published": "2026-12-21T08:11:00+07:00",
 "found": "2026-12-21T08:16:20+07:00"
+},
+{
+"id": "af7c7023d29c",
+"title": "Dùng roi đánh bé 4 tuổi tại lớp học, cô giáo bị buộc thôi việc ở Ấn Độ",
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNS1Uzb2ZteFdlMHJPekhFU0RFUHpKSVRqR0U1Tng2MTRoR0xBZW0taGdjZWo3N3hucnNIQ2lqZEVpNmhhVjVzdkU3WmpKT3N6a21uUk13bVlLZWxLR1dOOVNhS2ZDTEhhS19IWGk3UXgzNUdCaXNINHlkQzZlNGpKZWk2dHNmaVRncDJIdEJQdV9NTzNxcThoYXFJREZQbTIwWjN1ajFCSlU2d2d6dTlydThRb9IBuAFBVV95cUxNS0s3Vzg5bFlkOWNCU1NfVHltTDgzRDNhRGZNUjZ2T2VGcXg0MXB0T2VkTElGc2xWU29OSDM1OTh1Wk00M2tQRmR4T1ZUVTdpeUZyLWRaTjY3Z1J6YmNxcGxfWUoyUEpoaHV0TmlSRzUtb0pvWk40ME5EelNWcWlqOExQVGtvRGJZODlOZV81RDI1Vl90Y29jbTItVGRaM21UU0puNUhFZ3M0OWVJdXZrRUZEZXdlQ1hD?oc=5",
+"summary": "Nguồn: Báo Đời sống và Pháp luật",
+"image": "",
+"source": "Google News",
+"cat": "xh",
+"published": "2026-12-21T08:10:00+07:00",
+"found": "2026-12-21T08:41:22+07:00"
 },
 {
 "id": "30ed5effa139",
@@ -274,17 +329,6 @@
 "cat": "tc",
 "published": "2026-12-21T08:06:00+07:00",
 "found": "2026-12-21T08:16:20+07:00"
-},
-{
-"id": "34fbe4424f4c",
-"title": "Hạ tầng liên vùng gia tăng lợi thế bất động sản Nam Hà Nội",
-"link": "https://vietnamnet.vn/ha-tang-lien-vung-gia-tang-loi-the-bat-dong-san-nam-ha-noi-2586508.html",
-"summary": "Việc đầu tư Vành đai 5, mở rộng cao tốc Cầu Giẽ - Ninh Bình và phát triển các trục giao thông Đông - Tây đang định hình không gian kinh tế mới, nâng cao lợi thế kết nối và giá trị khai thác bất động sản Nam Hà Nội.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/18/ha-tang-lien-vung-gia-tang-loi-the-bat-dong-san-nam-ha-noi-1671.jpg?width=0&s=gO-P7IRYGDZMwf5CYeC0QA",
-"source": "VietnamNet",
-"cat": "bds",
-"published": "2026-12-21T08:00:00+07:00",
-"found": "2026-12-21T08:00:52+07:00"
 },
 {
 "id": "26d65a628b4b",
@@ -383,8 +427,30 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-21T08:00:00+07:00",
-"traffic": "200+",
+"traffic": "500+",
 "found": "2026-12-21T08:16:20+07:00"
+},
+{
+"id": "459483fa875c",
+"title": "AVA Center bắt tay Agribank, mở rộng giải pháp tài chính cho dự án và người mua nhà",
+"link": "https://dantri.com.vn/bat-dong-san/ava-center-bat-tay-agribank-mo-rong-giai-phap-tai-chinh-cho-du-an-va-nguoi-mua-nha-20261220150741766.htm",
+"summary": "(Dân trí) - Ngày 18/12, Công ty TNHH Tyson An Phú - chủ đầu tư AVA Center và Agribank ký Hợp đồng tín dụng tài trợ dự án, đồng thời ký Thỏa thuận hợp tác tài trợ khách hàng, góp phần bổ sung giải pháp tín dụng cho người mua nhà.",
+"image": "https://cdnphoto.dantri.com.vn/BzOfurLN46OajbT3hV3V__ugyNg=/2026/12/20/img7498-1797753716988.jpeg",
+"source": "Dân Trí",
+"cat": "bds",
+"published": "2026-12-21T08:00:00+07:00",
+"found": "2026-12-21T08:41:22+07:00"
+},
+{
+"id": "316aa48fbf37",
+"title": "Hội thảo về AI, Data Center, Năng lượng do báo Dân trí tổ chức có gì?",
+"link": "https://dantri.com.vn/kinh-doanh/hoi-thao-ve-ai-data-center-nang-luong-do-bao-dan-tri-to-chuc-co-gi-20261221004948095.htm",
+"summary": "(Dân trí) - Các nhà quản lý, chuyên gia và doanh nghiệp sẽ cùng bàn giải pháp phát triển đồng bộ hạ tầng AI, trung tâm dữ liệu và năng lượng, tạo nền tảng cho mục tiêu tăng trưởng công nghiệp hai con số.",
+"image": "https://cdnphoto.dantri.com.vn/aKRRJ9R4tPR20_psO_s6ltz7rJ8=/2026/12/21/esg-cropped-1797788903295.jpg",
+"source": "Dân Trí",
+"cat": "tc",
+"published": "2026-12-21T08:00:00+07:00",
+"found": "2026-12-21T08:41:22+07:00"
 },
 {
 "id": "e04f15f111f5",
@@ -450,7 +516,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-21T07:50:00+07:00",
-"traffic": "200+",
+"traffic": "100+",
 "found": "2026-12-21T08:16:20+07:00"
 },
 {
@@ -553,7 +619,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-21T07:20:00+07:00",
-"traffic": "100+",
+"traffic": "200+",
 "found": "2026-12-21T07:45:25+07:00"
 },
 {
@@ -589,7 +655,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-21T07:20:00+07:00",
-"traffic": "200+",
+"traffic": "500+",
 "found": "2026-12-21T08:16:20+07:00"
 },
 {
@@ -623,7 +689,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-21T07:10:00+07:00",
-"traffic": "2000+",
+"traffic": "5000+",
 "found": "2026-12-21T07:29:56+07:00"
 },
 {
@@ -1170,17 +1236,6 @@
 "found": "2026-12-21T05:51:49+07:00"
 },
 {
-"id": "298879c4aa76",
-"title": "Haaland 'bức xúc hộ' Arsenal sau trận gặp MU",
-"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUkdPV0Jsa3cwUTVVVW0wVG5yRjdSYlM5Q2dLWng1WnBTcGVlQkhmYmUyYXdYOFRINnc5SEV2ekRXMTRLUG9OY3E3MGxYU2FyLVNEWjhVc2Nwb2VCbTdpekQxTkxqU1pKZ3EtWjFTMjNxSnIzT2tWaUNQbk56SUdlMkJuQmdJYnBJWFZWNnY3cHE3SzNkbllKeDUxMA?oc=5",
-"summary": "Nguồn: Tạp chí Bóng đá",
-"image": "",
-"source": "Google News",
-"cat": "xh",
-"published": "2026-12-21T05:36:22+07:00",
-"found": "2026-12-21T02:44:34+07:00"
-},
-{
 "id": "15d18fefc1b0",
 "title": "Chủ nhà Mỹ bắt đầu hạ giá, giao dịch rơi về mức thấp nhất 16 năm",
 "link": "https://dantri.com.vn/bat-dong-san/chu-nha-my-bat-dau-ha-gia-giao-dich-roi-ve-muc-thap-nhat-16-nam-20261220221631704.htm",
@@ -1470,6 +1525,17 @@
 "published": "2026-12-21T02:40:00+07:00",
 "traffic": "500+",
 "found": "2026-12-21T03:00:06+07:00"
+},
+{
+"id": "298879c4aa76",
+"title": "Haaland 'bức xúc hộ' Arsenal sau trận gặp MU",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUkdPV0Jsa3cwUTVVVW0wVG5yRjdSYlM5Q2dLWng1WnBTcGVlQkhmYmUyYXdYOFRINnc5SEV2ekRXMTRLUG9OY3E3MGxYU2FyLVNEWjhVc2Nwb2VCbTdpekQxTkxqU1pKZ3EtWjFTMjNxSnIzT2tWaUNQbk56SUdlMkJuQmdJYnBJWFZWNnY3cHE3SzNkbllKeDUxMA?oc=5",
+"summary": "Nguồn: Tạp chí Bóng đá",
+"image": "",
+"source": "Google News",
+"cat": "xh",
+"published": "2026-12-21T02:20:09+07:00",
+"found": "2026-12-21T02:44:34+07:00"
 },
 {
 "id": "049cd43a63d1",
@@ -27997,73 +28063,6 @@
 "cat": "tc",
 "published": "2026-12-17T16:34:00+07:00",
 "found": "2026-12-17T17:31:15+07:00"
-},
-{
-"id": "bc2539dc52b1",
-"title": "Tín nhiệm quốc gia: ‘Tấm hộ chiếu’ đón dòng vốn cho mục tiêu tăng trưởng",
-"link": "https://cafef.vn/tin-nhiem-quoc-gia-tam-ho-chieu-don-dong-von-cho-muc-tieu-tang-truong-188261217163425323.chn",
-"summary": "Nâng cao xếp hạng tín nhiệm quốc gia và minh bạch hóa sức khỏe tài chính doanh nghiệp không chỉ là thước đo uy tín, mà còn là \"tấm hộ chiếu\" giúp dòng vốn rẻ, dài hạn từ các định chế tài chính toàn cầu chảy mạnh vào nền kinh tế.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/17/avatar1797500036799-17975000377672033443327.jpg",
-"source": "CafeF",
-"cat": "tc",
-"published": "2026-12-17T16:34:00+07:00",
-"found": "2026-12-17T17:31:15+07:00"
-},
-{
-"id": "bb22f4e033d1",
-"title": "Trung Quốc ca ngợi ‘tiến triển đáng kể’ trong quan hệ với Mỹ",
-"link": "https://tuoitre.vn/trung-quoc-ca-ngoi-tien-trien-dang-ke-trong-quan-he-voi-my-10026121715503237.htm",
-"summary": "Ngoại trưởng Vương Nghị đã ca ngợi \"những tiến triển đáng kể\" trong quan hệ với Mỹ, sau cuộc gặp giữa lãnh đạo hai nước bên lề Hội nghị thượng đỉnh G20.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/17/5kqp3vkoajnoxhj7ffutqbvdqi-1797497015486366881286-186-272-1102-1737-crop-17975010219831655225164-0-68-738-1249-crop-1797501053984199665898.png",
-"source": "Tuổi Trẻ",
-"cat": "tc",
-"published": "2026-12-17T16:31:00+07:00",
-"found": "2026-12-17T18:01:37+07:00"
-},
-{
-"id": "5e160704e799",
-"title": "Tạm đình chỉ nữ nhân viên mặt đất sân bay để lộ tin buồn của khách hàng",
-"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQX2hqNmkySmMxSF9ndDFYTkxqd3BtcDhZY2lfdTRqOGkwQS0tQ0dXWEVOUUtfc29pVG03Nnc3Y2xqQmJEcmVsNzFXQTZPM2hBVVg3RUViU1EydEhDVUZHLVIwYlY4RnNGX1Jhd3hjLTRLVERCRjhKODEyS3FmcDJQbi1pdDJGQW91ZnVqM2Znbk9maEMzc3Bxa2I5Ymt4NmgxV0ZUQWlvMFNGRHI4MFJZa21rOVAtZw?oc=5",
-"summary": "Nguồn: Doanh nghiệp Cuộc sống",
-"image": "",
-"source": "Google News",
-"cat": "xh",
-"published": "2026-12-17T16:30:37+07:00",
-"found": "2026-12-19T16:10:00+07:00"
-},
-{
-"id": "728694bbfa52",
-"title": "Khởi tố chủ hộ kinh doanh trộn bột đậu nành vào cà phê, giả thương hiệu khác rồi đem bán",
-"link": "https://tuoitre.vn/khoi-to-chu-ho-kinh-doanh-tron-bot-dau-nanh-vao-ca-phe-gia-thuong-hieu-khac-roi-dem-ban-100261217145653353.htm",
-"summary": "Công an Quảng Trị vừa khởi tố một chủ hộ kinh doanh tại Quảng Trị vì làm giả cà phê bán ra thị trường.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/17/ca-phe-1797493827670606774684-256-155-855-1113-crop-1797499116916640292474.jpg",
-"source": "Tuổi Trẻ",
-"cat": "xh",
-"published": "2026-12-17T16:30:00+07:00",
-"found": "2026-12-17T17:31:15+07:00"
-},
-{
-"id": "b9556d64ffce",
-"title": "đấu thầu",
-"link": "https://tienphong.vn/xay-dung-co-so-du-lieu-dau-thau-kiem-soat-rui-ro-nang-gia-thuoc-post1903901.tpo",
-"summary": "Xây dựng cơ sở dữ liệu đấu thầu, kiểm soát rủi ro nâng giá thuốc (Báo Tiền Phong)",
-"image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQLhVG22JXuTCdU0ghCZeJ5BO8fICyGU7Cnu3E--6FK1klUrQnZtiMYA4X3YMA",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-12-17T16:30:00+07:00",
-"traffic": "200+",
-"found": "2026-12-17T17:31:15+07:00"
-},
-{
-"id": "884ef2fa14c3",
-"title": "Doanh nghiệp báo lỗ với cơ quan thuế, nhưng lại báo lãi với ngân hàng",
-"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMENmMEc4SkRoR3FDTWlxWTUxOV9ZMFRzZndaRjh4Nmwwa1dRdG9TazhFZnpGd0doOFlZZ3dnMEtoaXZTRHhqdWw4TndsQ1Z1UEFzT1JMX2x4dXNPWmRDOFFfcEZjQk1ubF9RQl9kWHRiNVdVdXBLbnhaTEZNa2h1ejZobG5nT0lQUC1MUXZMQS1rVlpoYmw5dEIweGY3ZG9TTEkw?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-12-17T16:30:00+07:00",
-"found": "2026-12-19T06:54:16+07:00"
 }
 ]
 }
