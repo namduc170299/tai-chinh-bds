@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-23T17:53:56+07:00",
-"new": 9,
+"updated": "2026-12-23T18:09:12+07:00",
+"new": 7,
 "sources": [
 {
 "name": "VnExpress",
@@ -147,7 +147,7 @@
 "cat": "xh",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=(%22b%E1%BB%A9c+x%C3%BAc%22+OR+%22nh%E1%BB%A9c+nh%E1%BB%91i%22+OR+%22ph%E1%BA%ABn+n%E1%BB%99%22+OR+%22g%C3%A2y+x%C3%B4n+xao%22)+when:2d",
 "ok": true,
-"count": 59
+"count": 57
 },
 {
 "name": "Kenh14",
@@ -199,6 +199,28 @@
 "fix_kenh14_tz": true,
 "items": [
 {
+"id": "feed7fb22612",
+"title": "Thanh toán không dùng tiền mặt đạt gần 370 triệu tỷ đồng trong 11 tháng",
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQVZGVWFETFdXOXMyd0dBVnJDbHZxUTJpQTFJT1dwX0gwOUl0MU54dkVhRlRXNGJ0dlM1bFJKRTFwOXdqTXEwZ285aWktZFZ1NFNpenhhRjNNQlFKSl9xdWpweWJGUHMyaWJmMjVLVl93eUNzUlpBMUNPenNBdDNDRDNtcXdiZ2t6eERyNUJXZVM3c2JZUldNMUhRbnBLRWMwOFJiTllXSQ?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-12-23T18:05:00+07:00",
+"found": "2026-12-23T18:09:12+07:00"
+},
+{
+"id": "3cae31dc30a8",
+"title": "Quy định mới liên quan đến trợ cấp một lần khi nghỉ hưu sẽ chính thức có hiệu lực từ 1/3/2027",
+"link": "https://kenh14.vn/quy-dinh-moi-lien-quan-den-tro-cap-mot-lan-khi-nghi-huu-se-chinh-thuc-co-hieu-luc-tu-1-3-2027-215261223105705669.chn",
+"summary": "Cách tính trợ cấp một lần khi nghỉ hưu được sửa đổi theo hướng có lợi hơn cho người hưởng.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/23/avatar1797998189724-17979981962991697541805.jpg",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-23T17:55:00+07:00",
+"found": "2026-12-23T18:09:12+07:00"
+},
+{
 "id": "f7166d2464e4",
 "title": "Truy tìm Giám đốc Công ty HPT liên quan vụ nghi lừa đảo đưa người đi châu Âu",
 "link": "https://vietnamnet.vn/truy-tim-giam-doc-hpt-lien-quan-vu-lua-dao-du-hoc-xuat-khau-2587915.html",
@@ -219,6 +241,42 @@
 "cat": "xh",
 "published": "2026-12-23T17:41:00+07:00",
 "found": "2026-12-23T17:53:56+07:00"
+},
+{
+"id": "3c6f1bff1222",
+"title": "xsmn 23/12",
+"link": "https://vietnamnet.vn/ket-qua-xo-so-mien-nam-hom-nay-ngay-23-12-2026-xsmn-thu-tu-23-12-2587613.html",
+"summary": "Kết quả xổ số miền Nam hôm nay ngày 23/12/2026: XSMN thứ Tư 23/12 (Báo VietNamNet)",
+"image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMo4gOkA7JFxMjNvAr38iMujqcvWmDl-eZwERIqJc37aIytFbRwprzsHMHcL4",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-23T17:40:00+07:00",
+"traffic": "5000+",
+"found": "2026-12-23T18:09:12+07:00"
+},
+{
+"id": "0c3f059095a1",
+"title": "soi cầu xsmb",
+"link": "https://www.phongkhongkhongquan.vn/diemdanh-20261222/du-doan-xsmb-ngay-hom-nay/",
+"summary": "dự đoán xsmb ngày hôm nay (www.phongkhongkhongquan.vn)",
+"image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSizA_y7kg1sopzCpakwHULl0z81BRR3ntYZQ-XoJjULMKBOsClSfXmQ_4E8lo",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-23T17:40:00+07:00",
+"traffic": "200+",
+"found": "2026-12-23T18:09:12+07:00"
+},
+{
+"id": "4eac3940952b",
+"title": "quế ngọc hải",
+"link": "https://bongdaplus.vn/tin-chuyen-nhuong-v-league/que-ngoc-hai-bat-ngo-chia-tay-da-nang-5335832612.html",
+"summary": "Quế Ngọc Hải bất ngờ chia tay Đà Nẵng? (Tạp chí Bóng đá)",
+"image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRsDfUtsB_ERILyTu9xtY4jUk9bG0GEqy9_Up8quoa3RYRkWyf13jgjmKQeypI",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-23T17:40:00+07:00",
+"traffic": "100+",
+"found": "2026-12-23T18:09:12+07:00"
 },
 {
 "id": "1b538c470776",
@@ -297,6 +355,18 @@
 "published": "2026-12-23T17:30:00+07:00",
 "traffic": "100+",
 "found": "2026-12-23T17:53:56+07:00"
+},
+{
+"id": "ebd4f5dbc686",
+"title": "xổ số miền trung",
+"link": "https://laodong.vn/ldt/tin-tuc/xo-so-dong-nai-hom-nay-2312-1821659.ldo",
+"summary": "Xổ số Đồng Nai hôm nay 23.12 (Laodong.vn)",
+"image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQnxV8SoJhP2qHg9ln6OLu4MPaH6DzJJYXOpSq911pNQl1OG_OYgblP42KmR5s",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-23T17:30:00+07:00",
+"traffic": "100000+",
+"found": "2026-12-23T18:09:12+07:00"
 },
 {
 "id": "9b7f43ceca53",
@@ -1698,6 +1768,17 @@
 "cat": "xh",
 "published": "2026-12-23T15:23:54+07:00",
 "found": "2026-12-23T13:30:11+07:00"
+},
+{
+"id": "3bfccddfe67d",
+"title": "Ngân hàng Public Việt Nam chi nhánh Quảng Nam bị chỉ ra sai sót cấp tín dụng và giám sát sau vay, nhận 8 kiến nghị khắc phục",
+"link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQNjJGWThkZml4SmxjQVJ4c283V3NSTmJGVUEzU2xScjFyM2dGTy1wWmhzOXVacGVhZkgtQWRyR2k1andOejNZb19GUG1GNUdLZXFNRXpUVy1Mc0hRRE1oSW11amFMOHQzUWJxOTBvdWoydGRsRmtPTG9JYW13ZUVQWm1kYlZ1MUV2a2J6dVpmMG9OU3UxeVB6ekh0NGUtT2gzYlB0Q1NiRWxickZ6R3lHLUpkUU9Td0VWbzFTUndxbTZrY1RhVjVvdTJ2dWlTMi1NMkdndERKQ0JGRW16cGVvRURENEFpX1llMjJFWA?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-12-23T15:22:00+07:00",
+"found": "2026-12-23T18:09:12+07:00"
 },
 {
 "id": "ef4e82125b71",
@@ -27887,83 +27968,6 @@
 "cat": "xh",
 "published": "2026-12-20T15:14:00+07:00",
 "found": "2026-12-22T13:29:57+07:00"
-},
-{
-"id": "1e10dec1c1d4",
-"title": "Công viên Lãm Làng tại Bắc Ninh ổn định trật tự sau thời gian gây xôn xao",
-"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOM0xsaFRkZDdFdzBZSzlpeW1xYkJWcGNRT2o5TG5LaU1icFVGcWpSd0c3Yk55UTZHQV95Q2ZNTTcwMXdnMmRhUDIyWUpQLVdhQXBqSEJIUzBQUV9IZkg0QkUzTU8zRmRuVEhnX2NVUzV6QWw5UVAtNm03Z3ctazhTdjZNeGJtdw?oc=5",
-"summary": "Nguồn: tin.skydoor.net",
-"image": "",
-"source": "Google News",
-"cat": "xh",
-"published": "2026-12-20T15:12:16+07:00",
-"found": "2026-12-21T01:29:57+07:00"
-},
-{
-"id": "a21a3d0639c1",
-"title": "Đồng Nai giao công an tổng lực quét sạch 'xe dù, bến cóc'",
-"link": "https://thanhnien.vn/dong-nai-giao-cong-an-tong-luc-quet-sach-xe-du-ben-coc-185261220145207854.htm",
-"summary": "Thành phố Đồng Nai quét sạch 'xe dù, bến cóc'; cấm phụ thu vé xe buýt và tuyến cố định dưới 100 km; đồng thời tạm ngưng cấp phép thi công đường dịp Tết Nguyên đán Đinh Mùi 2027.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/20/edit-ben-xe-bien-hoa-1797750663318183496068-0-496-3368-5885-crop-17977507250292106966670.jpeg",
-"source": "Thanh Niên",
-"cat": "xh",
-"published": "2026-12-20T15:12:00+07:00",
-"found": "2026-12-20T17:58:43+07:00"
-},
-{
-"id": "6cc0e50d8220",
-"title": "Hợp đồng Quyền chọn chỉ số: Bước tiến mới cho thị trường chứng khoán phái sinh Việt Nam",
-"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPV1daRWlZaURURXFMaGdnczBIcUlpVkwwWHNfbVF4SWljVlBPbVR2LVBjWXNMNzN1V0x2SGdielBWcUxLOEdHa19CamphRUJTYVlyRVlJWWE4a1Vib0gteDNCNmhtclJnSGFEMzZuRmpZVEFOTWZFVUdoaG41RXFJYkJOQWdIWHg3QjYwXzNtcUNwWWN0RzlSLUxsSk43dzc2Q2NhLTRZaldiZUp6UUZpOURiZC0yd3RGX1Jr?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-12-20T15:10:38+07:00",
-"found": "2026-12-21T13:29:56+07:00"
-},
-{
-"id": "698923aaf851",
-"title": "Dự báo NIM của các ngân hàng Vietcombank, VietinBank, BIDV, VPBank, HDBank, MB, Techcombank, Sacombank,... trong năm 2027",
-"link": "https://cafef.vn/du-bao-nim-cua-cac-ngan-hang-vietcombank-vietinbank-bidv-vpbank-hdbank-mb-techcombank-sacombank-trong-nam-2027-188261220150930908.chn",
-"summary": "Mirae Asset ước NIM bình quân của nhóm ngân hàng theo dõi khoảng 3,5% trong năm 2027, gần như đi ngang so với năm 2026.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/20/avatar1797754051866-17977540521501886371909.jpg",
-"source": "CafeF",
-"cat": "tc",
-"published": "2026-12-20T15:09:00+07:00",
-"found": "2026-12-20T17:58:43+07:00"
-},
-{
-"id": "779e7875399c",
-"title": "Gần 18,5 triệu cổ phiếu DCL được sang tay chỉ trong một phiên",
-"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUDMwODA4S2lDazdvUUpyeFZIVlhJeEdDMXhzWE5LNDh6TU9ZZ0RvMWFPdWVsakg5aVViaHEzSGlidW1zaFdoLS1McXE1WEJFSmxjRWNHN0x0a0lxbkxyaVZQZjBEVjlSVHlEQzI0cmhfTFhRYW1KS29FeWlWcXhmQmpPdkRVRFo2S2wxb2dQMWhBMGhaOVl4VjlR?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-12-20T15:09:00+07:00",
-"found": "2026-12-21T03:31:06+07:00"
-},
-{
-"id": "1bc6bb7faaf9",
-"title": "Bị ong đốt tử vong khi cứu đồng nghiệp nữ mang thai: Nỗi đau xé lòng",
-"link": "https://thanhnien.vn/bi-ong-dot-tu-vong-khi-cuu-dong-nghiep-nu-mang-thai-noi-dau-xe-long-18526122013432656.htm",
-"summary": "Sau khi lao vào cứu nữ đồng nghiệp mang thai đang bị đàn ong dữ tấn công, anh Nguyễn Duy Hận (ở Quảng Ngãi) bị ong đốt tử vong. Sự ra đi của anh để lại nỗi đau xé lòng cho người vợ, mẹ già và 2 con nhỏ.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/20/tnw-d62a7565-179774693172325221587-107-0-1707-2560-crop-17977485706531334917589.jpg",
-"source": "Thanh Niên",
-"cat": "xh",
-"published": "2026-12-20T15:06:00+07:00",
-"found": "2026-12-20T17:58:43+07:00"
-},
-{
-"id": "5e9ace6e133b",
-"title": "Hàng trăm nghìn mã số thuế cần xác minh, hải quan đề nghị thuế đổi cách làm",
-"link": "https://thanhnien.vn/hang-tram-nghin-ma-so-thue-can-xac-minh-hai-quan-de-nghi-thue-doi-cach-lam-18526122014443187.htm",
-"summary": "Qua thống kê hồ sơ xác nhận nợ thuế tại Chi cục Hải quan khu vực II, tỷ lệ người nộp thuế không phát sinh hoạt động xuất nhập khẩu hoặc có phát sinh hoạt động xuất nhập khẩu nhưng không còn nợ thuế, phí là 95%; 5% còn lại là có phát sinh hoạt động xuất nhập khẩu và còn nợ thuế,…",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/20/hai-quan-lam-sach-du-lieu-anh-cuc-hai-quan-1797752868220700767744-88-0-1368-2048-crop-17977528885041596874415.jpg",
-"source": "Thanh Niên",
-"cat": "tc",
-"published": "2026-12-20T15:04:00+07:00",
-"found": "2026-12-20T17:58:43+07:00"
 }
 ]
 }
