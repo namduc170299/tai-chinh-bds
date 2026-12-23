@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-23T17:38:16+07:00",
-"new": 230,
+"updated": "2026-12-23T17:53:56+07:00",
+"new": 9,
 "sources": [
 {
 "name": "VnExpress",
@@ -147,7 +147,7 @@
 "cat": "xh",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=(%22b%E1%BB%A9c+x%C3%BAc%22+OR+%22nh%E1%BB%A9c+nh%E1%BB%91i%22+OR+%22ph%E1%BA%ABn+n%E1%BB%99%22+OR+%22g%C3%A2y+x%C3%B4n+xao%22)+when:2d",
 "ok": true,
-"count": 58
+"count": 59
 },
 {
 "name": "Kenh14",
@@ -199,6 +199,39 @@
 "fix_kenh14_tz": true,
 "items": [
 {
+"id": "f7166d2464e4",
+"title": "Truy tìm Giám đốc Công ty HPT liên quan vụ nghi lừa đảo đưa người đi châu Âu",
+"link": "https://vietnamnet.vn/truy-tim-giam-doc-hpt-lien-quan-vu-lua-dao-du-hoc-xuat-khau-2587915.html",
+"summary": "Giám đốc Công ty HPT bị truy tìm do nghi lừa đảo khách hàng thông qua các hợp đồng du học, xuất khẩu lao động sang châu Âu, chiếm đoạt tiền rồi trốn tránh trách nhiệm.",
+"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/23/truy-tim-giam-doc-cong-ty-hpt-lien-quan-vu-nghi-lua-dao-dua-nguoi-di-chau-au-2552.png?width=0&s=ZTJW_k6YSqWEC9vfa-J5lw",
+"source": "VietnamNet",
+"cat": "xh",
+"published": "2026-12-23T17:42:01+07:00",
+"found": "2026-12-23T17:53:56+07:00"
+},
+{
+"id": "01391b4d127d",
+"title": "Tạo thuận lợi với người nước ngoài đến Việt Nam khám, chữa bệnh",
+"link": "https://thanhnien.vn/tao-thuan-loi-voi-nguoi-nuoc-ngoai-den-viet-nam-kham-chua-benh-185261222095714975.htm",
+"summary": "Phát triển mô hình du lịch y tế căn cứ nhu cầu, lợi thế cạnh tranh thực chất của từng địa phương, từng cơ sở cung ứng dịch vụ; hoàn thiện chính sách cấp thị thực nhập, xuất cảnh và cư trú với người nước ngoài đến Việt Nam khám bệnh, chữa bệnh.",
+"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/23/du-lich-y-te-1798018874369578706590-193-0-1443-2000-crop-1798018944746370321262.jpg",
+"source": "Thanh Niên",
+"cat": "xh",
+"published": "2026-12-23T17:41:00+07:00",
+"found": "2026-12-23T17:53:56+07:00"
+},
+{
+"id": "1b538c470776",
+"title": "Tỷ giá, lãi suất, tín dụng năm 2026 diễn biến ra sao?",
+"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTkhmX2hKN1E4TXhCQzV0blhTMWlzNVlhelpaQWNmdkRvVHpVVVhPM0NoZEZwYmx5Mk5XNnRKTFJfMEczQkwxS2pLQl9USXA3dWdvdzE3TG43QjVBd2VNMUJ2dWx6R0VQM21Oc2FscUtzMl9UUzI5S29WbWhNVlozYVZkTFpLY0RKbVo4?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-12-23T17:38:55+07:00",
+"found": "2026-12-23T17:53:56+07:00"
+},
+{
 "id": "7f90a731d50e",
 "title": "Lãi suất có 'cản' đà phục hồi của thị trường bất động sản 2027?",
 "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdUNjYVhiYVRZR05PeFNfbzFGUVZqZWlHb1A0eHN6N28xT0hDTHBEQjhMLTFJZld5bl9mek80WDNJeXQxVktxNV9ES1EwMVNHa3pObWZqbTRaV0JFcEZfS3l0ZDJ6OU1nQTh4MmdrRUtqVlN2ckNaUVhIRUxKMTRPdVNGRWlvMTNUc2s5WmNxb0FVWEVCcWc0bg?oc=5",
@@ -208,6 +241,17 @@
 "cat": "bds",
 "published": "2026-12-23T17:35:00+07:00",
 "found": "2026-12-23T17:38:16+07:00"
+},
+{
+"id": "668e2addc8b4",
+"title": "Tuyển 40.000 lao động trong một năm, nhưng 39.000 người nghỉ việc: Canon Việt Nam đề xuất nới trần làm thêm giờ",
+"link": "https://kenh14.vn/tuyen-40000-lao-dong-trong-mot-nam-nhung-39000-nguoi-nghi-viec-canon-viet-nam-de-xuat-noi-tran-lam-them-gio-215261223162019981.chn",
+"summary": "Dù nhu cầu tuyển dụng trong năm 2026 lên tới 40.000 người, Canon Việt Nam vẫn gặp khó khăn về nhân lực khi số lao động nghỉ việc gần tương đương.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/23/avatar1798017522941-17980175233451686415558.jpg",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-23T17:34:00+07:00",
+"found": "2026-12-23T17:53:56+07:00"
 },
 {
 "id": "6e84dc001d77",
@@ -241,6 +285,29 @@
 "cat": "bds",
 "published": "2026-12-23T17:30:00+07:00",
 "found": "2026-12-23T17:38:16+07:00"
+},
+{
+"id": "8ad2f6d660fc",
+"title": "christmas",
+"link": "https://abc7ny.com/live-updates/christmas-eve-storm-nyc-flood-watch-heavy-rain-strong-winds/20187751/",
+"summary": "Christmas Eve storm: Flood watch, strong winds for NYC area | Live updates (ABC7 New York)",
+"image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0f8tK1Nh1r9m8d0z74StFrFsK1Qa1ZuIhunMdHzPpLfYu6gXHvrHUPIC4iI4",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-23T17:30:00+07:00",
+"traffic": "100+",
+"found": "2026-12-23T17:53:56+07:00"
+},
+{
+"id": "9b7f43ceca53",
+"title": "NHNN siết xác minh tài khoản, khách nghi gian lận, lừa đảo phải đến quầy",
+"link": "https://dantri.com.vn/kinh-doanh/nhnn-siet-xac-minh-tai-khoan-khach-nghi-gian-lan-lua-dao-phai-den-quay-20261223150435491.htm",
+"summary": "(Dân trí) - Theo Ngân hàng Nhà nước (NHNN), tài khoản khách hàng thuộc diện nghi ngờ lừa đảo, gian lận sẽ bị tạm dừng giao dịch điện tử và mời tới quầy, xác minh tăng cường theo Luật Phòng, chống rửa tiền.",
+"image": "https://cdnphoto.dantri.com.vn/0tNxymDgkMvUOq6Cml_8aa1_8is=/2026/12/23/giao-dich-the-cropped-1798021246936.jpg",
+"source": "Dân Trí",
+"cat": "tc",
+"published": "2026-12-23T17:24:59+07:00",
+"found": "2026-12-23T17:53:56+07:00"
 },
 {
 "id": "a5ca5d8751f5",
@@ -893,17 +960,6 @@
 "cat": "tc",
 "published": "2026-12-23T16:17:00+07:00",
 "found": "2026-12-23T17:38:16+07:00"
-},
-{
-"id": "e474a5e31f10",
-"title": "Lãi suất ngân hàng hôm nay 22/12: Có nơi niêm yết 7,3%/năm - Chuyên trang Góc nhìn pháp lý - Tạp chí Người đưa tin",
-"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObXVaQVdncTBOMUNMbU5FVU4wYUJIZmViMWRocE9jVWQ5a3BGWjFISm95ckxCcGZRa2l5d3lIaTl3TC12dGpKZnZ4WHJpNUhuazRIYUJqY3J5ODVYTnEyNHV4LTNFTVpyeDNBQjRFY1o0TlJpeXh2SHg3WXg0SFdNT2c5c0hka0ZBZHVDZXVoRkJ4eHM?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-12-23T16:15:57+07:00",
-"found": "2026-12-22T18:38:40+07:00"
 },
 {
 "id": "65d20e6b71ac",
@@ -2957,6 +3013,17 @@
 "found": "2026-12-23T13:30:11+07:00"
 },
 {
+"id": "960492fb1a97",
+"title": "Đến ngày 21/12, tín dụng tăng 15,5%, phù hợp với diễn biến kinh tế",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNS1LTzkzX1hsejlZQk14UlY4UFlLTTZha25jVnBCWGtpNXFfTTVya0hsTWVWR0hMUjduTEVNQmszajJJdlNLRzdhOS13bWN3MHd0VHhhT29BNk5JRTRFT0lwNmRMOS1ieWRlREhFSU1HRjQ0WXYtOTdRbVhDYWJ3UlVmNE0wNVV0cU5JVE5CVEhsZ0lfTE5PaFAycXQ?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-12-23T13:14:53+07:00",
+"found": "2026-12-23T17:53:56+07:00"
+},
+{
 "id": "be3a1725bce7",
 "title": "Giải ngân hơn 23 nghìn tỷ đồng cho vay nhà ở xã hội",
 "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQM21oQ21PcUp5aTBXNkhyUmlzVHBvaDZEWmlGX1JURlpPMHRsZjRRSldBelpVS0ctWHFHdFRGVGNfdW5Zb2stbFdsNlhxN0dWb2h3QWQ2VmxWZUpreXUycGRydTEySmVsWHhHYV9Oa3Y3ZnJEbnA0TEF4aUpIZkNNQjhpU3dqdXVPemRnRg?oc=5",
@@ -4717,6 +4784,17 @@
 "cat": "bds",
 "published": "2026-12-23T10:19:54+07:00",
 "found": "2026-12-23T10:59:04+07:00"
+},
+{
+"id": "92524f049e91",
+"title": "Fan quốc tế bức xúc xé nát manga Go for It, Nakamura! đăng lên mạng xã hội sau làn sóng kiểm soát bản quyền cứng rắn từ phía tác giả Syundei",
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObWZzS3I5dTFLOHFmYU81b1JESmlMX1BYeV9GcTlNOUpfZHprMXpyY3BUbmhFdHpveUE3MmQtRmQ5TjF0ZG9kMUFDekxLZ3haM0FfXzZPS2RHUHdBeTBNSV9ibGYycWtuRUN1Z3VBRm83Yk1ubHlFWjFqd1YyZzdkb1l2ekdxQWl2dWFMV3VkcmJFc3ZFczVNX2lXSEtOaHZJYk1NMFRqWUlxQdIBqAFBVV95cUxNX0hobXZMaGtyTmYyMGxubTRfdmhKNS1OMnJNOHA1NFo2VDY5UDVQaHhoM3A2dVVnajJuRG5GV0xMSE5XcHhINU85alZYZ1ZUU3pYRjM2WjdzUDBHUHlFOFhZcmsxNXh2X1dmMUN5dVhybzF3RUxJUkpqeUZEbHJxQUNUdDdIS1pkcGZtZVNYdTAtZTc5djNZY1RYTk5Ubmk0MVVTelk5SmQ?oc=5",
+"summary": "Nguồn: Lag.vn",
+"image": "",
+"source": "Google News",
+"cat": "xh",
+"published": "2026-12-23T10:19:33+07:00",
+"found": "2026-12-23T17:53:56+07:00"
 },
 {
 "id": "a0f9229ebc6e",
@@ -7544,6 +7622,17 @@
 "found": "2026-12-23T01:15:30+07:00"
 },
 {
+"id": "011cff758db7",
+"title": "Thủ tướng: Xây dựng đội ngũ thanh tra liêm chính, bản lĩnh, chuyên nghiệp, hiện đại",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNWN5bDN6YUZqMkpsZXJjZ3A0NGxUOU41cFRHWHhvV25ZRzZPY0c2SEE5YnFiQzRjNjRMaWVOaEQwM25NVTdPVlNBalJ4UFk4M05OeW45aGx0eVUwWC1xSW1DdW42Z3ktd3NKUVVja09obUNvM3FtQ0x3MFNLcU4td21XVzl3VE1FS0VTSnpVcTRhblZNSzNsdXZuaXV6R0NwdVpjVw?oc=5",
+"summary": "Nguồn: Vietnam.vn",
+"image": "",
+"source": "Google News",
+"cat": "xh",
+"published": "2026-12-22T23:16:48+07:00",
+"found": "2026-12-23T17:53:56+07:00"
+},
+{
 "id": "48642937a9db",
 "title": "vanessa kirby",
 "link": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/nexxus-styling-secrets-behind-vanessa-204108793.html",
@@ -10009,6 +10098,17 @@
 "cat": "mxh",
 "published": "2026-12-22T16:25:58+07:00",
 "found": "2026-12-23T06:24:14+07:00"
+},
+{
+"id": "e474a5e31f10",
+"title": "Lãi suất ngân hàng hôm nay 22/12: Có nơi niêm yết 7,3%/năm - Chuyên trang Góc nhìn pháp lý - Tạp chí Người đưa tin",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObXVaQVdncTBOMUNMbU5FVU4wYUJIZmViMWRocE9jVWQ5a3BGWjFISm95ckxCcGZRa2l5d3lIaTl3TC12dGpKZnZ4WHJpNUhuazRIYUJqY3J5ODVYTnEyNHV4LTNFTVpyeDNBQjRFY1o0TlJpeXh2SHg3WXg0SFdNT2c5c0hka0ZBZHVDZXVoRkJ4eHM?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-12-22T16:25:00+07:00",
+"found": "2026-12-22T18:38:40+07:00"
 },
 {
 "id": "69d196292c8a",
@@ -27864,105 +27964,6 @@
 "cat": "tc",
 "published": "2026-12-20T15:04:00+07:00",
 "found": "2026-12-20T17:58:43+07:00"
-},
-{
-"id": "77b164500ca9",
-"title": "131 cổ phiếu vào Bảng Chính HoSE: Dòng tiền lớn sẽ tìm đến đâu?",
-"link": "https://dantri.com.vn/kinh-doanh/131-co-phieu-vao-bang-chinh-hose-dong-tien-lon-se-tim-den-dau-20261220121615213.htm",
-"summary": "(Dân trí) - Việc được xếp vào Bảng Chính (Prime Board) của HoSE giúp các cổ phiếu tăng khả năng tiếp cận quỹ đầu tư, dòng vốn tổ chức. Nhưng chưa hẳn là tấm vé bảo đảm thanh khoản, định giá tốt hơn...",
-"image": "https://cdnphoto.dantri.com.vn/jRLXa5fvEwLrO9PLz8vlbH2j_yQ=/2026/11/30/chung-khoan-2-cropped-1796051925716.jpg",
-"source": "Dân Trí",
-"cat": "tc",
-"published": "2026-12-20T15:02:00+07:00",
-"found": "2026-12-20T17:58:43+07:00"
-},
-{
-"id": "3ae4e0761186",
-"title": "18 khu vực trọng điểm phát triển không gian ngầm do Hà Nội đề xuất",
-"link": "https://vietnamnet.vn/18-khu-vuc-trong-diem-phat-trien-khong-gian-ngam-ha-noi-de-xuat-2586862.html",
-"summary": "Hà Nội đề xuất phân chia không gian ngầm thành 4 tầng theo độ sâu, ưu tiên phát triển tại 18 khu vực, gồm các đầu mối giao thông, khu đô thị mới và khu vực lịch sử, văn hóa.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/20/18-khu-vuc-trong-diem-phat-trien-khong-gian-ngam-do-ha-noi-de-xuat-1019.png?width=0&s=aFQnSOAnXGl5ALL-oC6Z3Q",
-"source": "VietnamNet",
-"cat": "xh",
-"published": "2026-12-20T15:00:38+07:00",
-"found": "2026-12-20T17:58:43+07:00"
-},
-{
-"id": "bc7c7e6d7f70",
-"title": "Vietjet tiếp nhận 14 tàu bay mới trong hai tuần",
-"link": "https://vnexpress.net/vietjet-tiep-nhan-14-tau-bay-moi-trong-hai-tuan-5158154.html",
-"summary": "Vietjet vừa bổ sung 14 tàu bay thế hệ, trong đó có Airbus A330neo, nhân dịp 15 năm thực hiện chuyến bay thương mại đầu tiên.",
-"image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/20/han5-1797752612-8194-1797752685.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=UP4w2PTkhwDYr7lKU4T8EA",
-"source": "VnExpress",
-"cat": "tc",
-"published": "2026-12-20T15:00:00+07:00",
-"found": "2026-12-20T17:58:43+07:00"
-},
-{
-"id": "6cc06d789738",
-"title": "Giá vàng nhẫn trơn, vàng miếng chiều 20/12 tại PNJ, DOJI, SJC, Bảo Tín Minh Châu và Bảo Tín Mạnh Hải giảm tới 4 triệu đồng/lượng trong tuần qua",
-"link": "https://cafef.vn/gia-vang-nhan-tron-vang-mieng-chieu-20-12-tai-pnj-doji-sjc-bao-tin-minh-chau-va-bao-tin-manh-hai-giam-toi-4-trieu-dong-luong-trong-tuan-qua-188261220092124897.chn",
-"summary": "Chiều 20/12, giá vàng trong nước tiếp tục đi ngang so với buổi sáng. Tính chung cả tuần, giá bán vàng miếng SJC đồng loạt giảm 500.000 đồng/lượng, xuống mức 135,5 triệu đồng/lượng, trong khi giá vàng nhẫn giảm tới 4 triệu đồng/lượng, với mức giảm mạnh nhất ghi nhận tại PNJ.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/20/avatar1797753550274-1797753550566698098912.jpg",
-"source": "CafeF",
-"cat": "tc",
-"published": "2026-12-20T14:59:00+07:00",
-"found": "2026-12-20T17:58:43+07:00"
-},
-{
-"id": "2a6145133aea",
-"title": "Nghi vấn cá sấu xuất hiện trên sông Đồng Nai: Yêu cầu 6 xã, phường vào cuộc",
-"link": "https://thanhnien.vn/nghi-van-ca-sau-xuat-hien-tren-song-dong-nai-yeu-cau-6-xa-phuong-vao-cuoc-185261220132306922.htm",
-"summary": "Chủ tịch UBND thành phố Đồng Nai yêu cầu 6 xã, phường ven sông Đồng Nai tăng cường tuyên truyền, hướng dẫn người dân sinh sống, sản xuất tại khu vực ghi nhận thông tin cá sấu xuất hiện.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/20/ca-sau-1-17977480530891800612348-0-0-1440-2304-crop-17977481326921449847172.jpg",
-"source": "Thanh Niên",
-"cat": "xh",
-"published": "2026-12-20T14:55:00+07:00",
-"found": "2026-12-20T17:58:43+07:00"
-},
-{
-"id": "70d2a566265c",
-"title": "Mẫu Sơn chạm 0 độ C: Chân núi có nắng, đỉnh núi xuất hiện băng giá",
-"link": "https://kenh14.vn/mau-son-cham-0-do-c-chan-nui-co-nang-dinh-nui-xuat-hien-bang-gia-215261220141936991.chn",
-"summary": "Sáng 20/12, băng giá xuất hiện trên đỉnh Mẫu Sơn, tỉnh Lạng Sơn. Theo ghi nhận, các lớp băng giá xuất hiện trên nhiều vạt cây, bụi cỏ. Theo cơ quan khí tượng, nhiệt độ tại khu vực đỉnh Mẫu Sơn giảm xuống 0 độ C, mức thấp nhất từ đầu năm đến nay.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/20/avatar1797751136494-17977511367071978702253.webp",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-20T14:54:00+07:00",
-"found": "2026-12-20T17:58:43+07:00"
-},
-{
-"id": "a435bbfbc5b6",
-"title": "Lãi suất ngân hàng Quân đội (MB) ngày 20/12: Gửi tiết kiệm kỳ hạn nào hưởng lãi suất cao nhất?",
-"link": "https://cafef.vn/lai-suat-ngan-hang-quan-doi-mb-ngay-20-12-gui-tiet-kiem-ky-han-nao-huong-lai-suat-cao-nhat-188261220145431394.chn",
-"summary": "Lãi suất tiết kiệm tại Ngân hàng TMCP Quân đội (MB) dành cho khách hàng cá nhân hiện dao động từ 3,7% đến 6,5%/năm, tùy kỳ hạn và hình thức gửi tiền.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/20/avatar1797753211644-17977532120071277173498.jpg",
-"source": "CafeF",
-"cat": "tc",
-"published": "2026-12-20T14:53:00+07:00",
-"found": "2026-12-20T17:58:43+07:00"
-},
-{
-"id": "7cde6edb840a",
-"title": "Phó Tổng thư ký Liên hợp quốc gửi thư khen thành tích xuất sắc của Đội công binh số 4 Việt Nam",
-"link": "https://tuoitre.vn/pho-tong-thu-ky-lien-hop-quoc-gui-thu-khen-thanh-tich-xuat-sac-cua-doi-cong-binh-so-4-viet-nam-100261220132653985.htm",
-"summary": "Gần 3 tháng sau khi khép lại nhiệm kỳ tại phái bộ An ninh lâm thời Liên hợp quốc (UNISFA) ở Abyei, Đội công binh số 4 Việt Nam (ĐCB4) vinh dự nhận Thư khen từ Trụ sở Liên hợp quốc.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/20/17977276875792347518914204659839g86399478851033385082d99954fbb6df8c0786fbdda9037f836-17977481048522054394380-421-247-1614-2156-crop-1797749175786844456291.jpg",
-"source": "Tuổi Trẻ",
-"cat": "mxh",
-"published": "2026-12-20T14:51:00+07:00",
-"found": "2026-12-20T17:58:43+07:00"
-},
-{
-"id": "6c7247e7f82c",
-"title": "Hà Nội: Lửa cháy đỏ rực tại nhà xưởng trong Khu công nghiệp Bình Phú",
-"link": "https://vietnamnet.vn/ha-noi-lua-chay-do-ruc-tai-nha-xuong-trong-khu-cong-nghiep-binh-phu-2586812.html",
-"summary": "Đám cháy bùng phát tại khu vực tập kết bao bì của một nhà xưởng trong Khu công nghiệp Bình Phú (Hà Nội), lửa lan nhanh, thiêu rụi khoảng 350-400m². Vụ việc không gây thiệt hại về người.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/20/1797728732604-6790164536459304902-g8574018521355186432-a3e697ce83d7e0ec2fb8c8c98148ab42-326.jpg?width=0&s=rQ2teyc6ouVUlbK-0gZ3Ww",
-"source": "VietnamNet",
-"cat": "xh",
-"published": "2026-12-20T14:47:13+07:00",
-"found": "2026-12-20T12:25:34+07:00"
 }
 ]
 }
