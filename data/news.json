@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-24T09:33:15+07:00",
-"new": 55,
+"updated": "2026-12-24T09:48:28+07:00",
+"new": 11,
 "sources": [
 {
 "name": "VnExpress",
@@ -147,7 +147,7 @@
 "cat": "xh",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=(%22b%E1%BB%A9c+x%C3%BAc%22+OR+%22nh%E1%BB%A9c+nh%E1%BB%91i%22+OR+%22ph%E1%BA%ABn+n%E1%BB%99%22+OR+%22g%C3%A2y+x%C3%B4n+xao%22)+when:2d",
 "ok": true,
-"count": 53
+"count": 54
 },
 {
 "name": "Kenh14",
@@ -199,6 +199,50 @@
 "fix_kenh14_tz": true,
 "items": [
 {
+"id": "ec6f18cfb2a3",
+"title": "Việt Nam lần đầu tiên sử dụng công nghệ đặc biệt để xây 2 trụ tháp cao 185m, tương đương tòa nhà 50 tầng của siêu cầu vượt sông Hồng hơn 20.000 tỷ đồng",
+"link": "https://cafef.vn/viet-nam-lan-dau-tien-su-dung-cong-nghe-dac-biet-de-xay-2-tru-thap-cao-185m-tuong-duong-toa-nha-50-tang-cua-sieu-cau-vuot-song-hong-hon-20000-ty-dong-188261224094610318.chn",
+"summary": "Trên công trường cầu Tứ Liên (Hà Nội), một hệ thống ván khuôn leo thủy lực cỡ lớn lần đầu được ứng dụng tại Việt Nam đang phục vụ thi công 2 trụ tháp chính cao 185m.",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/24/avatar1798079981585-17980799820701360661459.png",
+"source": "CafeF",
+"cat": "bds",
+"published": "2026-12-24T09:45:00+07:00",
+"found": "2026-12-24T09:48:28+07:00"
+},
+{
+"id": "7c6a78a3519e",
+"title": "Công an Hà Nội triệt phá nhóm làm giả sổ đỏ, lừa đảo chiếm đoạt hơn 13 tỷ đồng",
+"link": "https://cafef.vn/cong-an-ha-noi-triet-pha-nhom-lam-gia-so-do-lua-dao-chiem-doat-hon-13-ty-dong-188261224084212646.chn",
+"summary": "Công an TP Hà Nội vừa triệt phá nhóm đối tượng làm giả Giấy chứng nhận quyền sử dụng đất, thông báo và giấy nộp tiền thuế đất để lừa đảo chiếm đoạt 13,25 tỷ đồng của 2 bị hại.",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/24/avatar1798076221651-17980762247021864248603.webp",
+"source": "CafeF",
+"cat": "bds",
+"published": "2026-12-24T09:43:00+07:00",
+"found": "2026-12-24T09:48:28+07:00"
+},
+{
+"id": "18e64ecb43c7",
+"title": "Cao tốc Diễn Châu - Bãi Vọt lùi thời điểm tăng phí đến ngày 1-6-2027",
+"link": "https://cafef.vn/cao-toc-dien-chau-bai-vot-lui-thoi-diem-tang-phi-den-ngay-1-6-2027-18826122408411451.chn",
+"summary": "Theo thông tin từ Cục Đường bộ Việt Nam, Công ty cổ phần Đầu tư Phúc Thành Hưng vừa thống nhất lùi thời điểm tăng giá dịch vụ sử dụng đường bộ tại cao tốc Diễn Châu - Bãi Vọt từ ngày 1-1-2027 sang ngày 1-6-2027. Như vậy, cả 5 tuyến cao tốc BOT đã đề xuất điều chỉnh giá đều thống…",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/24/avatar1798076174573-1798076174821355719211.jpg",
+"source": "CafeF",
+"cat": "bds",
+"published": "2026-12-24T09:37:00+07:00",
+"found": "2026-12-24T09:48:28+07:00"
+},
+{
+"id": "ad989f1e3e54",
+"title": "Giá vàng hôm nay 24/12: Đi ngang ở mốc đáy 3 tuần",
+"link": "https://cafef.vn/gia-vang-hom-nay-24-12-di-ngang-o-moc-day-3-tuan-188261224090807223.chn",
+"summary": "Giá vàng miếng trong nước duy trì phiên thứ 3 liên tiếp đi ngang ở mốc 130,5 - 134,5 triệu đồng/lượng.",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/24/avatar1798078080759-179807808172269722903.jpg",
+"source": "CafeF",
+"cat": "tc",
+"published": "2026-12-24T09:36:00+07:00",
+"found": "2026-12-24T09:48:28+07:00"
+},
+{
 "id": "40dbd37f800f",
 "title": "Hơn 700 dự án được gỡ vướng, nguồn cung nhà ở sẽ tăng từ 2027",
 "link": "https://vietnamnet.vn/hon-700-du-an-nha-o-tphcm-duoc-go-vuong-ky-vong-nguon-cung-tang-2586343.html",
@@ -210,6 +254,17 @@
 "found": "2026-12-24T05:41:01+07:00"
 },
 {
+"id": "da0c65faaa0f",
+"title": "[QUIZ] Dự án nhà ở xã hội nào có quy mô lớn nhất tại Hà Tĩnh?",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYlNlOFgyZFZzd0c0blcyMFZ1RkppcGczQWhGaWpXeE5UM1Fwd01TYnI4UUw2VDMzcnA5R0Njb24wQTZWRk1NMEcybWVEck94YjBxLTUtNTF4RXBHczJIZGh6WTdIdHRYZUlKdUU3WWJOYTlIVzJ0OFppekhkT2VpUUdkZkVYNFY1TU9uNUxzdzFsZW5zemc?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "bds",
+"published": "2026-12-24T09:30:00+07:00",
+"found": "2026-12-24T09:48:28+07:00"
+},
+{
 "id": "ffe3049a0cef",
 "title": "Hạn chế giao thông đường thủy trên sông Đuống ngày 25-12",
 "link": "https://cafef.vn/han-che-giao-thong-duong-thuy-tren-song-duong-ngay-25-12-188261224084915104.chn",
@@ -219,6 +274,17 @@
 "cat": "bds",
 "published": "2026-12-24T09:27:00+07:00",
 "found": "2026-12-24T09:33:15+07:00"
+},
+{
+"id": "c6e77201966f",
+"title": "Ngắm cầu lá dừa qua sông Sài Gòn biến hóa sắc màu trước đêm Giáng sinh",
+"link": "https://kenh14.vn/ngam-cau-la-dua-qua-song-sai-gon-bien-hoa-sac-mau-truoc-dem-giang-sinh-215261224070236966.chn",
+"summary": "Tối 23/12, cầu đi bộ qua sông Sài Gòn bất ngờ bừng sáng trong đợt chạy thử hệ thống chiếu sáng mỹ thuật gồm 17.484 đèn LED và 20 kịch bản hiệu ứng. Công trình liên tục biến hóa sắc màu giữa đêm trước Giáng sinh, sẵn sàng cho màn trình diễn phục vụ người dân dịp Tết Dương lịch…",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/23/avatar1798070373165-17980703735591503031946.webp",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-24T09:27:00+07:00",
+"found": "2026-12-24T09:48:28+07:00"
 },
 {
 "id": "2901ddb9dadc",
@@ -318,6 +384,28 @@
 "cat": "xh",
 "published": "2026-12-24T09:19:00+07:00",
 "found": "2026-12-24T09:33:15+07:00"
+},
+{
+"id": "e165809505d0",
+"title": "Đau đầu vì điện cho AI, Viettel, FPT cùng các công ty Việt đang làm gì?",
+"link": "https://dantri.com.vn/kinh-doanh/dau-dau-vi-dien-cho-ai-viettel-fpt-cung-cac-cong-ty-viet-dang-lam-gi-20261223162346935.htm",
+"summary": "(Dân trí) - Tiền điện chiếm hơn nửa chi phí vận hành trung tâm dữ liệu khi mật độ tải AI tăng 11 lần. Thay vì đua phần cứng, nhiều doanh nghiệp Việt tìm lối đi từ phần mềm và tối ưu từng kWh.",
+"image": "https://cdnphoto.dantri.com.vn/YMTCY5Oiq92zXoR4IrYG6AXXwEQ=/2026/12/23/data-center-cropped-1798017726603.jpg",
+"source": "Dân Trí",
+"cat": "tc",
+"published": "2026-12-24T09:18:47+07:00",
+"found": "2026-12-24T09:48:28+07:00"
+},
+{
+"id": "63d15721e517",
+"title": "Phát hiện những chiếc bẫy bất thường, công an mật phục tóm kẻ gian",
+"link": "https://dantri.com.vn/phap-luat/phat-hien-nhung-chiec-bay-bat-thuong-cong-an-mat-phuc-tom-ke-gian-20261224085413026.htm",
+"summary": "(Dân trí) - Công an xã Đăk Đoa (Gia Lai) mật phục, bắt quả tang người đàn ông tự chế bẫy bằng ống nhựa và dây kim loại để bắt trộm mèo bán lấy tiền tiêu xài.",
+"image": "https://cdnphoto.dantri.com.vn/zzTmwrajqbm3HXw8UzNMeMLJtpU=/2026/12/24/179807612351022025585360492348736980972055204535753ce43e584639aadf11c9fb54f27621f48-1798076247430.jpg",
+"source": "Dân Trí",
+"cat": "xh",
+"published": "2026-12-24T09:17:48+07:00",
+"found": "2026-12-24T09:48:28+07:00"
 },
 {
 "id": "f58fafe1a975",
@@ -429,6 +517,17 @@
 "cat": "xh",
 "published": "2026-12-24T09:05:36+07:00",
 "found": "2026-12-24T09:33:15+07:00"
+},
+{
+"id": "e7d26c823e3c",
+"title": "Sân bay Cà Mau đón máy bay lớn sau nâng cấp",
+"link": "https://vnexpress.net/san-bay-ca-mau-don-may-bay-lon-sau-nang-cap-5159559.html",
+"summary": "Sau 16 tháng nâng cấp với kinh phí gần 2.400 tỷ đồng, sân bay Cà Mau đón chuyến bay thương mại đầu tiên bằng Airbus A321 từ TP HCM, sáng 24/12.",
+"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/24/dsc07651-jpg-1798076719-4660-1798076800.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=ddQBjk691n-qQq8cO1lqxA",
+"source": "VnExpress",
+"cat": "xh",
+"published": "2026-12-24T09:05:36+07:00",
+"found": "2026-12-24T09:48:28+07:00"
 },
 {
 "id": "505b8d5fa1d9",
@@ -663,6 +762,17 @@
 "found": "2026-12-24T09:33:15+07:00"
 },
 {
+"id": "9a7a50f10a8c",
+"title": "Người dân bức xúc với công trình thi công tại đường An Dương Vương, phường Chợ Quán",
+"link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVXFSUnpyMG5uWHdBei0yM0xHcF8zVGJnemVJTlpOUF9hdFIyWncwUFJMYjVRMEQ5MnlIcTJXWTNVeXYxWDBTVVFJS3VmRTdpQnBjSjh2MndxT2g2alFtTDZ1ODNqVGRKZFg2T0MxYmU5bHI2ZjM2RjAwaEttcHBPSGlyMmZBMThRSzdXUFY2VHI2R1lmNjJzaTZRX2FCem93LVRycGZocWJMRFR1d3k5OXAwUG5rSTNKeWxseXZQb29ZUGN6VVdWRzN1a0ZWWlQ5NEZueEtPc3NoU0U?oc=5",
+"summary": "Nguồn: Báo Bảo vệ pháp luật",
+"image": "",
+"source": "Google News",
+"cat": "xh",
+"published": "2026-12-24T08:31:00+07:00",
+"found": "2026-12-24T09:48:28+07:00"
+},
+{
 "id": "b6684b02b906",
 "title": "Nhiều người vướng thủ tục thuế được gỡ hoãn xuất cảnh",
 "link": "https://vnexpress.net/nhieu-nguoi-vuong-thu-tuc-thue-duoc-go-hoan-xuat-canh-5159514.html",
@@ -682,7 +792,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-24T08:30:00+07:00",
-"traffic": "100+",
+"traffic": "200+",
 "found": "2026-12-24T09:33:15+07:00"
 },
 {
@@ -918,7 +1028,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-24T08:00:00+07:00",
-"traffic": "2000+",
+"traffic": "200+",
 "found": "2026-12-24T08:15:30+07:00"
 },
 {
@@ -1108,7 +1218,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-24T07:30:00+07:00",
-"traffic": "100+",
+"traffic": "200+",
 "found": "2026-12-24T08:00:20+07:00"
 },
 {
@@ -3411,6 +3521,17 @@
 "published": "2026-12-23T19:30:00+07:00",
 "traffic": "20000+",
 "found": "2026-12-23T19:45:17+07:00"
+},
+{
+"id": "1fa54bcb5a35",
+"title": "Cha con 'vua rác' gốc Việt có thể đối mặt 90 năm tù",
+"link": "https://vnexpress.net/cha-con-vua-rac-goc-viet-co-the-doi-mat-90-nam-tu-5159334.html",
+"summary": "Cha con \"vua rác\" gốc Việt David Duong và cựu thị trưởng Oakland bị kết tội trong phiên xét xử về hối lộ và tham nhũng, nguy cơ đối mặt mức án 90 năm tù.",
+"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/23/david-duong-1798012231-4019-1798012390.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=tpwoIdbbFpGvfZvd2i1eaA",
+"source": "VnExpress",
+"cat": "xh",
+"published": "2026-12-23T19:30:00+07:00",
+"found": "2026-12-24T09:48:28+07:00"
 },
 {
 "id": "98192871d85b",
@@ -27794,129 +27915,6 @@
 "cat": "tc",
 "published": "2026-12-21T09:03:00+07:00",
 "found": "2026-12-21T09:11:45+07:00"
-},
-{
-"id": "8f373b25673a",
-"title": "Giai nhân 'Hồng lâu mộng' qua đời",
-"link": "https://vnexpress.net/giai-nhan-hong-lau-mong-qua-doi-5158271.html",
-"summary": "Diễn viên Trung Quốc An Văn, đóng Tình Văn trong \"Hồng lâu mộng\" 1987, qua đời ở tuổi 58 vì ung thư.",
-"image": "https://vcdn1-giaitri.vnecdn.net/2026/12/21/van8-1797817760-5177-1797818294.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=gyTWX6EEhKXXcrYXfIStOw",
-"source": "VnExpress",
-"cat": "mxh",
-"published": "2026-12-21T09:02:53+07:00",
-"found": "2026-12-21T13:29:56+07:00"
-},
-{
-"id": "fa750383e29e",
-"title": "Ông lớn nhà Viettel chính thức lấn sân bất động sản: Đã có dự án đầu tiên, nhắm tới 11 dự án khác hơn 10.000 tỷ đồng",
-"link": "https://cafef.vn/ong-lon-nha-viettel-chinh-thuc-lan-san-bat-dong-san-da-co-du-an-dau-tien-nham-toi-11-du-an-khac-hon-10000-ty-dong-188261221090233407.chn",
-"summary": "Doanh nghiệp đặt tham vọng đưa ra thị trường 50.000 căn hộ mang thương hiệu Viettel Home đến năm 2030, tương đương 5% quy mô đề án phát triển 1 triệu căn nhà ở xã hội của Chính phủ.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/21/avatar1797818529208-17978185294701230785906.jpeg",
-"source": "CafeF",
-"cat": "bds",
-"published": "2026-12-21T09:02:00+07:00",
-"found": "2026-12-21T09:11:45+07:00"
-},
-{
-"id": "f2e508eb14c8",
-"title": "Giá vàng hôm nay 21.12.2026: PNJ mua vàng nhẫn thấp hơn 4 triệu đồng/lượng",
-"link": "https://thanhnien.vn/gia-vang-hom-nay-21122026-pnj-mua-vang-nhan-thap-hon-4-trieu-dong-luong-185261221085421301.htm",
-"summary": "Giá vàng trong nước biến động chậm chạp dù kim loại quý thế giới tăng mạnh đầu tuần. Công ty PNJ có giá mua vàng nhẫn 4 số 9 thấp hơn các công ty khác 4 triệu đồng/lượng.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/21/edit-2612-1-17978178509782140857887-137-0-1737-2560-crop-1797817947873157836902.jpeg",
-"source": "Thanh Niên",
-"cat": "tc",
-"published": "2026-12-21T09:02:00+07:00",
-"found": "2026-12-21T09:11:45+07:00"
-},
-{
-"id": "f636a18d247c",
-"title": "The Gió Riverside hỗ trợ lãi suất 42 tháng",
-"link": "https://vnexpress.net/the-gio-riverside-ho-tro-lai-suat-42-thang-5157832.html",
-"summary": "An Gia (AGG) áp dụng nhiều chính sách tài chính cho người mua The Gió Riverside, trong đó có hỗ trợ lãi suất thấp hơn thị trường, tối đa 42 tháng, chiết khấu 11,4%.",
-"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/21/the-gio-1797815333-9525-1797815376.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=ZuXGV_OR_3clre2lY7GkjA",
-"source": "VnExpress",
-"cat": "bds",
-"published": "2026-12-21T09:00:00+07:00",
-"found": "2026-12-21T09:26:56+07:00"
-},
-{
-"id": "6d12761b1816",
-"title": "câu lạc bộ bóng đá ipswich town",
-"link": "https://znews.vn/brighton-tiep-them-hy-vong-tru-hang-cho-mu-post1704712.html",
-"summary": "Brighton tiếp thêm hy vọng trụ hạng cho MU (Znews)",
-"image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSUIyauidtZSlYXukxH6bo08Bol-lMVofaJN2gGaVcEA2VrYA3mUjw6IGxFT-o",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-12-21T09:00:00+07:00",
-"traffic": "5000+",
-"found": "2026-12-21T09:26:56+07:00"
-},
-{
-"id": "7b7e22b3f1ba",
-"title": "bác sĩ nội trú",
-"link": "https://vnexpress.net/thu-khoa-bac-si-noi-tru-tu-trach-vi-la-ganh-nang-suot-9-nam-5158167.html",
-"summary": "Thủ khoa bác sĩ nội trú tự trách vì là 'gánh nặng' suốt 9 năm (VnExpress)",
-"image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStHnyQB7Q-Ed92b6WNePWCdjqUc2ufRJ8QVt4Owb8uPTmFDMh2b-awceIEp4w",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-12-21T09:00:00+07:00",
-"traffic": "100+",
-"found": "2026-12-21T09:26:56+07:00"
-},
-{
-"id": "0930bb78d7cb",
-"title": "LEGO Manufacturing Việt Nam và những bước tiến trong sản xuất bền vững",
-"link": "https://thanhnien.vn/lego-manufacturing-viet-nam-va-nhung-buoc-tien-trong-san-xuat-ben-vung-185261221095347758.htm",
-"summary": "Sau gần hai năm đi vào hoạt động, LEGO Manufacturing Việt Nam ghi nhận nhiều bước tiến về sản xuất, đào tạo nhân lực và sử dụng năng lượng tái tạo. Doanh nghiệp đang từng bước hiện thực hóa mục tiêu vận hành nhà máy bằng 100% năng lượng tái tạo.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/21/1-1797821258360257360813-0-66-804-1352-crop-17978215580381122568749.jpg",
-"source": "Thanh Niên",
-"cat": "tc",
-"published": "2026-12-21T09:00:00+07:00",
-"found": "2026-12-21T13:29:56+07:00"
-},
-{
-"id": "2c9fb6038e08",
-"title": "Hạ tầng liên vùng gia tăng lợi thế bất động sản Nam Hà Nội",
-"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQnpuU290aXJsVlVMQzRqbmlod3VXa3ZVLUdEV2VMMUN2UjQ3UnF2UGlGdjdjd1ltNkc4OFQyckFaZlFKRUpFMkstb2ZCclQxVkhXdlIzUlFRWENTdC00a1ZfcGY2WHBGOFh5cE1CaHRoWTlQN1g1azR1VWNsRjlTT1ZRcjhhZlhuRUhHXzMzelBnUGExQUE?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "bds",
-"published": "2026-12-21T09:00:00+07:00",
-"found": "2026-12-22T13:29:57+07:00"
-},
-{
-"id": "0c03948a4e8d",
-"title": "Gemadept còn hơn 976 tỷ đồng chưa giải ngân từ đợt chào bán cổ phiếu năm 2024",
-"link": "https://cafef.vn/gemadept-con-hon-976-ty-dong-chua-giai-ngan-tu-dot-chao-ban-co-phieu-nam-2024-188261221085933184.chn",
-"summary": "Gemadept đã sử dụng gần 2.037,9 tỷ đồng trong tổng số hơn 3.014,1 tỷ đồng huy động từ đợt chào bán cổ phiếu năm 2024, phần còn lại hơn 976,2 tỷ đồng chưa giải ngân.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/21/avatar1797818346932-1797818347148456594417.jpg",
-"source": "CafeF",
-"cat": "tc",
-"published": "2026-12-21T08:59:00+07:00",
-"found": "2026-12-21T09:11:45+07:00"
-},
-{
-"id": "44e366a2df4c",
-"title": "Ra tòa, tài xế tông chết nữ sinh ở Vĩnh Long lại 'lắc đầu, không biết'",
-"link": "https://vnexpress.net/ra-toa-tai-xe-tong-chet-nu-sinh-o-vinh-long-lai-lac-dau-khong-biet-5158274.html",
-"summary": "Nguyễn Văn Bảo Trung tiếp tục lắc đầu, trả lời “không biết” khi được thẩm vấn tại phiên phúc thẩm vụ tai nạn khiến nữ sinh lớp 9 tử vong, tương tự những lần ra tòa trước.",
-"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/21/2BAOTRUNGNGAY21-1797816102-5137-1797817000.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=59geJF3wDCB2qLrLGhNPoA",
-"source": "VnExpress",
-"cat": "xh",
-"published": "2026-12-21T08:57:52+07:00",
-"found": "2026-12-21T09:26:56+07:00"
-},
-{
-"id": "ab105f47cd75",
-"title": "Mẹ tài xế tông chết nữ sinh ở Vĩnh Long: 'Trung nhận ra vợ con nhưng không nhớ tên'",
-"link": "https://vnexpress.net/me-tai-xe-tong-chet-nu-sinh-o-vinh-long-trung-nhan-ra-vo-con-nhung-khong-nho-ten-5158274.html",
-"summary": "Tại phiên phúc thẩm vụ tài xế tông chết nữ sinh lớp 9, mẹ bị cáo Nguyễn Văn Bảo Trung cho biết con trai vẫn nhận ra vợ con nhưng không nhớ tên, tuổi của họ.",
-"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/21/2baotrungngay21-1797824934-6256-1797824939.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=WVVjP3g-DS5zJRozXnuA8Q",
-"source": "VnExpress",
-"cat": "xh",
-"published": "2026-12-21T08:57:52+07:00",
-"found": "2026-12-21T13:29:56+07:00"
 }
 ]
 }
