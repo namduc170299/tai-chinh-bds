@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-26T21:23:00+07:00",
-"new": 7,
+"updated": "2026-12-26T21:38:11+07:00",
+"new": 10,
 "sources": [
 {
 "name": "VnExpress",
@@ -147,7 +147,7 @@
 "cat": "xh",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=(%22b%E1%BB%A9c+x%C3%BAc%22+OR+%22nh%E1%BB%A9c+nh%E1%BB%91i%22+OR+%22ph%E1%BA%ABn+n%E1%BB%99%22+OR+%22g%C3%A2y+x%C3%B4n+xao%22)+when:2d",
 "ok": true,
-"count": 46
+"count": 48
 },
 {
 "name": "Kenh14",
@@ -199,6 +199,84 @@
 "fix_kenh14_tz": true,
 "items": [
 {
+"id": "f11ffd18f50e",
+"title": "Thang máy khách sạn rơi tự do ở Vũng Tàu, 7 người nhập viện",
+"link": "https://vietnamnet.vn/thang-may-khach-san-roi-tu-do-o-vung-tau-7-nguoi-nhap-vien-2588890.html",
+"summary": "Tám du khách đang di chuyển từ tầng 9 xuống tầng trệt thì thang máy khách sạn bất ngờ lao xuống, khiến 7 người bị thương, trong đó 6 trường hợp phải chuyển lên bệnh viện tuyến trên điều trị.",
+"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/26/thang-may-khach-san-roi-tu-do-o-vung-tau-7-nguoi-nhap-vien-2069.jpg?width=0&s=a-fpTJDBTcP_1eyqE6HQsg",
+"source": "VietnamNet",
+"cat": "xh",
+"published": "2026-12-26T21:37:49+07:00",
+"found": "2026-12-26T21:38:11+07:00"
+},
+{
+"id": "28213c119cb1",
+"title": "Nghẹt thở khoảnh khắc lính Việt Nam hóa giải cuộc chạm mặt phiến quân có vũ trang ở Abyei",
+"link": "https://kenh14.vn/nghet-tho-khoanh-khac-linh-viet-nam-hoa-giai-cuoc-cham-mat-phien-quan-co-vu-trang-o-abyei-215261226213557996.chn",
+"summary": "Bất ngờ chạm mặt nhóm phiến quân có vũ trang khi đang làm nhiệm vụ tại Abyei, những người lính Công binh Việt Nam đã hóa giải tình huống nguy hiểm nhờ lá cờ đỏ sao vàng. Từ sự dè chừng ban đầu, nhóm phiến quân đã thay đổi thái độ và để tổ công tác rời đi an toàn.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/26/avatar1798295440855-17982954410951215340427.webp",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-26T21:29:00+07:00",
+"found": "2026-12-26T21:38:11+07:00"
+},
+{
+"id": "f065f3a704c0",
+"title": "Tổng công ty Sông Thu hạ thủy tàu buồm khổng lồ cho Pháp, cao bằng nhà 20 tầng, dùng sức gió chở hơn 1.200 tấn hàng vượt Đại Tây Dương",
+"link": "https://kenh14.vn/tong-cong-ty-song-thu-ha-thuy-tau-buom-khong-lo-cho-phap-cao-bang-nha-20-tang-dung-suc-gio-cho-hon-1200-tan-hang-vuot-dai-tay-duong-215261226205957965.chn",
+"summary": "Con tàu do một doanh nghiệp quốc phòng Việt Nam đóng mới, dự kiến bàn giao cho đối tác Pháp trong quý I/2027.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/26/avatar1798293520901-17982935212971030621314.jpg",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-26T21:29:00+07:00",
+"found": "2026-12-26T21:38:11+07:00"
+},
+{
+"id": "3c34b1337211",
+"title": "Cá sấu 25 kg xuất hiện trong khu dân cư ở Đồng Tháp",
+"link": "https://vnexpress.net/ca-sau-25-kg-xuat-hien-trong-khu-dan-cu-o-dong-thap-5160582.html",
+"summary": "Cá sấu dài 1,5 m, nặng 25 kg bị người dân xã Mỹ An Hưng bắt giữ khi bò lên bờ sông Mương Kinh, nghi sổng chuồng từ nơi khác.",
+"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/26/1798267449399-fec445a83a351bff-8811-3457-1798294202.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=ZIJLjFxm3Unti7w8-WBUGA",
+"source": "VnExpress",
+"cat": "xh",
+"published": "2026-12-26T21:23:03+07:00",
+"found": "2026-12-26T21:38:11+07:00"
+},
+{
+"id": "27f46830abd3",
+"title": "Thang máy khách sạn ở TP.HCM rơi từ tầng 9 khiến 6 người bị gãy xương chân",
+"link": "https://thanhnien.vn/thang-may-khach-san-o-tphcm-roi-tu-tang-9-khien-6-nguoi-bi-gay-xuong-chan-185261226210259666.htm",
+"summary": "Nhóm 8 du khách đang di chuyển trong thang máy của một khách sạn ở khu vực Bãi Sau, phường Vũng Tàu thì bất ngờ gặp sự cố rơi thang máy từ tầng 9 xuống tầng G.",
+"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/26/1798292695255821349631772387947282134963177238794720095b860a2fe59eed178a51ed3dc08c0-17982935041521369893366-130-507-1220-2251-crop-1798293958110326736245.jpg",
+"source": "Thanh Niên",
+"cat": "xh",
+"published": "2026-12-26T21:23:00+07:00",
+"found": "2026-12-26T21:38:11+07:00"
+},
+{
+"id": "b74edb7be04c",
+"title": "'Khu vực biên giới là không gian phát triển và kết nối chiến lược của đất nước'",
+"link": "https://vnexpress.net/khu-vuc-bien-gioi-la-khong-gian-phat-trien-va-ket-noi-chien-luoc-cua-dat-nuoc-5160577.html",
+"summary": "Đại tướng Phan Văn Giang, Phó thủ tướng, Bộ trưởng Quốc phòng nhấn mạnh cần nhìn biên giới đất liền là không gian phát triển và kết nối chiến lược của đất nước.",
+"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/26/wm1-wm1-btt-1798292182-6623-1798292561.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=wTiK9pTJqLMMLtqrH2L0uw",
+"source": "VnExpress",
+"cat": "xh",
+"published": "2026-12-26T21:17:33+07:00",
+"found": "2026-12-26T21:38:11+07:00"
+},
+{
+"id": "9ac6f908573d",
+"title": "ipswich town đấu với brentford",
+"link": "https://bongdaplus.vn/ngoai-hang-anh/nhan-dinh-bong-da-ipswich-vs-brentford-22h00-ngay-26-12-danh-ran-mat-dau-5336392612.html",
+"summary": "Nhận định bóng đá Ipswich vs Brentford, 22h00 ngày 26/12: Đánh rắn mất đầu (Tạp chí Bóng đá)",
+"image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT_4TBz5NQ9q42PfXK49OPbLb_vyKDNx1pylSfglQV5Ao305mRB93dEHfwKWS4",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-26T21:10:00+07:00",
+"traffic": "1000+",
+"found": "2026-12-26T21:38:11+07:00"
+},
+{
 "id": "4693bb47827e",
 "title": "Vay vốn cuối năm: Khó giải ngân, lãi suất cao",
 "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSmN0aERPMFBxSkp6clRGRXhEMlZneWFubjBMVFZKVXNUTmZvaGdOd2NLWjFQTUxheFRnekZSX2MxenlRWVFOR2l0ZHBLYk1UdDN4SWxUU1VhVEt2RGd0N3Zjd1NyOG1tMzVXMGNLZjRpNUZ2c0tLUUstVWRMdWZyRXV3?oc=5",
@@ -218,7 +296,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-26T21:00:00+07:00",
-"traffic": "1000+",
+"traffic": "5000+",
 "found": "2026-12-26T21:23:00+07:00"
 },
 {
@@ -230,7 +308,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-26T21:00:00+07:00",
-"traffic": "200+",
+"traffic": "2000+",
 "found": "2026-12-26T21:23:00+07:00"
 },
 {
@@ -242,7 +320,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-26T21:00:00+07:00",
-"traffic": "200+",
+"traffic": "1000+",
 "found": "2026-12-26T21:23:00+07:00"
 },
 {
@@ -255,6 +333,17 @@
 "cat": "tc",
 "published": "2026-12-26T20:50:50+07:00",
 "found": "2026-12-26T19:29:57+07:00"
+},
+{
+"id": "8f916055c557",
+"title": "Thang máy khách sạn ở Vũng Tàu rơi từ tầng 9, 7 người bị thương",
+"link": "https://vnexpress.net/thang-may-khach-san-bach-duong-vung-tau-roi-tu-tang-9-5160580.html",
+"summary": "Thang máy chở 8 du khách tại khách sạn trên đường La Văn Cầu, phường Vũng Tàu, bất ngờ rơi từ tầng 9 xuống tầng trệt, khiến 7 người bị thương, chiều 26/12.",
+"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/26/KhachsanBachDuongVungTau-17982-4758-6438-1798292543.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Od2JkIbmbzO-lAASmHgI0g",
+"source": "VnExpress",
+"cat": "xh",
+"published": "2026-12-26T20:50:47+07:00",
+"found": "2026-12-26T21:38:11+07:00"
 },
 {
 "id": "3106180b71a7",
@@ -422,7 +511,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-26T20:20:00+07:00",
-"traffic": "1000+",
+"traffic": "2000+",
 "found": "2026-12-26T20:52:41+07:00"
 },
 {
@@ -8646,6 +8735,17 @@
 "found": "2026-12-25T19:30:03+07:00"
 },
 {
+"id": "785bd26efd9c",
+"title": "Cả nước hoàn thành hơn 107.000 căn nhà ở xã hội và nhà ở cho thuê",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMEx3VEVQVWFjYUpJTmNnbXdDeHZSR0JRVVVTbGpCazJFTHd2Yi1HS0t1cXlRTmRRVFQwdi1TaTlpT0FBMHB1VUxZaExDbnJ4aERwMWhEMGVrelVoZ2xWR1V5dEpRbDlxYVF0T1h4MG5IMjVHMDFnZjEwd1h0emstUnRCd2JDY2ZOYmZLNjg1T05mRjNKZW9MeFNCSk9ZdTQ?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "bds",
+"published": "2026-12-25T17:16:00+07:00",
+"found": "2026-12-26T21:38:11+07:00"
+},
+{
 "id": "831f4b7f6c38",
 "title": "Sở Y tế Đà Nẵng: Không có việc bác sĩ bó bột nhầm tay, chân bệnh nhân",
 "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOGxsaEVrQW9pZlQ0YmJkU3gxdnNyOWxySFVVeTQwWExpTmp1Z1cxTVpiREdXOFZIMy1mbDYtd1dReHBTcXZyZ2I3SWo4QTZhRlhoc2ZxclBOQTBNQmNiS3ZMZHhTX2xtaG1ibE1zUGtTOU5KUEhCUno0cjIwUHBZSjdrSlIzVVY4dlBCQkkyYTVTc0xjZFVkWDlmV2ZySVhqRDdXV3hn?oc=5",
@@ -15970,6 +16070,17 @@
 "cat": "bds",
 "published": "2026-12-24T21:45:00+07:00",
 "found": "2026-12-24T23:40:35+07:00"
+},
+{
+"id": "36b516ce1ed2",
+"title": "Hơn 10 triệu tỷ đồng tiền gửi của dân và thông điệp của Thủ tướng",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVEdzQ1Ztd3YwZ2RBVzh1N1FBSDByb3hFOTVQZzBKaGNrQXJnakVPTmlXbjdkVnhoRlFpbTVjN3ZOcXdQVkRnYTF2Q1lXXy1aM09uT21sZ003M1lMb0ZnR0lnTE41YUU4N2hJb3JDemFFci00cXlKbm9CN0E4TVVaRGo0bnZ6M19hLVRoV00yamJFc0dGTVdJV21qR0xmR00?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-12-24T21:43:00+07:00",
+"found": "2026-12-26T21:38:11+07:00"
 },
 {
 "id": "3c53ce54a6c2",
@@ -27789,117 +27900,6 @@
 "source": "Báo Mới",
 "cat": "tc",
 "published": "2026-12-23T18:58:00+07:00",
-"found": "2026-12-23T19:30:05+07:00"
-},
-{
-"id": "16075053b17b",
-"title": "Thuế TPHCM công khai danh sách 155 cán bộ hỗ trợ người nộp thuế về tạm hoãn xuất cảnh 24/24 giờ: Chi tiết số điện thoại liên hệ",
-"link": "https://kenh14.vn/thue-tphcm-cong-khai-danh-sach-155-can-bo-ho-tro-nguoi-nop-thue-ve-tam-hoan-xuat-canh-24-24-gio-chi-tiet-so-dien-thoai-lien-he-215261223190200392.chn",
-"summary": "Thuế TPHCM công khai danh sách 155 cán bộ cùng các số điện thoại đường dây nóng hỗ trợ người nộp thuế 24/24 liên quan đến tạm hoãn xuất cảnh, đồng thời hướng dẫn các trường hợp bị áp dụng biện pháp này theo quy định.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/23/avatar1798027278666-17980272791631146812813-27-0-521-791-crop-1798027296919153738970.jpg",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-23T18:54:00+07:00",
-"found": "2026-12-23T19:30:05+07:00"
-},
-{
-"id": "21733ca55c72",
-"title": "Bịa chuyện con bị bắt cóc ở cổng trường, người đàn ông bị phạt 15 triệu đồng",
-"link": "https://kenh14.vn/bia-chuyen-con-bi-bat-coc-o-cong-truong-nguoi-dan-ong-bi-phat-15-trieu-dong-215261223190148135.chn",
-"summary": "Công an phường Việt Hưng, Hà Nội xử phạt người đàn ông đăng tin sai sự thật con mình bị bắt cóc ở cổng trường tiểu học Đoàn Khuê mà không ai biết.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/23/avatar1798027285980-1798027286601729862554.jpeg",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-23T18:54:00+07:00",
-"found": "2026-12-23T19:30:05+07:00"
-},
-{
-"id": "53059b6ad004",
-"title": "Elon Musk, Jeff Bezos... tỷ phú nào kiếm tiền nhiều nhất năm 2026?",
-"link": "https://dantri.com.vn/kinh-doanh/elon-musk-jeff-bezos-ty-phu-nao-kiem-tien-nhieu-nhat-nam-2026-20261223175618963.htm",
-"summary": "(Dân trí) - Theo Forbes, năm 2026 chứng kiến nửa giới siêu giàu chững lại, nhưng top 10 tỷ phú với những cái tên Elon Musk, Jeff Bezos... vẫn kiếm tiền nhiều nhất, đặc biệt có bảy người đến từ một công ty AI.",
-"image": "https://cdnphoto.dantri.com.vn/sProzQ5aJCJDwD2PrSZDmPcNS7M=/2026/12/23/0x0-cropped-1798022992226.jpg",
-"source": "Dân Trí",
-"cat": "tc",
-"published": "2026-12-23T18:53:33+07:00",
-"found": "2026-12-23T19:30:05+07:00"
-},
-{
-"id": "6edbdc82d2eb",
-"title": "Đang kéo dây mạng, nhân viên VNPT bị người đàn ông khoá tay, đè xuống nền nhà",
-"link": "https://kenh14.vn/dang-keo-day-mang-nhan-vien-vnpt-bi-nguoi-dan-ong-khoa-tay-de-xuong-nen-nha-21526122318573824.chn",
-"summary": "VNPT làm việc với Công an tỉnh Cao Bằng, đề nghị xác minh, làm rõ vụ nhân viên tập đoàn bị khoá tay, đè xuống nền nhà khi đang làm nhiệm vụ.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/23/avatar1798027022846-1798027023326193684564.png",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-23T18:50:00+07:00",
-"found": "2026-12-23T19:30:05+07:00"
-},
-{
-"id": "ffee18193224",
-"title": "xổ số miền nam thứ năm",
-"link": "https://vietnamnet.vn/ket-qua-xo-so-mien-nam-hom-nay-ngay-23-12-2026-xsmn-thu-tu-23-12-2587613.html",
-"summary": "Kết quả xổ số miền Nam hôm nay ngày 23/12/2026: XSMN thứ Tư 23/12 (Báo VietNamNet)",
-"image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMo4gOkA7JFxMjNvAr38iMujqcvWmDl-eZwERIqJc37aIytFbRwprzsHMHcL4",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-12-23T18:50:00+07:00",
-"traffic": "2000+",
-"found": "2026-12-23T19:30:05+07:00"
-},
-{
-"id": "94a53ccf836e",
-"title": "Tròn 6 tháng, quy tập 1.313 hài cốt liệt sĩ tại công viên Lê Thị Riêng",
-"link": "https://thanhnien.vn/tron-6-thang-quy-tap-1313-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-185261223175246779.htm",
-"summary": "Tròn 6 tháng kể từ ngày bắt đầu đào tìm, lực lượng chức năng đã quy tập 1.313 hài cốt liệt sĩ tại công viên Lê Thị Riêng, trong đó 390 trường hợp có di vật.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/23/17980212259835775969218135151748g1469634352163741129f842787978f14a8f706c6b5cb1503dbb-1798022838928117681828-67-0-1667-2560-crop-17980230147821484042229.jpg",
-"source": "Thanh Niên",
-"cat": "xh",
-"published": "2026-12-23T18:46:00+07:00",
-"found": "2026-12-23T19:30:05+07:00"
-},
-{
-"id": "14ec766db8f2",
-"title": "'Bản đồ' giá trị mới của bất động sản TP Hồ Chí Minh",
-"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNUFmNzhUMjRDdzhiZkIzci02cGpCYS1YWjJ4ZldTVVB1RTg3MUlXbWJFQ2JubHpOSGtyT25HTHVLME9WejhTMktVTTRrTjBzUmRvYXktVVlZSUgwWW00WHgyazhjOXM4eHQwWjY3dHRsUDdHTVRDMjVTRk5QdE14Wkl2UnpybDF0aHpB?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "bds",
-"published": "2026-12-23T18:45:00+07:00",
-"found": "2026-12-24T19:30:05+07:00"
-},
-{
-"id": "64e1ad8d1d29",
-"title": "Cựu TGĐ VTM khai chuyện lựa chọn nhà thầu Trung Quốc với giá 160 triệu USD",
-"link": "https://vietnamnet.vn/cuu-tgd-vtm-khai-chuyen-lua-chon-nha-thau-trung-quoc-2587930.html",
-"summary": "Tại tòa, cựu TGĐ VTM khai về quá trình đàm phán, thống nhất giá gói thầu EPC 160 triệu USD với nhà thầu Trung Quốc, dù trước đó từng có đề xuất mức giá khoảng 140 triệu USD.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/23/cuu-tgd-vtm-khai-chuyen-lua-chon-nha-thau-trung-quoc-voi-gia-160-trieu-usd-2735.png?width=0&s=vOf7HrnsPwnna4pcPD5nQg",
-"source": "VietnamNet",
-"cat": "xh",
-"published": "2026-12-23T18:44:10+07:00",
-"found": "2026-12-23T19:30:05+07:00"
-},
-{
-"id": "cb86618326f4",
-"title": "Quảng Trị chi hơn 4.560 tỉ đồng 'nâng chất' 23 đô thị đến 2030",
-"link": "https://tuoitre.vn/quang-tri-chi-hon-4560-ti-dong-nang-chat-23-do-thi-den-2030-100261223180605255.htm",
-"summary": "Quảng Trị dự kiến chi 4.560 tỉ đồng để phát triển 23 đô thị đạt chuẩn loại II và III đến 2030. Trong đó, hai đô thị Đồng Hới và Đông Hà đóng vai trò hạt nhân trung tâm.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/23/cv-le-duan-dong-ha-0918-1798024172669761370954-67-404-1304-2383-crop-1798024697796459392592.jpg",
-"source": "Tuổi Trẻ",
-"cat": "xh",
-"published": "2026-12-23T18:44:00+07:00",
-"found": "2026-12-23T19:30:05+07:00"
-},
-{
-"id": "bfd53b617d6c",
-"title": "Vietjet mở bán vé từ 635.000 đồng/chiều mừng 15 năm hoạt động",
-"link": "https://tuoitre.vn/vietjet-mo-ban-ve-tu-635000-dong-chieu-mung-15-nam-hoat-dong-100261223182102872.htm",
-"summary": "Nhân kỷ niệm 15 năm chuyến bay đầu tiên, Vietjet triển khai chương trình ưu đãi trong ba ngày, với vé Eco từ 0 đồng, tương đương 635.000 đồng/chiều đã gồm thuế, phí và giảm 15% giá vé Deluxe.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/23/kv-sale-1798024382721804782049-0-117-1440-2421-crop-17980246829401859335865.jpg",
-"source": "Tuổi Trẻ",
-"cat": "tc",
-"published": "2026-12-23T18:43:00+07:00",
 "found": "2026-12-23T19:30:05+07:00"
 }
 ]
