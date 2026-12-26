@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-26T20:15:31+07:00",
-"new": 8,
+"updated": "2026-12-26T20:52:41+07:00",
+"new": 12,
 "sources": [
 {
 "name": "VnExpress",
@@ -147,7 +147,7 @@
 "cat": "xh",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=(%22b%E1%BB%A9c+x%C3%BAc%22+OR+%22nh%E1%BB%A9c+nh%E1%BB%91i%22+OR+%22ph%E1%BA%ABn+n%E1%BB%99%22+OR+%22g%C3%A2y+x%C3%B4n+xao%22)+when:2d",
 "ok": true,
-"count": 49
+"count": 46
 },
 {
 "name": "Kenh14",
@@ -199,6 +199,95 @@
 "fix_kenh14_tz": true,
 "items": [
 {
+"id": "af9a8518d7aa",
+"title": "Vingroup, Sun Group, Vietjet đề xuất loạt giải pháp phát triển hạ tầng Việt Nam",
+"link": "https://vietnamnet.vn/vingroup-sun-group-vietjet-de-xuat-loat-giai-phap-phat-trien-ha-tang-viet-nam-2588743.html",
+"summary": "Lãnh đạo Vingroup, Sun Group, Vietjet và Đèo Cả đề xuất nhiều giải pháp phát triển hạ tầng hàng không, đường sắt, logistics, đồng thời kiến nghị tháo gỡ cơ chế để doanh nghiệp tư nhân tham gia các dự án quy mô lớn.",
+"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/26/vingroup-sun-group-vietjet-de-xuat-loat-giai-phap-phat-trien-ha-tang-viet-nam-1138.jpg?width=0&s=_EJIu8-j5WgcUpD35zj05g",
+"source": "VietnamNet",
+"cat": "tc",
+"published": "2026-12-26T20:50:50+07:00",
+"found": "2026-12-26T19:29:57+07:00"
+},
+{
+"id": "e4a6489d1dc5",
+"title": "Truy tố hai cựu lãnh đạo Trường Đại học Kinh Bắc vì chiếm đoạt con dấu",
+"link": "https://vietnamnet.vn/truy-to-hai-cuu-lanh-dao-truong-dai-hoc-kinh-bac-2588868.html",
+"summary": "Nguyễn Thị Tuyết Hồng, nguyên Phó Chủ tịch Hội đồng trường Đại học Kinh Bắc, cùng cựu Phó Hiệu trưởng Đào Thị Bích Thủy bị truy tố do chiếm giữ con dấu, khiến lãnh đạo nhà trường không thể sử dụng để điều hành.",
+"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/26/truy-to-hai-cuu-lanh-dao-truong-dai-hoc-kinh-bac-vi-chiem-doat-con-dau-1650.jpeg?width=0&s=Fqq5AY7las81gmwbAJHG5w",
+"source": "VietnamNet",
+"cat": "xh",
+"published": "2026-12-26T20:49:42+07:00",
+"found": "2026-12-26T19:45:09+07:00"
+},
+{
+"id": "4c1f5815a8c4",
+"title": "Thanh tra chỉ ra loạt công trình sai phép tại dự án Khu du lịch và giải trí Sông Lô",
+"link": "https://cafef.vn/thanh-tra-chi-ra-loat-cong-trinh-sai-phep-tai-du-an-khu-du-lich-va-giai-tri-song-lo-188261226204324894.chn",
+"summary": "Thanh tra Chính phủ chỉ ra hàng loạt sai phạm tại dự án Khu du lịch và giải trí Sông Lô (Khánh Hòa) do Công ty Hoàn Cầu Nha Trang làm chủ đầu tư, từ xây dựng công trình không phép, điều chỉnh quy hoạch, chuyển đổi mục đích sử dụng đất đến việc thi công hàng trăm hạng mục trước…",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/26/avatar1798292294339-17982922946851805079779.webp",
+"source": "CafeF",
+"cat": "bds",
+"published": "2026-12-26T20:43:00+07:00",
+"found": "2026-12-26T20:52:41+07:00"
+},
+{
+"id": "84784598687a",
+"title": "Băng giá dày đặc dọc đường lên đỉnh Fansipan",
+"link": "https://thanhnien.vn/bang-gia-day-dac-doc-duong-len-dinh-fansipan-185261226203631648.htm",
+"summary": "Băng giá xuất hiện dày đặc dọc đường lên đỉnh Fansipan vào chiều 26.12. Dự báo thời tiết đêm nay và đêm mai 27.12 sẽ là thời điểm rét đạt cường độ mạnh nhất, sẽ còn tiếp tục xuất hiện băng giá, sương muối.",
+"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/26/edit-photo-1798291951325-1798291995604260241030-95-0-1321-1961-crop-17982920725661940530879.jpeg",
+"source": "Thanh Niên",
+"cat": "xh",
+"published": "2026-12-26T20:43:00+07:00",
+"found": "2026-12-26T20:52:41+07:00"
+},
+{
+"id": "b5541718ddc5",
+"title": "Vincom Center lần đầu ra mắt tại Đà Nẵng, mở ra chuẩn trải nghiệm mua sắm và giải trí đỉnh cao tại miền Trung",
+"link": "https://cafef.vn/vincom-center-lan-dau-ra-mat-tai-da-nang-mo-ra-chuan-trai-nghiem-mua-sam-va-giai-tri-dinh-cao-tai-mien-trung-188261226203700976.chn",
+"summary": "Sau Hà Nội và TP.HCM, Đà Nẵng chào đón mô hình Vincom Center với diện mạo hoàn toàn mới bên sông Hàn",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/26/photo-1798291984830-17982919859491971109263-27-0-421-631-crop-17982921796251414902168.jpeg",
+"source": "CafeF",
+"cat": "bds",
+"published": "2026-12-26T20:36:00+07:00",
+"found": "2026-12-26T20:52:41+07:00"
+},
+{
+"id": "632c74acafd0",
+"title": "Sắp đầu tư tuyến đường liên vùng Phú Thọ, Sơn La, Thanh Hóa",
+"link": "https://cafef.vn/sap-dau-tu-tuyen-duong-lien-vung-phu-tho-son-la-thanh-hoa-188261226202707877.chn",
+"summary": "Tuyến giao thông kết nối Thanh Hóa - Phú Thọ - Sơn La được kỳ vọng mở thêm cửa ngõ ra biển cho các tỉnh Tây Bắc, góp phần thúc đẩy giao thương, mở rộng không gian phát triển kinh tế liên vùng.",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/26/avatar1798291604361-17982916048372067959998.webp",
+"source": "CafeF",
+"cat": "bds",
+"published": "2026-12-26T20:26:00+07:00",
+"found": "2026-12-26T20:52:41+07:00"
+},
+{
+"id": "7f4f9ce623cc",
+"title": "weather tomorrow",
+"link": "https://www.bostonglobe.com/2026/12/25/metro/new-england-forecast-monday-weather/",
+"summary": "Next storm system looks to bring more rain, winds to New England on Monday (The Boston Globe)",
+"image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRruWsWKBib-dPRxr3kNlSrzom7Zc1qrRPmVqqvCkebw6Kddt4-h8i505lFRoM",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-26T20:20:00+07:00",
+"traffic": "1000+",
+"found": "2026-12-26T20:52:41+07:00"
+},
+{
+"id": "94ed9998798f",
+"title": "Thành phố giàu nhất Việt Nam muốn tìm nhà đầu tư xây tổ hợp trung tâm thương mại ngầm dưới công viên rộng 5,7 ha",
+"link": "https://cafef.vn/thanh-pho-giau-nhat-viet-nam-muon-tim-nha-dau-tu-xay-to-hop-trung-tam-thuong-mai-ngam-duoi-cong-vien-rong-57-ha-188261226201356569.chn",
+"summary": "Bãi đỗ xe ngầm kết hợp Trung tâm thương mại và Công viên hữu nghị Lê Văn Tám tại Công viên Lê Văn Tám, phường Tân Định, TP.HCM là dự án đầu tư kết hợp loại hình công viên cây xanh công cộng và bãi đỗ xe công cộng.",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/26/avatar1798290802083-1798290802458536367738.png",
+"source": "CafeF",
+"cat": "bds",
+"published": "2026-12-26T20:13:00+07:00",
+"found": "2026-12-26T20:52:41+07:00"
+},
+{
 "id": "5a294e77b7b1",
 "title": "Tỷ phú Nguyễn Thị Phương Thảo đưa ra đề xuất đáng chú ý về ngành hàng không Việt Nam",
 "link": "https://cafef.vn/ty-phu-nguyen-thi-phuong-thao-dua-ra-de-xuat-dang-chu-y-ve-nganh-hang-khong-viet-nam-188261226201231276.chn",
@@ -208,6 +297,17 @@
 "cat": "bds",
 "published": "2026-12-26T20:12:00+07:00",
 "found": "2026-12-26T20:15:31+07:00"
+},
+{
+"id": "ac9c0c849c3c",
+"title": "Tối 26/12: Phẫn nộ clip 2 nam shipper hung hãn chặn đầu xe máy, đánh người đi đường tới tấp ở TPHCM",
+"link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNeUlmTUZKY2hBWHM0OE91clRrQVN6ZmVtR1R1SFd6OEtMSUo3dzhCcnRKdjBwb1RaZDRmOXlnZlBrUlpycm1KVXFaNG8xbkJPOTdXcldHTE9wMWs0TVprTExaS3JpekUwNW1Bbk56RmV5RG5RWi1DWmVXRGNRdU1MamFxc0ZtUDk4aWFGa1YwQW9hLV9takhybzB1ZkFhdTZPWXo1azlBZWE4c2RhS2plYWpIdnNxdjl0T0FGRzd4Q3Vzdm95N0I2WmJyTDkwTG9nUEp6OHdoeThpTjF0NzR3?oc=5",
+"summary": "Nguồn: Báo Sức khỏe & Đời sống",
+"image": "",
+"source": "Google News",
+"cat": "xh",
+"published": "2026-12-26T20:04:00+07:00",
+"found": "2026-12-26T20:52:41+07:00"
 },
 {
 "id": "a7947471f45b",
@@ -252,6 +352,17 @@
 "cat": "tc",
 "published": "2026-12-26T19:55:41+07:00",
 "found": "2026-12-26T20:15:31+07:00"
+},
+{
+"id": "7cbd9faa362a",
+"title": "Thêm 22 cổ phiếu từ sàn HNX chuyển sang HoSE được đưa vào Bảng chính",
+"link": "https://dantri.com.vn/kinh-doanh/them-22-co-phieu-tu-san-hnx-chuyen-sang-hose-duoc-dua-vao-bang-chinh-20261226195049144.htm",
+"summary": "(Dân trí) - Từ 28/12, HoSE chính thức phân loại 712 cổ phiếu vào hai bảng, trong đó 153 mã vào Prime Board - Bảng chính (gồm 22 mã chuyển từ HNX) và 559 mã vào Bảng cổ phiếu tiêu chuẩn.",
+"image": "https://cdnphoto.dantri.com.vn/lBS5ojqHt_7kOr_dthe7rR1-LIY=/2026/08/10/hose-cropped-1786327711163.jpg",
+"source": "Dân Trí",
+"cat": "tc",
+"published": "2026-12-26T19:55:00+07:00",
+"found": "2026-12-26T20:52:41+07:00"
 },
 {
 "id": "0a6767cd6aa3",
@@ -309,17 +420,6 @@
 "cat": "xh",
 "published": "2026-12-26T19:39:00+07:00",
 "found": "2026-12-26T20:00:20+07:00"
-},
-{
-"id": "e4a6489d1dc5",
-"title": "Truy tố hai cựu lãnh đạo Trường Đại học Kinh Bắc vì chiếm đoạt con dấu",
-"link": "https://vietnamnet.vn/truy-to-hai-cuu-lanh-dao-truong-dai-hoc-kinh-bac-2588868.html",
-"summary": "Nguyễn Thị Tuyết Hồng, nguyên Phó Chủ tịch Hội đồng trường Đại học Kinh Bắc, cùng cựu Phó Hiệu trưởng Đào Thị Bích Thủy bị truy tố do chiếm giữ con dấu, khiến lãnh đạo nhà trường không thể sử dụng để điều hành.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/26/truy-to-hai-cuu-lanh-dao-truong-dai-hoc-kinh-bac-vi-chiem-doat-con-dau-1650.jpeg?width=0&s=Fqq5AY7las81gmwbAJHG5w",
-"source": "VietnamNet",
-"cat": "xh",
-"published": "2026-12-26T19:36:16+07:00",
-"found": "2026-12-26T19:45:09+07:00"
 },
 {
 "id": "5ae7d0294e74",
@@ -1699,17 +1799,6 @@
 "found": "2026-12-26T19:29:57+07:00"
 },
 {
-"id": "af9a8518d7aa",
-"title": "Vingroup, Sun Group, Vietjet đề xuất loạt giải pháp phát triển hạ tầng Việt Nam",
-"link": "https://vietnamnet.vn/vingroup-sun-group-vietjet-de-xuat-loat-giai-phap-phat-trien-ha-tang-viet-nam-2588743.html",
-"summary": "Lãnh đạo Vingroup, Sun Group, Vietjet và Đèo Cả đề xuất nhiều giải pháp phát triển hạ tầng hàng không, đường sắt, logistics, đồng thời kiến nghị tháo gỡ cơ chế để doanh nghiệp tư nhân tham gia các dự án quy mô lớn.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/26/vingroup-sun-group-vietjet-de-xuat-loat-giai-phap-phat-trien-ha-tang-viet-nam-1138.jpg?width=0&s=_EJIu8-j5WgcUpD35zj05g",
-"source": "VietnamNet",
-"cat": "tc",
-"published": "2026-12-26T15:38:24+07:00",
-"found": "2026-12-26T19:29:57+07:00"
-},
-{
 "id": "c6acf523dc93",
 "title": "Từ 1-1-2027, thuế GTGT của hàng hóa và dịch vụ trở lại mức 10%",
 "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVHNtU09VWUhXeExNZ1VCSHFXOTZqQ0NYX19lcDczTFZQazJDTzQzTzJYUk0yMldYY3BRcGxfY21idGxiNU5aT2MxVVdYYi13dURnTGZaLVg2VkhGOFp2ek05enloWEdEaV9QTlFqX29PQS0ySm02eGhBV2pjbEFuSGk1VWFCOVpXWFVrTnY1blJhZnh1aDN2dA?oc=5",
@@ -2359,6 +2448,17 @@
 "cat": "mxh",
 "published": "2026-12-26T13:41:00+07:00",
 "found": "2026-12-26T13:45:24+07:00"
+},
+{
+"id": "f02210d222dd",
+"title": "Quản trị gia sản: Bài toán không chỉ của một thế hệ",
+"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSWtJUWNkeDlKUWYwS1E5TXU3aGVfdEVKRGVfb1JOcGZReHZYNXNtajhlUDFzUXhYb3RJeHhvb2xWU2paaEcyM3lEWTNCcTdCQ0FaUnZickZ6X29aNGIxN0ZfaVFyVldidFBkWFJVajkzcHVfMlpnSnZoa19ZdWtIRWJjMzRUNmczT2Zz?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-12-26T13:40:00+07:00",
+"found": "2026-12-26T20:52:41+07:00"
 },
 {
 "id": "e68c65069915",
@@ -5296,6 +5396,17 @@
 "found": "2026-12-26T19:45:09+07:00"
 },
 {
+"id": "4525c022fd62",
+"title": "TP. HCM: Người dân khó khăn do không có nước sạch | Alo VTV9",
+"link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFA2ZU8zaXhFYXJoWEkyRHZweFVYRjJSdHJjLW1rQjlIdUNXdWxoVVF1NE1PTE94UnpfVEVObmdsNFE?oc=5",
+"summary": "Nguồn: VTVgo",
+"image": "",
+"source": "Google News",
+"cat": "xh",
+"published": "2026-12-26T07:00:00+07:00",
+"found": "2026-12-26T20:52:41+07:00"
+},
+{
 "id": "118702311f5b",
 "title": "10 bản hợp đồng tệ nhất Ngoại hạng Anh mùa này",
 "link": "https://vnexpress.net/10-ban-hop-dong-te-nhat-ngoai-hang-anh-mua-nay-5160326.html",
@@ -6788,18 +6899,6 @@
 "cat": "mxh",
 "published": "2026-12-25T20:40:00+07:00",
 "traffic": "200+",
-"found": "2026-12-25T22:52:15+07:00"
-},
-{
-"id": "3e27290eb40a",
-"title": "weather tomorrow",
-"link": "https://news.laodong.vn/video-xa-hoi/ban-tin-du-bao-thoi-tiet-dem-nay-va-ngay-mai-2612-1822855.ldo",
-"summary": "Weather forecast tonight and tomorrow, December 26 (Laodong.vn)",
-"image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLhDPLbhR3cnY9F4ad9A6b6CMKMP7F2RYa-f3YxE8xiWOCgDfVwvlp_EvK78k",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-12-25T20:40:00+07:00",
-"traffic": "1000+",
 "found": "2026-12-25T22:52:15+07:00"
 },
 {
@@ -12194,6 +12293,17 @@
 "found": "2026-12-25T13:30:05+07:00"
 },
 {
+"id": "e888cf46fa15",
+"title": "Thị trường chứng khoán 2027: Hội tụ động lực cho chu kỳ mới",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYTJpcmcxcDl1b2MtdFNsT1lIX1dDVElwN3RPQzB0VVJZMEd0cTlkazBHQjd3LVp2SEgzaGRaQmZMcDRNZ2tETFY2dXQ3eUlsYmIxSHdJdk40MVFBTDJZc1M3S1g2WUcySGtodTh0bVlLRWVnVWRLLWJpNkNSU3E0bHI3RWhpelNlckQwbVFaRHFxZzRQSUE?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-12-25T11:18:00+07:00",
+"found": "2026-12-26T20:52:41+07:00"
+},
+{
 "id": "3db7e15a4143",
 "title": "\"Kho báu\" lớn nhất Đông Nam Á được hai tỷ phú Phạm Nhật Vượng và Trần Đình Long quan tâm có diễn biến mới",
 "link": "https://cafef.vn/kho-bau-lon-nhat-dong-nam-a-duoc-hai-ty-phu-pham-nhat-vuong-va-tran-dinh-long-quan-tam-co-dien-bien-moi-188261225111729917.chn",
@@ -15700,6 +15810,17 @@
 "cat": "bds",
 "published": "2026-12-24T21:45:00+07:00",
 "found": "2026-12-24T23:40:35+07:00"
+},
+{
+"id": "3c53ce54a6c2",
+"title": "Điều hành chính sách tiền tệ không được đi theo sau thị trường",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWW9PYUpKUEt4OWtMdEtmTks5eDhPSEVxWFVMdm5OOE1TVDd1WHVzN3oyUHE3MXQycnlYNFltS0pSWjM1MzBrZlVFYlVHcDM4TGZMMmNLWjJWblNNd1NmMG5hWkpzSWlUbVJ0bmNUS0ItS0tCS1AzVzRVREpXVkFlSEFwQmRpN0E2VlBKODNWRzBEZEpWT3dvakJ3cw?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-12-24T21:42:57+07:00",
+"found": "2026-12-26T20:52:41+07:00"
 },
 {
 "id": "32497bc99500",
@@ -27779,128 +27900,6 @@
 "cat": "tc",
 "published": "2026-12-23T18:24:00+07:00",
 "found": "2026-12-23T19:30:05+07:00"
-},
-{
-"id": "cb77ad4a9ea4",
-"title": "Chủ tịch UBND TP.HCM Lê Quốc Phong thăm, chúc mừng Giáng sinh Giáo phận Phú Cường",
-"link": "https://thanhnien.vn/chu-tich-ubnd-tphcm-le-quoc-phong-tham-chuc-mung-giang-sinh-giao-phan-phu-cuong-185261223173827001.htm",
-"summary": "Chủ tịch UBND TP.HCM Lê Quốc Phong mong muốn Giáo phận Phú Cường tiếp tục đồng hành, vận động đồng bào Công giáo chung tay xây dựng thành phố xanh, sạch, đẹp.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/23/chu-tich-ubnd-tphcm-chuc-giang-sinh-giao-phan-phu-cuong-cong-ttdt-tphcm-17980216869211361896379-20-0-1620-2560-crop-17980223941291693864571.jpg",
-"source": "Thanh Niên",
-"cat": "xh",
-"published": "2026-12-23T18:21:00+07:00",
-"found": "2026-12-23T18:24:23+07:00"
-},
-{
-"id": "ced14cb2a15b",
-"title": "Ông Trump để ngỏ khả năng ký dự luật siết xuất khẩu chip AI",
-"link": "https://vnexpress.net/ong-trump-de-ngo-kha-nang-ky-du-luat-siet-xuat-khau-chip-ai-5159443.html",
-"summary": "Tổng thống Donald Trump đang cân nhắc ký dự luật siết xuất khẩu chip AI, nhưng cho rằng Mỹ chỉ nên cấm bán các dòng tiên tiến nhất cho Trung Quốc.",
-"image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/23/afp-d37v4qr-v1-highres-uspolit-1473-8378-1798024114.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=TMBMAf8PzF_HZLb_eIWSDQ",
-"source": "VnExpress",
-"cat": "tc",
-"published": "2026-12-23T18:20:00+07:00",
-"found": "2026-12-23T19:30:05+07:00"
-},
-{
-"id": "46f282dad4d0",
-"title": "persib đấu với bhayangkara",
-"link": "https://thethao247.vn/395-nhan-dinh-persib-vs-fc-bhayangkara-hang-cong-gap-thu-thach-19h00-ngay-23-12-2026-c288-d452673.html",
-"summary": "Nhận định Persib vs FC Bhayangkara: Hàng công gặp thử thách, 19h00 ngày 23/12/2026 (Thể Thao 247)",
-"image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUlI6Jz-GzTQ-M0nCgeJbhsnZzqgxgJzUaxrEmlph9sEUcbdj-eeHcWIIocZs",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-12-23T18:20:00+07:00",
-"traffic": "500+",
-"found": "2026-12-23T19:30:05+07:00"
-},
-{
-"id": "c473e5fc4f3b",
-"title": "Xăng, dầu có thể chịu thuế VAT 10% trở lại từ ngày 1/1/2027",
-"link": "https://vietnamnet.vn/xang-dau-co-the-chiu-thue-vat-10-tro-lai-tu-ngay-1-1-2027-2587903.html",
-"summary": "Bộ Tài chính đề xuất từ ngày 1/1/2027 khôi phục thuế giá trị gia tăng (GTGT) 10% đối với xăng, dầu và nhiên liệu bay; đồng thời kéo dài chính sách thuế nhập khẩu ưu đãi 0% và thuế bảo vệ môi trường 0 đồng đến hết tháng 3/2027.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/23/2027-2644.jpg?width=0&s=bGvublMzUjggMw8xFvrjkw",
-"source": "VietnamNet",
-"cat": "tc",
-"published": "2026-12-23T18:14:33+07:00",
-"found": "2026-12-23T18:24:23+07:00"
-},
-{
-"id": "4cc2f9b33a08",
-"title": "Khang Điền (KDH) trình cổ đông phương án điều chỉnh vốn đầu tư hai dự án tại TP.HCM",
-"link": "https://cafef.vn/khang-dien-kdh-trinh-co-dong-phuong-an-dieu-chinh-von-dau-tu-hai-du-an-tai-tphcm-188261223171435525.chn",
-"summary": "Khang Điền trình cổ đông phương án điều chỉnh vốn dự án An Bình Hưng lên 20.000 tỷ đồng và tổng vốn đầu tư dự án nhà ở xã hội Bình Lợi khoảng 38.409 tỷ đồng.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/23/avatar1798020816458-17980208172531004941574.png",
-"source": "CafeF",
-"cat": "bds",
-"published": "2026-12-23T18:14:00+07:00",
-"found": "2026-12-23T18:24:23+07:00"
-},
-{
-"id": "0a126e2a88ab",
-"title": "Trả hồ sơ vụ gây rối liên quan đến cựu Hoa hậu Quý bà Trương Thị Tuyết Nga",
-"link": "https://thanhnien.vn/tra-ho-so-vu-gay-roi-lien-quan-den-cuu-hoa-hau-quy-ba-truong-thi-tuyet-nga-185261223170845271.htm",
-"summary": "Tòa quyết định trả hồ sơ vụ gây rối tại Bệnh viện Anh Minh để điều tra bổ sung, làm rõ hành vi của cựu Hoa hậu Quý bà Trương Thị Tuyết Nga.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/23/tnw-benh-vien-anh-minh-1798020019978880394479-78-0-1678-2560-crop-17980200779251249528812.jpg",
-"source": "Thanh Niên",
-"cat": "xh",
-"published": "2026-12-23T18:12:00+07:00",
-"found": "2026-12-23T18:24:23+07:00"
-},
-{
-"id": "e00f8a64b700",
-"title": "Trả hồ sơ vụ gây rối tại Bệnh viện Anh Minh, làm rõ vai trò cựu hoa hậu",
-"link": "https://thanhnien.vn/tra-ho-so-vu-gay-roi-tai-benh-vien-anh-minh-lam-ro-vai-tro-cuu-hoa-hau-185261223170845271.htm",
-"summary": "Tòa quyết định trả hồ sơ vụ gây rối tại Bệnh viện Anh Minh để điều tra bổ sung, làm rõ hành vi của cựu Hoa hậu Quý bà Trương Thị Tuyết Nga.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/23/tnw-benh-vien-anh-minh-1798020019978880394479-78-0-1678-2560-crop-17980200779251249528812.jpg",
-"source": "Thanh Niên",
-"cat": "xh",
-"published": "2026-12-23T18:12:00+07:00",
-"found": "2026-12-23T19:30:05+07:00"
-},
-{
-"id": "e8ef41baf8e3",
-"title": "Tự doanh CTCK bất ngờ gom gần 600 tỷ đồng tại 3 cổ phiếu phiên 23/12",
-"link": "https://cafef.vn/tu-doanh-ctck-bat-ngo-gom-gan-600-ty-dong-tai-3-co-phieu-phien-23-12-188261223181131512.chn",
-"summary": "Bộ ba cổ phiếu GMD, TCB và MWG đồng loạt trở thành tâm điểm mua ròng của khối này.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/23/avatar1798024242509-1798024242820136578666.jpg",
-"source": "CafeF",
-"cat": "tc",
-"published": "2026-12-23T18:11:00+07:00",
-"found": "2026-12-23T18:24:23+07:00"
-},
-{
-"id": "0134fabbbe1a",
-"title": "Khởi tố 2 bị can có hành vi lừa bán đất rừng ở xã Dương Tơ, Phú Quốc",
-"link": "https://tuoitre.vn/khoi-to-2-bi-can-co-hanh-vi-lua-ban-dat-rung-o-xa-duong-to-phu-quoc-100261223171220963.htm",
-"summary": "Công an tỉnh An Giang đã bắt tạm giam Phan Văn Tường (61 tuổi) và Nguyễn Thế Hiền (40 tuổi, cùng ở đặc khu Phú Quốc, tỉnh An Giang) về hành vi lừa đảo chiếm đoạt tài sản.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/23/hien-1798020509828501863801-0-0-750-1200-crop-1798020629414853826818.jpg",
-"source": "Tuổi Trẻ",
-"cat": "xh",
-"published": "2026-12-23T18:11:00+07:00",
-"found": "2026-12-23T19:30:05+07:00"
-},
-{
-"id": "892e6751345b",
-"title": "Người phụ nữ chiếm đoạt gần 2 tỷ đồng với chiêu hứa làm sổ đỏ trong 135 ngày",
-"link": "https://vietnamnet.vn/nguoi-phu-nu-chiem-doat-gan-2-ty-dong-voi-chieu-hua-lam-so-do-2587918.html",
-"summary": "Tự nhận có quan hệ, hứa làm sổ đỏ với chi phí giảm 50-80% so với quy định, người phụ nữ đã lừa nhiều người dân ở Thái Nguyên, chiếm đoạt gần 2 tỷ đồng.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/23/nguoi-phu-nu-chiem-doat-gan-2-ty-dong-voi-chieu-hua-lam-so-do-trong-135-ngay-2633.jpg?width=0&s=BOFD6vIjdW-KJN_rRlpYYw",
-"source": "VietnamNet",
-"cat": "xh",
-"published": "2026-12-23T18:10:16+07:00",
-"found": "2026-12-23T18:24:23+07:00"
-},
-{
-"id": "ca69a49f0fd5",
-"title": "Ngày 27.7 hằng năm, cả nước cùng thực hiện một phút tưởng niệm các bậc tiền nhân",
-"link": "https://thanhnien.vn/ngay-277-hang-nam-ca-nuoc-cung-thuc-hien-mot-phut-tuong-niem-cac-bac-tien-nhan-185261223140910185.htm",
-"summary": "Vào 20 giờ ngày 27.7 hằng năm, mỗi gia đình được vận động thắp một ngọn nến trước hiên nhà, cùng cả nước dành một phút tưởng niệm, tri ân các bậc tiền nhân, anh hùng dân tộc, thương binh, liệt sĩ và người có công.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/23/tnw-thanh-nien-thap-nen-tri-an-tai-cong-vien-le-thi-rieng-tphcmanh-nhat-thinh-online-17976967462951789426295-42-0-682-1024-crop-17980091245121215130597.jpg",
-"source": "Thanh Niên",
-"cat": "xh",
-"published": "2026-12-23T18:09:00+07:00",
-"found": "2026-12-23T18:24:23+07:00"
 }
 ]
 }
