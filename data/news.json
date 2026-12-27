@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-27T20:00:30+07:00",
-"new": 4,
+"updated": "2026-12-27T20:15:41+07:00",
+"new": 5,
 "sources": [
 {
 "name": "VnExpress",
@@ -147,7 +147,7 @@
 "cat": "xh",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=(%22b%E1%BB%A9c+x%C3%BAc%22+OR+%22nh%E1%BB%A9c+nh%E1%BB%91i%22+OR+%22ph%E1%BA%ABn+n%E1%BB%99%22+OR+%22g%C3%A2y+x%C3%B4n+xao%22)+when:2d",
 "ok": true,
-"count": 43
+"count": 40
 },
 {
 "name": "Kenh14",
@@ -199,6 +199,50 @@
 "fix_kenh14_tz": true,
 "items": [
 {
+"id": "807a17870b03",
+"title": "Bắt giữ người phụ nữ lợi dụng các quyền tự do dân chủ",
+"link": "https://vietnamnet.vn/bat-giu-nguoi-phu-nu-loi-dung-cac-quyen-tu-do-dan-chu-2588959.html",
+"summary": "Công an tỉnh An Giang đã bắt giữ Phan Thị Tú Nga để điều tra về tội “Lợi dụng các quyền tự do dân chủ xâm phạm quyền, lợi ích hợp pháp của tổ chức, cá nhân”.",
+"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/27/bat-giu-nguoi-phu-nu-loi-dung-cac-quyen-tu-do-dan-chu-399.jpg?width=0&s=rQT1Sha_UTnCz4hR2bN2rQ",
+"source": "VietnamNet",
+"cat": "xh",
+"published": "2026-12-27T20:06:29+07:00",
+"found": "2026-12-27T09:30:20+07:00"
+},
+{
+"id": "9a15ddf8572d",
+"title": "Hà Nội bỏ tư duy 'đất cao là đất tốt', khoanh vùng loạt khu vực cấm xây dựng",
+"link": "https://cafef.vn/ha-noi-bo-tu-duy-dat-cao-la-dat-tot-khoanh-vung-loat-khu-vuc-cam-xay-dung-188261227182719759.chn",
+"summary": "Đồ án Quy hoạch cao độ nền và thoát nước Thủ đô tầm nhìn 100 năm đang lấy ý kiến nhân dân đã chỉ rõ việc xây dựng đô thị không thể tiếp tục dựa vào tiêu chí đơn lẻ như đất cao hay bằng phẳng. Toàn bộ quỹ đất được phân làm 4 nhóm với nguyên tắc loại trừ nghiêm ngặt các hành lang…",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/27/avatar1798370812368-1798370812761391249526.webp",
+"source": "CafeF",
+"cat": "bds",
+"published": "2026-12-27T20:00:00+07:00",
+"found": "2026-12-27T20:15:41+07:00"
+},
+{
+"id": "462872ff21bf",
+"title": "Ngày phép năm 2026 chưa nghỉ hết có được dồn sang 2027?",
+"link": "https://kenh14.vn/ngay-phep-nam-2026-chua-nghi-het-co-duoc-don-sang-2027-215261227195612776.chn",
+"summary": "Người lao động có ngày nghỉ hằng năm chưa sử dụng hết trong năm 2026 có thể được chuyển sang năm 2027 để tiếp tục nghỉ hay không?",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/27/avatar1798376121051-1798376121330707034927.png",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-27T19:59:00+07:00",
+"found": "2026-12-27T20:15:41+07:00"
+},
+{
+"id": "ae82af2b0e02",
+"title": "Về Gia Lai gặp người anh \"Thương Em\", 12 năm nuôi em thành thủ khoa: Tôi cứ lặng lẽ làm, còn em \"chưa bao giờ nghĩ đến chuyện nghỉ học\"",
+"link": "https://kenh14.vn/ve-gia-lai-gap-nguoi-anh-thuong-em-12-nam-nuoi-em-thanh-thu-khoa-toi-cu-lang-le-lam-con-em-chua-bao-gio-nghi-den-chuyen-nghi-hoc-21526122720013745.chn",
+"summary": "Ở Đắk Pơ, Gia Lai, bà con vẫn nhớ cậu bé Thạch từng đi trồng cỏ thuê và người anh cả ai gọi việc gì cũng nhận. Còn với hai anh em, sau những năm tháng nương tựa nhau, cuộc sống vẫn tiếp diễn với những công việc quen thuộc và những dự định mới.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/27/avatar1798376232406-17983762326091671718380.png",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-27T19:55:00+07:00",
+"found": "2026-12-27T20:15:41+07:00"
+},
+{
 "id": "ac231a45131f",
 "title": "Ngân hàng Nhà nước bơm ròng hơn 36.500 tỷ đồng hỗ trợ thanh khoản",
 "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSjluSFE0WU5TaTRiVDA4SGJvTlc2MjJOUUZxV1J6MFdZX0l5SmpjaTNkb0g3S3JGdDU1Tk5feFU2ZFdodW9OVThEYmdaMi1tek9oWTlSdm5URWppN05uMkhxVzJnZzlkdzVtU1hGQ0tSYUpiU1ZWVUFHa09zVzYxS1FVdUhSZUpnci1tcnB4NDNIU2VZSlFaZ1MxTERmMXM?oc=5",
@@ -208,6 +252,18 @@
 "cat": "tc",
 "published": "2026-12-27T19:53:00+07:00",
 "found": "2026-12-27T20:00:30+07:00"
+},
+{
+"id": "4da2b5bb8a33",
+"title": "nato",
+"link": "https://dantri.com.vn/the-gioi/phan-ung-cua-nato-sau-khi-ten-lua-la-bay-35-phut-vao-phan-lan-20261226075632688.htm",
+"summary": "Phản ứng của NATO sau khi tên lửa lạ bay 35 phút vào Phần Lan (Báo Dân trí)",
+"image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSK8P2amkFDqtoaj9K2z_G_A0cah26xW8LofaZcU90xxcKb-qybDHpfQpou958",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-27T19:50:00+07:00",
+"traffic": "200+",
+"found": "2026-12-27T20:15:41+07:00"
 },
 {
 "id": "5372f8286ee8",
@@ -274,6 +330,17 @@
 "cat": "bds",
 "published": "2026-12-27T19:26:00+07:00",
 "found": "2026-12-27T19:45:19+07:00"
+},
+{
+"id": "1a342cf8cb04",
+"title": "Kịp thời cứu nam sinh viên nhảy cầu tự tử ở Cần Thơ",
+"link": "https://dantri.com.vn/phap-luat/kip-thoi-cuu-nam-sinh-vien-nhay-cau-tu-tu-o-can-tho-20261227182736357.htm",
+"summary": "(Dân trí) - Nam sinh viên có hoàn cảnh gia đình khó khăn, chịu nhiều áp lực cuộc sống đã nhảy cầu ở Cần Thơ và được lực lượng công an phối hợp cứu sống.",
+"image": "https://cdnphoto.dantri.com.vn/LMk3HGEwIN8uqcmC1UNYS-TrdAc=/2026/12/27/cuu-sinh-vien-nhay-cau-cropped-1798370703396.jpg",
+"source": "Dân Trí",
+"cat": "xh",
+"published": "2026-12-27T19:23:12+07:00",
+"found": "2026-12-27T20:15:41+07:00"
 },
 {
 "id": "3f286e5d3dd4",
@@ -632,7 +699,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-27T18:00:00+07:00",
-"traffic": "200+",
+"traffic": "500+",
 "found": "2026-12-27T19:30:09+07:00"
 },
 {
@@ -644,7 +711,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-27T17:50:00+07:00",
-"traffic": "2000+",
+"traffic": "5000+",
 "found": "2026-12-27T19:30:09+07:00"
 },
 {
@@ -1903,17 +1970,6 @@
 "cat": "xh",
 "published": "2026-12-27T14:35:33+07:00",
 "found": "2026-12-27T14:15:28+07:00"
-},
-{
-"id": "807a17870b03",
-"title": "Bắt giữ người phụ nữ lợi dụng các quyền tự do dân chủ",
-"link": "https://vietnamnet.vn/bat-giu-nguoi-phu-nu-loi-dung-cac-quyen-tu-do-dan-chu-2588959.html",
-"summary": "Công an tỉnh An Giang đã bắt giữ Phan Thị Tú Nga để điều tra về tội “Lợi dụng các quyền tự do dân chủ xâm phạm quyền, lợi ích hợp pháp của tổ chức, cá nhân”.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/27/bat-giu-nguoi-phu-nu-loi-dung-cac-quyen-tu-do-dan-chu-399.jpg?width=0&s=rQT1Sha_UTnCz4hR2bN2rQ",
-"source": "VietnamNet",
-"cat": "xh",
-"published": "2026-12-27T14:34:48+07:00",
-"found": "2026-12-27T09:30:20+07:00"
 },
 {
 "id": "e0813521e2d8",
@@ -6363,17 +6419,6 @@
 "found": "2026-12-26T20:15:31+07:00"
 },
 {
-"id": "66490f537ff0",
-"title": "Từ ngày 1/1/2027, thuế giá trị gia tăng đối với hàng hóa, dịch vụ đang giảm 2% sẽ quay lại mức 10%",
-"link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQN1hDN0QxcGtFWUo5S1hpaG5XclY2SHFENS1weEh5bXhRREowN1RkUndCOHJHclktXzZtLThIMXN5MGQyS0RmalZucXhieXNkcFJVdmhkTTBfWXdpZ2gtSjNCUUljajdoS0FSMWRjMV9MSXk1aVA2Z3JnbHY5Snk0VGY2QTFkVmo4SkNzWHdRa0xZVTA3cGJLTEJ6bUNSVUYzcFdQdmZYMDAyM1lVY1kzVGNfaXNoUlF4WWllMXB6VlBJaXBXNGc?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-12-26T19:55:41+07:00",
-"found": "2026-12-26T20:15:31+07:00"
-},
-{
 "id": "7cbd9faa362a",
 "title": "Thêm 22 cổ phiếu từ sàn HNX chuyển sang HoSE được đưa vào Bảng chính",
 "link": "https://dantri.com.vn/kinh-doanh/them-22-co-phieu-tu-san-hnx-chuyen-sang-hose-duoc-dua-vao-bang-chinh-20261226195049144.htm",
@@ -8102,6 +8147,17 @@
 "cat": "xh",
 "published": "2026-12-26T15:17:00+07:00",
 "found": "2026-12-27T13:29:59+07:00"
+},
+{
+"id": "66490f537ff0",
+"title": "Từ ngày 1/1/2027, thuế giá trị gia tăng đối với hàng hóa, dịch vụ đang giảm 2% sẽ quay lại mức 10%",
+"link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQN1hDN0QxcGtFWUo5S1hpaG5XclY2SHFENS1weEh5bXhRREowN1RkUndCOHJHclktXzZtLThIMXN5MGQyS0RmalZucXhieXNkcFJVdmhkTTBfWXdpZ2gtSjNCUUljajdoS0FSMWRjMV9MSXk1aVA2Z3JnbHY5Snk0VGY2QTFkVmo4SkNzWHdRa0xZVTA3cGJLTEJ6bUNSVUYzcFdQdmZYMDAyM1lVY1kzVGNfaXNoUlF4WWllMXB6VlBJaXBXNGc?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-12-26T15:13:00+07:00",
+"found": "2026-12-26T20:15:31+07:00"
 },
 {
 "id": "18d1e1089c84",
@@ -27859,61 +27915,6 @@
 "cat": "xh",
 "published": "2026-12-24T13:15:53+07:00",
 "found": "2026-12-24T10:03:41+07:00"
-},
-{
-"id": "537f68fcd3a9",
-"title": "Giá nhà biến động thế nào khi thay đổi cơ chế định giá đất?",
-"link": "https://vnexpress.net/gia-nha-bien-dong-the-nao-khi-thay-doi-co-che-dinh-gia-dat-5157309.html",
-"summary": "Cơ chế tính tiền đất mới từ 2028 giúp doanh nghiệp giảm chi phí tài chính, nhưng giá nhà chỉ có dư địa giảm nếu hệ số K linh hoạt, theo chuyên gia.",
-"image": "https://i1-vnexpress.vnecdn.net/2026/12/17/wm1-wm1-dji-1797503840-4564-1797505265.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=ZmCXhinau4BSD8Qz1eYbiA",
-"source": "VnExpress",
-"cat": "bds",
-"published": "2026-12-24T13:15:00+07:00",
-"found": "2026-12-24T14:15:47+07:00"
-},
-{
-"id": "20fe91eef51c",
-"title": "Shark Thủy phải bồi thường bao nhiêu tiền sau khi lĩnh án chung thân?",
-"link": "https://dantri.com.vn/phap-luat/shark-thuy-phai-boi-thuong-bao-nhieu-tien-sau-khi-linh-an-chung-than-20261224130556824.htm",
-"summary": "(Dân trí) - Ngoài mức án tù chung thân, Shark Thủy bị tòa buộc liên đới bồi thường gần 8.460 tỷ đồng cho gần 8.940 bị hại. Trong đó, trách nhiệm bồi thường theo phần của bị cáo là hơn 5.870 tỷ đồng.",
-"image": "https://cdnphoto.dantri.com.vn/2VHySXzhmUjprsundv-Firw1iOI=/2026/12/24/thuy1-1798092222942.jpg",
-"source": "Dân Trí",
-"cat": "xh",
-"published": "2026-12-24T13:13:15+07:00",
-"found": "2026-12-24T13:45:30+07:00"
-},
-{
-"id": "0e4a05f9ed62",
-"title": "Tất cả người dân đang làm thủ tục online đặc biệt lưu ý việc này nếu không muốn mất sạch tiền trong tài khoản",
-"link": "https://kenh14.vn/tat-ca-nguoi-dan-dang-lam-thu-tuc-online-dac-biet-luu-y-viec-nay-neu-khong-muon-mat-sach-tien-trong-tai-khoan-215261224114258852.chn",
-"summary": "Công an cảnh báo xuất hiện nhiều website giả mạo Cổng Dịch vụ công Quốc gia, dụ người dân quét CCCD, cấp quyền camera và quét mã QR ngân hàng để đánh cắp thông tin cá nhân, tài khoản.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/24/avatar1798087331868-17980873324921497110392.png",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-24T13:13:00+07:00",
-"found": "2026-12-24T13:30:22+07:00"
-},
-{
-"id": "fd828c78b10e",
-"title": "Người dân sẽ được cảnh báo sớm nguy cơ lũ, sạt lở đất qua Zalo, Telegram",
-"link": "https://thanhnien.vn/nguoi-dan-se-duoc-canh-bao-som-nguy-co-lu-sat-lo-dat-qua-zalo-telegram-185261224123739234.htm",
-"summary": "Tỉnh Lạng Sơn vừa quyết định đầu tư hệ thống cảnh báo sớm nguy cơ lũ, sạt lở đất, ngập lụt trong phạm vi 18 xã tại các lưu vực sông Trung - sông Thương, với kinh phí 15 tỉ đồng.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/24/ngap-ca-17980899871551541206080-78-0-1126-1677-crop-17980901002371666992567.jpg",
-"source": "Thanh Niên",
-"cat": "xh",
-"published": "2026-12-24T13:10:00+07:00",
-"found": "2026-12-24T13:30:22+07:00"
-},
-{
-"id": "a6a18d480d63",
-"title": "Thanh khoản giảm 60–70%, margin vẫn lập kỷ lục: Chuyện gì đang xảy ra?",
-"link": "https://cafef.vn/thanh-khoan-giam-6070-margin-van-lap-ky-luc-chuyen-gi-dang-xay-ra-188261224125357985.chn",
-"summary": "Dư nợ margin liên tục lập kỷ lục, số lượng tài khoản chứng khoán mở mới vẫn tăng, nhưng thanh khoản thị trường lại suy giảm mạnh. Những diễn biến trái chiều này đặt ra câu hỏi về sức khỏe thực chất của dòng tiền trên thị trường chứng khoán.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/24/avatar1798091521234-17980915215781086169428.jpg",
-"source": "CafeF",
-"cat": "tc",
-"published": "2026-12-24T13:09:00+07:00",
-"found": "2026-12-24T13:30:22+07:00"
 }
 ]
 }
