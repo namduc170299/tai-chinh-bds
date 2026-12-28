@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-28T08:00:49+07:00",
-"new": 8,
+"updated": "2026-12-28T08:16:00+07:00",
+"new": 14,
 "sources": [
 {
 "name": "VnExpress",
@@ -147,7 +147,7 @@
 "cat": "xh",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=(%22b%E1%BB%A9c+x%C3%BAc%22+OR+%22nh%E1%BB%A9c+nh%E1%BB%91i%22+OR+%22ph%E1%BA%ABn+n%E1%BB%99%22+OR+%22g%C3%A2y+x%C3%B4n+xao%22)+when:2d",
 "ok": true,
-"count": 40
+"count": 39
 },
 {
 "name": "Kenh14",
@@ -199,6 +199,61 @@
 "fix_kenh14_tz": true,
 "items": [
 {
+"id": "caa3a5b4736d",
+"title": "Góc khuất karaoke 'đào' nam: Trai đẹp xếp hàng chờ khách xuyên đêm",
+"link": "https://thanhnien.vn/goc-khuat-karaoke-dao-nam-trai-dep-xep-hang-cho-khach-xuyen-dem-185261226192309915.htm",
+"summary": "Gần đây, một vài nơi tại TP.HCM rộ lên mô hình karaoke quảng cáo có 'đào' nam phục vụ. PV Thanh Niên thâm nhập thế giới 'đào' nam, nơi ranh giới giữa giải trí và hành vi nhạy cảm hết sức mong manh.",
+"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/26/dao-nam-ky-1-4-1798287157331800333203-0-0-573-917-crop-1798287164219112522464.png",
+"source": "Thanh Niên",
+"cat": "xh",
+"published": "2026-12-28T08:08:00+07:00",
+"found": "2026-12-28T08:16:00+07:00"
+},
+{
+"id": "213fdcc99f64",
+"title": "Đúng 20h tối nay (28/12), Vietnam Airlines tung mã giảm tới 30% giá vé máy bay, khách hàng chỉ có chưa đầy 28 tiếng",
+"link": "https://cafef.vn/dung-20h-toi-nay-28-12-hang-hang-khong-tung-ma-giam-toi-30-gia-ve-may-bay-khach-hang-chi-co-chua-day-28-tieng-188261227232455564.chn",
+"summary": "Chương trình áp dụng cho các chuyến bay đến hết tháng 3/2027. Tuy nhiên, những hành khách có ý định săn vé về quê ăn Tết Nguyên đán cần đặc biệt lưu ý.",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/27/avatar1798388641787-17983886422441528544844.jpg",
+"source": "CafeF",
+"cat": "tc",
+"published": "2026-12-28T08:06:00+07:00",
+"found": "2026-12-28T08:16:00+07:00"
+},
+{
+"id": "a2aa6b8089e6",
+"title": "Cận cảnh dự án Sông Lô lấn hơn 18 ha đất ven biển, hồ sơ chuyển Bộ Công an",
+"link": "https://cafef.vn/can-canh-du-an-song-lo-lan-hon-18-ha-dat-ven-bien-ho-so-chuyen-bo-cong-an-188261228070319332.chn",
+"summary": "Thanh tra Chính phủ xác định dự án Khu du lịch và giải trí Sông Lô (Khánh Hòa) có nhiều sai phạm về đất đai, quy hoạch, xây dựng và nghĩa vụ tài chính, trong đó có nội dung có dấu hiệu vi phạm hình sự.",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/28/avatar1798416178832-17984161790281630010888.webp",
+"source": "CafeF",
+"cat": "bds",
+"published": "2026-12-28T08:03:00+07:00",
+"found": "2026-12-28T08:16:00+07:00"
+},
+{
+"id": "446b1980e574",
+"title": "Người dân chú ý quy định liên quan mức phạt tới 10 triệu đồng/lần, áp dụng từ 15/2/2027",
+"link": "https://kenh14.vn/nguoi-dan-chu-y-quy-dinh-lien-quan-muc-phat-toi-10-trieu-dong-lan-ap-dung-tu-15-2-2027-215261228080424277.chn",
+"summary": "Thông tin được Cổng Thông tin điện tử Chính phủ đăng tải mới đây.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/28/avatar1798419833716-17984198341621370086262.jpg",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-28T08:01:00+07:00",
+"found": "2026-12-28T08:16:00+07:00"
+},
+{
+"id": "9686b257120e",
+"title": "TPHCM đón năm mới 2027 trong tiết trời khô ráo, nắng nóng cũng dịu bớt",
+"link": "https://kenh14.vn/tphcm-don-nam-moi-2027-trong-tiet-troi-kho-rao-nang-nong-cung-diu-bot-215261228074011436.chn",
+"summary": "TPHCM bước sang năm mới 2027 với nền nhiệt giảm nhẹ, ít khả năng có mưa. Tuy nhiên, trời chỉ dịu bớt trong ngày 1/1. Đến ngày 2/1, nắng nóng quay trở lại ở nhiều nơi.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/28/avatar1798418383749-1798418384098422062747.webp",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-28T08:01:00+07:00",
+"found": "2026-12-28T08:16:00+07:00"
+},
+{
 "id": "580628c92ebe",
 "title": "Cảnh quan Đầm Vạc và sức hút của bất động sản ven hồ",
 "link": "https://vietnamnet.vn/canh-quan-dam-vac-va-suc-hut-cua-bat-dong-san-ven-ho-2588773.html",
@@ -208,6 +263,73 @@
 "cat": "bds",
 "published": "2026-12-28T08:00:00+07:00",
 "found": "2026-12-28T08:00:49+07:00"
+},
+{
+"id": "4f5990d77dd3",
+"title": "DNSE góp mặt trong nhóm cổ phiếu Bảng chính của Hose",
+"link": "https://vnexpress.net/dnse-gop-mat-trong-nhom-co-phieu-bang-chinh-cua-hose-5160736.html",
+"summary": "Chứng khoán DNSE (mã DSE) đáp ứng các tiêu chí phân loại vào Bảng chính (Prime Board), cùng 153 mã trong tổng số 712 cổ phiếu niêm yết trên Hose, chiếm hơn 20%.",
+"image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/27/a-nh-1798359199-2153-1798360216.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=jcWd1dj0LZnGtwN1Dv0Lfg",
+"source": "VnExpress",
+"cat": "tc",
+"published": "2026-12-28T08:00:00+07:00",
+"found": "2026-12-28T08:16:00+07:00"
+},
+{
+"id": "a60b9ef4f81c",
+"title": "67 tỷ USD đường sắt cao tốc: Phép thử nội địa hóa của doanh nghiệp Việt",
+"link": "https://cafef.vn/67-ty-usd-duong-sat-cao-toc-phep-thu-noi-dia-hoa-cua-doanh-nghiep-viet-188261226182536533.chn",
+"summary": "20 năm không chỉ được đo bằng thời gian, mà bằng những gì một doanh nghiệp Việt đã tạo ra, làm chủ và vươn tầm thế giới. Thành lập từ năm 2006, Vĩnh Hưng luôn kiên định với tầm nhìn tiên phong cung cấp giải pháp tổng thể cho các công trình hạ tầng giao thông.",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/26/photo1797583759833-17975837600602067661653-17982841654181213836488.png",
+"source": "CafeF",
+"cat": "bds",
+"published": "2026-12-28T08:00:00+07:00",
+"found": "2026-12-28T08:16:00+07:00"
+},
+{
+"id": "a195ef46ba05",
+"title": "Đầm Vạc – Dấu ấn xanh trong diện mạo đô thị Vĩnh Yên",
+"link": "https://cafef.vn/dam-vac-dau-an-xanh-trong-dien-mao-do-thi-vinh-yen-188261226163958441.chn",
+"summary": "Đầm Vạc từ lâu đã trở thành dấu ấn cảnh quan đặc trưng của Vĩnh Yên, góp phần định hình môi trường sinh thái và nhịp sống cư dân. Trong quá trình đô thị phát triển, giá trị của mặt nước và không gian xanh cũng mở ra tiềm năng cho những không gian an cư ven hồ, nơi tiện nghi hiện…",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/26/photo1798185784647-17981857848511365350067-17982777250011825980094.png",
+"source": "CafeF",
+"cat": "bds",
+"published": "2026-12-28T08:00:00+07:00",
+"found": "2026-12-28T08:16:00+07:00"
+},
+{
+"id": "4cf1d28f1b3f",
+"title": "DNSE góp mặt trong nhóm 30% cổ phiếu thuộc Bảng Prime của HOSE",
+"link": "https://cafef.vn/dnse-gop-mat-trong-nhom-30-co-phieu-thuoc-bang-prime-cua-hose-188261225150558705.chn",
+"summary": "131 mã, tương đương khoảng 30% tổng số cổ phiếu HOSE được phân loại vào Bảng Chính (Prime Board). Trong đó, Chứng khoán DNSE (mã chứng khoán: DSE) đáp ứng tiêu chí phân loại vào Bảng Prime ngay kỳ đầu tiên.",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/25/avatar1798185940859-1798185941464132857094.jpg",
+"source": "CafeF",
+"cat": "tc",
+"published": "2026-12-28T08:00:00+07:00",
+"found": "2026-12-28T08:16:00+07:00"
+},
+{
+"id": "20517caede8c",
+"title": "Capital Square: Giá trị sở hữu giữa tâm điểm giao thương Đà Nẵng",
+"link": "https://dantri.com.vn/bat-dong-san/capital-square-gia-tri-so-huu-giua-tam-diem-giao-thuong-da-nang-20261226155919800.htm",
+"summary": "(Dân trí) - Đà Nẵng mở rộng kết nối hàng không quốc tế, tạo thêm động lực cho du lịch và bất động sản cao cấp. Bên bờ Đông sông Hàn, Capital Square được quan tâm nhờ vị trí đắc địa, tiện ích đồng bộ và không gian sống hướng đến giá trị dài lâu.",
+"image": "https://cdnphoto.dantri.com.vn/heXvzYDvhgkt5U0fvsgjJwIVYyM=/2026/12/26/anh-thumb-cropped-1798275476702.jpg",
+"source": "Dân Trí",
+"cat": "bds",
+"published": "2026-12-28T08:00:00+07:00",
+"found": "2026-12-28T08:16:00+07:00"
+},
+{
+"id": "f0c242b485ef",
+"title": "công lý",
+"link": "https://trends.google.com/trending/rss?geo=VN",
+"summary": "",
+"image": "",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-28T08:00:00+07:00",
+"traffic": "200+",
+"found": "2026-12-28T08:16:00+07:00"
 },
 {
 "id": "01b0f3761f0c",
@@ -241,6 +363,18 @@
 "cat": "tc",
 "published": "2026-12-28T07:51:00+07:00",
 "found": "2026-12-28T08:00:49+07:00"
+},
+{
+"id": "07fd6bac072b",
+"title": "khánh hòa",
+"link": "https://vnexpress.net/nguoi-phu-nu-chet-bat-thuong-trong-can-nha-o-khanh-hoa-5160786.html",
+"summary": "Người phụ nữ chết bất thường trong căn nhà ở Khánh Hòa (VnExpress)",
+"image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRhEDICT-awMGJq6VQw74Y9V_NSotUk_Mu5hnN4jmj55LxS3biUvU2BmAQb7ug",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-28T07:50:00+07:00",
+"traffic": "200+",
+"found": "2026-12-28T08:16:00+07:00"
 },
 {
 "id": "e25c4777f561",
@@ -286,6 +420,18 @@
 "published": "2026-12-28T07:40:00+07:00",
 "traffic": "200+",
 "found": "2026-12-28T08:00:49+07:00"
+},
+{
+"id": "4fc5ea33c4c8",
+"title": "bình dân học vụ số",
+"link": "https://baotintuc.vn/su-kien-noi-bat-tuan-tu-21-2612-post1414316.html",
+"summary": "Sự kiện nổi bật tuần từ 21 - 26/12 (Báo Tin tức và Dân tộc - TTXVN)",
+"image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3kINnAfzC2iwG4SQLO_YQ9PJfNN19-IdDTQqnppekIGfskbZvkNLkCla2VVA",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-28T07:40:00+07:00",
+"traffic": "200+",
+"found": "2026-12-28T08:16:00+07:00"
 },
 {
 "id": "1936617b8056",
@@ -520,7 +666,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-28T06:50:00+07:00",
-"traffic": "500+",
+"traffic": "1000+",
 "found": "2026-12-28T07:30:28+07:00"
 },
 {
@@ -532,7 +678,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-28T06:50:00+07:00",
-"traffic": "100+",
+"traffic": "200+",
 "found": "2026-12-28T07:30:28+07:00"
 },
 {
@@ -5794,6 +5940,17 @@
 "cat": "xh",
 "published": "2026-12-27T10:19:00+07:00",
 "found": "2026-12-27T13:29:59+07:00"
+},
+{
+"id": "c33f90aefbb5",
+"title": "Giá nhà toàn cầu chịu sức ép kéo dài",
+"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE81TTA1UkdTWTFzNFc4Y3UzMTVQTzZ5Y2lDMTdaRk52cHdLUFk5YjVyem84QlZNQkNUVzNON2lydkt4U1dWZ1UyV2FxVWNsZFdROHJLRWF4dG1XdDdWbU5nbXZmQW4yd0N6SVEzMEM4LWpzbU9qTTlmQQ?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "bds",
+"published": "2026-12-27T10:18:00+07:00",
+"found": "2026-12-28T08:16:00+07:00"
 },
 {
 "id": "236f034569bc",
@@ -27817,160 +27974,6 @@
 "cat": "xh",
 "published": "2026-12-24T16:19:00+07:00",
 "found": "2026-12-24T16:35:41+07:00"
-},
-{
-"id": "312288052046",
-"title": "Bắt giữ 2 người nước ngoài trốn truy nã ở TPHCM",
-"link": "https://dantri.com.vn/phap-luat/bat-giu-2-nguoi-nuoc-ngoai-tron-truy-na-o-tphcm-20261224155421382.htm",
-"summary": "(Dân trí) - Kiểm tra chung cư và cơ sở lưu trú, Công an TPHCM phát hiện 2 người nước ngoài bị truy nã đang lẩn trốn.",
-"image": "https://cdnphoto.dantri.com.vn/lTTeeRyuzKiPlfu4CCApYKuqFAs=/2026/12/24/179810017959122333977333984885054216828313400801986f72e6b3a2b1b8cefdf24287d1c923bf7-edited-1798102192517.jpg",
-"source": "Dân Trí",
-"cat": "xh",
-"published": "2026-12-24T16:18:00+07:00",
-"found": "2026-12-24T16:35:41+07:00"
-},
-{
-"id": "ec1b8f0a9749",
-"title": "Ngành Ngân hàng đạt kết quả toàn diện, tạo đà tăng tốc, bứt phá năm 2027",
-"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTkNGUEdkdGFEaWdSRnB1M3dWbHRWZENxbUxaQ1ZjbzhncTN1VEVPNWItWmlvQ1NEOV9DZVhqbF9xTzVrM0dZdXdLbGEyUTlCVlhDbU40bDFfbS1OQXIyRmZXME5ubVQ1UnZPNVdyM0xJWVloaU5PSmJXZzZBVEh3NEFwOXl1dkM5VHBxR3ZzZkJoaGU1WU8xbDN1SGJXeGtnQW9xN1NR?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-12-24T16:17:44+07:00",
-"found": "2026-12-24T16:20:29+07:00"
-},
-{
-"id": "28ca819f68f9",
-"title": "Cách lau gương sạch bóng, không để lại vệt đơn giản tại nhà",
-"link": "https://dantri.com.vn/bat-dong-san/cach-lau-guong-sach-bong-khong-de-lai-vet-don-gian-tai-nha-20261222094357678.htm",
-"summary": "(Dân trí) - Gương nhà tắm hay phòng ngủ dễ mờ đục, dính vệt lau gây mất thẩm mỹ. Chỉ với nguyên liệu quen thuộc và thao tác đúng, bạn sẽ giúp không gian sống sáng trong trở lại.",
-"image": "https://cdnphoto.dantri.com.vn/vJXPx5ElXZHRbV9FSWHywsY8GrE=/2026/11/02/bathroom-1793625863189.webp",
-"source": "Dân Trí",
-"cat": "bds",
-"published": "2026-12-24T16:17:04+07:00",
-"found": "2026-12-24T16:50:53+07:00"
-},
-{
-"id": "e6eccc1469a0",
-"title": "Thống đốc Phạm Đức Ấn: Kết quả ngành ngân hàng 2026 đạt cơ bản, toàn diện",
-"link": "https://cafef.vn/thong-doc-pham-duc-an-ket-qua-nganh-ngan-hang-2026-dat-co-ban-toan-dien-188261224161604318.chn",
-"summary": "Chiều ngày 24/12/2026, Ngân hàng Nhà nước Việt Nam (NHNN) tổ chức Hội nghị tổng kết công tác năm 2026 và triển khai nhiệm vụ năm 2027 ngành Ngân hàng. Hội nghị được kết nối trực tuyến tới điểm cầu NHNN các khu vực với sự tham gia của hơn 3.000 đại biểu.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/24/avatar1798103683729-17981036847621134455723.jpg",
-"source": "CafeF",
-"cat": "tc",
-"published": "2026-12-24T16:15:44+07:00",
-"found": "2026-12-24T16:20:29+07:00"
-},
-{
-"id": "e823e71940cd",
-"title": "LPBank có Chủ tịch Hội đồng quản trị mới, hướng tới giai đoạn phát triển 2027",
-"link": "https://vietnamnet.vn/lpbank-co-chu-tich-hoi-dong-quan-tri-moi-huong-toi-giai-doan-phat-trien-2027-2588261.html",
-"summary": "Bà Dương Hoài Liên được Hội đồng quản trị (HĐQT) LPBank tín nhiệm bầu giữ chức Chủ tịch HĐQT từ ngày 24/12/2026.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/24/lpbank-co-chu-tich-hoi-dong-quan-tri-moi-huong-toi-giai-doan-phat-trien-2027-1836.jpg?width=0&s=0lKlDsqNTAzLXy36WneRQA",
-"source": "VietnamNet",
-"cat": "tc",
-"published": "2026-12-24T16:15:00+07:00",
-"found": "2026-12-24T16:20:29+07:00"
-},
-{
-"id": "a82020e8223a",
-"title": "Người Việt mua gần 70.000 bộ áo dài chỉ trong dịp sale 12-12 trên một sàn thương mại điện tử",
-"link": "https://tuoitre.vn/nguoi-viet-mua-gan-70000-bo-ao-dai-chi-trong-dip-sale-12-12-tren-mot-san-thuong-mai-dien-tu-100261224153343274.htm",
-"summary": "Mùa mua sắm Tết 2027 đang đến sớm hơn thường lệ trên các sàn thương mại điện tử. Chỉ riêng ngày 12-12, gần 70.000 bộ áo dài đã được chốt đơn trên Shopee, cho thấy người tiêu dùng đang chủ động sắm sửa từ sớm thay vì chờ sát Tết.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/24/nguoi-mua-ao-dai-sam-tet-online-17981008435782122157430-0-0-1600-2560-crop-17981009974471200578207.jpg",
-"source": "Tuổi Trẻ",
-"cat": "tc",
-"published": "2026-12-24T16:15:00+07:00",
-"found": "2026-12-24T17:06:04+07:00"
-},
-{
-"id": "725beab4094a",
-"title": "Khu du lịch 270 ha của đại gia ăn chay Xuân Trường ra thông báo đặc biệt",
-"link": "https://kenh14.vn/khu-du-lich-270-ha-cua-dai-gia-an-chay-xuan-truong-ra-thong-bao-dac-biet-215261224150144495.chn",
-"summary": "Thông báo đặc biệt từ khu du lịch này cụ thể liên quan đến điều gì?",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/24/avatar1798099274268-17980992752161153089696.jpg",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-24T16:14:00+07:00",
-"found": "2026-12-24T16:35:41+07:00"
-},
-{
-"id": "98abe54720a4",
-"title": "Pin sạc dự phòng của hành khách bất ngờ bốc cháy trên tàu metro số 1 TP.HCM",
-"link": "https://kenh14.vn/pin-sac-du-phong-cua-hanh-khach-bat-ngo-boc-chay-tren-tau-metro-so-1-tphcm-215261224161539876.chn",
-"summary": "Cục pin sạc dự phòng của một hành khách trên tuyến metro số 1 (Bến Thành - Suối Tiên) đột ngột phát cháy. Nhờ lực lượng bảo vệ và nhân viên nhà ga kịp thời xử lý, toàn bộ hành khách cùng đoàn tàu được đảm bảo an toàn, hoạt động chạy tàu không bị gián đoạn.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/24/avatar1798103701796-17981037038211334895495.jpg",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-24T16:13:00+07:00",
-"found": "2026-12-24T16:35:41+07:00"
-},
-{
-"id": "2e3e56c0ed51",
-"title": "Xin hát karaoke không được, vác dao gây sự khiến 7 người bị bắt ở TPHCM",
-"link": "https://dantri.com.vn/phap-luat/xin-hat-karaoke-khong-duoc-vac-dao-gay-su-khien-7-nguoi-bi-bat-o-tphcm-20261224160830851.htm",
-"summary": "(Dân trí) - Xin hát karaoke nhưng không được chấp nhận, nam thanh niên liền cầm dao thách thức, chửi bởi dẫn đến hai nhóm ẩu đả.",
-"image": "https://cdnphoto.dantri.com.vn/wLemDJBbuaNbry2PnOWtA_ihdOk=/2026/12/24/9411234531221921650129807484167612977087687774n-edited-cropped-1798103088583.jpg",
-"source": "Dân Trí",
-"cat": "xh",
-"published": "2026-12-24T16:12:26+07:00",
-"found": "2026-12-24T16:35:41+07:00"
-},
-{
-"id": "b1b0efd5c2ae",
-"title": "Giao thông TPHCM &apos;áp lực&apos; cuối năm, 6 điểm nóng được đưa vào diện xử lý",
-"link": "https://vietnamnet.vn/giao-thong-tphcm-cuoi-nam-6-diem-nong-duoc-dua-vao-dien-xu-ly-2587711.html",
-"summary": "Trước áp lực giao thông dịp cuối năm, TPHCM thí điểm 6 tổ công tác liên ngành tại các khu vực trọng điểm, đồng thời tăng cường điều tiết tại những tuyến đường thi công tuyến metro số 2.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/24/giao-thong-tphcm-ap-luc-cuoi-nam-6-diem-nong-duoc-dua-vao-dien-xu-ly-1921.jpg?width=0&s=ps-rts0wEDDoSbNMLsyP5Q",
-"source": "VietnamNet",
-"cat": "xh",
-"published": "2026-12-24T16:10:44+07:00",
-"found": "2026-12-24T16:20:29+07:00"
-},
-{
-"id": "4ce0462a9aa7",
-"title": "Flamingo chính thức khởi công Dự án \"Thành phố trên mây\" chưa từng có tại Cổ Loa, Hà Nội",
-"link": "https://cafef.vn/flamingo-chinh-thuc-khoi-cong-du-an-thanh-pho-tren-may-chua-tung-co-tai-co-loa-ha-noi-188261224161057301.chn",
-"summary": "Sáng 24/12, Liên danh Flamingo - Tổng Công ty 319 Bộ Quốc phòng tổ chức lễ khởi công The Forest Resort - Flamingo Cổ Loa City tại đường Cao Lỗ, Đông Anh, Hà Nội với quy mô 38,45 ha.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/24/avatar1798103441197-1798103441955155889985.png",
-"source": "CafeF",
-"cat": "bds",
-"published": "2026-12-24T16:10:00+07:00",
-"found": "2026-12-24T16:20:29+07:00"
-},
-{
-"id": "c68622ce9abe",
-"title": "Giáng sinh sóng gió của Zverev, nghi vấn tán tỉnh mỹ nhân dù đã có bạn gái",
-"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdlVCbG15X2FmazBLckkwd3hSR0RDcWpXMjcyTGJhRTQtdEpMTW5ib3VqQUFVWTBrWmU1QTRBd20zTHBGa1hyLWsyU1M4S3o2OWQ3NVRrYkxrUGFldFptZ1l0MVJLWmpKc0RxRURSUjFkU3FTSGw5Y2pHd1hzZUVIbFJLeEVNcURmSXVfdUNHcUt2YTF4WGFaZ1RVNjdiaFRsdm14S2UxUl9Gb0hYRExxOUtpbGdlRGkxZXpmNXNPOFU?oc=5",
-"summary": "Nguồn: Tin tức 24h",
-"image": "",
-"source": "Google News",
-"cat": "xh",
-"published": "2026-12-24T16:08:19+07:00",
-"found": "2026-12-25T07:30:11+07:00"
-},
-{
-"id": "e8c5bf5550ee",
-"title": "Hướng dẫn cách tính thuế thu nhập cá nhân năm 2026 đối với hộ kinh doanh",
-"link": "https://dantri.com.vn/kinh-doanh/huong-dan-cach-tinh-thue-thu-nhap-ca-nhan-nam-2026-doi-voi-ho-kinh-doanh-20261224152906245.htm",
-"summary": "(Dân trí) - Hộ kinh doanh đã chọn tính thuế theo doanh thu từ đầu năm 2026 được giữ nguyên phương pháp này, kể cả khi doanh thu vượt 3 tỷ đồng.",
-"image": "https://cdnphoto.dantri.com.vn/RMXAf53I_pJLQrivmTXcB7oZccE=/2026/11/02/giao-dich-ngan-hang-11tien-tuan-1793606471885.jpg?watermark=v1",
-"source": "Dân Trí",
-"cat": "tc",
-"published": "2026-12-24T16:08:09+07:00",
-"found": "2026-12-24T16:50:53+07:00"
-},
-{
-"id": "2431e2e738ac",
-"title": "LPBank bất ngờ thay Chủ tịch Hội đồng quản trị",
-"link": "https://vietnamnet.vn/lpbank-bat-ngo-thay-chu-tich-hoi-dong-quan-tri-2588258.html",
-"summary": "Ngân hàng Lộc Phát Việt Nam (LPBank) vừa công bố thông tin về thay đổi nhân sự cấp cao.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/24/lpbank-bat-ngo-thay-chu-tich-hoi-dong-quan-tri-1912.png?width=0&s=1OM33c8WTw94znAIrvzFlw",
-"source": "VietnamNet",
-"cat": "tc",
-"published": "2026-12-24T16:07:56+07:00",
-"found": "2026-12-24T16:20:29+07:00"
 }
 ]
 }
