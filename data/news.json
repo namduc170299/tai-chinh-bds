@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-29T13:45:18+07:00",
-"new": 12,
+"updated": "2026-12-29T14:00:32+07:00",
+"new": 7,
 "sources": [
 {
 "name": "VnExpress",
@@ -147,7 +147,7 @@
 "cat": "xh",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=(%22b%E1%BB%A9c+x%C3%BAc%22+OR+%22nh%E1%BB%A9c+nh%E1%BB%91i%22+OR+%22ph%E1%BA%ABn+n%E1%BB%99%22+OR+%22g%C3%A2y+x%C3%B4n+xao%22)+when:2d",
 "ok": true,
-"count": 51
+"count": 54
 },
 {
 "name": "Kenh14",
@@ -199,6 +199,39 @@
 "fix_kenh14_tz": true,
 "items": [
 {
+"id": "805b676ba1eb",
+"title": "Sau cú ngã xe, người đàn ông đi lạc gần 3 ngày trong rừng",
+"link": "https://thanhnien.vn/sau-cu-nga-xe-nguoi-dan-ong-di-lac-gan-3-ngay-trong-rung-185261229133041309.htm",
+"summary": "Sau khi ngã xe máy giữa cánh đồng ở Lạng Sơn, người đàn ông quê Cao Bằng bỏ lại phương tiện, đi bộ rồi lạc đường. Khi được tìm thấy, nạn nhân đã đuối sức, hai chân có nhiều vết trầy xước.",
+"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/29/98138520811869449242616043624332888442128444n-1798525521651731476775-230-0-1510-2048-crop-17985255924032053091419.jpg",
+"source": "Thanh Niên",
+"cat": "xh",
+"published": "2026-12-29T13:58:00+07:00",
+"found": "2026-12-29T14:00:32+07:00"
+},
+{
+"id": "511077466875",
+"title": "Việt Nam có một nơi quanh năm mát mẻ 18–20 độ C, nằm ở độ cao 1.200m được ví như “Đà Lạt thứ hai” của Tây Nguyên, vừa đề xuất chuyển đổi 40 ha rừng để làm khu đô thị hơn 10.200 tỷ đồng",
+"link": "https://cafef.vn/viet-nam-co-mot-noi-quanh-nam-mat-me-1820-do-c-nam-o-do-cao-1200m-duoc-vi-nhu-da-lat-thu-hai-cua-tay-nguyen-vua-de-xuat-chuyen-doi-40-ha-rung-de-lam-khu-do-thi-hon-10200-ty-dong-188261229135014408.chn",
+"summary": "Được định hướng trở thành khu đô thị kết hợp văn hóa và nghỉ dưỡng cao cấp, dự án có quy mô gần 250 ha, với riêng đất dịch vụ du lịch chiếm khoảng 129,5 ha.",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/29/avatar1798526845182-17985268454481496165151.jpg",
+"source": "CafeF",
+"cat": "bds",
+"published": "2026-12-29T13:55:00+07:00",
+"found": "2026-12-29T14:00:32+07:00"
+},
+{
+"id": "0a77587888be",
+"title": "Dự báo 13 ngân hàng lãi ròng gần 70.000 tỷ trong quý IV: ACB dẫn đầu mức tăng, 4 nhà băng có thể báo lợi nhuận giảm",
+"link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbnM2bzQyVlJHTHV6eTFYZE52WmFvZlpva1I5QmlKak1WQTJkTlJXb0o5bVhPb1FHM19OaHgxVWZLOXVWWG9tX2FLZlBWS0Zab0NOcFFUa3Nxa2xQS3praHpua1daUnhIVllZYThzbUt0T3puZmZTX3lrSHRBaWMzZHdGa2tqelo1VVhISGpfQ3NQVjJYcWE2WlJaVU5qU0NJc2ZydFUyRmp2LWZkVHBRMjVYcmJuV01hR0R2X0JDQjhHYzktNG1RMlBUbDNaODhUUjdiX0pCdy1nLVNjM2NF?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-12-29T13:48:00+07:00",
+"found": "2026-12-29T14:00:32+07:00"
+},
+{
 "id": "259250fa95f0",
 "title": "Ngắm cây quất thế 30 năm tuổi, giá thuê 80 triệu đồng dịp Tết",
 "link": "https://vietnamnet.vn/ngam-cay-quat-the-30-nam-tuoi-gia-thue-80-trieu-dong-dip-tet-2589398.html",
@@ -221,6 +254,28 @@
 "found": "2026-12-29T13:45:18+07:00"
 },
 {
+"id": "dc7fd6f0850d",
+"title": "Lợi nhuận ngân hàng năm 2027 dự báo đi ngang, đối mặt áp lực kép",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQb2NsSWNuMUF2cktXTXpBY1UwVnlRVWJYN2l2WjM3M0paSlV3dGYtSXhpOG53X01DVmphMDNfZDBoUUstZlRMb0NZWXMwLVlXTGFLYnp6QnBubXBwT1dwTFVHSHY3QzJIU0wzOTlZZ0xERmM2ODRtQzFIMW4zRFowamlSNXJPTEtQMzR6VFRLaWNxTGtqdWdUT0pQclk?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-12-29T13:44:00+07:00",
+"found": "2026-12-29T14:00:32+07:00"
+},
+{
+"id": "760cb5825cf7",
+"title": "Giá vàng miếng, vàng nhẫn trơn sáng 29/12 tại SJC, PNJ, DOJI, Bảo Tín Mạnh Hải và Bảo Tín Minh Châu",
+"link": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-sang-29-12-tai-sjc-pnj-doji-bao-tin-manh-hai-va-bao-tin-minh-chau-188261229014052565.chn",
+"summary": "Giá vàng trong nước sáng 29/12 tiếp tục duy trì ở mức 130,4 – 134,4 triệu đồng/lượng. Trên thị trường quốc tế, giá vàng tiếp tục chịu áp lực và lùi về sát ngưỡng 3.590 USD/ounce.",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/28/avatar1798483219786-17984832206292088519386.jpg",
+"source": "CafeF",
+"cat": "tc",
+"published": "2026-12-29T13:43:00+07:00",
+"found": "2026-12-29T01:45:38+07:00"
+},
+{
 "id": "5e73765f6366",
 "title": "Xác minh nhóm nam nữ dùng nón bảo hiểm đánh người ở TP.HCM",
 "link": "https://thanhnien.vn/xac-minh-nhom-nam-nu-dung-non-bao-hiem-danh-nguoi-o-tphcm-185261229123102902.htm",
@@ -230,6 +285,17 @@
 "cat": "xh",
 "published": "2026-12-29T13:40:00+07:00",
 "found": "2026-12-29T13:45:18+07:00"
+},
+{
+"id": "4f5329d6a05d",
+"title": "Giám định tâm thần một bị can trong vụ án liên quan cựu Bí thư Bình Dương",
+"link": "https://dantri.com.vn/phap-luat/giam-dinh-tam-than-mot-bi-can-trong-vu-an-lien-quan-cuu-bi-thu-binh-duong-20261229130249389.htm",
+"summary": "(Dân trí) - Nguyễn Văn Tuấn, bị can bị đề nghị truy tố cùng bà Phạm Thị Hường trong vụ án liên quan cựu Bí thư Bình Dương, đã được cơ quan điều tra trưng cầu giám định tâm thần nhưng chưa có kết quả.",
+"image": "https://cdnphoto.dantri.com.vn/UWJhnJT4V8O2o4tdquPWQcDSTik=/2026/12/29/giam-dinh-tam-than-y-khoa-va-phap-luat-1798524096015.png",
+"source": "Dân Trí",
+"cat": "xh",
+"published": "2026-12-29T13:39:58+07:00",
+"found": "2026-12-29T14:00:32+07:00"
 },
 {
 "id": "b0c9d6342334",
@@ -287,6 +353,17 @@
 "found": "2026-12-29T13:45:18+07:00"
 },
 {
+"id": "1c16d74392be",
+"title": "Đề xuất giá thuê nhà ở xã hội không quá 25-30% thu nhập hộ gia đình",
+"link": "https://dantri.com.vn/bat-dong-san/de-xuat-gia-thue-nha-o-xa-hoi-khong-qua-25-30-thu-nhap-ho-gia-dinh-20261229122318078.htm",
+"summary": "(Dân trí) - Chuyên gia đề xuất mức tham chiếu tổng chi phí nhà ở khoảng 25-30% thu nhập hộ gia đình; ưu đãi về đất, vốn và thuế phải gắn với cam kết giá thuê, chất lượng và thời hạn.",
+"image": "https://cdnphoto.dantri.com.vn/hYpWjTgWvw1vdZA2YDtmEKKDbvM=/2026/12/29/thu-can-ho-edited-1798521461095.jpg",
+"source": "Dân Trí",
+"cat": "bds",
+"published": "2026-12-29T13:20:30+07:00",
+"found": "2026-12-29T14:00:32+07:00"
+},
+{
 "id": "adfa2e213cd6",
 "title": "quang lê",
 "link": "https://www.techz.vn/187-1226-1-quang-le-va-ha-thanh-xuan-to-chuc-dam-cuoi-vao-nam-sau-ylt722553.html",
@@ -295,7 +372,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-29T13:20:00+07:00",
-"traffic": "100+",
+"traffic": "200+",
 "found": "2026-12-29T13:45:18+07:00"
 },
 {
@@ -331,6 +408,17 @@
 "published": "2026-12-29T13:10:00+07:00",
 "traffic": "100+",
 "found": "2026-12-29T13:30:08+07:00"
+},
+{
+"id": "3e292e4c821e",
+"title": "Phối cảnh nút giao Gò Công, mở thêm hướng kết nối cửa ngõ phía đông TP.HCM",
+"link": "https://tuoitre.vn/phoi-canh-nut-giao-go-cong-mo-them-huong-ket-noi-cua-ngo-phia-dong-tphcm-100261222201030141.htm",
+"summary": "Khi nút giao Gò Công và tuyến đường dài 5,9km nối xa lộ Hà Nội với Vành đai 3 hoàn thành, hàng ngàn lượt xe tải, container mỗi ngày sẽ có thêm hướng đi, không phải chạy vòng.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/23/anh-man-hinh-2026-12-22-luc-183100-179793953368337394300-0-132-1026-1774-crop-1797987844254278001206.png",
+"source": "Tuổi Trẻ",
+"cat": "xh",
+"published": "2026-12-29T13:10:00+07:00",
+"found": "2026-12-29T14:00:32+07:00"
 },
 {
 "id": "39163eed00ce",
@@ -1149,7 +1237,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-29T11:10:00+07:00",
-"traffic": "500+",
+"traffic": "1000+",
 "found": "2026-12-29T11:25:25+07:00"
 },
 {
@@ -3784,17 +3872,6 @@
 "cat": "xh",
 "published": "2026-12-29T03:00:00+07:00",
 "found": "2026-12-29T04:08:15+07:00"
-},
-{
-"id": "760cb5825cf7",
-"title": "Giá vàng miếng, vàng nhẫn trơn sáng 29/12 tại SJC, PNJ, DOJI, Bảo Tín Mạnh Hải và Bảo Tín Minh Châu",
-"link": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-sang-29-12-tai-sjc-pnj-doji-bao-tin-manh-hai-va-bao-tin-minh-chau-188261229014052565.chn",
-"summary": "Giá vàng trong nước sáng 29/12 tiếp tục duy trì ở mức 130,4 – 134,4 triệu đồng/lượng. Trên thị trường quốc tế, giá vàng tiếp tục chịu áp lực và lùi về sát ngưỡng 3.590 USD/ounce.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/28/avatar1798483219786-17984832206292088519386.jpg",
-"source": "CafeF",
-"cat": "tc",
-"published": "2026-12-29T01:40:00+07:00",
-"found": "2026-12-29T01:45:38+07:00"
 },
 {
 "id": "e5a94bc45885",
@@ -27901,83 +27978,6 @@
 "published": "2026-12-25T23:20:00+07:00",
 "traffic": "100+",
 "found": "2026-12-25T23:37:49+07:00"
-},
-{
-"id": "ec26fa7781f8",
-"title": "Cục Thuế yêu cầu khẩn trương gỡ tạm hoãn xuất cảnh cho các trường hợp đủ điều kiện",
-"link": "https://dantri.com.vn/kinh-doanh/cuc-thue-yeu-cau-khan-truong-go-tam-hoan-xuat-canh-cho-cac-truong-hop-du-dieu-kien-20261225230623354.htm",
-"summary": "(Dân trí) - Triển khai Nghị quyết 51, Cục Thuế yêu cầu các đơn vị rà soát dữ liệu, xác định đúng đối tượng, ngưỡng nợ và trường hợp loại trừ, đồng thời không được đặt thêm điều kiện, thủ tục ngoài quy định.",
-"image": "https://cdnphoto.dantri.com.vn/_95MvptN-EGi5mMfSiZyl7u1odU=/2026/12/11/auto-gate-noi-bai-19-1703261352506-1796923438310.jpg",
-"source": "Dân Trí",
-"cat": "tc",
-"published": "2026-12-25T23:19:51+07:00",
-"found": "2026-12-26T01:30:08+07:00"
-},
-{
-"id": "469dd4925f58",
-"title": "Chính thức tạm dừng áp dụng biện pháp tạm hoãn xuất cảnh do nợ thuế từ 25.12",
-"link": "https://thanhnien.vn/chinh-thuc-tam-dung-ap-dung-bien-phap-tam-hoan-xuat-canh-do-no-thue-tu-2512-18526122410394231.htm",
-"summary": "Từ 25.12.2026 đến hết tháng 6.2028, cơ quan quản lý thuế tạm ngưng áp dụng biện pháp tạm hoãn xuất cảnh với nhiều trường hợp, trong đó có cá nhân là người Việt Nam xuất cảnh để định cư ở nước ngoài.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/25/thxc-17908273059901718448203-126-0-766-1024-crop-17982135464171995518613.jpg",
-"source": "Thanh Niên",
-"cat": "xh",
-"published": "2026-12-25T23:18:00+07:00",
-"found": "2026-12-25T23:22:38+07:00"
-},
-{
-"id": "827c48fe89fa",
-"title": "Đất Xanh Miền Nam liên quan gì khoản tiền hơn 735 tỉ để ngoài sổ sách trong vụ án nữ đại gia Phạm Thị Hường?",
-"link": "https://tuoitre.vn/dat-xanh-mien-nam-lien-quan-gi-khoan-tien-hon-735-ti-de-ngoai-so-sach-trong-vu-an-nu-dai-gia-pham-thi-huong-100261225223854132.htm",
-"summary": "Theo kết luận điều tra, Tổng giám đốc Công ty Đất Xanh Miền Nam Đỗ Văn Mạnh đã chỉ đạo nhân viên ký hợp đồng đặt cọc với các công ty của bà Phạm Thị Hường chuyển tiền thu hộ của khách hàng vào tài khoản cá nhân của bà Hường, giúp để ngoài sổ sách kế toán hơn 735,8 tỉ đồng.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/25/screen-shot-2026-12-25-at-223350-1798212842539512211081-23-0-858-1336-crop-17982129438671347325733.png",
-"source": "Tuổi Trẻ",
-"cat": "xh",
-"published": "2026-12-25T23:15:00+07:00",
-"found": "2026-12-25T23:37:49+07:00"
-},
-{
-"id": "2eb3d1542aac",
-"title": "Tạm dừng hoãn xuất cảnh với một số trường hợp nợ thuế đến giữa năm 2028",
-"link": "https://vnexpress.net/tam-dung-hoan-xuat-canh-voi-mot-so-truong-hop-no-thue-den-giua-nam-2028-5160360.html",
-"summary": "Một số trường hợp không hoạt động tại địa chỉ đăng ký, có nợ thuế gốc dưới ngưỡng quy định, được tạm dừng hoãn xuất cảnh đến hết tháng 6/2028.",
-"image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/25/wm1-wm1-dsc2571-1798213327-8901-1798214099.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=gm-04Dap3Z0EJf1zMNV_kg",
-"source": "VnExpress",
-"cat": "tc",
-"published": "2026-12-25T22:59:38+07:00",
-"found": "2026-12-25T23:22:38+07:00"
-},
-{
-"id": "ad3383a3adb3",
-"title": "Bắt nhân viên một ngân hàng ở An Giang nghi lừa đảo chiếm đoạt hơn 13 tỉ đồng",
-"link": "https://tuoitre.vn/bat-nhan-vien-mot-ngan-hang-o-an-giang-nghi-lua-dao-chiem-doat-hon-13-ti-dong-100261225154810114.htm",
-"summary": "Công an tỉnh An Giang cho biết vừa ra quyết định khởi tố vụ án, khởi tố bị can và bắt tạm giam Huỳnh Văn Chọt (42 tuổi, ở phường Rạch Giá, tỉnh An Giang) về hành vi lừa đảo chiếm đoạt tài sản.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/25/chot-1798188345754329527334-49-0-799-1200-crop-17981883754271816596242.jpg",
-"source": "Tuổi Trẻ",
-"cat": "xh",
-"published": "2026-12-25T22:55:00+07:00",
-"found": "2026-12-25T23:07:26+07:00"
-},
-{
-"id": "52345fd76499",
-"title": "Ban hành chính sách đặc thù tháo gỡ khó khăn về tạm hoãn xuất cảnh, xử lý mã số thuế tồn đọng",
-"link": "https://dantri.com.vn/kinh-doanh/ban-hanh-chinh-sach-dac-thu-thao-go-kho-khan-ve-tam-hoan-xuat-canh-xu-ly-ma-so-thue-ton-dong-20261225224756480.htm",
-"summary": "(Dân trí) - Thay mặt Chính phủ, Phó Thủ tướng Nguyễn Văn Thắng vừa ký ban hành Nghị quyết số 51/2026/NQ-CP ngày 25/12/2026 về chính sách đặc thù trong thực hiện pháp luật quản lý thuế để tháo gỡ khó khăn cho người nộp thuế.",
-"image": "https://cdnphoto.dantri.com.vn/wyhBLKxgpUxycfI6eglljzNAPP0=/2026/12/25/auto-gate-noi-bai-3-1703260973037-1798213439563.jpg",
-"source": "Dân Trí",
-"cat": "tc",
-"published": "2026-12-25T22:51:09+07:00",
-"found": "2026-12-25T23:07:26+07:00"
-},
-{
-"id": "ab69382c19b6",
-"title": "Chuyển Bộ Công an hồ sơ vụ dự án khu du lịch lấn 18,7 ha đất biển",
-"link": "https://cafef.vn/chuyen-bo-cong-an-ho-so-vu-du-an-khu-du-lich-lan-187-ha-dat-bien-188261225215252973.chn",
-"summary": "Thanh tra Chính phủ phát hiện hàng loạt hành vi có dấu hiệu vi phạm pháp luật hình sự tại dự án Khu du lịch và giải trí Nha Trang (tỉnh Khánh Hòa), đồng thời chuyển hồ sơ, tài liệu vụ việc sang Bộ Công an để điều tra, xử lý theo quy định.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/25/avatar1798209209639-1798209219280422597159-0-0-422-675-crop-17982103498401576093614.webp",
-"source": "CafeF",
-"cat": "bds",
-"published": "2026-12-25T22:51:00+07:00",
-"found": "2026-12-25T23:07:26+07:00"
 }
 ]
 }
