@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-30T20:00:27+07:00",
-"new": 8,
+"updated": "2026-12-30T20:15:41+07:00",
+"new": 10,
 "sources": [
 {
 "name": "VnExpress",
@@ -147,7 +147,7 @@
 "cat": "xh",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=(%22b%E1%BB%A9c+x%C3%BAc%22+OR+%22nh%E1%BB%A9c+nh%E1%BB%91i%22+OR+%22ph%E1%BA%ABn+n%E1%BB%99%22+OR+%22g%C3%A2y+x%C3%B4n+xao%22)+when:2d",
 "ok": true,
-"count": 39
+"count": 40
 },
 {
 "name": "Kenh14",
@@ -199,6 +199,50 @@
 "fix_kenh14_tz": true,
 "items": [
 {
+"id": "9b43544c2f48",
+"title": "Tuổi trẻ cả nước sẽ thực sự là ‘mùa xuân của xã hội’",
+"link": "https://thanhnien.vn/tuoi-tre-ca-nuoc-se-thuc-su-la-mua-xuan-cua-xa-hoi-185261230181735454.htm",
+"summary": "Lực lượng công an sẽ chuyển từ tư duy 'hỗ trợ' sang 'đồng hành' cùng tổ chức Đoàn và tin tưởng tuổi trẻ cả nước sẽ thực sự là 'mùa xuân của xã hội' như lời dạy của Chủ tịch Hồ Chí Minh.",
+"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/30/tnw-base64-1798635815334251306306-1798635837199841719116-0-107-1070-1819-crop-1798636113205915448458.jpeg",
+"source": "Thanh Niên",
+"cat": "mxh",
+"published": "2026-12-30T20:10:00+07:00",
+"found": "2026-12-30T20:15:41+07:00"
+},
+{
+"id": "2ef65824756e",
+"title": "Bắt giữ đối tượng truy nã quốc tế khi nhập cảnh từ Nhật Bản về Việt Nam",
+"link": "https://dantri.com.vn/phap-luat/bat-giu-doi-tuong-truy-na-quoc-te-khi-nhap-canh-tu-nhat-ban-ve-viet-nam-20261230180441894.htm",
+"summary": "(Dân trí) - Ngô Quốc Trung (20 tuổi, trú ở Đà Nẵng), đối tượng bị Interpol truy nã về tội Gây rối trật tự công cộng, vừa bị bắt giữ khi làm thủ tục nhập cảnh tại sân bay quốc tế Nội Bài.",
+"image": "https://cdnphoto.dantri.com.vn/XkGhMQFLGF1OGRzV1VKZgtl0lmw=/2026/12/30/batdoituongtruynaquocte-danang-edited-1798628579303.jpg",
+"source": "Dân Trí",
+"cat": "xh",
+"published": "2026-12-30T20:02:27+07:00",
+"found": "2026-12-30T20:15:41+07:00"
+},
+{
+"id": "f5fb4144eb64",
+"title": "Hai hộ dân ở Nghệ An nuôi nhốt trái phép 13 con hổ",
+"link": "https://kenh14.vn/hai-ho-dan-o-nghe-an-nuoi-nhot-trai-phep-13-con-ho-215261230200931944.chn",
+"summary": "Nhiều lực lượng cùng phối hợp đột kích hai cơ sở nuôi động vật hoang dã trái phép ở xã Đông Thành (Nghệ An) thu giữ 13 con hổ.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/30/avatar1798635477101-17986354777561900387775.jpg",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-30T20:02:00+07:00",
+"found": "2026-12-30T20:15:41+07:00"
+},
+{
+"id": "bf4e081d4b2e",
+"title": "Không khí lạnh dồn về liên tiếp, Hà Nội mưa rét 12 độ trong kỳ nghỉ Tết Dương lịch",
+"link": "https://kenh14.vn/khong-khi-lanh-don-ve-lien-tiep-ha-noi-mua-ret-12-do-trong-ky-nghi-tet-duong-lich-215261230192927762.chn",
+"summary": "Trong 3 ngày nghỉ Tết Dương lịch 2027, Hà Nội có mưa rải rác, trời rét, nhiệt độ thấp nhất phổ biến 12-14 độ. Không khí lạnh tăng cường khiến vùng núi Bắc Bộ có nơi rét đậm, rét hại, nhiệt độ xuống dưới 8 độ.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/30/avatar1798633721372-17986337219872032849831.jpg",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-30T20:02:00+07:00",
+"found": "2026-12-30T20:15:41+07:00"
+},
+{
 "id": "172f093b40ac",
 "title": "Công an Đà Nẵng mở chiến dịch 2 tháng truy quét tội phạm dịp Tết Đinh Mùi",
 "link": "https://thanhnien.vn/cong-an-da-nang-mo-chien-dich-2-thang-truy-quet-toi-pham-dip-tet-dinh-mui-185261230191116361.htm",
@@ -208,6 +252,17 @@
 "cat": "xh",
 "published": "2026-12-30T19:57:00+07:00",
 "found": "2026-12-30T20:00:27+07:00"
+},
+{
+"id": "32ba55795d12",
+"title": "Vụ phát hiện 2 hộ dân nuôi hổ: Cận cảnh khu vực nuôi hổ như chuồng lợn",
+"link": "https://kenh14.vn/vu-phat-hien-2-ho-dan-nuoi-ho-can-canh-khu-vuc-nuoi-ho-nhu-chuong-lon-215261230193058732.chn",
+"summary": "Sau nhiều giờ làm thủ tục, cơ quan công an đã đưa toàn bộ cá thể hổ được nuôi trái phép trong 2 nhà dân ở xóm Đông Sơn (xã Đông Thành, Nghệ An) khỏi hiện trường để tiếp tục điều tra làm rõ.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/30/avatar1798633510292-1798633510890175758310-18-151-555-1010-crop-17986338315271441330334.webp",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2026-12-30T19:57:00+07:00",
+"found": "2026-12-30T20:15:41+07:00"
 },
 {
 "id": "19c00350ea77",
@@ -230,6 +285,63 @@
 "cat": "xh",
 "published": "2026-12-30T19:51:50+07:00",
 "found": "2026-12-30T20:00:27+07:00"
+},
+{
+"id": "ce2ba43a36bf",
+"title": "giáp",
+"link": "https://thanhnien.vn/tu-vi-ngay-30-thang-12-tuoi-tuat-gap-thoi-tuoi-than-dung-doi-y-185261229163849046.htm",
+"summary": "Tử vi ngày 30 tháng 12: Tuổi Tuất gặp thời, tuổi Thân đừng đổi ý (Thanh Niên)",
+"image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzE0o5kxKM1fzCgILiaosop1F9nxpFggrNCDwsqxgXGjOqQ5WEQmTcysCnIn4",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-30T19:50:00+07:00",
+"traffic": "200+",
+"found": "2026-12-30T20:15:41+07:00"
+},
+{
+"id": "796b23528d2d",
+"title": "lê bống",
+"link": "https://gamek.vn/27-trieu-luot-xem-le-bong-hoc-skill-moi-178261229122857955.chn",
+"summary": "Clip mới của Lê Bống tận 2,7 triệu lượt xem (m.gamek.vn)",
+"image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRACuX5op-AnEr58sYdbLRXEXmHrTYAEiobjBWcDcHU6Z8E0h3PRvtKLh-1VbQ",
+"source": "Google Trends",
+"cat": "mxh",
+"published": "2026-12-30T19:50:00+07:00",
+"traffic": "100+",
+"found": "2026-12-30T20:15:41+07:00"
+},
+{
+"id": "56cf0c6a9fc8",
+"title": "Xe tải vào vùng phát thải thấp ở Hà Nội phải được cấp phép lưu thông",
+"link": "https://vnexpress.net/xe-tai-vao-vung-phat-thai-thap-o-ha-noi-phai-duoc-cap-phep-luu-thong-5161994.html",
+"summary": "Nhằm bảo đảm chuỗi cung ứng hàng hóa thiết yếu không bị gián đoạn khi Hà Nội mở rộng vùng phát thải thấp, CSGT Hà Nội tổ chức tiếp nhận hồ sơ cấp phép lưu thông cho xe tải đủ điều kiện.",
+"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/30/xemay179792220293861797922296-5719-2004-1798632194.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=SX3UZuEmLuKQ0ug8yswccQ",
+"source": "VnExpress",
+"cat": "xh",
+"published": "2026-12-30T19:49:48+07:00",
+"found": "2026-12-30T20:15:41+07:00"
+},
+{
+"id": "bc20cbe457fc",
+"title": "Nhà xã hội Vinhomes ở Hưng Yên đủ điều kiện bán, có căn chưa đến 600 triệu",
+"link": "https://dantri.com.vn/bat-dong-san/nha-xa-hoi-vinhomes-o-hung-yen-du-dieu-kien-ban-co-can-chua-den-600-trieu-20261230185603834.htm",
+"summary": "(Dân trí) - 7 tòa chung cư thuộc dự án nhà ở xã hội Phố Hiến của Vinhomes tại Hưng Yên đủ điều kiện kinh doanh nhà ở hình thành trong tương lai. Dự án dự kiến giá bán tạm tính từ hơn 598 triệu đồng/căn.",
+"image": "https://cdnphoto.dantri.com.vn/Ks7vFx1be8bCjz92VKMLogg9iO4=/2026/12/30/3a8bvinhomes-1-1798631604374.jpg",
+"source": "Dân Trí",
+"cat": "bds",
+"published": "2026-12-30T19:46:18+07:00",
+"found": "2026-12-30T20:15:41+07:00"
+},
+{
+"id": "d946d792d224",
+"title": "TPHCM ước thu 188.000 tỷ đồng từ đất năm 2026: Những doanh nghiệp nào nộp lớn?",
+"link": "https://dantri.com.vn/bat-dong-san/tphcm-uoc-thu-188000-ty-dong-tu-dat-nam-2026-nhung-doanh-nghiep-nao-nop-lon-20261230191959377.htm",
+"summary": "(Dân trí) - Nguồn thu từ đất của TPHCM năm 2026 ước đạt 188.000 tỷ đồng, gấp gần 2,4 lần năm trước, nhờ nhiều dự án được gỡ vướng pháp lý. Riêng chủ đầu tư hai dự án Lotte và Berjaya đã nộp hơn 33.000 tỷ đồng.",
+"image": "https://cdnphoto.dantri.com.vn/R4H3usGWz08TefNbyP53QJHIG5E=/2026/12/30/tphcmnamanh-26-1798632236226.jpeg",
+"source": "Dân Trí",
+"cat": "bds",
+"published": "2026-12-30T19:45:08+07:00",
+"found": "2026-12-30T20:15:41+07:00"
 },
 {
 "id": "5e57dda51b83",
@@ -318,7 +430,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-30T19:30:00+07:00",
-"traffic": "500+",
+"traffic": "1000+",
 "found": "2026-12-30T19:45:19+07:00"
 },
 {
@@ -27803,119 +27915,6 @@
 "cat": "mxh",
 "published": "2026-12-27T21:10:00+07:00",
 "traffic": "200+",
-"found": "2026-12-27T21:56:44+07:00"
-},
-{
-"id": "d1e8ea6c4f22",
-"title": "truc tiep bong da hom nay",
-"link": "https://laodong.vn/bong-da-quoc-te/nhan-dinh-al-nassr-vs-al-wasl-tai-afc-champions-league-1823625.ldo",
-"summary": "Nhận định Al Nassr vs Al Wasl tại AFC Champions League (Laodong.vn)",
-"image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRYtlR23y4yevvv4YEiTnwz3gYNbT3Nh5vI2AD93g80PaN_dRYMC4QgzLv-n-k",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-12-27T21:10:00+07:00",
-"traffic": "1000+",
-"found": "2026-12-27T22:11:53+07:00"
-},
-{
-"id": "d6aa31a87cc7",
-"title": "Tịch thu hai mô tô liên quan vụ học sinh điều khiển xe bằng chân",
-"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOS0I0bFE2Ym5QOFFrYVlXejNHZFhhY0VwUl93ekFMU3prVGN0MlBpRUJINnBhdUYydVNTZWNvNzZvVDliVXBrQmpUbV90QnlwbXhQbmxzM3lHS1N4M1k4MHNUcm9OWG9Zd181UVp2V0o2ZVViaG1wZFplRUxGZ2VGWjYwWk5YTHdUV0VWb0tjQ0NvSHJ5TEpvcktKX1BDcXlVX2JrVU5NMGpvc0ZUNldwN2V4RnNZUQ?oc=5",
-"summary": "Nguồn: Giáo dục Thủ đô",
-"image": "",
-"source": "Google News",
-"cat": "xh",
-"published": "2026-12-27T21:09:01+07:00",
-"found": "2026-12-29T04:23:33+07:00"
-},
-{
-"id": "46acba54ad99",
-"title": "Dự báo bất ngờ về ngân hàng lãi cao nhất Việt Nam 2026",
-"link": "https://dantri.com.vn/kinh-doanh/du-bao-bat-ngo-ve-ngan-hang-lai-cao-nhat-viet-nam-2026-20261227203320594.htm",
-"summary": "(Dân trí) - Lợi nhuận ngân hàng 2026 được các công ty chứng khoán dự báo duy trì đà tăng trưởng tích cực, tín dụng tiếp tục đóng vai trò bệ đỡ. Trong đó, vị trí quán quân được dự báo có thay đổi.",
-"image": "https://cdnphoto.dantri.com.vn/6v6jyHYLtSxeiYYS04cYtQyzTEg=/2026/11/26/giao-dich-tien-tai-ngan-hang-manh-quan-cropped-cropped-1795703397073.jpg",
-"source": "Dân Trí",
-"cat": "tc",
-"published": "2026-12-27T21:02:07+07:00",
-"found": "2026-12-27T21:56:44+07:00"
-},
-{
-"id": "59de2d51fee2",
-"title": "fpt trực tiếp bóng đá hôm nay",
-"link": "http://vannghequandoi.com.vn/sukien-20261227/fpt-truc-tiep-bong-da-u19-hom-nay/",
-"summary": "fpt trực tiếp bóng đá u19 hôm nay - Ứng dụng trên Google Play (Tạp chí Văn nghệ quân đội)",
-"image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQUIYcLjivR5VvFxyaVJGhWVBmZxo4wzyGBP04dWDcAOSg7L9wJZkOL4a4_rcw",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-12-27T21:00:00+07:00",
-"traffic": "200+",
-"found": "2026-12-27T21:56:44+07:00"
-},
-{
-"id": "7880937a56b1",
-"title": "90phut.vn trực tiếp bóng đá",
-"link": "https://trends.google.com/trending/rss?geo=VN",
-"summary": "",
-"image": "",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-12-27T21:00:00+07:00",
-"traffic": "500+",
-"found": "2026-12-27T21:56:44+07:00"
-},
-{
-"id": "6fd23f81e0d3",
-"title": "Iran duy trì xuất khẩu dầu ra sao trước lệnh phong tỏa của Mỹ?",
-"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQXY3YzFQbmppaWRvclhabWdNRjEySndRTzJPaTNJWEVCWTF1ZDVvbl9zb1llLS04NDVTM2kxQ09vdVV4VzJLaXh3eDgydmJMZV82NThFT1BZZVY1clhLOWVzRjJBVWpOaWx1LTB1TXVhOHd3Zm9Gemt4MkNvcjAyTzg0Y2JsN3ozN2kyV2lnR3J1cVZkU3dkOFdB?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-12-27T20:50:00+07:00",
-"found": "2026-12-27T21:56:44+07:00"
-},
-{
-"id": "e737b0f81239",
-"title": "Truy tìm người chồng nghi sát hại vợ rồi trốn vào rừng",
-"link": "https://vietnamnet.vn/truy-tim-nguoi-chong-nghi-sat-hai-vo-roi-tron-vao-rung-2589076.html",
-"summary": "Nghe tiếng cãi vã phát ra từ căn nhà ở Khánh Hòa, người dân kiểm tra phát hiện chị vợ đã tử vong, còn người chồng nghi sát hại nạn nhân rồi vào rừng lẩn trốn.",
-"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/27/truy-tim-nguoi-chong-nghi-sat-hai-vo-roi-tron-vao-rung-1633.jpg?width=0&s=GQwfD_BPh8ekf5dqG7kYxw",
-"source": "VietnamNet",
-"cat": "xh",
-"published": "2026-12-27T20:49:41+07:00",
-"found": "2026-12-27T21:56:44+07:00"
-},
-{
-"id": "ae82af2b0e02",
-"title": "Về Gia Lai gặp người anh \"Thương Em\", 12 năm nuôi em thành thủ khoa: Tôi cứ lặng lẽ làm, còn em \"chưa bao giờ nghĩ đến chuyện nghỉ học\"",
-"link": "https://kenh14.vn/ve-gia-lai-gap-nguoi-anh-thuong-em-12-nam-nuoi-em-thanh-thu-khoa-toi-cu-lang-le-lam-con-em-chua-bao-gio-nghi-den-chuyen-nghi-hoc-21526122720013745.chn",
-"summary": "Ở Đắk Pơ, Gia Lai, bà con vẫn nhớ cậu bé Thạch từng đi trồng cỏ thuê và người anh cả ai gọi việc gì cũng nhận. Còn với hai anh em, sau những năm tháng nương tựa nhau, cuộc sống vẫn tiếp diễn với những công việc quen thuộc và những dự định mới.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/27/avatar1798376232406-17983762326091671718380.png",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-27T20:48:00+07:00",
-"found": "2026-12-27T20:15:41+07:00"
-},
-{
-"id": "d7ef937fdca4",
-"title": "Mặt hàng tỷ USD đón cơ hội khi thuế xuất khẩu về 0%",
-"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUlVwRm5YWnJjVXM1VFRlb0N3QlJUdXdPeTE2TDVJUnV6RGUwMUZmOVZpTG0yNFRIOTQ3RUc3TTMwenBEeDBxd0Y4YXFNSE1rTlNzWEJud1VlRDBpRkg4MGp0Zlp6TURPQ1lyckpzM3VrY2RNajlLdXgxU1RWV29MZlR2UXhwTHpXeHQ4?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-12-27T20:36:00+07:00",
-"found": "2026-12-27T21:56:44+07:00"
-},
-{
-"id": "3981602df51c",
-"title": "Giá bất động sản chịu tác động từ quy hoạch",
-"link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVkJjT01rdHQ5YjVRMDQ0aGlQbVFrS3BIdEFXQV9HZlVOTkRta25WOEVfY3JONkNNYjVTU0hkWWx6cExOVHh1M1FHNFlDX1pTX1BfaTg4SjdjNDY0cDdFejAxTzlxMkl4WlRiZjhfZjJlOWdWN09qUDVtMlVTbWJ6dV9R?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "bds",
-"published": "2026-12-27T20:35:00+07:00",
 "found": "2026-12-27T21:56:44+07:00"
 }
 ]
