@@ -1,6 +1,6 @@
 {
-"updated": "2027-01-01T00:38:28+07:00",
-"new": 9,
+"updated": "2027-01-01T01:29:54+07:00",
+"new": 12,
 "sources": [
 {
 "name": "VnExpress",
@@ -147,7 +147,7 @@
 "cat": "xh",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=(%22b%E1%BB%A9c+x%C3%BAc%22+OR+%22nh%E1%BB%A9c+nh%E1%BB%91i%22+OR+%22ph%E1%BA%ABn+n%E1%BB%99%22+OR+%22g%C3%A2y+x%C3%B4n+xao%22)+when:2d",
 "ok": true,
-"count": 41
+"count": 40
 },
 {
 "name": "Kenh14",
@@ -199,6 +199,50 @@
 "fix_kenh14_tz": true,
 "items": [
 {
+"id": "1c55d098a7c6",
+"title": "Lừa bán 16 ha đất rừng ở Phú Quốc rồi bỏ trốn",
+"link": "https://vnexpress.net/lua-ban-16-ha-dat-rung-o-phu-quoc-roi-bo-tron-5162446.html",
+"summary": "Rao bán 16 ha đất cam kết nguồn gốc rõ ràng, không tranh chấp, Lê Hồng Phong lừa nhóm nhà đầu tư giao 9,6 tỷ đồng rồi bỏ trốn.",
+"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/31/phong-1798719224-3999-1798719261.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=oFzPc7w9Vf81m7WLXqPoLw",
+"source": "VnExpress",
+"cat": "xh",
+"published": "2027-01-01T01:24:39+07:00",
+"found": "2027-01-01T01:29:54+07:00"
+},
+{
+"id": "2b6e9b7b2267",
+"title": "Pháo hoa rực rỡ thắp sáng bầu trời đón năm mới 2027",
+"link": "https://vietnamnet.vn/phao-hoa-ruc-ro-thap-sang-bau-troi-tphcm-don-nam-moi-2027-2590294.html",
+"summary": "Trong thời khắc bước sang năm 2027, các điểm vui chơi ở trung tâm Hà Nội và TPHCM ngập tràn tiếng cười, niềm hân hoan hiện rõ trên gương mặt người dân.",
+"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2027/1/1/phao-hoa-ruc-ro-thap-sang-bau-troi-don-nam-moi-2027-120.jpg?width=0&s=n_zOhOHKjRfpt_AjDW8dZw",
+"source": "VietnamNet",
+"cat": "xh",
+"published": "2027-01-01T01:21:49+07:00",
+"found": "2027-01-01T01:29:54+07:00"
+},
+{
+"id": "8ee33d401380",
+"title": "Tin tức sáng 1-1: TP.HCM lập tổ công tác xây dựng kế hoạch về quy hoạch tầm nhìn 100 năm",
+"link": "https://tuoitre.vn/tin-tuc-sang-1-1-tphcm-lap-to-cong-tac-xay-dung-ke-hoach-ve-quy-hoach-tam-nhin-100-nam-100270101000044279.htm",
+"summary": "Tin tức đáng chú ý: TP.HCM lập tổ công tác xây dựng kế hoạch về quy hoạch tầm nhìn 100 năm; Toàn bộ 103 quỹ cổ phiếu có hiệu suất âm, dòng tiền bị rút ròng tháng thứ 25 liên tiếp; Ra mắt website hỗ trợ cai nghiện thuốc lá và thuốc lá điện tử...",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/30/mot-goc-do-thi-binh-duong-hien-dai-xanh-mat-nhieu-tien-ich-17986217453391138614017.jpg",
+"source": "Tuổi Trẻ",
+"cat": "xh",
+"published": "2027-01-01T00:39:00+07:00",
+"found": "2027-01-01T01:29:54+07:00"
+},
+{
+"id": "03f4b409ba2b",
+"title": "Petrolimex, PV Oil, SaigonPetro tăng gần 1.900 đồng/lít xăng E10RON95-III từ 0h00 ngày 1-1-2027",
+"link": "https://tuoitre.vn/petrolimex-pv-oil-saigonpetro-tang-gan-1900-dong-lit-xang-e10ron95-iii-tu-0h00-ngay-1-1-2027-100261231170255142.htm",
+"summary": "Việc áp dụng chính sách thuế VAT khiến cho các hãng kinh doanh xăng dầu đồng loạt công bố điều chỉnh giá bán kể từ 0h00 ngày 1-1-2027.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/31/hhxang-e10-17799304319242025601799-0-0-1600-2560-crop-1798710392179960158427.jpg",
+"source": "Tuổi Trẻ",
+"cat": "tc",
+"published": "2027-01-01T00:22:00+07:00",
+"found": "2027-01-01T01:29:54+07:00"
+},
+{
 "id": "8fa59f818f97",
 "title": "Kinh tế Trung Quốc năm qua: Robot nở rộ, điện mặt trời sa mạc là điểm nhấn",
 "link": "https://dantri.com.vn/kinh-doanh/kinh-te-trung-quoc-nam-qua-robot-no-ro-dien-mat-troi-sa-mac-la-diem-nhan-20270101001514657.htm",
@@ -229,7 +273,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2027-01-01T00:10:00+07:00",
-"traffic": "500+",
+"traffic": "1000+",
 "found": "2027-01-01T00:38:28+07:00"
 },
 {
@@ -423,6 +467,17 @@
 "found": "2027-01-01T00:38:28+07:00"
 },
 {
+"id": "aac72c837a97",
+"title": "Thời khắc năm mới 2027 đến gần, công nhân vẫn tất bật trên công trường metro Bến Thành - Tham Lương",
+"link": "https://tuoitre.vn/thoi-khac-nam-moi-2027-den-gan-cong-nhan-van-tat-bat-tren-cong-truong-metro-ben-thanh-tham-luong-100261231233619485.htm",
+"summary": "Thời khắc giao thừa chào đón năm mới 2027 đang đến gần nhưng công nhân tại công trường ga ngầm Tao Đàn, tuyến metro số 2 Bến Thành - Tham Lương vẫn tất bật làm việc để đảm bảo tiến độ dự án.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/31/4-1798733165613345007138-109-0-1709-2560-crop-17987348257212070961764.jpg",
+"source": "Tuổi Trẻ",
+"cat": "xh",
+"published": "2027-01-01T00:00:00+07:00",
+"found": "2027-01-01T01:29:54+07:00"
+},
+{
 "id": "bd4e57dce2b6",
 "title": "Người dân Hà Nội và TPHCM đổ ra đường rộn ràng đón thời khắc năm mới",
 "link": "https://vietnamnet.vn/ha-noi-va-tphcm-ron-rang-truoc-thoi-khac-nam-moi-2590538.html",
@@ -501,7 +556,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2026-12-31T23:50:00+07:00",
-"traffic": "200+",
+"traffic": "500+",
 "found": "2027-01-01T00:07:08+07:00"
 },
 {
@@ -515,6 +570,17 @@
 "published": "2026-12-31T23:50:00+07:00",
 "traffic": "100+",
 "found": "2027-01-01T00:22:48+07:00"
+},
+{
+"id": "13a99e659d8a",
+"title": "Ngắm những khoảnh khắc pháo hoa rực rỡ chào năm 2027 trên khắp Việt Nam",
+"link": "https://tuoitre.vn/ngam-nhung-khoanh-khac-phao-hoa-ruc-ro-chao-nam-2027-tren-khap-viet-nam-100261231203825146.htm",
+"summary": "Đúng vào thời khắc chuyển giao chào năm 2027, pháo hoa tại thủ đô Hà Nội, TP.HCM, Cần Thơ, Đà Nẵng, Phú Quốc và nhiều địa phương trên cả nước đồng loạt rực rỡ trên bầu trời",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/31/giphy-36-1798738184395754074360-0-27-270-459-crop-1798738194084541591804.gif",
+"source": "Tuổi Trẻ",
+"cat": "xh",
+"published": "2026-12-31T23:49:00+07:00",
+"found": "2027-01-01T01:29:54+07:00"
 },
 {
 "id": "065a103fbe2f",
@@ -538,6 +604,17 @@
 "cat": "xh",
 "published": "2026-12-31T23:29:12+07:00",
 "found": "2026-12-31T23:51:58+07:00"
+},
+{
+"id": "139c6b288616",
+"title": "Lễ đón giao thừa đặc biệt xúc động ở Đà Nẵng: Hàng trăm người cùng thắp nến ở hố khai quật hài cốt liệt sĩ",
+"link": "https://tuoitre.vn/le-don-giao-thua-dac-biet-xuc-dong-o-da-nang-hang-tram-nguoi-cung-thap-nen-o-ho-khai-quat-hai-cot-liet-si-100261231224745894.htm",
+"summary": "Trong những giờ phút cuối cùng của năm 2026, hàng trăm ngọn nến được thắp sáng bên những rãnh đất đang tìm kiếm hài cốt liệt sĩ tại Gò Bô, xã Thu Bồn, TP Đà Nẵng.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/31/3-17987314946591519486564-17987348044562143151300-251-295-1302-1975-crop-17987348446991865624552.jpg",
+"source": "Tuổi Trẻ",
+"cat": "xh",
+"published": "2026-12-31T23:29:00+07:00",
+"found": "2027-01-01T01:29:54+07:00"
 },
 {
 "id": "3c2fc36fcd1d",
@@ -574,6 +651,39 @@
 "found": "2026-12-31T23:51:58+07:00"
 },
 {
+"id": "a45760895c33",
+"title": "Thuế VAT trở lại 10%, người dùng tính toán lại túi tiền",
+"link": "https://tuoitre.vn/thue-vat-tro-lai-10-nguoi-dung-tinh-toan-lai-tui-tien-100261231175658713.htm",
+"summary": "Thuế giá trị gia tăng chính thức được điều chỉnh trở lại về mức 10% với nhiều hàng hóa, dịch vụ từ ngày 1-1-2027 thay mức 8%. Các nhà bán lẻ, đơn vị kinh doanh đẩy mạnh triển khai chương trình kích cầu tiêu dùng để giữ ổn định giá cả.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/31/sieu-thi-1798643665603889023444-0-0-1600-2560-crop-17987305607962082951431.jpg",
+"source": "Tuổi Trẻ",
+"cat": "tc",
+"published": "2026-12-31T23:19:00+07:00",
+"found": "2027-01-01T01:29:54+07:00"
+},
+{
+"id": "0e7594c3ff51",
+"title": "HoSE chính thức công bố quy tắc hai chỉ số mới VNPrime và VNStandard",
+"link": "https://tuoitre.vn/hose-chinh-thuc-cong-bo-quy-tac-hai-chi-so-moi-vnprime-va-vnstandard-10026123122301455.htm",
+"summary": "Hai chỉ số VNPrime và VNStandard được xây dựng nhằm phản ánh diễn biến giá cổ phiếu tại bảng chính và bảng tiêu chuẩn trên HoSE. Cả hai cùng lấy mốc cơ sở 1.000 điểm tại ngày 31-12-2026.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/31/qdi6376-17987297521782021025674-162-171-1508-2325-crop-17987307846341279466593.jpg",
+"source": "Tuổi Trẻ",
+"cat": "tc",
+"published": "2026-12-31T23:06:00+07:00",
+"found": "2027-01-01T01:29:54+07:00"
+},
+{
+"id": "8a4c90c4f7a3",
+"title": "Hóa đơn tăng đột biến trước khi thuế VAT trở lại 10%, Cục Thuế yêu cầu rà soát",
+"link": "https://tuoitre.vn/hoa-don-tang-dot-bien-truoc-khi-thue-vat-tro-lai-10-cuc-thue-yeu-cau-ra-soat-1002612312251506.htm",
+"summary": "Cục Thuế ghi nhận tình trạng xuất hóa đơn giá trị gia tăng tăng đột biến trước thời điểm kết thúc chính sách giảm 2% thuế VAT, tiềm ẩn nguy cơ gian lận thuế, gây thất thu ngân sách nhà nước.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/31/hoa-don-ngoc-phuong-17987318295781534363468-40-0-790-1200-crop-17987320596021011509549.jpg",
+"source": "Tuổi Trẻ",
+"cat": "tc",
+"published": "2026-12-31T23:05:00+07:00",
+"found": "2027-01-01T01:29:54+07:00"
+},
+{
 "id": "87702d9b170a",
 "title": "Giăng bẫy đổi tiền lẻ dịp Tết, người phụ nữ chiếm đoạt 1,46 tỷ đồng",
 "link": "https://vietnamnet.vn/giang-bay-doi-tien-le-dip-tet-nguoi-phu-nu-chiem-doat-1-46-ty-2590535.html",
@@ -583,6 +693,17 @@
 "cat": "xh",
 "published": "2026-12-31T23:04:53+07:00",
 "found": "2026-12-31T23:51:58+07:00"
+},
+{
+"id": "469b6a787940",
+"title": "Hơn 100 bạn trẻ nhặt rác xuyên đêm giao thừa, quyết tâm trả lại màu xanh cho thành phố",
+"link": "https://tuoitre.vn/hon-100-ban-tre-nhat-rac-xuyen-dem-giao-thua-quyet-tam-tra-lai-mau-xanh-cho-thanh-pho-100261231223158065.htm",
+"summary": "Hơn 100 bạn trẻ thuộc các đội hình Công viên không rác và Cộng đồng Xanh Việt Nam đã có mặt tại các điểm công cộng, bắt tay vào việc nhặt rác, tuyên truyền người dân không xả rác bừa bãi.",
+"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/31/cong-vien-khong-rac-2-17987305596611288228401-414-202-1182-1431-crop-17987339389961005006434.jpg",
+"source": "Tuổi Trẻ",
+"cat": "mxh",
+"published": "2026-12-31T23:03:00+07:00",
+"found": "2027-01-01T01:29:54+07:00"
 },
 {
 "id": "0f5607f9226c",
@@ -9351,6 +9472,17 @@
 "cat": "bds",
 "published": "2026-12-31T07:08:00+07:00",
 "found": "2026-12-31T07:30:01+07:00"
+},
+{
+"id": "65f4d5308be0",
+"title": "Nhà đầu tư lưu ý quy định mới về chứng khoán, tài sản mã hóa từ 2027",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaDdIM2NGUXhfZk5zazctdng1X2FCX0ZRakp1UmFlVEMtMUJTUWVGRHlxeXZILU5ueTZ2UkZQaVNTM3pncTN6amw4d190aTNtNU51a2xhSWF1MlhEUUFrOVRaYWtraXpiUC1VbWhsalhxTGFuUFh3ZDVlTWhlSWNXYTYzdFF2aGZFaVRhUDAxNWRVTEV4MkMzc1NQRV9BdEJpNFE?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-12-31T07:00:03+07:00",
+"found": "2027-01-01T01:29:54+07:00"
 },
 {
 "id": "07f509cfb76b",
@@ -27774,140 +27906,6 @@
 "source": "Dân Trí",
 "cat": "bds",
 "published": "2026-12-29T06:36:05+07:00",
-"found": "2026-12-29T07:30:01+07:00"
-},
-{
-"id": "39018bbb2f07",
-"title": "Người mua nhà ưu tiên điều gì nhất hiện nay?",
-"link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMkFXWmpQRTV1NWRpNzUtOVA1NlFwRy00cHZlT1U2Q3FxLXhaV1JIdXBvUGdvek9ONmhwR2FqZlRZTkpodUZQajl6MlNWb0piMnZpUHJtQ21LQVhBUUtMZk5OQmFLS0dMZTJaZHFxYmtfVXUycF9iMUk1amEzazNkSzVn?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "bds",
-"published": "2026-12-29T06:30:00+07:00",
-"found": "2026-12-29T07:30:01+07:00"
-},
-{
-"id": "761478e62931",
-"title": "Mẹ Lưu Diệc Phi ở tuổi 67: Cuộc sống kín tiếng, nhan sắc được khen lấn át con gái",
-"link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaDNxbS1LdEVEUWJLQURVM1kxMVRacVFYcjZYT1ViTFNuNURSWmR0UGw4cDZ5OV9aLWpBZ0pGNHFfajR1NkNZakZUSFpITW9IZmtmMEl0VHBlcmNLR2kzTEYzVG9qX0xET0hCLVBpcVA4Y29oZFBGYkFoWEF4Q21SZld4RDd6MnQwak1lMHgzbFlFTGZsLUJpXzkyMWtyOUlLd1Z0WnhHenRGUUxDVDU5OW1BczhCZlplYUFFX3V3NkM1N01Henc?oc=5",
-"summary": "Nguồn: Laodong.vn",
-"image": "",
-"source": "Google News",
-"cat": "xh",
-"published": "2026-12-29T06:30:00+07:00",
-"found": "2026-12-29T07:30:01+07:00"
-},
-{
-"id": "048ebc83db27",
-"title": "Nguồn cung nhà ở quanh Vành đai 3 có thể tăng gấp ba sau 4 năm",
-"link": "https://vnexpress.net/nguon-cung-nha-o-quanh-vanh-dai-3-co-the-tang-gap-ba-sau-4-nam-5158793.html",
-"summary": "Quỹ đất lớn và hạ tầng liên vùng thúc đẩy loạt khu đô thị hình thành dọc Vành đai 3, đưa nguồn cung nhà ở tại các cửa ngõ thành phố dự kiến tăng gấp ba vào năm 2030.",
-"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/23/DJI-0936-5308-1798017128.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=ZD93wH4s7FbvaRXuuxIH3g",
-"source": "VnExpress",
-"cat": "bds",
-"published": "2026-12-29T06:28:10+07:00",
-"found": "2026-12-29T07:30:01+07:00"
-},
-{
-"id": "2fd1d6dc57f1",
-"title": "Chàng trai Việt vượt bão tuyết chinh phục cô gái Italy",
-"link": "https://vnexpress.net/chang-trai-viet-vuot-bao-tuyet-chinh-phuc-co-gai-italy-5159919.html",
-"summary": "Quen nhau sau lần mượn sạc điện thoại ở Milan, Ngọc Tú, 28 tuổi và Melissa, 21 tuổi, vượt bão tuyết và khoảng cách để về Hà Nội sống.",
-"image": "https://vcdn1-giadinh.vnecdn.net/2026/12/26/a1-1798296119-3367-1798302782.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=rlfzHft9z0D7TJg1GCcyIA",
-"source": "VnExpress",
-"cat": "mxh",
-"published": "2026-12-29T06:26:00+07:00",
-"found": "2026-12-29T18:38:26+07:00"
-},
-{
-"id": "fe9817bbad39",
-"title": "Xã Sơn Linh của Quảng Ngãi chuyển mình mạnh mẽ",
-"link": "https://thanhnien.vn/xa-son-linh-cua-quang-ngai-chuyen-minh-manh-me-185261228153434281.htm",
-"summary": "Những ngày cuối năm 2026, trên những triền núi phía tây tỉnh Quảng Ngãi, xã Sơn Linh hiện lên với diện mạo tươi sáng của một vùng quê đang chuyển mình mạnh mẽ.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/28/179750620358979362637470196398777936263747019639877798342ea5327c3d57f1bf98332e57d2d-17984457573022003180260-0-123-915-1587-crop-17984520714251129306886.jpg",
-"source": "Thanh Niên",
-"cat": "xh",
-"published": "2026-12-29T06:21:00+07:00",
-"found": "2026-12-29T07:30:01+07:00"
-},
-{
-"id": "24810dea67fe",
-"title": "CSGT đề nghị chủ 452 phương tiện trong danh sách nhanh chóng nộp phạt nguội theo Nghị định 168",
-"link": "https://kenh14.vn/csgt-de-nghi-chu-452-phuong-tien-trong-danh-sach-nhanh-chong-nop-phat-nguoi-theo-nghi-dinh-168-215261228234737061.chn",
-"summary": "Phòng CSGT Công an tỉnh đề nghị các chủ phương tiện vi phạm tra cứu và liên hệ nộp phạt nguội theo quy định.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/28/avatar1798476359129-17984763595591613799817.jpg",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-29T06:20:00+07:00",
-"found": "2026-12-29T07:30:01+07:00"
-},
-{
-"id": "fc35e740b35b",
-"title": "bộ công an",
-"link": "https://bocongan.gov.vn/bai-viet/cuc-an-ninh-dieu-tra-bo-cong-an-don-nhan-danh-hieu-anh-hung-luc-luong-vu-trang-nhan-dan-lan-thu-hai-1798351312",
-"summary": "Cục An ninh điều tra, Bộ Công an đón nhận danh hiệu Anh hùng Lực lượng vũ trang nhân dân lần thứ hai (Cổng Thông tin điện tử Bộ Công an)",
-"image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQL_nLp169NsGxyo91nvQWGDK0Yp1asH3swyYOm-JE4i6dU_gCQ8xH6fIoo-6M",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-12-29T06:20:00+07:00",
-"traffic": "200+",
-"found": "2026-12-29T07:30:01+07:00"
-},
-{
-"id": "7a4cb1460853",
-"title": "Kê biên loạt bất động sản của cựu Bí thư Tỉnh ủy Bình Dương Trần Văn Nam",
-"link": "https://dantri.com.vn/phap-luat/ke-bien-loat-bat-dong-san-cua-cuu-bi-thu-tinh-uy-binh-duong-tran-van-nam-20261228204814988.htm",
-"summary": "(Dân trí) - Cơ quan điều tra đã kê biên 5 bất động sản của cựu Bí thư Tỉnh ủy Bình Dương. Đây là một phần trong số 67 bất động sản bị kê biên liên quan vụ án xảy ra tại Công ty Phú Hồng Thịnh.",
-"image": "https://cdnphoto.dantri.com.vn/mfpzun5vbQmz-Ma7dZsNiu8Rtx8=/2026/12/25/179816348511718668955814270010228059889764723040908ebb005a2fa81c14837b447ef2064b6ce-1798163522371.jpg",
-"source": "Dân Trí",
-"cat": "xh",
-"published": "2026-12-29T06:17:00+07:00",
-"found": "2026-12-29T07:30:01+07:00"
-},
-{
-"id": "404d9f308e0a",
-"title": "Nhà phố 85 m2 dành phần lớn tầng một làm khoảng trống",
-"link": "https://vnexpress.net/nha-pho-85-m2-danh-phan-lon-tang-mot-lam-khoang-trong-5161126.html",
-"summary": "Nằm trên tuyến đường đông xe cộ, ngôi nhà ba tầng được xây lùi vào trong, dành khoảng sân có mái che và hai tầng cây xanh làm vùng đệm với đường phố.",
-"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/28/6-1798447592.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=PICoG1YsMi-SZBOz7aY-SA",
-"source": "VnExpress",
-"cat": "bds",
-"published": "2026-12-29T06:13:32+07:00",
-"found": "2026-12-29T07:30:01+07:00"
-},
-{
-"id": "cbbe2be96a3c",
-"title": "câu lạc bộ bóng đá real madrid",
-"link": "https://bongda.com.vn/real-madrid-co-the-don-nico-paz-tro-lai-neu-hut-michael-olise-d860431.html",
-"summary": "Real Madrid có thể đón Nico Paz trở lại nếu hụt Michael Olise (bongda.com.vn)",
-"image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQmzgHMkAng67QCM1IuADjULLKGd-i7b5TKQyqj8Fznn1rWSi7YUKdwYz1Ll0g",
-"source": "Google Trends",
-"cat": "mxh",
-"published": "2026-12-29T06:10:00+07:00",
-"traffic": "100+",
-"found": "2026-12-29T07:30:01+07:00"
-},
-{
-"id": "408322912d03",
-"title": "“Thung lũng Silicon” 121 triệu USD ở Đà Nẵng chờ ngày hồi sinh",
-"link": "https://dantri.com.vn/bat-dong-san/thung-lung-silicon-121-trieu-usd-o-da-nang-cho-ngay-hoi-sinh-20261228153451594.htm",
-"summary": "(Dân trí) - Dự án “thung lũng Silicon” 121 triệu USD ở Đà Nẵng có nhiều hạng mục dang dở, biệt thự chuyên gia bỏ trống. Thành phố vừa bổ sung dự án vào danh mục áp dụng cơ chế đặc thù để tháo gỡ vướng mắc.",
-"image": "https://cdnphoto.dantri.com.vn/v3LlnTGc5u1tIu_--exQTJWFdyM=/2026/12/28/khu-cong-nghe-da-nanghoai-son4-1798444797299.jpg",
-"source": "Dân Trí",
-"cat": "bds",
-"published": "2026-12-29T06:06:00+07:00",
-"found": "2026-12-29T07:30:01+07:00"
-},
-{
-"id": "f183765452d2",
-"title": "Giới siêu giàu sẽ đầu tư vào đâu năm 2027?",
-"link": "https://vnexpress.net/gioi-sieu-giau-se-dau-tu-vao-dau-nam-2027-5161053.html",
-"summary": "Giới giàu vẫn chuộng cổ phiếu và vàng, nhưng sẽ tìm cách giảm phụ thuộc vào làn sóng AI toàn cầu trong năm tới.",
-"image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/28/Screenshot20261228154205-17984-3336-3548-1798447395.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=C1JXZEx-MmkhcylI5Gh57g",
-"source": "VnExpress",
-"cat": "tc",
-"published": "2026-12-29T06:03:00+07:00",
 "found": "2026-12-29T07:30:01+07:00"
 }
 ]
