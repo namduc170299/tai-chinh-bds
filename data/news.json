@@ -1,6 +1,6 @@
 {
-"updated": "2027-01-01T17:56:26+07:00",
-"new": 11,
+"updated": "2027-01-01T18:11:34+07:00",
+"new": 13,
 "sources": [
 {
 "name": "VnExpress",
@@ -147,7 +147,7 @@
 "cat": "xh",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=(%22b%E1%BB%A9c+x%C3%BAc%22+OR+%22nh%E1%BB%A9c+nh%E1%BB%91i%22+OR+%22ph%E1%BA%ABn+n%E1%BB%99%22+OR+%22g%C3%A2y+x%C3%B4n+xao%22)+when:2d",
 "ok": true,
-"count": 44
+"count": 43
 },
 {
 "name": "Kenh14",
@@ -199,6 +199,39 @@
 "fix_kenh14_tz": true,
 "items": [
 {
+"id": "2a78553d24a3",
+"title": "Công an TP.HCM khởi tố đối tượng tung tin giả 'nhóm người tấn công lây nhiễm HIV'",
+"link": "https://thanhnien.vn/cong-an-tphcm-khoi-to-doi-tuong-tung-tin-gia-nhom-nguoi-tan-cong-lay-nhiem-hiv-185270101163704257.htm",
+"summary": "Công an TP.HCM vừa khởi tố, bắt tạm giam đối tượng đăng tải thông tin sai sự thật về việc xuất hiện 'nhóm người tấn công lây nhiễm HIV' trên mạng xã hội nhằm mục đích câu like, gây hoang mang dư luận.",
+"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2027/1/1/base64-17987957954001715646968-29-0-664-1016-crop-17987958597911855106537.jpeg",
+"source": "Thanh Niên",
+"cat": "xh",
+"published": "2027-01-01T18:00:00+07:00",
+"found": "2027-01-01T18:11:34+07:00"
+},
+{
+"id": "2cd3cbe89af3",
+"title": "Khởi tố chủ kênh TikTok &apos;Hot Nhat Cao Bang&apos;",
+"link": "https://vietnamnet.vn/khoi-to-chu-kenh-tiktok-hot-nhat-cao-bang-2590664.html",
+"summary": "Quản lý 2 tài khoản TikTok cùng tên “Hot Nhat Cao Bang”, H. Bị khởi tố với cáo buộc sử dụng trí tuệ nhân tạo (AI) để biên soạn nội dung sai sự thật, đăng tải lên mạng xã hội rồi đe dọa, yêu cầu nạn nhân chuyển tiền để gỡ bài.",
+"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2027/1/1/khoi-to-chu-kenh-tiktok-hot-nhat-cao-bang-1746.jpg?width=0&s=SBe2vO7FCxJVMs0r0v1kQQ",
+"source": "VietnamNet",
+"cat": "xh",
+"published": "2027-01-01T17:58:14+07:00",
+"found": "2027-01-01T18:11:34+07:00"
+},
+{
+"id": "b6648e92dd0c",
+"title": "Những chính sách mới định hình thị trường bất động sản 2027",
+"link": "https://kenh14.vn/nhung-chinh-sach-moi-dinh-hinh-thi-truong-bat-dong-san-2027-215270101154719749.chn",
+"summary": "Năm 2027, loạt chính sách mới sẽ có hiệu lực, từ cơ chế xác định giá đất, nghĩa vụ tài chính đối với đất bỏ hoang đến huy động vốn, chuyển nhượng dự án và phát triển nhà ở xã hội, các quy định mới tác động đến cả doanh nghiệp lẫn người mua nhà.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2027/1/1/avatar1798793228057-17987932304351028504791.jpg",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2027-01-01T17:52:00+07:00",
+"found": "2027-01-01T18:11:34+07:00"
+},
+{
 "id": "2131a2ba849b",
 "title": "Khơi thông dòng vốn ngân hàng cho mục tiêu tăng trưởng hai con số",
 "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZkFneGtMaXlVQ2ZXanNZWU1MZmRyUmhzeUxvVVRMc1Bnc1h6Vm9EejZWYlI5UXhJVkE1YWtsQmhHQnhER2puc3BSZnR0bC14Nk5DOU5BWFFEYTZQb3dnSUtQVEh1Y1gwSk02NEFKbG1KeG9wTjZ2RmprNngxT2F3T1pRMW1pdm92Z3BCNEd3dklRakhtc1g4SjhReDNoakU?oc=5",
@@ -208,6 +241,17 @@
 "cat": "tc",
 "published": "2027-01-01T17:47:38+07:00",
 "found": "2027-01-01T17:56:26+07:00"
+},
+{
+"id": "418cc91954d1",
+"title": "5 lý do để hy vọng dù thế giới vẫn đang biến đổi khí hậu nghiêm trọng",
+"link": "https://dantri.com.vn/kinh-doanh/5-ly-do-de-hy-vong-du-the-gioi-van-dang-bien-doi-khi-hau-nghiem-trong-20270101174334074.htm",
+"summary": "(Dân trí) - Trái Đất vẫn nóng lên năm 2026 nhưng doanh số xe điện trên toàn thế giới cũng tăng, nhiều bang ở Mỹ mở đường cho xe điện cắm trực tiếp và một loài linh dương từng nguy cấp đã hồi sinh ngoạn mục...",
+"image": "https://cdnphoto.dantri.com.vn/Pu4SzvMsGW-M8f7mzSETtBSXaec=/2027/01/01/usa-car-cropped-1798800044647.jpg",
+"source": "Dân Trí",
+"cat": "tc",
+"published": "2027-01-01T17:46:37+07:00",
+"found": "2027-01-01T18:11:34+07:00"
 },
 {
 "id": "d0974df67a8a",
@@ -221,6 +265,17 @@
 "found": "2027-01-01T17:56:26+07:00"
 },
 {
+"id": "9a10c4566a69",
+"title": "Từ hôm nay (1/1), một số ngân hàng trừ 11.000 đồng - 100.000 đồng/tháng đối với những khách hàng sau",
+"link": "https://kenh14.vn/tu-hom-nay-1-1-mot-so-ngan-hang-tru-11000-dong-100000-dong-thang-doi-voi-nhung-khach-hang-sau-215270101175325279.chn",
+"summary": "Từ 1/1/2027, một số ngân hàng sẽ áp dụng phí mới đối với khách hàng theo hướng tăng lên so với trước đó.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2027/1/1/avatar1798800717730-179880071864872227847.jpg",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2027-01-01T17:46:00+07:00",
+"found": "2027-01-01T18:11:34+07:00"
+},
+{
 "id": "5a07f712179b",
 "title": "xsmn 1/1/27",
 "link": "https://thethaovanhoa.vn/xsmn-1-1-ket-qua-xo-so-mien-nam-hom-nay-1-1-2027-truc-tiep-xo-so-hom-nay-ngay-1-thang-1-20261231151031112.htm",
@@ -229,7 +284,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2027-01-01T17:40:00+07:00",
-"traffic": "2000+",
+"traffic": "1000+",
 "found": "2027-01-01T17:56:26+07:00"
 },
 {
@@ -242,6 +297,17 @@
 "cat": "xh",
 "published": "2027-01-01T17:38:00+07:00",
 "found": "2027-01-01T17:56:26+07:00"
+},
+{
+"id": "a8fc486ab77c",
+"title": "Elon Musk giàu nhất thế giới với tài sản 953,2 tỷ USD, vượt vốn hóa Samsung",
+"link": "https://dantri.com.vn/kinh-doanh/elon-musk-giau-nhat-the-gioi-voi-tai-san-9532-ty-usd-vuot-von-hoa-samsung-20270101165710607.htm",
+"summary": "(Dân trí) - Sau một năm tài sản tăng thêm 226,9 tỷ USD, tỷ phú Mỹ Elon Musk tiếp tục bỏ xa các đối thủ, với khoảng cách gần 566 tỷ USD so với người giàu thứ hai thế giới Jeff Bezos.",
+"image": "https://cdnphoto.dantri.com.vn/0CiRpOsb293GCLw-13ilk9b-ja4=/2027/01/01/musk-cropped-1798797190234.jpg",
+"source": "Dân Trí",
+"cat": "tc",
+"published": "2027-01-01T17:36:12+07:00",
+"found": "2027-01-01T18:11:34+07:00"
 },
 {
 "id": "a5b687355e2d",
@@ -557,6 +623,17 @@
 "found": "2027-01-01T17:41:18+07:00"
 },
 {
+"id": "c0892cc1be79",
+"title": "Nhiều điểm miễn phí vé ở Hà Nội đông nghịt khách ngày đầu năm",
+"link": "https://vnexpress.net/nhieu-diem-mien-phi-ve-o-ha-noi-dong-nghit-khach-ngay-dau-nam-5162611.html",
+"summary": "Khách xếp hàng khoảng 300 m chờ vào Nhà tù Hỏa Lò, nối nhau qua cầu Thê Húc khi Hà Nội miễn phí vé 17 điểm tham quan ngày 1/1.",
+"image": "https://vcdn1-dulich.vnecdn.net/2027/01/01/cauthehuc-1798797341.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=QAPEIxAy8HNNaxOLYPmqrw",
+"source": "VnExpress",
+"cat": "mxh",
+"published": "2027-01-01T16:38:53+07:00",
+"found": "2027-01-01T18:11:34+07:00"
+},
+{
 "id": "51cb27aa7490",
 "title": "Từ năm 2027, thay đổi tiêu chí xác định ngân hàng quy mô lớn",
 "link": "https://cafef.vn/tu-nam-2027-thay-doi-tieu-chi-xac-dinh-ngan-hang-quy-mo-lon-188270101163655425.chn",
@@ -782,6 +859,17 @@
 "found": "2027-01-01T17:41:18+07:00"
 },
 {
+"id": "10ba1b395afc",
+"title": "Hơn 1,3 tấn giấy được thả xuống Quảng trường Thời đại đón năm mới",
+"link": "https://vnexpress.net/hon-1-3-tan-giay-duoc-tha-xuong-quang-truong-thoi-dai-don-nam-moi-5162641.html",
+"summary": "Đúng thời khắc giao thừa, 100 tình nguyện viên đồng loạt tung giấy màu xuống đám đông, mang theo hàng chục nghìn điều ước từ khắp thế giới.",
+"image": "https://vcdn1-vnexpress.vnecdn.net/2027/01/01/Sequence02ezgifcomoptimize-179-4091-4672-1798787949.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=WnWVhmzvG7wvqx-p9cIMZA&t=image",
+"source": "VnExpress",
+"cat": "mxh",
+"published": "2027-01-01T16:12:48+07:00",
+"found": "2027-01-01T18:11:34+07:00"
+},
+{
 "id": "c5aa1a22e040",
 "title": "Bịa tin '21 người nhiễm HIV dùng hung khí lây bệnh' để câu view",
 "link": "https://vnexpress.net/bia-tin-21-nguoi-nhiem-hiv-dung-hung-khi-lay-benh-de-cau-view-5162659.html",
@@ -958,6 +1046,17 @@
 "found": "2027-01-01T17:41:18+07:00"
 },
 {
+"id": "5f5cdb0c0cda",
+"title": "Huỳnh Hiểu Minh hát 'Bến Thượng Hải' đón 2027",
+"link": "https://vnexpress.net/huynh-hieu-minh-hat-ben-thuong-hai-don-2027-5162627.html",
+"summary": "Tài tử Trung Quốc Huỳnh Hiểu Minh làm mới \"Bến Thượng Hải\", ca khúc chủ đề phim do anh đóng chính, trong đêm nhạc tạm biệt 2026.",
+"image": "https://vcdn1-giaitri.vnecdn.net/2027/01/01/minh-1798789126-6492-1798789475.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Up6kOiz3B0mq2CGADORecA",
+"source": "VnExpress",
+"cat": "mxh",
+"published": "2027-01-01T15:42:48+07:00",
+"found": "2027-01-01T18:11:34+07:00"
+},
+{
 "id": "cacc14f6fcbe",
 "title": "Ba đô thị nào ở Ninh Bình được tập trung phát triển?",
 "link": "https://cafef.vn/ba-do-thi-nao-o-ninh-binh-duoc-tap-trung-phat-trien-18827010114570569.chn",
@@ -1099,6 +1198,17 @@
 "cat": "tc",
 "published": "2027-01-01T15:31:00+07:00",
 "found": "2027-01-01T17:41:18+07:00"
+},
+{
+"id": "0796efe3bfcf",
+"title": "Drama ngày 1/1: Náo loạn tin nam ca sĩ ai cũng biết mặt hủy hôn 1 ngày trước đám cưới",
+"link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOX05oWmlaY2M1THJsa1MxUVNBVG5DY2RHcUR3Sy0ySmdjcmJneUZ4RHRHU3U4N0pOZ0hnM0NXQXZFQ0ZUVWVoQXFrRmlNbWtUVFFkTXNnNGthRExnekU1SzFud0YySTZQa2pxUmdLS3YtVjNCR2JERlEzSW8wVTd4bExMMVVrUHZJbkpwUmVvMjJwZFUwdFNOUGxZYW91cVJxM0xzVzM3aVh2aGk4R0pwWDNzUW8zZlRlQmtiR25LMWFjdVJY?oc=5",
+"summary": "Nguồn: aFamily",
+"image": "",
+"source": "Google News",
+"cat": "xh",
+"published": "2027-01-01T15:31:00+07:00",
+"found": "2027-01-01T18:11:34+07:00"
 },
 {
 "id": "05c2d1994b9a",
@@ -1343,6 +1453,17 @@
 "found": "2027-01-01T17:41:18+07:00"
 },
 {
+"id": "1eebd1fd6a84",
+"title": "Công ty Trung Quốc ra mắt robot thần tượng",
+"link": "https://vnexpress.net/cong-ty-trung-quoc-ra-mat-robot-than-tuong-5162508.html",
+"summary": "Công ty Agibot giới thiệu Nora, robot hình người nữ có khả năng biểu diễn trên sân khấu, phục vụ các hoạt động giải trí và quảng bá.",
+"image": "https://vcdn1-vnexpress.vnecdn.net/2027/01/01/nora-1798742284-6589-1798743021.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=BfVnbWzJQ8bUDJ-C5JDlLA",
+"source": "VnExpress",
+"cat": "mxh",
+"published": "2027-01-01T15:00:00+07:00",
+"found": "2027-01-01T18:11:34+07:00"
+},
+{
 "id": "a4579a9221bb",
 "title": "Mục sở thị đại lộ rộng 120 m đang thành hình ở phía Nam Hà Nội",
 "link": "https://cafef.vn/muc-so-thi-dai-lo-rong-120-m-dang-thanh-hinh-o-phia-nam-ha-noi-18827010113225457.chn",
@@ -1451,6 +1572,17 @@
 "cat": "xh",
 "published": "2027-01-01T14:51:00+07:00",
 "found": "2027-01-01T17:41:18+07:00"
+},
+{
+"id": "5117b033a1c8",
+"title": "Triều Tiên 'thử thành công' lá chắn tên lửa đạn đạo",
+"link": "https://vnexpress.net/trieu-tien-thu-thanh-cong-la-chan-ten-lua-dan-dao-5162619.html",
+"summary": "Ông Kim Jong-un tuyên bố hệ thống phòng không Triều Tiên sản xuất đã hoàn thành \"nhiệm vụ khó khăn\" là bắn hạ nhiều loại tên lửa đạn đạo.",
+"image": "https://vcdn1-vnexpress.vnecdn.net/2027/01/01/Tnlaphngkhng-1798786304-4595-1798787006.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=fspOI_6Ww8kcrlGNgaROww",
+"source": "VnExpress",
+"cat": "mxh",
+"published": "2027-01-01T14:50:32+07:00",
+"found": "2027-01-01T18:11:34+07:00"
 },
 {
 "id": "fd6e55e3594e",
@@ -1595,7 +1727,7 @@
 "source": "Google Trends",
 "cat": "mxh",
 "published": "2027-01-01T14:10:00+07:00",
-"traffic": "10000+",
+"traffic": "500+",
 "found": "2027-01-01T17:56:26+07:00"
 },
 {
@@ -9594,6 +9726,17 @@
 "cat": "tc",
 "published": "2026-12-31T15:08:00+07:00",
 "found": "2026-12-31T19:30:00+07:00"
+},
+{
+"id": "90f41bfa20ec",
+"title": "Kinh tế thế giới chao đảo giữa cú sốc năng lượng, núi nợ và cơn sốt AI",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUm0zQm1WZERidnpNejV0cEh1OUx0ajVqdjNRT1pwUDdySk5UUk1zdHUzVndRMFJfOGNRREtmMExYR1JvNk9YUk5jdW00UGJWMTl5cmRIWnByaWhDRjlfZXlCMTVGSFdSSUgzNDY3bFFRNExDbTk4SHE2TzhlaVBJQzlJZlpQRGl1aGo4R3N0aUZMdmRhNEVtSmVBOTJnQ3hRVmxYQw?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2026-12-31T15:08:00+07:00",
+"found": "2027-01-01T18:11:34+07:00"
 },
 {
 "id": "f60056869bde",
@@ -27793,149 +27936,6 @@
 "cat": "tc",
 "published": "2026-12-29T17:27:00+07:00",
 "found": "2026-12-30T19:30:02+07:00"
-},
-{
-"id": "3e567c5c53ac",
-"title": "VN-Index tăng gần 15 điểm nhờ lực cầu trở lại nhóm cổ phiếu vốn hóa lớn",
-"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdjlOZjB4bGhLenBBeGtRRVFudVZtTEZybTR1eUZiNE5QZ1hOSDJRTTRqU0JUOFNrdk1od09DR1BtUnpxekozamlHejhDaUlpbnVRQ2laUllrZkwyZDVSQzM0N3BmMnRJbXh5MTFPMy1aVEd1M19SeV9rTmZZbU9FMEpmRGlMN3d0a0x5VzJaZnhVU2l0TlZzUzVQaFktdEpjWVpzTFNRcw?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-12-29T17:26:00+07:00",
-"found": "2026-12-29T18:38:26+07:00"
-},
-{
-"id": "bc38659f38c4",
-"title": "Tuyên án tử hình kẻ tạt xăng đốt nhà, giết gia đình người tình ở Gia Lai",
-"link": "https://thanhnien.vn/tuyen-an-tu-hinh-ke-tat-xang-dot-nha-giet-gia-dinh-nguoi-tinh-o-gia-lai-18526122916045594.htm",
-"summary": "Thấy bạn gái cũ ngủ cùng chồng cũ và con nhỏ tại tiệm spa, Nguyễn Anh Duy mua khoảng 20 lít xăng đổ vào nhà rồi châm lửa đốt khiến 2 người tử vong, cháu bé bỏng nặng. TAND tỉnh Gia Lai tuyên phạt Duy án tử hình.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/29/edit-tnw-z8651731303166c9b07a5e127dc79d5379d299c07f034f-17985346125961506441038-0-34-361-612-crop-1798534956280344962863.jpeg",
-"source": "Thanh Niên",
-"cat": "xh",
-"published": "2026-12-29T17:21:00+07:00",
-"found": "2026-12-29T18:38:26+07:00"
-},
-{
-"id": "0f877e57bcb7",
-"title": "Thị trường vàng năm 2027: Khó lặp lại chu kỳ tăng nóng",
-"link": "https://cafef.vn/thi-truong-vang-nam-2027-kho-lap-lai-chu-ky-tang-nong-188261229164419085.chn",
-"summary": "Sau một năm tăng nóng rồi điều chỉnh mạnh, thị trường vàng bước sang năm 2027 với nhiều yếu tố đan xen, từ diễn biến chính sách tiền tệ toàn cầu đến những thay đổi trong hành lang pháp lý quản lý thị trường vàng trong nước.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/29/avatar1798537399058-17985373996231689790770.jpg",
-"source": "CafeF",
-"cat": "tc",
-"published": "2026-12-29T17:20:00+07:00",
-"found": "2026-12-29T18:38:26+07:00"
-},
-{
-"id": "395a580c8bf9",
-"title": "Người dân bức xúc khi Quốc lộ 1A qua Quảng Ngãi bị đào bóc cả tháng vẫn chưa trải nhựa xong - Tuổi trẻ Online",
-"link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVUVRVXoxQWZlVFU0WlhTb0hVd2ZMWlAyN3BKalhWRXpsQmJqQW1Ibi1wdjlfUXo0aE03M1lWUUZ5NzRZcU5FdWFmRjJjYUc4VHBNZU1USVVwdVJ4X3dkRXBnVkhVU1ZHaTMzc3ZxcjZIQVZYZ2dwM01UMFk1ZXREZDJGaG0tbk54OG9hbzJFQ0dfb1dfVjFiR3Q5RHhhVGhxUmZOUVk4SXpTcVM2TFpadFROd2tZSXgxYzVyTHZvdUpfZmgtYXc?oc=5",
-"summary": "Nguồn: Tuổi Trẻ",
-"image": "",
-"source": "Google News",
-"cat": "xh",
-"published": "2026-12-29T17:18:00+07:00",
-"found": "2026-12-29T18:38:26+07:00"
-},
-{
-"id": "8a5a7552a0cb",
-"title": "Người nộp thuế lưu ý đăng ký người phụ thuộc trước ngày 31.12",
-"link": "https://thanhnien.vn/nguoi-nop-thue-luu-y-dang-ky-nguoi-phu-thuoc-truoc-ngay-3112-185261229170936895.htm",
-"summary": "Thuế TP.HCM vừa có lưu ý cá nhân nộp thuế thực hiện đăng ký và nộp hồ sơ chứng minh người phụ thuộc trước ngày 31.12.2026.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/29/edit-dsc03145-1798110055797711435886-54-0-1654-2560-crop-17985388450771985779964.jpeg",
-"source": "Thanh Niên",
-"cat": "tc",
-"published": "2026-12-29T17:17:00+07:00",
-"found": "2026-12-29T18:38:26+07:00"
-},
-{
-"id": "5c50d01f8a20",
-"title": "Chuyện của 3 nhân chứng lịch sử trong lễ an táng hài cốt liệt sĩ tìm thấy ở Gò Mồ",
-"link": "https://tuoitre.vn/chuyen-cua-3-nhan-chung-lich-su-trong-le-an-tang-hai-cot-liet-si-tim-thay-o-go-mo-100261229152233478.htm",
-"summary": "Ba người đàn ông tóc bạc lặng lẽ dõi theo từng phần mộ vừa được tìm thấy ở Gò Mồ. Hơn sáu thập niên trước, họ đã chứng kiến những bộ đội ngã xuống trong trận đánh đồn An Hòa.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/29/base64-1798532461660196468902-1798540408114301075043-0-53-1178-1937-crop-17985404672202023668157.jpeg",
-"source": "Tuổi Trẻ",
-"cat": "xh",
-"published": "2026-12-29T17:17:00+07:00",
-"found": "2026-12-29T18:53:37+07:00"
-},
-{
-"id": "20bf23cf37b4",
-"title": "Xe tải chèn ôtô 5 chỗ trên cao tốc TP HCM - Trung Lương",
-"link": "https://vnexpress.net/xe-dau-keo-chen-ep-oto-con-cao-toc-tp-hcm-trung-luong-5161550.html",
-"summary": "Xe tải và ôtô 5 chỗ liên tục tạt đầu, lấn làn khẩn cấp trên cao tốc TP HCM - Trung Lương, buộc các xe phía sau giảm tốc độ tránh va chạm.",
-"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/29/Sequence01-1798537921-8441-1798538083.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=OYahCZHBtftfNLuT9d8MRg&t=image",
-"source": "VnExpress",
-"cat": "xh",
-"published": "2026-12-29T17:14:09+07:00",
-"found": "2026-12-29T18:38:26+07:00"
-},
-{
-"id": "1f94b1b80ff9",
-"title": "Xe tải chèn ôtô 7 chỗ trên cao tốc TP HCM - Trung Lương",
-"link": "https://vnexpress.net/xe-tai-chen-oto-7-cho-tren-cao-toc-tp-hcm-trung-luong-5161550.html",
-"summary": "Xe tải và ôtô 7 chỗ liên tục tạt đầu, lấn làn khẩn cấp trên cao tốc TP HCM - Trung Lương, buộc các xe phía sau giảm tốc độ tránh va chạm.",
-"image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/29/Sequence01-1798537921-8441-1798538083.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=OYahCZHBtftfNLuT9d8MRg&t=image",
-"source": "VnExpress",
-"cat": "xh",
-"published": "2026-12-29T17:14:09+07:00",
-"found": "2026-12-30T01:30:12+07:00"
-},
-{
-"id": "2969a534f8bb",
-"title": "Người đàn ông bị bắt sau gần 9 năm trốn truy nã do lừa xin việc vào các bệnh viện ở Cần Thơ",
-"link": "https://tuoitre.vn/nguoi-dan-ong-bi-bat-sau-gan-9-nam-tron-truy-na-do-lua-xin-viec-vao-cac-benh-vien-o-can-tho-100261229164616001.htm",
-"summary": "Sau gần 9 năm trốn truy nã qua nhiều địa phương, người đàn ông lừa xin việc vào bệnh viện ở TP Cần Thơ, chiếm đoạt 123 triệu đồng của 3 người đã bị bắt giữ.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/29/screenshot-2026-12-29-at-163954-17985372068631090587290-28-0-884-1370-crop-1798539299855343687747.png",
-"source": "Tuổi Trẻ",
-"cat": "xh",
-"published": "2026-12-29T17:13:00+07:00",
-"found": "2026-12-29T18:53:37+07:00"
-},
-{
-"id": "84fc41c5bbc2",
-"title": "Tổng giám đốc Công ty Triệu Nụ Cười khai lý do thu gần 34 tỷ đồng từ QFS",
-"link": "https://dantri.com.vn/phap-luat/tong-giam-doc-cong-ty-trieu-nu-cuoi-khai-ly-do-thu-gan-34-ty-dong-tu-qfs-20261229165332594.htm",
-"summary": "(Dân trí) - Tại tòa, Tổng Giám đốc Công ty Triệu Nụ Cười Hồ Quốc Thân phủ nhận việc bán \"đồng tiền lượng tử\" QFS. Bị cáo cho rằng những khoản tiền người dân chuyển cho mình chỉ là giao ước niềm tin.",
-"image": "https://cdnphoto.dantri.com.vn/167_X3MGJtmHITx3fCFbYHwImSo=/2026/12/29/cacbicao-cropped-1798537798160.jpg",
-"source": "Dân Trí",
-"cat": "xh",
-"published": "2026-12-29T17:12:45+07:00",
-"found": "2026-12-29T18:38:26+07:00"
-},
-{
-"id": "a2289f984414",
-"title": "Đếm ngược 6 tháng áp dụng Luật Nhà ở 2026: Người mua nhà nên chuẩn bị gì từ bây giờ?",
-"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTW1FcXN3ZFhYNXNTUDEycU9xZ3E4dHI1RVdvLXp2RU9CNW9Sd19QMmF4aDZZa09YcWdNZHI4QUFwSkxBUzBGejNmNzBLeXlCcmtlams1U3hjNHpVUjZGT0ZfMmk3Ynh6RnZxZ1p6VkVnZnIxajN4dTY2aDUyZmtSLXR0Qjl2VXM0Z3FMbzU0Rlh3X2c4WjVJdDdTZ2RqQ0VCUUgyNk1hRzdfWlBYUnpPWUIwd1hrUQ?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "bds",
-"published": "2026-12-29T17:12:43+07:00",
-"found": "2026-12-29T18:38:26+07:00"
-},
-{
-"id": "40b10936d082",
-"title": "Miễn thuế nhập khẩu đơn hàng online không quá 1 triệu: Mức trần 48 triệu đồng/năm có đủ chặn chia nhỏ đơn hàng?",
-"link": "https://tuoitre.vn/mien-thue-nhap-khau-don-hang-online-khong-qua-1-trieu-muc-tran-48-trieu-dong-nam-co-du-chan-chia-nho-don-hang-10026122916401137.htm",
-"summary": "Ngoài nỗi lo lệch chi phí, giới kinh doanh cũng đặt câu hỏi liệu mức trần 48 triệu đồng/năm cho mỗi cá nhân có ngăn được cảnh chia nhỏ đơn hàng để nhập về bán lại, và quy định mới sẽ tác động ra sao đến tốc độ giao hàng?",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/29/mua-sam-online-giao-hang-dthien-17985370662801866586274-177-0-1777-2560-crop-1798537109453101014236.jpg",
-"source": "Tuổi Trẻ",
-"cat": "tc",
-"published": "2026-12-29T17:12:00+07:00",
-"found": "2026-12-29T18:53:37+07:00"
-},
-{
-"id": "22d8f0aebd70",
-"title": "Thị trường vàng năm 2027: Khó lặp lại chu kỳ tăng nóng",
-"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMkZUVHFqdzZLR1ZLNVFna0N0OEZtMXlqYS1CNjBYMWFPajBXVEFZR3h6c0RJZXdDTXJNaVdzem5zd3pqdktmTW9ya1dGMnhiNlNwU3Z0WjRZNVJaYVdQMEg4VlVKNVE1YUhLcVQ3Y1ZMNkZKUmdQY3dfWVpJUkw5UElxZ0RtWHFtNk82WTFMWQ?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-12-29T17:11:09+07:00",
-"found": "2026-12-29T18:38:26+07:00"
 }
 ]
 }
