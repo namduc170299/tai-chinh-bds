@@ -1,6 +1,6 @@
 {
-"updated": "2027-01-02T13:28:34+07:00",
-"new": 8,
+"updated": "2027-01-02T13:43:45+07:00",
+"new": 9,
 "sources": [
 {
 "name": "VnExpress",
@@ -147,7 +147,7 @@
 "cat": "xh",
 "url": "https://news.google.com/rss/search?hl=vi&gl=VN&ceid=VN:vi&q=(%22b%E1%BB%A9c+x%C3%BAc%22+OR+%22nh%E1%BB%A9c+nh%E1%BB%91i%22+OR+%22ph%E1%BA%ABn+n%E1%BB%99%22+OR+%22g%C3%A2y+x%C3%B4n+xao%22)+when:2d",
 "ok": true,
-"count": 36
+"count": 37
 },
 {
 "name": "Kenh14",
@@ -198,6 +198,83 @@
 },
 "fix_kenh14_tz": true,
 "items": [
+{
+"id": "78f6208c0775",
+"title": "Phát hiện cá sấu nổi trên sông, chính quyền cảnh báo khẩn",
+"link": "https://vietnamnet.vn/phat-hien-ca-sau-tren-song-o-tay-ninh-chinh-quyen-canh-bao-khan-2590768.html",
+"summary": "UBND xã Khánh Hưng (tỉnh Tây Ninh) vừa phát thông báo cảnh báo người dân chủ động phòng tránh sau khi ghi nhận một cá thể cá sấu trưởng thành nổi trên sông Cái Cỏ.",
+"image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2027/1/2/phat-hien-ca-sau-chinh-quyen-canh-bao-khan-517.jpg?width=0&s=HY9_yGE26uGLfi4U7fmShQ",
+"source": "VietnamNet",
+"cat": "xh",
+"published": "2027-01-02T13:33:32+07:00",
+"found": "2027-01-02T13:43:45+07:00"
+},
+{
+"id": "fbaf018dd9aa",
+"title": "Gần 1,2 triệu thí sinh thi bằng lái xe ở TP.HCM: Khoảng 62% thi đậu",
+"link": "https://thanhnien.vn/gan-12-trieu-thi-sinh-thi-bang-lai-xe-o-tphcm-khoang-62-thi-dau-185270102130753815.htm",
+"summary": "Năm 2026, Phòng CSGT Công an TP.HCM phối hợp tổ chức 1.676 kỳ sát hạch bằng lái xe cho gần 1,2 triệu thí sinh, với tỷ lệ đạt chung khoảng 62%.",
+"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2027/1/2/tnw-tnw-sat-hach-1-17988699274041212170949-72-0-1672-2560-crop-1798870025380202467709-17988700402521337502790.jpg",
+"source": "Thanh Niên",
+"cat": "xh",
+"published": "2027-01-02T13:30:00+07:00",
+"found": "2027-01-02T13:43:45+07:00"
+},
+{
+"id": "af03c39b6cde",
+"title": "Hơn 18.000 người thi công các dự án APEC ở Phú Quốc xuyên Tết",
+"link": "https://cafef.vn/hon-18000-nguoi-thi-cong-cac-du-an-apec-o-phu-quoc-xuyen-tet-188270102122835582.chn",
+"summary": "TPO - Trong những ngày nghỉ Tết Dương lịch 2027, hơn 18.000 nhân sự vẫn miệt mài làm việc trên các công trường phục vụ APEC 2027 tại Phú Quốc, An Giang, quyết tâm đẩy nhanh tiến độ các dự án trọng điểm.",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2027/1/2/avatar1798867678380-1798867679496887155205.webp",
+"source": "CafeF",
+"cat": "bds",
+"published": "2027-01-02T13:28:00+07:00",
+"found": "2027-01-02T13:43:45+07:00"
+},
+{
+"id": "8cca5a9a4756",
+"title": "Đầu năm lên Măng Đen có gì mà du khách mê mẩn?",
+"link": "https://cafef.vn/dau-nam-len-mang-den-co-gi-ma-du-khach-me-man-188270102122733034.chn",
+"summary": "Không chỉ cuốn hút bởi khí hậu mát mẻ và vẻ đẹp hoang sơ của núi rừng, Măng Đen, tỉnh Quảng Ngãi những ngày đầu năm 2027 còn níu chân du khách bằng hương cà phê cao nguyên, những phiên chợ đậm sắc màu bản địa và không gian nghệ thuật sôi động giữa đại ngàn.",
+"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2027/1/2/avatar1798867611423-17988676123551206844235.webp",
+"source": "CafeF",
+"cat": "bds",
+"published": "2027-01-02T13:27:00+07:00",
+"found": "2027-01-02T13:43:45+07:00"
+},
+{
+"id": "1693040aaa0d",
+"title": "Khởi tố quản lý, vận hành Nguyễn Như Mạnh SN 1997",
+"link": "https://kenh14.vn/khoi-to-quan-ly-van-hanh-nguyen-nhu-manh-sn-1997-215270102130412974.chn",
+"summary": "Để tổ chức hoạt động, Huy mua máy tính, thuê Nguyễn Như Mạnh quản lý, vận hành việc cho vay trực tuyến.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2027/1/2/avatar1798869746342-1798869746885649424281.jpg",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2027-01-02T13:27:00+07:00",
+"found": "2027-01-02T13:43:45+07:00"
+},
+{
+"id": "81e43adda714",
+"title": "Trung Quốc trước bài toán thích ứng khí hậu trị giá 500 tỷ USD",
+"link": "https://dantri.com.vn/kinh-doanh/trung-quoc-truoc-bai-toan-thich-ung-khi-hau-tri-gia-500-ty-usd-20270101074245388.htm",
+"summary": "(Dân trí) - Thời tiết cực đoan đặt Trung Quốc trước sức ép ngày càng lớn về thích ứng khí hậu, chi phí có thể vượt 500 tỷ USD/năm đến 2035.",
+"image": "https://cdnphoto.dantri.com.vn/pSzHR5tlNqdatPI9tVGZPJc0ZoM=/2027/01/02/rung-tq-cropped-1798871034386.jpg",
+"source": "Dân Trí",
+"cat": "tc",
+"published": "2027-01-02T13:26:11+07:00",
+"found": "2027-01-02T13:43:45+07:00"
+},
+{
+"id": "ae7378e9d288",
+"title": "Khởi tố trợ lý, phiên dịch Trịnh Thị Như Nguyệt SN 1999",
+"link": "https://kenh14.vn/khoi-to-tro-ly-phien-dich-trinh-thi-nhu-nguyet-sn-1999-215270102133246339.chn",
+"summary": "Tháng 11/2024, Tong Wenhua thuê Trịnh Thị Như Nguyệt làm trợ lý, phiên dịch và phụ trách một số khách hàng đầu ra.",
+"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2027/1/2/avatar1798871536666-17988715370531944613373.jpeg",
+"source": "Kenh14",
+"cat": "xh",
+"published": "2027-01-02T13:25:00+07:00",
+"found": "2027-01-02T13:43:45+07:00"
+},
 {
 "id": "4ee1dc35bf4b",
 "title": "Trong tháng 1, người có nhà cho thuê cần kiểm tra ngay điều này",
@@ -943,6 +1020,17 @@
 "cat": "xh",
 "published": "2027-01-02T10:49:00+07:00",
 "found": "2027-01-02T12:58:10+07:00"
+},
+{
+"id": "dca64e90755d",
+"title": "Đề xuất cho phép quỹ tín dụng nhân dân hoạt động trên địa bàn tối đa 3 xã sau sáp nhập, hợp nhất",
+"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPN1hxb3ZiWVN4blcyYmpvVlF5ejNDZU1EdjRpSi12REZiNFBYY0VQVS1ibl9OQjB6UG5UZmlZcFppaVBRdUhvdWVHbDduYVVzMndxQU5uOWUwTEQ3dkw5RUN4OXVGNDR0R3BkTzRLeWt1Vks3SWViYnRHOVhyeFVqTm8xU1JVemdKNjVXWnJEcEJqZ2J5UlMxa3Brb1FmbjVUcHF6YjVFLU1VVWdhTWpFVUNNVXFDTnlHSWR3dzhQeFNNemYzbE1n?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2027-01-02T10:45:33+07:00",
+"found": "2027-01-02T13:43:45+07:00"
 },
 {
 "id": "aee322752f92",
@@ -3931,6 +4019,17 @@
 "cat": "xh",
 "published": "2027-01-01T17:02:00+07:00",
 "found": "2027-01-01T17:41:18+07:00"
+},
+{
+"id": "24413ac8f9d4",
+"title": "Năm 2026, tài sản của tỷ phú USD Việt Nam thay đổi thế nào?",
+"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYnBQbmJUTFdfOGtTdVFmMlBPdTRULWZnWTVnSmRhMHg4Ym1Fbk02YjdzY2I1bkRKdDBPc0p4eVR2S3p4NkxKS2JaS1lvamNoYU50YVRucUVHY09PcFR5dEFPSDZzdTU4UThKLTV3dEtQZzhEYlFsTFpteWZzYlUzSERaRVFzYm9PVnNka001ai1sRTdE?oc=5",
+"summary": "",
+"image": "",
+"source": "Báo Mới",
+"cat": "tc",
+"published": "2027-01-01T17:00:00+07:00",
+"found": "2027-01-02T13:43:45+07:00"
 },
 {
 "id": "0169cf92f838",
@@ -27851,105 +27950,6 @@
 "cat": "tc",
 "published": "2026-12-30T08:48:00+07:00",
 "found": "2026-12-30T09:01:31+07:00"
-},
-{
-"id": "57e88d5069f4",
-"title": "24/31 dự án nhà ở tại Hưng Yên chưa nộp tiền sử dụng đất",
-"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbFp5THk4Q211ZnlaUm1tYW5XOVRRUWt1UjMwaFE4Z2lpY2JjaUNha1I0U0hVOUk1dkJlTEVFMVdzWXlWYk0zb1FkZWlwNDd5bFg3dHptQllsdDZUUDRFV3Y1clVBLTRXeVZmV2Z2N25XblUwZzhvMmU5ek9EMkRVQ2h6c1RSOUJ3b1JMTUl0Qkg5UWs?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "bds",
-"published": "2026-12-30T08:47:50+07:00",
-"found": "2026-12-31T07:30:01+07:00"
-},
-{
-"id": "7c3524ba8d82",
-"title": "Chứng khoán 2026: Những con số đáng chú ý trong một năm khó kiếm lời",
-"link": "https://tuoitre.vn/chung-khoan-2026-nhung-con-so-dang-chu-y-trong-mot-nam-kho-kiem-loi-100261230072129114.htm",
-"summary": "Năm 2026 đánh dấu nhiều bước tiến của chứng khoán Việt Nam, từ nâng hạng đến tổ chức lại thị trường cổ phiếu niêm yết. Thế nhưng với nhiều nhà đầu tư, đây lại là một năm chật vật tìm kiếm lợi nhuận.",
-"image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/30/qdi0659-17985888276061712728238-93-0-1693-2560-crop-1798589107399940425551.jpg",
-"source": "Tuổi Trẻ",
-"cat": "tc",
-"published": "2026-12-30T08:45:00+07:00",
-"found": "2026-12-30T09:01:31+07:00"
-},
-{
-"id": "7bc5a100bb38",
-"title": "Ra lệnh bắt tạm giam nhân viên điện lực Hoàng Thiết Đồng SN 1991",
-"link": "https://kenh14.vn/ra-lenh-bat-tam-giam-nhan-vien-dien-luc-hoang-thiet-dong-sn-1991-215261230085227927.chn",
-"summary": "Bị can Hoàng Thiết Đồng cùng 2 đối tượng khác bị khởi tố, bắt tạm giam về hành vi trộm cắp dây cáp điện.",
-"image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/30/avatar1798595221700-1798595222369135776031.jpg",
-"source": "Kenh14",
-"cat": "xh",
-"published": "2026-12-30T08:45:00+07:00",
-"found": "2026-12-30T09:01:31+07:00"
-},
-{
-"id": "3d3a0b77242b",
-"title": "Mẹ ở Hà Nội chia sẻ sau 5 năm sống ở chung cư: Có 6 cái sướng tuy nhỏ nhưng hưởng quen rồi khó bỏ",
-"link": "https://cafef.vn/me-o-ha-noi-chia-se-sau-5-nam-song-o-chung-cu-co-6-cai-suong-tuy-nho-nhung-huong-quen-roi-kho-bo-188261229073707906.chn",
-"summary": "Sống ở chung cư vài năm mới thấy, chính những tiện ích tưởng chừng nhỏ nhặt lại khiến cuộc sống hằng ngày nhàn hơn rất nhiều.",
-"image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/29/avatar1798504609186-17985046096291223772441.png",
-"source": "CafeF",
-"cat": "bds",
-"published": "2026-12-30T08:43:00+07:00",
-"found": "2026-12-30T08:46:20+07:00"
-},
-{
-"id": "ef829fc0aa91",
-"title": "Ba thập niên gắn bó của vợ chồng nghệ sĩ Trung Anh",
-"link": "https://vnexpress.net/ba-thap-nien-gan-bo-cua-vo-chong-nghe-si-trung-anh-5161179.html",
-"summary": "Diễn viên Trung Anh cho biết ông ít nói, vụng về còn vợ kém 10 tuổi lại quảng giao, đảm đang, họ tận dụng quy luật bù trừ để hòa hợp.",
-"image": "https://vcdn1-giaitri.vnecdn.net/2026/12/29/trung-anh-va-vo-1798543450-7128-1798545410.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=BX0_J5DXVI9mepf_rJaVhQ",
-"source": "VnExpress",
-"cat": "mxh",
-"published": "2026-12-30T08:42:59+07:00",
-"found": "2026-12-30T14:46:40+07:00"
-},
-{
-"id": "cc7cc8b9e9d4",
-"title": "Sà lan mắc cạn ở Lâm Đồng, nguy cơ tràn 2.000 lít dầu DO",
-"link": "https://thanhnien.vn/sa-lan-mac-can-o-lam-dong-nguy-co-tran-2000-lit-dau-do-185261230075657955.htm",
-"summary": "Sau khi cứu an toàn 3 thuyền viên, lực lượng chức năng tỉnh Lâm Đồng đang phối hợp xử lý sà lan mắc cạn gần bờ biển phường Tiến Thành, trên phương tiện còn khoảng 2.000 lít dầu DO.",
-"image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/30/2026-12-30071738-1798591531801510160961-0-14-739-1196-crop-17985920953971937261892.png",
-"source": "Thanh Niên",
-"cat": "xh",
-"published": "2026-12-30T08:41:00+07:00",
-"found": "2026-12-30T08:46:20+07:00"
-},
-{
-"id": "abc29dd3939b",
-"title": "Doanh nghiệp nhà nước phải tiên phong gánh vác việc khó, dẫn dắt nền kinh tế",
-"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbExwMVB3LVByaDEtMGxhSzBIV0hNUTVEZHd0cGZKRXQxdVNXdGM4Q2xuR3pkZmRXeDFZYndvQnF3VGFDaGNHdFFPc0c1ME5OZExqbThFOGQ1NnotUGVGVWRBelF3NnZvYlRHbk9vZUgyRldCNllOamdXSjBaak8xeUJlcGkwc0duQVg4eExSS0VQWkc3T3RyMEVYR3pHRnNWQWhLRHJuY3ZQeEli?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-12-30T08:41:00+07:00",
-"found": "2026-12-31T01:30:11+07:00"
-},
-{
-"id": "f381854de8f5",
-"title": "Điều hành lãi suất năm 2027: Giữ nhịp tăng trưởng, không đánh đổi ổn định vĩ mô",
-"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVjcyUEpEZVRmX2hrdzlNNlNVQ240MGV0aE11OWdLNkJxLUtxMURudEFBQmI0LU14aG9Vc1YzbGw0cldTQm9RT2pkck9RN1huM245V2NfYlY0TzVNTGdGSndPbm1sdS0xQ1FNZjBDd3VhX3JiTDRqeTJNcndJcDFOc2wwNS1nQktxcENya3JZVE9rV2RHN0diTE9mY215dFZTSm5HUWpoZXpDejJHQlpV?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-12-30T08:40:00+07:00",
-"found": "2026-12-30T08:46:20+07:00"
-},
-{
-"id": "ce819b25460f",
-"title": "Lợi suất trái phiếu tăng cao kéo chứng khoán Phố Wall giảm điểm",
-"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS1FJSURfaWpZdmtlOWktRFV3blRMaWFaRUNMblM0UUpzcWlsQzNnTzZjUmFiSV9qY0VKS1NpMldsR2t3QnBPYkk5UWN5cmhfcGhILXhPbU1hQXZJQ2hTaE12NnJrNWlOOGdwRWZJYUNxb2Nvc054VnpRcVgzeE1sbEIxVzR3eEFlbVpXc3ZBVlFmdzgtenRNamxYQ3g?oc=5",
-"summary": "",
-"image": "",
-"source": "Báo Mới",
-"cat": "tc",
-"published": "2026-12-30T08:39:00+07:00",
-"found": "2026-12-31T07:30:01+07:00"
 }
 ]
 }
